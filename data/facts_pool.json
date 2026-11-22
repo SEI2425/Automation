@@ -58,7 +58,8 @@
     "El módulo 'difflib' de la biblioteca estándar de Python permite comparar secuencias de texto y generar diffs legibles por humanos, el mismo tipo de algoritmo que usan herramientas como 'diff' de Unix.",
     "El operador morsa (:=), introducido en Python 3.8, permite asignar un valor a una variable y usarlo en la misma expresión, por ejemplo dentro de la condición de un bucle while.",
     "El módulo 'timeit' de la biblioteca estándar de Python permite medir con precisión cuánto tarda en ejecutarse un fragmento de código, repitiendo la medición varias veces para minimizar el ruido de una sola ejecución.",
-    "Las listas por comprensión de Python crean su propio ámbito interno desde Python 3, así que una variable que uses solo dentro de la comprensión no sobrescribe ninguna variable con el mismo nombre que exista fuera de ella."
+    "Las listas por comprensión de Python crean su propio ámbito interno desde Python 3, así que una variable que uses solo dentro de la comprensión no sobrescribe ninguna variable con el mismo nombre que exista fuera de ella.",
+    "El módulo 'this' de la biblioteca estándar, al importarlo con `import this`, imprime el Zen de Python, un poema con 19 principios de diseño del lenguaje incluido como un huevo de pascua oficial desde Python 2.2."
   ],
   "javascript": [
     "El metodo Array.prototype.copyWithin(), disponible desde ES2015 pero poco conocido, copia una parte de un array dentro del mismo array sin crear uno nuevo, sobrescribiendo los valores en el destino.",
@@ -119,7 +120,8 @@
     "El método Array.prototype.toSpliced(), añadido en 2023 junto a toSorted() y toReversed(), devuelve una copia del array con elementos añadidos o eliminados, sin modificar el array original como hace splice().",
     "El método Object.groupBy(), incorporado en 2024, permite agrupar los elementos de un array en un objeto según el resultado de una función aplicada a cada uno, sin necesidad de escribir un reduce a mano.",
     "La propiedad 'length' de un array en JavaScript no es solo de lectura: asignarle un valor menor que la longitud actual elimina al instante los elementos sobrantes del array.",
-    "El operador 'in' en JavaScript, como en 'nombre' in objeto, comprueba si esa clave existe en el objeto, incluso si su valor es undefined, a diferencia de simplemente acceder a objeto.nombre."
+    "El operador 'in' en JavaScript, como en 'nombre' in objeto, comprueba si esa clave existe en el objeto, incluso si su valor es undefined, a diferencia de simplemente acceder a objeto.nombre.",
+    "El método Array.prototype.at(), incorporado en 2022, permite usar índices negativos para acceder a un array desde el final, algo que la notación con corchetes (arr[-1]) no hace en JavaScript, a diferencia de Python."
   ],
   "typescript": [
     "El modificador 'protected' en TypeScript permite que una propiedad sea accesible desde la propia clase y desde sus subclases, pero no desde fuera de esa jerarquia, a diferencia de 'private', que la restringe solo a la clase donde se declara.",
@@ -180,7 +182,8 @@
     "TypeScript incorporó en su versión 5.2 (2023) la palabra clave 'using', que declara un recurso que se libera automáticamente al salir del bloque, inspirada en construcciones similares de C# y Python.",
     "TypeScript incluye el tipo 'never', que representa valores que nunca pueden ocurrir, como el resultado de una función que siempre lanza una excepción o de un bucle del que nunca se sale.",
     "El operador 'as const' de TypeScript puede aplicarse también a un objeto completo, no solo a arrays, congelando cada una de sus propiedades en su tipo literal más específico y marcándolas todas como de solo lectura.",
-    "A diferencia de las interfaces y los tipos (type), que desaparecen por completo al compilar, un 'enum' de TypeScript es la única construcción de su sistema de tipos que genera código JavaScript real en tiempo de ejecución."
+    "A diferencia de las interfaces y los tipos (type), que desaparecen por completo al compilar, un 'enum' de TypeScript es la única construcción de su sistema de tipos que genera código JavaScript real en tiempo de ejecución.",
+    "El tipo utilitario `Record<K, V>` de TypeScript, muy usado para tipar diccionarios u objetos de configuración, se implementa internamente como un tipo mapeado (`{ [P in K]: V }`), la misma herramienta que cualquiera puede escribir a mano."
   ],
   "java": [
     "El metodo Collectors.groupingBy(), parte de la API de Streams desde Java 8, permite agrupar los elementos de una coleccion segun una funcion clave y devolver directamente un Map con los grupos resultantes, sin necesidad de escribir el bucle manual.",
@@ -241,7 +244,8 @@
     "El método Stream.toList(), incorporado en Java 16 (2021), ofrece un atajo para convertir un stream en una lista inmutable, sin tener que escribir .collect(Collectors.toList()) cada vez.",
     "La anotación @FunctionalInterface, incorporada en Java 8, no es obligatoria, pero le indica al compilador que debe comprobar que la interfaz tenga exactamente un método abstracto, pensado para usarse con expresiones lambda.",
     "El bucle for-each de Java no permite modificar la estructura de la colección (añadir o quitar elementos) mientras se recorre: hacerlo lanza una ConcurrentModificationException en tiempo de ejecución.",
-    "Java obliga a declarar o capturar explícitamente las excepciones comprobadas (checked exceptions) en la firma de un método, una decisión de diseño que casi ningún otro lenguaje popular mantiene igual hoy en día."
+    "Java obliga a declarar o capturar explícitamente las excepciones comprobadas (checked exceptions) en la firma de un método, una decisión de diseño que casi ningún otro lenguaje popular mantiene igual hoy en día.",
+    "El método List.of(), incorporado en Java 9, crea una lista inmutable que lanza una excepción si se intenta modificar, a diferencia de Arrays.asList(), que permite cambiar elementos existentes pero no el tamaño de la lista."
   ],
   "kotlin": [
     "La funcion 'with(objeto) { ... }' de Kotlin permite ejecutar un bloque de codigo usando un objeto como receptor implicito, evitando repetir su nombre antes de cada llamada a sus propiedades o metodos.",
@@ -302,7 +306,8 @@
     "Kotlin permite declarar propiedades delegadas con la palabra clave 'by', como 'val nombre: String by lazy { ... }', que retrasa el cálculo de ese valor hasta la primera vez que se usa realmente.",
     "Kotlin permite declarar funciones de nivel superior (top-level), fuera de cualquier clase, algo que Java no permite salvo dentro de una clase con métodos estáticos.",
     "Las 'data class' de Kotlin no pueden declararse como abstract ni open para herencia: el compilador genera sus métodos equals, hashCode y toString asumiendo que la clase es final.",
-    "El diseño de seguridad frente a nulos de Kotlin responde directamente a lo que su propio inventor, Tony Hoare, llamó 'el error de los mil millones de dólares': haber introducido la referencia nula en el lenguaje ALGOL en 1965."
+    "El diseño de seguridad frente a nulos de Kotlin responde directamente a lo que su propio inventor, Tony Hoare, llamó 'el error de los mil millones de dólares': haber introducido la referencia nula en el lenguaje ALGOL en 1965.",
+    "Kotlin permite declarar funciones de infijo con la palabra clave 'infix', lo que hace posible escribir expresiones como '1 to 2' (para crear un Pair) sin paréntesis ni punto, como si fueran un operador propio del lenguaje."
   ],
   "sql": [
     "La clausula QUALIFY, soportada por motores como Snowflake y BigQuery pero ausente del estandar SQL oficial, permite filtrar directamente el resultado de una funcion de ventana sin tener que envolver la consulta en una subconsulta solo para aplicar ese filtro.",
@@ -363,7 +368,8 @@
     "El tipo de dato JSONB de PostgreSQL, a diferencia de JSON, guarda los datos ya analizados en un formato binario, lo que hace más rápidas las consultas aunque algo más lenta la inserción de datos.",
     "La cláusula WITH RECURSIVE, parte del estándar SQL, permite escribir una consulta que se refiere a sí misma para recorrer estructuras jerárquicas, como un árbol de categorías o un organigrama de empresa.",
     "El estándar SQL no garantiza ningún orden en los resultados de una consulta si no se incluye una cláusula ORDER BY explícita, aunque muchos motores devuelvan los datos en un orden aparentemente estable por razones internas.",
-    "En muchos motores de bases de datos, el punto y coma al final de una consulta SQL es opcional si es la única instrucción que se ejecuta, aunque se considera buena práctica escribirlo siempre."
+    "En muchos motores de bases de datos, el punto y coma al final de una consulta SQL es opcional si es la única instrucción que se ejecuta, aunque se considera buena práctica escribirlo siempre.",
+    "El estándar SQL distingue entre NULL y una cadena vacía ('') excepto en Oracle, donde por una decisión histórica de implementación ambos se tratan como NULL, lo que sorprende a quien migra código desde PostgreSQL o MySQL."
   ],
   "git": [
     "El comando 'git range-diff', incorporado en Git 2.19 (2018), compara dos versiones distintas de la misma serie de commits (por ejemplo antes y despues de un rebase) mostrando que cambio realmente en cada commit equivalente, en lugar de solo comparar el estado final de ambas ramas.",
@@ -424,7 +430,8 @@
     "El comando 'git rerere' (reuse recorded resolution) memoriza cómo resolviste un conflicto de fusión para aplicar automáticamente la misma solución si el mismo conflicto vuelve a aparecer en otra fusión o rebase.",
     "El comando 'git worktree' permite tener varias ramas de un mismo repositorio Git abiertas en carpetas distintas al mismo tiempo, sin clonar el repositorio ni hacer 'git stash' para cambiar de rama.",
     "El comando 'git stash' guarda los cambios no confirmados en una pila independiente del historial de commits, y 'git stash list' permite ver y recuperar varias tandas de cambios guardadas a la vez, no solo la última.",
-    "A diferencia de otros sistemas de control de versiones que solo guardan las diferencias entre versiones, Git guarda en cada commit una fotografía (snapshot) completa del estado de todos los archivos del proyecto."
+    "A diferencia de otros sistemas de control de versiones que solo guardan las diferencias entre versiones, Git guarda en cada commit una fotografía (snapshot) completa del estado de todos los archivos del proyecto.",
+    "El comando 'git commit --fixup' combinado con 'git rebase --autosquash' permite corregir un commit antiguo sin reescribir su mensaje a mano: Git reordena y fusiona automáticamente el commit de corrección con el original durante el rebase."
   ],
   "htmlcss": [
     "La pseudo-clase CSS ':has()', que permite seleccionar un elemento segun lo que contiene dentro, se conoce como el 'selector padre' que CSS no tuvo durante decadas, y llego a todos los navegadores principales recien en 2023.",
@@ -485,7 +492,8 @@
     "La propiedad CSS 'object-fit', soportada ampliamente desde 2016, controla cómo se ajusta una imagen o un vídeo dentro de su contenedor cuando las proporciones no coinciden, sin recurrir a recortes manuales con position absolute.",
     "La propiedad CSS 'aspect-ratio', soportada ampliamente desde 2021, evita tener que calcular a mano el alto de un elemento a partir de su ancho usando trucos antiguos como el 'padding-top hack'.",
     "El selector de hermano adyacente '+' en CSS solo selecciona un elemento si viene inmediatamente después de otro elemento del tipo indicado, dentro del mismo padre, sin ningún otro elemento intermedio entre ambos.",
-    "La propiedad box-sizing: border-box, que incluye el padding y el borde dentro del ancho declarado de un elemento, no es el comportamiento por defecto en CSS, por lo que casi todos los frameworks modernos la activan explícitamente en un reset inicial."
+    "La propiedad box-sizing: border-box, que incluye el padding y el borde dentro del ancho declarado de un elemento, no es el comportamiento por defecto en CSS, por lo que casi todos los frameworks modernos la activan explícitamente en un reset inicial.",
+    "La pseudo-clase CSS `:not()` acepta desde CSS Selectors Level 4 una lista de selectores separados por comas, como `:not(.a, .b)`, lo que antes obligaba a encadenar varias pseudo-clases `:not()` seguidas."
   ],
   "bash": [
     "El operador de redireccion '>>' en Bash anade la salida de un comando al final de un archivo existente sin borrar su contenido previo, a diferencia de un unico '>', que sobrescribe el archivo entero cada vez.",
@@ -546,7 +554,8 @@
     "El built-in 'disown' de Bash permite que un proceso lanzado en segundo plano siga ejecutándose después de cerrar la terminal, sin que reciba la señal SIGHUP que normalmente lo terminaría.",
     "El operador '&&' entre dos comandos de Bash ejecuta el segundo solo si el primero terminó con éxito (código de salida 0), mientras que '||' ejecuta el segundo solo si el primero falló.",
     "En Bash, al usar un índice negativo dentro de una expansión como ${var: -2}, es obligatorio dejar un espacio antes del signo menos; sin él, Bash lo interpreta como el operador de valor por defecto (${var:-valor}) en lugar de como una posición.",
-    "El atajo !! en Bash repite instantáneamente el último comando ejecutado, muy útil por ejemplo para volver a ejecutarlo con sudo delante después de olvidarlo."
+    "El atajo !! en Bash repite instantáneamente el último comando ejecutado, muy útil por ejemplo para volver a ejecutarlo con sudo delante después de olvidarlo.",
+    "El comando `command -v nombre` es la forma recomendada por el estándar POSIX para comprobar si un programa existe antes de ejecutarlo en un script, más portable entre distintos shells que `which`, que no está definido por POSIX."
   ],
   "ia": [
     "El termino 'RAG' (Retrieval-Augmented Generation, o generacion aumentada por recuperacion), que combina un modelo de lenguaje con una busqueda en una base de datos externa antes de responder, se formalizo en un articulo de investigadores de Facebook AI Research publicado en 2020.",
@@ -607,6 +616,7 @@
     "El término 'red neuronal de memoria a largo-corto plazo' (LSTM), presentado en 1997 por Sepp Hochreiter y Jürgen Schmidhuber, resolvió durante años el problema de que las redes recurrentes 'olvidaran' información de pasos muy anteriores en una secuencia.",
     "El término 'alucinación', en el contexto de los modelos de lenguaje, describe cuando un modelo genera información que suena coherente y segura pero que es falsa o no está respaldada por ningún dato real.",
     "El término 'ventana de contexto' en un modelo de lenguaje se refiere a la cantidad máxima de texto, medida en tokens, que el modelo puede tener en cuenta a la vez entre lo que lee y lo que genera dentro de una misma conversación.",
-    "Un 'token' no equivale siempre a una palabra completa: un modelo de lenguaje puede dividir una sola palabra larga en varios tokens, o agrupar varias palabras cortas en uno solo, según cómo se entrenó su tokenizador."
+    "Un 'token' no equivale siempre a una palabra completa: un modelo de lenguaje puede dividir una sola palabra larga en varios tokens, o agrupar varias palabras cortas en uno solo, según cómo se entrenó su tokenizador.",
+    "La técnica RAG (Retrieval-Augmented Generation), descrita por primera vez por investigadores de Facebook AI en 2020, permite que un modelo de lenguaje consulte documentos externos antes de responder, reduciendo alucinaciones sin necesidad de reentrenar el modelo completo."
   ]
 }

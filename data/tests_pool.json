@@ -648,6 +648,17 @@
       ],
       "correct": 0,
       "explanation": "strip() quita los espacios al principio y al final, dejando 'python', y capitalize() convierte en mayuscula solo la primera letra, dando 'Python'."
+    },
+    {
+      "q": "¿Qué devuelve `sorted(['banana', 'Manzana', 'pera'], key=str.lower)` en Python?",
+      "opts": [
+        "['banana', 'Manzana', 'pera']",
+        "['Manzana', 'banana', 'pera']",
+        "['pera', 'banana', 'Manzana']",
+        "Error de tipo"
+      ],
+      "correct": 0,
+      "explanation": "key=str.lower hace que la comparación ignore mayúsculas y minúsculas, así que el orden alfabético real queda 'banana', 'Manzana', 'pera', sin que la mayúscula inicial de 'Manzana' la adelante."
     }
   ],
   "javascript": [
@@ -1299,6 +1310,17 @@
       ],
       "correct": 0,
       "explanation": "1 + '1' concatena como texto dando '11' (en cuanto aparece un string, + deja de sumar); despues '11' - 1 fuerza una resta numerica, convirtiendo '11' a 11 y restando 1, lo que da 10."
+    },
+    {
+      "q": "¿Qué imprime `console.log([1,2,3].at(-1))` en JavaScript?",
+      "opts": [
+        "3",
+        "undefined",
+        "1",
+        "Error"
+      ],
+      "correct": 0,
+      "explanation": "El método at() permite índices negativos para contar desde el final del array; at(-1) devuelve el último elemento, en este caso 3."
     }
   ],
   "typescript": [
@@ -1950,6 +1972,17 @@
       ],
       "correct": 0,
       "explanation": "never representa un valor que nunca puede existir (como el resultado de una funcion que siempre lanza una excepcion), por lo que TypeScript rechaza en tiempo de compilacion cualquier intento de asignarle un valor real."
+    },
+    {
+      "q": "¿Qué describe el tipo utilitario `Record<string, number>` en TypeScript?",
+      "opts": [
+        "Un objeto cuyas claves son strings y cuyos valores son todos number",
+        "Un array de números",
+        "Una función que recibe un string y devuelve un number",
+        "Una conversión automática de string a number"
+      ],
+      "correct": 0,
+      "explanation": "Record<K, V> construye el tipo de un objeto con un conjunto de claves de tipo K, donde cada una de esas claves tiene un valor de tipo V; aquí describe un objeto con claves string y valores number."
     }
   ],
   "java": [
@@ -2601,6 +2634,17 @@
       ],
       "correct": 0,
       "explanation": "Los enteros int en Java ocupan 32 bits y no lanzan ninguna excepcion al desbordarse: al superar el valor maximo representable, el resultado da la vuelta (overflow) y aparece como el valor minimo negativo, -2147483648."
+    },
+    {
+      "q": "¿Qué ocurre al ejecutar este código?\nvar lista = List.of(1, 2, 3);\nlista.add(4);",
+      "opts": [
+        "Lanza UnsupportedOperationException en tiempo de ejecución",
+        "Imprime [1, 2, 3, 4]",
+        "Da un error de compilación",
+        "No hace nada y lista queda igual"
+      ],
+      "correct": 0,
+      "explanation": "List.of() crea una lista inmutable; cualquier intento de modificarla, como add(), lanza una UnsupportedOperationException en tiempo de ejecución, no un error de compilación."
     }
   ],
   "kotlin": [
@@ -3252,6 +3296,17 @@
       ],
       "correct": 0,
       "explanation": "Una rama de 'when' puede agrupar varios valores separados por comas; como n vale 3, coincide con la rama '3, 4' y el resultado es 'medio'."
+    },
+    {
+      "q": "¿Qué imprime este código?\nval x: Int? = null\nprintln(x ?: \"sin valor\")",
+      "opts": [
+        "sin valor",
+        "null",
+        "0",
+        "Error de compilación"
+      ],
+      "correct": 0,
+      "explanation": "El operador elvis (?:) devuelve el valor de la izquierda si no es null, y si lo es, devuelve el de la derecha; como x es null, se imprime 'sin valor'."
     }
   ],
   "sql": [
@@ -3903,6 +3958,17 @@
       ],
       "correct": 0,
       "explanation": "En el estandar SQL (y en motores como PostgreSQL, Oracle o SQLite), el operador || concatena cadenas de texto una tras otra, por lo que el resultado es 'Ana Perez'."
+    },
+    {
+      "q": "¿Qué devuelve `SELECT COALESCE(NULL, NULL, 5, 10);` en SQL?",
+      "opts": [
+        "5",
+        "NULL",
+        "10",
+        "Error"
+      ],
+      "correct": 0,
+      "explanation": "COALESCE devuelve el primer valor no nulo de la lista, evaluando de izquierda a derecha; los dos primeros son NULL, así que devuelve el tercero, 5."
     }
   ],
   "git": [
@@ -4554,6 +4620,17 @@
       ],
       "correct": 0,
       "explanation": "git gc (garbage collection) empaqueta y comprime los objetos sueltos del repositorio y elimina los que ya no son alcanzables desde ninguna rama ni referencia, reduciendo el tamano del repositorio local."
+    },
+    {
+      "q": "¿Qué guarda el archivo '.git/config' de un repositorio?",
+      "opts": [
+        "La configuración local de ese repositorio, con prioridad sobre la configuración global del usuario",
+        "El historial completo de commits",
+        "La lista de archivos ignorados",
+        "Las credenciales cifradas del usuario"
+      ],
+      "correct": 0,
+      "explanation": "El archivo '.git/config' guarda ajustes específicos de ese repositorio (como el nombre o correo a usar), que tienen prioridad sobre la configuración global guardada en ~/.gitconfig."
     }
   ],
   "htmlcss": [
@@ -5205,6 +5282,17 @@
       ],
       "correct": 0,
       "explanation": "::placeholder permite dar estilo al texto de ejemplo (el atributo placeholder de un input), que desaparece en cuanto el usuario empieza a escribir su propio valor."
+    },
+    {
+      "q": "¿Qué selecciona `input:not([type=\"checkbox\"])` en CSS?",
+      "opts": [
+        "Todos los elementos input cuyo atributo type no sea 'checkbox'",
+        "Solo los inputs de tipo checkbox",
+        "Todos los elementos que no sean input",
+        "Ningún elemento, porque :not no acepta selectores de atributo"
+      ],
+      "correct": 0,
+      "explanation": "La pseudo-clase :not() invierte la coincidencia del selector que recibe; aquí selecciona cualquier <input> cuyo atributo type no sea exactamente 'checkbox', incluidos los que no tienen atributo type."
     }
   ],
   "bash": [
@@ -5856,6 +5944,17 @@
       ],
       "correct": 0,
       "explanation": "set -u (nounset) hace que Bash trate como un error el uso de cualquier variable que no se haya definido antes, en lugar de tratarla silenciosamente como una cadena vacia."
+    },
+    {
+      "q": "¿Qué hace `command -v python3` en Bash?",
+      "opts": [
+        "Muestra la ruta del ejecutable python3 si existe en el PATH, sin salida si no existe",
+        "Ejecuta python3 en modo detallado (verbose)",
+        "Instala python3 si no está presente",
+        "Muestra la versión de python3 instalada"
+      ],
+      "correct": 0,
+      "explanation": "command -v comprueba si un nombre es un comando, función o alias disponible y, si es un ejecutable, imprime su ruta; es una forma portable de comprobar si un programa está instalado antes de usarlo en un script."
     }
   ],
   "ia": [
@@ -6496,6 +6595,17 @@
       ],
       "correct": 0,
       "explanation": "La cuantizacion reduce la precision numerica (por ejemplo de 16 bits a 4 u 8 bits) con la que se almacenan los parametros de un modelo, lo que reduce mucho su tamano en memoria y acelera su ejecucion, a cambio de perder algo de precision."
+    },
+    {
+      "q": "¿Qué significa 'RAG' (Retrieval-Augmented Generation) en el contexto de los modelos de IA?",
+      "opts": [
+        "Una técnica que busca información externa relevante y la añade al contexto antes de generar la respuesta",
+        "Un método para reducir el tamaño de un modelo sin perder precisión",
+        "Una forma de entrenar un modelo solo con datos sintéticos",
+        "Un tipo de red neuronal usada únicamente para imágenes"
+      ],
+      "correct": 0,
+      "explanation": "RAG combina un sistema de búsqueda (retrieval) que encuentra documentos o datos relevantes con un modelo generativo que usa esa información recuperada como contexto adicional, lo que ayuda a dar respuestas más actualizadas o específicas sin reentrenar el modelo."
     }
   ]
 }

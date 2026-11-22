@@ -1,0 +1,65 @@
+{
+  "date": "2026-11-22",
+  "items": [
+    {
+      "tag": "Impacto",
+      "title": "Un estudio de Gallup halla que un tercio de los jóvenes de 16 países ya usa la IA como compañía",
+      "url": "https://www.digitaltrends.com/computing/a-third-of-young-people-have-turned-to-ai-for-friendship-and-the-loneliness-numbers-are-worrying/",
+      "summary": "Gallup encuestó entre mayo y agosto de 2026 a casi 16.000 jóvenes de 15 a 22 años en 16 países y encontró que una mediana del 33% ya ha usado algún asistente de IA como compañía o amigo, cifra que sube al 50% entre quienes lo usan a diario. El propio estudio reconoce que no puede establecer si ese uso causa más soledad o si son los jóvenes ya solitarios quienes recurren más a la IA."
+    },
+    {
+      "tag": "Impacto",
+      "title": "Un empresario de EEUU demanda a Meta usando a su propio agente de IA para redactar la denuncia",
+      "url": "https://404media.co/a-man-and-his-muse-ai-agent-sue-meta/",
+      "summary": "El 7 de noviembre, el sistema de moderación de Meta bloqueó las páginas de Facebook de Joe Thomas, propietario de un pequeño negocio de encimeras en Carolina del Sur, al confundir con una cuenta pirateada la actividad de 'Baby Mia', el agente de IA Muse al que había dado acceso. Thomas presentó después una demanda de 75.000 dólares contra Meta, con la ayuda del propio agente para redactar y organizar la documentación legal."
+    },
+    {
+      "tag": "Impacto",
+      "title": "Canva anuncia una reestructuración que afecta a 1.271 empleados, el 22% de su plantilla",
+      "url": "https://www.techrepublic.com/article/news-canva-restructure-1271-workers-layoffs/",
+      "summary": "Canva anunció el 3 de noviembre su primera ralentización de crecimiento en una década y una reestructuración que fusiona sus equipos de producto, afectando a 1.271 personas entre despidos, reubicaciones y cambios de puesto. La empresa no vincula los recortes directamente a la IA, aunque analistas citados señalan la presión de los costes de infraestructura de IA sobre las compañías de software."
+    },
+    {
+      "tag": "Impacto",
+      "title": "Un tribunal de apelaciones de EEUU confirma que copiar contenido protegido para entrenar una IA no es uso legítimo",
+      "url": "https://www.musicbusinessworldwide.com/us-appeals-court-rejects-fair-use-defense-over-ai-training-as-thomson-reuters-wins-copyright-case-backed-by-riaa-and-nmpa/",
+      "summary": "El Tercer Circuito de apelaciones de EEUU confirmó a finales de septiembre que Ross Intelligence infringió los derechos de autor de Thomson Reuters al copiar su contenido legal para entrenar una herramienta de IA, en un fallo que la propia industria de la IA reconoce como un precedente relevante. La sentencia se limita a un sistema no generativo, por lo que su alcance sobre los grandes modelos de lenguaje generativos sigue siendo objeto de debate."
+    },
+    {
+      "tag": "Lanzamiento",
+      "title": "Google DeepMind amplía el acceso a Genie 4, su modelo de mundos interactivos con audio en tiempo real",
+      "url": "https://techcrunch.com/2026/10/27/googles-genie-4-world-model-adds-audio-more-realistic-worlds-and-real-time-steering/",
+      "summary": "Google DeepMind presentó el 27 de octubre Genie 4, una actualización de su modelo de mundos generativos que añade sonido ambiental y permite dirigir la escena en tiempo real mientras se genera. Esta semana la empresa ha ampliado el acceso a suscriptores de Google AI Ultra, después de limitarlo primero a un grupo reducido de probadores de confianza."
+    },
+    {
+      "tag": "Interactivo",
+      "title": "CodeCombat: aprende a programar en Python o JavaScript guiando a un héroe por un videojuego real",
+      "url": "https://codecombat.com/",
+      "summary": "Este juego gratuito enseña Python o JavaScript escribiendo código real para mover a un personaje, luchar contra enemigos y resolver puzles cada vez más complejos dentro de un videojuego de fantasía. Las primeras campañas son gratuitas y no requieren instalar nada, solo un navegador."
+    },
+    {
+      "tag": "Curso",
+      "title": "freeCodeCamp: certificación gratuita de computación científica con Python",
+      "url": "https://www.freecodecamp.org/learn/scientific-computing-with-python/",
+      "summary": "Esta certificación gratuita de freeCodeCamp enseña Python aplicado a problemas numéricos a través de proyectos prácticos, como una calculadora aritmética o un convertidor de unidades, evaluados automáticamente. Al completar los proyectos obligatorios y el examen final se obtiene una certificación gratuita y verificable."
+    },
+    {
+      "tag": "Interactivo",
+      "title": "W3Schools: tutorial interactivo de Vue.js con editor en el navegador",
+      "url": "https://www.w3schools.com/vue/",
+      "summary": "Este tutorial gratuito enseña los fundamentos del framework Vue.js (datos reactivos, directivas, componentes) con un editor 'Try it Yourself' en cada página para escribir y ejecutar tu propio código sin instalar nada. Cada capítulo incluye ejercicios cortos y un cuestionario de autoevaluación."
+    },
+    {
+      "tag": "Interactivo",
+      "title": "Blockly Games: los juegos gratuitos de Google para aprender lógica de programación con bloques",
+      "url": "https://blocklygames.appspot.com/",
+      "summary": "Creada por Google, esta colección gratuita de juegos enseña conceptos como bucles, condicionales y funciones encajando bloques visuales, antes de traducir esas mismas soluciones a JavaScript real al final de cada juego. Está pensada como primer paso antes de Scratch o de escribir código de texto puro."
+    },
+    {
+      "tag": "Curso",
+      "title": "MDN: Client-side web APIs, el módulo gratuito para aprender a usar las APIs del navegador",
+      "url": "https://developer.mozilla.org/en-US/docs/Learn_web_development/Extensions/Client-side_APIs",
+      "summary": "Este módulo gratuito de la documentación de Mozilla explica cómo usar las APIs que ofrece el propio navegador para manipular documentos, dibujar gráficos o guardar datos localmente, con ejemplos de código en cada sección. Está pensado para quien ya conoce JavaScript básico y quiere ir más allá del propio lenguaje."
+    }
+  ]
+}

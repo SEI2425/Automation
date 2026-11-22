@@ -1,0 +1,112 @@
+{
+  "date": "2026-11-22",
+  "questions": [
+    {
+      "type": "identify",
+      "lang": "Python",
+      "question": "¿Qué imprime este código?",
+      "code": "temperaturas = [21, 34, 17, 29, 15]\ncalidas, frias = [], []\nfor t in temperaturas:\n    (calidas if t >= 25 else frias).append(t)\nprint(calidas, frias)",
+      "options": [
+        "[34, 29] [21, 17, 15]",
+        "[21, 17, 15] [34, 29]",
+        "[34, 29, 21, 17, 15]",
+        "Error de sintaxis"
+      ],
+      "correct": 0,
+      "hint": "La expresión entre paréntesis elige a qué lista se añade cada número según sea mayor o menor que 25.",
+      "explanation": "La expresión condicional (calidas if t>=25 else frias) selecciona la lista a la que se llama append(); 34 y 29 son >=25 y van a 'calidas', y 21, 17 y 15 van a 'frias'."
+    },
+    {
+      "type": "complete",
+      "lang": "JavaScript",
+      "question": "¿Qué método falta para obtener una copia modificada sin alterar el array original?",
+      "code": "const inventario = [10, 25, 40, 60];\nconst actualizado = inventario.____(1, 2, 99);\nconsole.log(inventario);   // [10, 25, 40, 60]\nconsole.log(actualizado);  // [10, 99, 60]",
+      "options": [
+        "toSpliced",
+        "splice",
+        "slice",
+        "with"
+      ],
+      "correct": 0,
+      "hint": "Necesitas una versión inmutable de splice() que no modifique el array original.",
+      "explanation": "toSpliced(), añadido en ES2023, funciona como splice() (elimina 2 elementos desde el índice 1 e inserta 99) pero devuelve un array nuevo sin modificar el original, a diferencia de splice()."
+    },
+    {
+      "type": "identify",
+      "lang": "SQL",
+      "question": "¿Qué devuelve la columna salario_max en esta consulta?",
+      "code": "SELECT empleado, salario,\n       LAST_VALUE(salario) OVER (ORDER BY salario\n         ROWS BETWEEN UNBOUNDED PRECEDING AND UNBOUNDED FOLLOWING) AS salario_max\nFROM plantilla;",
+      "options": [
+        "El salario más alto de toda la tabla, repetido en cada fila",
+        "El salario de la última fila insertada",
+        "El salario promedio de la tabla",
+        "Un error, porque LAST_VALUE no admite ROWS BETWEEN"
+      ],
+      "correct": 0,
+      "hint": "El marco ROWS BETWEEN UNBOUNDED PRECEDING AND UNBOUNDED FOLLOWING abarca todas las filas, no solo las anteriores.",
+      "explanation": "Por defecto, LAST_VALUE() solo mira hasta la fila actual; al ampliar el marco con ROWS BETWEEN UNBOUNDED PRECEDING AND UNBOUNDED FOLLOWING se considera la tabla completa ordenada por salario, por lo que devuelve siempre el salario máximo."
+    },
+    {
+      "type": "complete",
+      "lang": "Git",
+      "question": "¿Qué comando falta para crear una carpeta nueva con otra rama ya revisada, sin tocar tu carpeta actual?",
+      "code": "git ____ add ../hotfix hotfix-branch\n# crea una carpeta nueva ../hotfix con la rama hotfix-branch ya revisada,\n# sin tocar los archivos de tu carpeta actual",
+      "options": [
+        "worktree",
+        "branch",
+        "clone",
+        "stash"
+      ],
+      "correct": 0,
+      "hint": "Necesitas trabajar en dos ramas a la vez, cada una en su propia carpeta, sin clonar el repositorio otra vez.",
+      "explanation": "git worktree add crea un directorio de trabajo adicional vinculado al mismo repositorio, con una rama distinta ya revisada, útil para no tener que hacer stash o commit solo para cambiar de rama temporalmente."
+    },
+    {
+      "type": "identify",
+      "lang": "Kotlin",
+      "question": "¿Qué imprime este código?",
+      "code": "val mensaje: String by lazy {\n    println(\"Calculando...\")\n    \"Hola\"\n}\nprintln(\"Antes\")\nprintln(mensaje)\nprintln(mensaje)",
+      "options": [
+        "Antes\\nCalculando...\\nHola\\nHola",
+        "Calculando...\\nAntes\\nHola\\nHola",
+        "Antes\\nCalculando...\\nHola\\nCalculando...\\nHola",
+        "Error de compilación"
+      ],
+      "correct": 0,
+      "hint": "El bloque de 'lazy' solo se ejecuta la primera vez que se accede al valor, no al declararlo.",
+      "explanation": "by lazy retrasa el cálculo hasta el primer acceso a 'mensaje'; por eso 'Antes' se imprime primero, luego 'Calculando...' solo una vez (en el primer acceso), y el segundo acceso reutiliza el valor ya calculado sin volver a ejecutar el bloque."
+    }
+  ],
+  "tips": [
+    {
+      "text": "Aprende a usar 'git blame' para entender por qué una línea de código es como es antes de cambiarla.",
+      "explanation": "git blame muestra qué commit modificó por última vez cada línea de un archivo, junto a su autor y su mensaje, lo que suele revelar la razón original de un cambio que a simple vista parece raro o innecesario. Es mucho más rápido que preguntar a alguien del equipo o revisar el historial completo a mano.",
+      "link": "https://git-scm.com/docs/git-blame",
+      "linkLabel": "Git SCM: documentación de git blame"
+    },
+    {
+      "text": "Usa 'git commit --fixup' junto a 'git rebase -i --autosquash' para corregir un commit antiguo sin reescribir su mensaje a mano.",
+      "explanation": "Un commit --fixup se crea apuntando al commit que quieres corregir, y al ejecutar después un rebase interactivo con --autosquash, Git lo reordena y lo fusiona automáticamente con su commit original. Esto evita tener que editar a mano el historial cuando solo quieres arreglar algo que ya confirmaste unos commits atrás.",
+      "link": "https://git-scm.com/docs/git-rebase",
+      "linkLabel": "Git SCM: documentación de git rebase (--autosquash)"
+    },
+    {
+      "text": "No ignores los avisos de 'deprecated' en tus dependencias: suelen avisar con meses de antelación antes de que algo deje de funcionar.",
+      "explanation": "Una función o librería marcada como obsoleta normalmente sigue funcionando durante un tiempo, pero ese aviso es la oportunidad de migrar con calma antes de que la eliminen de verdad en una versión futura. Ignorarlo sistemáticamente suele traducirse en una actualización mucho más dolorosa el día que deja de funcionar sin previo aviso.",
+      "link": "https://nodejs.org/api/deprecations.html",
+      "linkLabel": "Node.js Docs: guía de avisos de obsolescencia (deprecations)"
+    },
+    {
+      "text": "Antes de pedir que alguien revise tu pull request, repásalo tú mismo primero con una lista de verificación propia.",
+      "explanation": "Revisar tu propio diff antes de pedir ayuda a otra persona suele detectar errores tontos (un console.log olvidado, un comentario fuera de lugar) que de otra forma harían perder tiempo a quien te revisa. Una lista corta y repetible, aunque sea mental, evita que cada revisión dependa solo de tu memoria del momento.",
+      "link": "https://google.github.io/eng-practices/review/",
+      "linkLabel": "Google Engineering Practices: guía de revisión de código"
+    },
+    {
+      "text": "Escribe un buen README desde el primer commit de tu proyecto, no lo dejes para el final.",
+      "explanation": "Un README que explica en pocas líneas qué hace el proyecto, cómo instalarlo y cómo ejecutarlo ahorra horas de preguntas repetidas a cualquiera que lo abra por primera vez, incluido tu propio yo del futuro. Escribirlo al principio también te obliga a tener claro desde el principio qué problema resuelve realmente tu código.",
+      "link": "https://www.makeareadme.com/",
+      "linkLabel": "Make a README: guía gratuita para escribir buenos README"
+    }
+  ]
+}
