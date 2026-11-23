@@ -659,6 +659,17 @@
       ],
       "correct": 0,
       "explanation": "key=str.lower hace que la comparación ignore mayúsculas y minúsculas, así que el orden alfabético real queda 'banana', 'Manzana', 'pera', sin que la mayúscula inicial de 'Manzana' la adelante."
+    },
+    {
+      "q": "¿Qué devuelve `list(reversed(range(5)))` en Python?",
+      "opts": [
+        "[4, 3, 2, 1, 0]",
+        "[0, 1, 2, 3, 4]",
+        "[5, 4, 3, 2, 1]",
+        "Error"
+      ],
+      "correct": 0,
+      "explanation": "reversed() invierte el orden de range(5) (0 a 4) antes de que list() lo convierta en una lista, dando [4, 3, 2, 1, 0]."
     }
   ],
   "javascript": [
@@ -1321,6 +1332,17 @@
       ],
       "correct": 0,
       "explanation": "El método at() permite índices negativos para contar desde el final del array; at(-1) devuelve el último elemento, en este caso 3."
+    },
+    {
+      "q": "¿Qué imprime `console.log(typeof NaN)`?",
+      "opts": [
+        "number",
+        "NaN",
+        "undefined",
+        "object"
+      ],
+      "correct": 0,
+      "explanation": "Aunque NaN significa \"Not a Number\", su tipo en JavaScript sigue siendo \"number\", ya que forma parte del conjunto de valores numéricos del lenguaje."
     }
   ],
   "typescript": [
@@ -1983,6 +2005,17 @@
       ],
       "correct": 0,
       "explanation": "Record<K, V> construye el tipo de un objeto con un conjunto de claves de tipo K, donde cada una de esas claves tiene un valor de tipo V; aquí describe un objeto con claves string y valores number."
+    },
+    {
+      "q": "¿Qué tipo resulta de `keyof { a: number; b: string }` en TypeScript?",
+      "opts": [
+        "'a' | 'b'",
+        "string",
+        "number | string",
+        "any"
+      ],
+      "correct": 0,
+      "explanation": "El operador keyof produce una unión de los nombres de las propiedades del tipo, expresados como literales de texto: 'a' | 'b'."
     }
   ],
   "java": [
@@ -2645,6 +2678,17 @@
       ],
       "correct": 0,
       "explanation": "List.of() crea una lista inmutable; cualquier intento de modificarla, como add(), lanza una UnsupportedOperationException en tiempo de ejecución, no un error de compilación."
+    },
+    {
+      "q": "¿Qué imprime este código?\nString s = null;\nSystem.out.println(\"Valor: \" + s);",
+      "opts": [
+        "Valor: null",
+        "Lanza NullPointerException",
+        "Valor: ",
+        "Error de compilación"
+      ],
+      "correct": 0,
+      "explanation": "La concatenación de String con + convierte automáticamente una referencia null en el texto \"null\", en lugar de lanzar una excepción."
     }
   ],
   "kotlin": [
@@ -3307,6 +3351,17 @@
       ],
       "correct": 0,
       "explanation": "El operador elvis (?:) devuelve el valor de la izquierda si no es null, y si lo es, devuelve el de la derecha; como x es null, se imprime 'sin valor'."
+    },
+    {
+      "q": "¿Qué imprime este código?\nval lista = listOf(1, 2, 3)\nprintln(lista.joinToString(\"-\") { \"n$it\" })",
+      "opts": [
+        "n1-n2-n3",
+        "1-2-3",
+        "n1n2n3",
+        "Error de compilación"
+      ],
+      "correct": 0,
+      "explanation": "joinToString acepta un separador y una función que transforma cada elemento antes de unirlo; aquí cada número se convierte en 'n' seguido del número, unidos por guiones."
     }
   ],
   "sql": [
@@ -3969,6 +4024,17 @@
       ],
       "correct": 0,
       "explanation": "COALESCE devuelve el primer valor no nulo de la lista, evaluando de izquierda a derecha; los dos primeros son NULL, así que devuelve el tercero, 5."
+    },
+    {
+      "q": "¿Qué devuelve `SELECT CAST('42' AS INTEGER) + 1;` en SQL estándar?",
+      "opts": [
+        "43",
+        "'421'",
+        "Error de tipos",
+        "42"
+      ],
+      "correct": 0,
+      "explanation": "CAST convierte explícitamente el texto '42' en un valor entero, lo que permite sumarle 1 de forma aritmética y obtener 43."
     }
   ],
   "git": [
@@ -4631,6 +4697,17 @@
       ],
       "correct": 0,
       "explanation": "El archivo '.git/config' guarda ajustes específicos de ese repositorio (como el nombre o correo a usar), que tienen prioridad sobre la configuración global guardada en ~/.gitconfig."
+    },
+    {
+      "q": "¿Qué hace `git commit --allow-empty`?",
+      "opts": [
+        "Crea un commit sin ningún cambio de archivos, solo con un mensaje",
+        "Permite hacer commit sin escribir un mensaje",
+        "Deshace el último commit vacío",
+        "Combina todos los commits vacíos en uno"
+      ],
+      "correct": 0,
+      "explanation": "Por defecto Git rechaza confirmar un commit que no modifica ningún archivo; --allow-empty fuerza la creación de ese commit vacío, útil por ejemplo para disparar un pipeline de CI."
     }
   ],
   "htmlcss": [
@@ -5293,6 +5370,17 @@
       ],
       "correct": 0,
       "explanation": "La pseudo-clase :not() invierte la coincidencia del selector que recibe; aquí selecciona cualquier <input> cuyo atributo type no sea exactamente 'checkbox', incluidos los que no tienen atributo type."
+    },
+    {
+      "q": "¿Qué hace el atributo `loading=\"lazy\"` en una etiqueta `<img>`?",
+      "opts": [
+        "Retrasa la carga de la imagen hasta que esté cerca de entrar en la pantalla visible",
+        "Reduce automáticamente la calidad de la imagen",
+        "Oculta la imagen hasta que el usuario haga clic",
+        "Convierte la imagen en un fondo CSS"
+      ],
+      "correct": 0,
+      "explanation": "loading=\"lazy\" le dice al navegador que posponga la descarga de esa imagen hasta que el usuario esté a punto de desplazarse hasta ella, ahorrando datos y acelerando la carga inicial."
     }
   ],
   "bash": [
@@ -5955,6 +6043,17 @@
       ],
       "correct": 0,
       "explanation": "command -v comprueba si un nombre es un comando, función o alias disponible y, si es un ejecutable, imprime su ruta; es una forma portable de comprobar si un programa está instalado antes de usarlo en un script."
+    },
+    {
+      "q": "¿Qué hace `wc -l archivo.txt`?",
+      "opts": [
+        "Cuenta el número de líneas del archivo",
+        "Cuenta el número de palabras del archivo",
+        "Muestra las primeras 'l' líneas",
+        "Cuenta los caracteres del archivo"
+      ],
+      "correct": 0,
+      "explanation": "wc (word count) con la opción -l cuenta específicamente el número de saltos de línea del archivo, que equivale al número de líneas."
     }
   ],
   "ia": [
@@ -6606,6 +6705,17 @@
       ],
       "correct": 0,
       "explanation": "RAG combina un sistema de búsqueda (retrieval) que encuentra documentos o datos relevantes con un modelo generativo que usa esa información recuperada como contexto adicional, lo que ayuda a dar respuestas más actualizadas o específicas sin reentrenar el modelo."
+    },
+    {
+      "q": "¿Qué significa que un modelo de IA sea 'multimodal'?",
+      "opts": [
+        "Que puede procesar y generar más de un tipo de dato, como texto, imagen o audio, no solo texto",
+        "Que puede ejecutarse en varios ordenadores a la vez",
+        "Que tiene varias versiones distintas según el idioma",
+        "Que fue entrenado por varias empresas distintas a la vez"
+      ],
+      "correct": 0,
+      "explanation": "Un modelo multimodal combina distintos tipos de entrada y salida, como texto, imágenes, audio o vídeo, en lugar de limitarse únicamente a texto."
     }
   ]
 }

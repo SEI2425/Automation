@@ -1,0 +1,65 @@
+{
+  "date": "2026-11-23",
+  "items": [
+    {
+      "tag": "Impacto",
+      "title": "Un deepfake de Elon Musk en una retransmisión falsa intenta robar 4,7 millones de dólares en criptomonedas",
+      "url": "https://www.malwarebytes.com/blog/ai/2026/11/deepfake-elon-musk-nearly-costs-viewers-4-7-million-in-crypto",
+      "summary": "Malwarebytes informó el 19 de noviembre de una retransmisión falsa de Tesla que usaba un deepfake de voz e imagen de Elon Musk para prometer duplicar cualquier criptomoneda enviada a una dirección, una estafa clásica de regalo falso. Coinbase aseguró haber bloqueado de forma automática alrededor del 91% de los envíos intentados, unos 4,7 millones de dólares, aunque no precisó cuánto dinero llegó finalmente a los estafadores."
+    },
+    {
+      "tag": "Impacto",
+      "title": "La organización británica RNID desarrolla una IA que ayuda a hacer más accesibles las videollamadas para personas sordas",
+      "url": "https://rnid.org.uk/2026/11/developing-a-new-accessibility-ai-app-for-virtual-meetings",
+      "summary": "RNID, con el respaldo de Google.org desde 2025, presentó el 16 de noviembre un \"Accessibility Assistant\" que analiza en tiempo real el audio, el vídeo, la transcripción y el chat de una videollamada para sugerir hábitos de comunicación más claros con personas sordas. La organización señala que muchas de esas sugerencias, como no hablar varias personas a la vez, mejoran la reunión para todos los asistentes, no solo para quienes tienen pérdida auditiva."
+    },
+    {
+      "tag": "Impacto",
+      "title": "Una encuesta de OpenAI halla que el 98% de los científicos espera que la IA acelere sus descubrimientos, pero casi un tercio de sus respuestas necesitó revisión",
+      "url": "https://www.tribuneindia.com/news/business/98-per-cent-of-scientists-expect-ai-to-accelerate-scientific-discoveries-openai-study-finds",
+      "summary": "Según una encuesta de OpenAI difundida el 17 de noviembre, un 98% de los científicos consultados espera que la inteligencia artificial acelere los descubrimientos en su campo. El mismo estudio reconoce que los investigadores tuvieron que pedir aclaraciones, revisar o corregir alrededor del 32% de las respuestas que la IA les dio, lo que sugiere que esa aceleración todavía exige mucha supervisión humana."
+    },
+    {
+      "tag": "Impacto",
+      "title": "El CSIC defiende en Salamanca el uso de algoritmos para abaratar los costes agrícolas frente al cambio climático",
+      "url": "https://salamancartvaldia.es/noticia/2026-11-20-la-solucion-contra-los-costes-agricolas-que-llega-a-los-cultivos-de-salamanca-401178",
+      "summary": "El investigador del CSIC Hugo Moreno Párrizas defendió el 20 de noviembre, en una jornada de la Cátedra MIRAT-USAL celebrada en Salamanca, el uso de algoritmos de IA para aplicar tratamientos localizados en el campo en lugar de tratar toda la parcela por igual. Según explicó, este enfoque busca reducir el gasto en insumos agrícolas en un contexto de subida de costes y mayor presión del cambio climático sobre las cosechas."
+    },
+    {
+      "tag": "Impacto",
+      "title": "Un encuentro canadiense sobre tecnología y discapacidad advierte que la IA mejora la accesibilidad pero también puede excluir a quien más la necesita",
+      "url": "https://betakit.com/from-voice-cloning-to-digital-eugenics-disability-leaders-unpack-how-ai-is-improving-and-damaging-accessibility",
+      "summary": "En un encuentro sobre tecnología y discapacidad celebrado en Canadá el 19 de noviembre, varios líderes del sector advirtieron que la IA puede ampliar el acceso de las personas con discapacidad, pero también excluirlas cuando se diseña sin tenerlas en cuenta. La empresa ElevenLabs explicó durante el evento que ya ha ayudado a más de 11.000 personas a recuperar su voz a partir de grabaciones antiguas, para quienes la perdieron por una enfermedad o un accidente."
+    },
+    {
+      "tag": "Curso",
+      "title": "CS50x: el curso gratuito e introductorio de Harvard a la informática y la programación",
+      "url": "https://cs50.harvard.edu/x/",
+      "summary": "Impartido por David J. Malan, este curso gratuito de Harvard cubre desde los fundamentos de los algoritmos hasta C, Python, SQL y JavaScript, con problem sets evaluados automáticamente y clases en vídeo disponibles todo el año. Se puede seguir de forma gratuita en modo auditoría a través de edX, con un certificado de pago opcional al terminar."
+    },
+    {
+      "tag": "Interactivo",
+      "title": "Exercism: practica Kotlin con ejercicios interactivos y mentoría gratuita",
+      "url": "https://exercism.org/tracks/kotlin",
+      "summary": "Este recorrido gratuito de Exercism ofrece decenas de ejercicios de Kotlin ordenados por dificultad, con corrección automática de tu código nada más enviarlo. Como en el resto de la plataforma, también puedes pedir mentoría gratuita de programadores voluntarios que comentan tu solución y sugieren formas más idiomáticas de resolverla."
+    },
+    {
+      "tag": "Interactivo",
+      "title": "Learn Git Branching: el simulador visual gratuito para entender ramas y commits de Git",
+      "url": "https://learngitbranching.js.org/",
+      "summary": "Este simulador gratuito y de código abierto dibuja en tiempo real el árbol de commits de un repositorio mientras resuelves niveles con comandos reales de Git, desde crear ramas hasta rebase o cherry-pick. Incluye un modo de aprendizaje guiado y otro de sandbox libre para experimentar sin miedo a romper nada."
+    },
+    {
+      "tag": "Interactivo",
+      "title": "Kaggle Learn: micro-cursos gratuitos de Python, SQL y aprendizaje automático con ejercicios en el navegador",
+      "url": "https://www.kaggle.com/learn",
+      "summary": "Kaggle, la plataforma de competiciones de ciencia de datos propiedad de Google, ofrece micro-cursos gratuitos de pocas horas sobre Python, SQL, pandas o los fundamentos del aprendizaje automático, cada uno con cuadernos interactivos que se ejecutan directamente en el navegador. Al terminar cada curso se obtiene un certificado gratuito para añadir al portafolio."
+    },
+    {
+      "tag": "Interactivo",
+      "title": "Linux Journey: aprende los fundamentos de Linux y la terminal con lecciones interactivas gratuitas",
+      "url": "https://linuxjourney.com/",
+      "summary": "Esta plataforma gratuita enseña desde los comandos básicos de la terminal hasta permisos, procesos y redes en Linux, con lecciones cortas y cuestionarios de autoevaluación tras cada tema. No requiere instalar nada ni crear una cuenta para empezar a avanzar por el temario."
+    }
+  ]
+}

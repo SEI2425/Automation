@@ -1,0 +1,112 @@
+{
+  "date": "2026-11-23",
+  "questions": [
+    {
+      "type": "identify",
+      "lang": "Python",
+      "question": "¿Qué contiene la variable total después de ejecutar este código?",
+      "code": "pares = [(1, 2), (3, 4), (5, 6)]\ntotal = sum(a * b for a, b in pares)\nprint(total)",
+      "options": [
+        "44",
+        "21",
+        "30",
+        "Error"
+      ],
+      "correct": 0,
+      "hint": "Multiplica cada par (a, b) entre sí antes de sumar todos los resultados.",
+      "explanation": "El generador recorre cada tupla desempaquetándola en a y b, y calcula su producto: 1*2=2, 3*4=12, 5*6=30; sum() suma esos tres productos dando 44."
+    },
+    {
+      "type": "complete",
+      "lang": "JavaScript",
+      "question": "¿Qué método falta para crear una copia con elementos eliminados e insertados, sin modificar el array original?",
+      "code": "const arr = [1, 2, 3, 4];\nconst result = arr.____(1, 2, 'a', 'b');\nconsole.log(arr);    // [1, 2, 3, 4]\nconsole.log(result); // [1, 'a', 'b', 4]",
+      "options": [
+        "toSpliced",
+        "splice",
+        "slice",
+        "with"
+      ],
+      "correct": 0,
+      "hint": "Necesitas la versión inmutable de splice(), introducida en 2023, que no toca el array original.",
+      "explanation": "toSpliced(1, 2, 'a', 'b') elimina 2 elementos a partir del índice 1 (2 y 3) e inserta 'a' y 'b' en su lugar, devolviendo una copia nueva; splice() haría lo mismo pero modificando arr directamente."
+    },
+    {
+      "type": "identify",
+      "lang": "Kotlin",
+      "question": "¿Qué imprime este código?",
+      "code": "val x: String? = \"kotlin\"\nval len = x?.let { it.length } ?: -1\nprintln(len)",
+      "options": [
+        "6",
+        "-1",
+        "null",
+        "Error de compilación"
+      ],
+      "correct": 0,
+      "hint": "El operador ?: solo entra en acción cuando lo que tiene a la izquierda es null.",
+      "explanation": "Como x no es null, x?.let { it.length } se ejecuta y devuelve 6 (la longitud de \"kotlin\"); al no ser null ese resultado, el operador elvis ?: -1 no se usa."
+    },
+    {
+      "type": "complete",
+      "lang": "SQL",
+      "question": "¿Qué palabra clave falta para definir esta tabla temporal con nombre antes de usarla en la consulta?",
+      "code": "____ dept_avg AS (\n  SELECT department, AVG(salary) AS avg_salary\n  FROM employees\n  GROUP BY department\n)\nSELECT * FROM dept_avg WHERE avg_salary > 50000;",
+      "options": [
+        "WITH",
+        "AS",
+        "HAVING",
+        "SELECT"
+      ],
+      "correct": 0,
+      "hint": "Esta palabra clave introduce una Common Table Expression (CTE), una tabla temporal con nombre.",
+      "explanation": "WITH define una CTE llamada dept_avg que calcula el salario medio por departamento; la consulta final puede usarla como si fuera una tabla normal para filtrar los departamentos con media superior a 50000."
+    },
+    {
+      "type": "identify",
+      "lang": "Bash",
+      "question": "¿Qué imprime este script?",
+      "code": "i=5\n((i+=3))\necho $i",
+      "options": [
+        "8",
+        "5",
+        "3",
+        "Error de sintaxis"
+      ],
+      "correct": 0,
+      "hint": "La construcción (( )) evalúa una expresión aritmética y puede modificar la variable directamente.",
+      "explanation": "(( i+=3 )) suma 3 al valor actual de i (5) y actualiza la variable con el resultado, dejándola en 8, que es lo que imprime echo $i."
+    }
+  ],
+  "tips": [
+    {
+      "text": "No bloquees el bucle de eventos de Node.js con un cálculo síncrono muy pesado.",
+      "explanation": "Node.js atiende todas las peticiones de un servidor en un único hilo; si una función síncrona tarda mucho en terminar, ninguna otra petición se atiende mientras tanto, aunque parezca que el servidor solo hace una cosa a la vez. Mover ese trabajo pesado a un worker thread o a un proceso aparte mantiene el servidor respondiendo al resto de usuarios.",
+      "link": "https://nodejs.org/en/docs/guides/dont-block-the-event-loop/",
+      "linkLabel": "Node.js: guía oficial \"Don't Block the Event Loop\""
+    },
+    {
+      "text": "Si vas a indexar un identificador generado aleatoriamente en una base de datos, usa un UUID ordenable por tiempo como UUIDv7, no UUIDv4.",
+      "explanation": "Un UUIDv4 es completamente aleatorio, lo que obliga al índice de la base de datos a reorganizarse constantemente con cada inserción nueva, ralentizando las escrituras en tablas grandes. UUIDv7 incorpora una marca de tiempo al principio del propio identificador, por lo que los valores nuevos se insertan de forma casi secuencial, igual que un entero autoincremental, sin perder la aleatoriedad del resto del identificador.",
+      "link": "https://www.rfc-editor.org/rfc/rfc9562.html",
+      "linkLabel": "RFC 9562: especificación de UUID, incluida la versión 7"
+    },
+    {
+      "text": "No guardes un token de sesión sensible en localStorage: usa una cookie con el atributo httpOnly.",
+      "explanation": "Cualquier script que se ejecute en tu página, incluido uno inyectado por un ataque XSS, puede leer libremente lo que haya en localStorage y robar ese token. Una cookie marcada como httpOnly, en cambio, no es accesible desde JavaScript: solo viaja automáticamente entre el navegador y tu servidor, lo que cierra esa vía de robo.",
+      "link": "https://cheatsheetseries.owasp.org/cheatsheets/Session_Management_Cheat_Sheet.html",
+      "linkLabel": "OWASP: guía de gestión segura de sesiones"
+    },
+    {
+      "text": "Marca las carpetas de código generado o de librerías de terceros vendorizadas en tu repositorio con un archivo .gitattributes.",
+      "explanation": "Sin esa marca, herramientas como GitHub cuentan ese código ajeno como si lo hubieras escrito tú al calcular los lenguajes del repositorio, y una revisión de cambios (diff) se llena de líneas de una librería que nadie va a leer. Atributos como linguist-generated o linguist-vendored le dicen a esas herramientas que ignoren esas carpetas al mostrar estadísticas o diffs, sin dejar de rastrear los archivos en Git.",
+      "link": "https://github.com/github-linguist/linguist/blob/main/docs/overrides.md",
+      "linkLabel": "GitHub Linguist: cómo marcar código generado o vendorizado"
+    },
+    {
+      "text": "No ignores un aviso de \"deprecated\" en una librería que usas: planifica la migración antes de que esa función se elimine en una versión mayor.",
+      "explanation": "Una función marcada como obsoleta normalmente sigue funcionando durante meses o años, pero su autor ya avisa de que desaparecerá en una futura versión mayor, siguiendo las reglas del versionado semántico. Si lo dejas pasar, esa actualización que un día necesitarás hacer puede romper tu proyecto de golpe, en lugar de avisarte con tiempo de sobra.",
+      "link": "https://semver.org/",
+      "linkLabel": "Semantic Versioning 2.0.0"
+    }
+  ]
+}

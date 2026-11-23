@@ -1,1 +1,1 @@
-Hoy os traigo otra tanda de IA y programación: la imagen de arriba resume las noticias top y el tip del día, y en la web tenéis todo completo, con preguntas nuevas y los tests por lenguaje. [Abrir PilaPila News](<https://sei2425.github.io/Automation/>)
+Hoy hay de todo: un deepfake de Musk robando cripto, accesibilidad, ciencia y campo, y 5 recursos nuevos para programar gratis. La imagen trae lo esencial; en la web esta todo completo, con tests y preguntas nuevas. [Abrir PilaPila News](<https://sei2425.github.io/Automation/>)
