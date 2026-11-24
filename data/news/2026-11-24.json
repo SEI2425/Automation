@@ -1,0 +1,65 @@
+{
+  "date": "2026-11-24",
+  "items": [
+    {
+      "tag": "Impacto",
+      "title": "Jensen Huang dimite como consejero delegado de Nvidia tras la investigación sobre una presunta operación de espionaje",
+      "url": "https://thenextweb.com/news/jensen-huang-resigns-as-nvidia-ceo-after-33-years-effective-immediately",
+      "summary": "El consejo de Nvidia anunció el 12 de noviembre que Jensen Huang dimitió de forma inmediata como consejero delegado y abandonó el consejo de administración, poco después de que se revelara que mantuvo una relación con una mujer a la que la inteligencia estadounidense vincula con el gobierno chino. La directora financiera Colette Kress asumió el cargo de forma interina mientras la empresa busca un sucesor permanente, según la propia comunicación de Nvidia a la Comisión de Bolsa y Valores de EEUU."
+    },
+    {
+      "tag": "Impacto",
+      "title": "Notion confirma que las transcripciones de chat con IA de sus clientes quedaron expuestas en la brecha de Fireworks AI",
+      "url": "https://bleepingcomputer.com/news/security/notion-says-fireworks-breach-exposed-customer-ai-chat-transcripts",
+      "summary": "Notion informó el 11 de noviembre que la brecha sufrida por su proveedor de inferencia de IA, Fireworks AI, expuso las transcripciones de las conversaciones con IA de una parte de sus clientes, aunque la empresa asegura que menos del 1% de sus usuarios se vieron afectados. El incidente muestra cómo un fallo de seguridad en un único proveedor de infraestructura de IA puede filtrar datos de muchas aplicaciones distintas que dependen de él."
+    },
+    {
+      "tag": "Impacto",
+      "title": "Un sistema de alerta temprana con IA reduce la mortalidad entre pacientes de alto riesgo en 11 hospitales de EEUU",
+      "url": "https://www.rutgers.edu/news/rwjbarnabas-health-and-rutgers-researchers-find-ai-tool-helps-detect-patients-risk-earlier",
+      "summary": "Un estudio de Rutgers y RWJBarnabas Health, publicado en NEJM AI, analizó a 23.132 pacientes de alto riesgo en 11 hospitales y encontró que la mortalidad bajó del 23,1% al 18,6% tras implantar un sistema de IA que detecta signos tempranos de deterioro clínico. La herramienta avisa al personal sanitario antes de que la situación del paciente empeore, dando más tiempo para intervenir."
+    },
+    {
+      "tag": "Lanzamiento",
+      "title": "Anthropic lanza Claude Fable 5.2 y Mythos 5.2, un 20% más baratos que la generación anterior",
+      "url": "https://sdtimes.com/ai/anthropic-introduces-claude-fable-5-2-mythos-5-2/",
+      "summary": "Anthropic presentó el 9 de noviembre Claude Fable 5.2 y Mythos 5.2, dos versiones del mismo modelo que generan respuestas hasta un 30% más rápido que sus predecesores y cuestan un 20% menos por la API en sus niveles estándar. Mythos 5.2 queda reservado a organizaciones verificadas, mientras que Fable 5.2 ya está disponible en los planes de pago de Claude y a través de Amazon Bedrock, Google Cloud y Microsoft Foundry."
+    },
+    {
+      "tag": "Lanzamiento",
+      "title": "Google lanza Gemini 4 Hydrogen, un modelo rápido y económico para programación cotidiana y tareas de agente",
+      "url": "https://9to5google.com/2026/11/12/gemini-4-hydrogen/",
+      "summary": "Google presentó el 12 de noviembre Gemini 4 Hydrogen, que sustituye a Gemini 3.8 Flash como la opción más rápida y barata de su familia Gemini 4, pensada para programación del día a día y flujos de trabajo con agentes. El modelo ya está disponible en la app de Gemini, la Búsqueda, Google AI Studio y la API, con una ventana de contexto de hasta un millón de tokens."
+    },
+    {
+      "tag": "Interactivo",
+      "title": "Exercism: practica Gleam con ejercicios interactivos y mentoría gratuita",
+      "url": "https://exercism.org/tracks/gleam",
+      "summary": "Este recorrido gratuito de Exercism ofrece ejercicios del lenguaje Gleam, un lenguaje funcional moderno que compila tanto a Erlang como a JavaScript, con corrección automática de tu código nada más enviarlo. Como en el resto de la plataforma, también puedes pedir mentoría gratuita de programadores voluntarios que comentan tu solución."
+    },
+    {
+      "tag": "Curso",
+      "title": "Codecademy: Learn JavaScript - Fundamentals, el curso gratuito de cuatro horas para dar tus primeros pasos",
+      "url": "https://www.codecademy.com/learn/learn-javascript-fundamentals",
+      "summary": "Este curso gratuito de Codecademy enseña los fundamentos de JavaScript (variables, control de flujo, funciones) en unas cuatro horas, con un proyecto final en el que construyes una bola mágica de decisiones. Las lecciones se corrigen al instante dentro del propio navegador, sin necesidad de instalar nada."
+    },
+    {
+      "tag": "Interactivo",
+      "title": "W3Schools: tutorial interactivo de Rust con editor en el navegador",
+      "url": "https://www.w3schools.com/rust/",
+      "summary": "Este tutorial gratuito cubre los fundamentos de Rust (variables, tipos, propiedad) con un editor 'Try it Yourself' en cada página para escribir y ejecutar código sin instalar nada. Cada capítulo incluye ejercicios cortos, con la posibilidad de presentarte al final del temario a un examen de certificación opcional de pago."
+    },
+    {
+      "tag": "Curso",
+      "title": "MDN: JavaScript first steps, el módulo gratuito para escribir tu primer código real",
+      "url": "https://developer.mozilla.org/en-US/docs/Learn_web_development/Core/Scripting/First_steps",
+      "summary": "Este módulo gratuito de la documentación de Mozilla responde a las preguntas básicas sobre qué es JavaScript y qué aspecto tiene, antes de guiarte en tu primera toma de contacto práctica escribiendo código real. Está pensado como punto de partida para quien ya conoce HTML y CSS y quiere dar el salto a la programación."
+    },
+    {
+      "tag": "Curso",
+      "title": "Microsoft Learn: Get started with Java on Azure, la ruta gratuita para dar tus primeros pasos con Java",
+      "url": "https://learn.microsoft.com/en-us/training/paths/java-on-azure",
+      "summary": "Esta ruta gratuita de Microsoft Learn explica los distintos frameworks de Java y las opciones para desplegar aplicaciones en la nube, incluyendo un módulo práctico que construye una aplicación con Spring Boot, la conecta a una base de datos MySQL y la despliega en Azure App Service. Cada módulo combina una breve explicación con una comprobación de conocimientos al final."
+    }
+  ]
+}

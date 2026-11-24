@@ -670,6 +670,17 @@
       ],
       "correct": 0,
       "explanation": "reversed() invierte el orden de range(5) (0 a 4) antes de que list() lo convierta en una lista, dando [4, 3, 2, 1, 0]."
+    },
+    {
+      "q": "¿Qué devuelve `len({1, 2, 2, 3, 3, 3})` en Python?",
+      "opts": [
+        "3",
+        "6",
+        "4",
+        "Error"
+      ],
+      "correct": 0,
+      "explanation": "El literal {1,2,2,3,3,3} crea un set, que elimina automáticamente los duplicados, dejando solo {1,2,3}, cuya longitud es 3."
     }
   ],
   "javascript": [
@@ -1343,6 +1354,17 @@
       ],
       "correct": 0,
       "explanation": "Aunque NaN significa \"Not a Number\", su tipo en JavaScript sigue siendo \"number\", ya que forma parte del conjunto de valores numéricos del lenguaje."
+    },
+    {
+      "q": "¿Qué devuelve `Boolean('false')` en JavaScript?",
+      "opts": [
+        "true",
+        "false",
+        "undefined",
+        "Error"
+      ],
+      "correct": 0,
+      "explanation": "Boolean('false') convierte un string no vacío a booleano; cualquier string no vacío, incluido el texto 'false', se convierte en true, porque solo la cadena vacía '' es falsy."
     }
   ],
   "typescript": [
@@ -2016,6 +2038,17 @@
       ],
       "correct": 0,
       "explanation": "El operador keyof produce una unión de los nombres de las propiedades del tipo, expresados como literales de texto: 'a' | 'b'."
+    },
+    {
+      "q": "¿Qué hace el modificador de acceso `protected` en una clase de TypeScript?",
+      "opts": [
+        "Permite el acceso a la propiedad desde la propia clase y desde las clases que heredan de ella, pero no desde fuera",
+        "Permite el acceso desde cualquier parte del código",
+        "Impide el acceso incluso desde la propia clase",
+        "Solo funciona dentro de interfaces, no de clases"
+      ],
+      "correct": 0,
+      "explanation": "protected funciona como private (solo accesible dentro de la clase) pero además permite el acceso desde las subclases que heredan de ella, a diferencia de public, que no restringe nada."
     }
   ],
   "java": [
@@ -2689,6 +2722,17 @@
       ],
       "correct": 0,
       "explanation": "La concatenación de String con + convierte automáticamente una referencia null en el texto \"null\", en lugar de lanzar una excepción."
+    },
+    {
+      "q": "¿Qué palabra clave se usa en Java para declarar una constante cuyo valor no puede reasignarse después de inicializarse?",
+      "opts": [
+        "final",
+        "const",
+        "static",
+        "readonly"
+      ],
+      "correct": 0,
+      "explanation": "Java usa la palabra clave 'final' para declarar variables cuyo valor no se puede reasignar tras su inicialización; 'const' es una palabra reservada pero no se usa para esto, y 'readonly' no existe en Java."
     }
   ],
   "kotlin": [
@@ -3362,6 +3406,17 @@
       ],
       "correct": 0,
       "explanation": "joinToString acepta un separador y una función que transforma cada elemento antes de unirlo; aquí cada número se convierte en 'n' seguido del número, unidos por guiones."
+    },
+    {
+      "q": "¿Qué hace el operador `!!` sobre una variable de tipo nullable en Kotlin, como en `nombre!!.length`?",
+      "opts": [
+        "Afirma al compilador que el valor no es null y lanza una NullPointerException en tiempo de ejecución si en realidad lo es",
+        "Convierte el valor null en una cadena vacía automáticamente",
+        "Es equivalente al operador elvis (?:) y da un valor por defecto",
+        "Comprueba si el valor es null sin lanzar ningún error"
+      ],
+      "correct": 0,
+      "explanation": "El operador de aserción no nula (!!) le dice al compilador que confíe en que el valor no es null; si en tiempo de ejecución resulta serlo, Kotlin lanza una NullPointerException en vez de evitarla de forma segura."
     }
   ],
   "sql": [
@@ -4035,6 +4090,17 @@
       ],
       "correct": 0,
       "explanation": "CAST convierte explícitamente el texto '42' en un valor entero, lo que permite sumarle 1 de forma aritmética y obtener 43."
+    },
+    {
+      "q": "¿Qué hace la restricción `UNIQUE` aplicada a una columna en SQL?",
+      "opts": [
+        "Impide que dos filas tengan el mismo valor en esa columna, aunque sí permite varios NULL salvo que se combine con NOT NULL",
+        "Obliga a que la columna sea la clave primaria de la tabla",
+        "Ordena automáticamente los datos de esa columna",
+        "Impide que la columna acepte valores NULL"
+      ],
+      "correct": 0,
+      "explanation": "UNIQUE garantiza que no haya dos filas con el mismo valor en esa columna, pero por sí sola no prohíbe NULL (la mayoría de motores permiten varios NULL en una columna UNIQUE, ya que NULL no se considera igual a otro NULL)."
     }
   ],
   "git": [
@@ -4708,6 +4774,17 @@
       ],
       "correct": 0,
       "explanation": "Por defecto Git rechaza confirmar un commit que no modifica ningún archivo; --allow-empty fuerza la creación de ese commit vacío, útil por ejemplo para disparar un pipeline de CI."
+    },
+    {
+      "q": "¿Qué hace `git mv archivo_viejo.txt archivo_nuevo.txt`?",
+      "opts": [
+        "Renombra el archivo y prepara (stage) automáticamente ese cambio para el próximo commit",
+        "Mueve el archivo a otra carpeta sin registrar el cambio en Git",
+        "Crea una copia del archivo con el nuevo nombre, conservando también el original",
+        "Elimina el archivo antiguo sin crear uno nuevo"
+      ],
+      "correct": 0,
+      "explanation": "git mv es un atajo que renombra o mueve el archivo en el sistema de archivos y, a la vez, deja ese cambio ya preparado (staged) para el commit, equivalente a hacerlo a mano con mv y luego git add."
     }
   ],
   "htmlcss": [
@@ -5381,6 +5458,17 @@
       ],
       "correct": 0,
       "explanation": "loading=\"lazy\" le dice al navegador que posponga la descarga de esa imagen hasta que el usuario esté a punto de desplazarse hasta ella, ahorrando datos y acelerando la carga inicial."
+    },
+    {
+      "q": "¿Qué hace la propiedad CSS `aspect-ratio: 16 / 9;` aplicada a un elemento?",
+      "opts": [
+        "Mantiene la proporción entre el ancho y el alto del elemento en esa relación, aunque solo se defina una de las dos dimensiones",
+        "Recorta la imagen para que quepa exactamente en esa proporción",
+        "Solo funciona sobre elementos <img>, no sobre cualquier elemento",
+        "Cambia la resolución real de la imagen cargada"
+      ],
+      "correct": 0,
+      "explanation": "aspect-ratio fija la relación entre el ancho y el alto de la caja del elemento; si solo se define, por ejemplo, el ancho, el navegador calcula el alto automáticamente para mantener esa proporción de 16:9."
     }
   ],
   "bash": [
@@ -6054,6 +6142,17 @@
       ],
       "correct": 0,
       "explanation": "wc (word count) con la opción -l cuenta específicamente el número de saltos de línea del archivo, que equivale al número de líneas."
+    },
+    {
+      "q": "¿Qué hace el comando `diff archivo1.txt archivo2.txt`?",
+      "opts": [
+        "Muestra las líneas que son distintas entre ambos archivos",
+        "Combina ambos archivos en uno solo",
+        "Comprueba si los dos archivos tienen el mismo tamaño en bytes",
+        "Elimina las líneas duplicadas entre los dos archivos"
+      ],
+      "correct": 0,
+      "explanation": "diff compara línea a línea dos archivos de texto y muestra solo las diferencias entre ellos, indicando qué líneas habría que añadir o quitar para convertir uno en el otro."
     }
   ],
   "ia": [
@@ -6716,6 +6815,17 @@
       ],
       "correct": 0,
       "explanation": "Un modelo multimodal combina distintos tipos de entrada y salida, como texto, imágenes, audio o vídeo, en lugar de limitarse únicamente a texto."
+    },
+    {
+      "q": "¿Qué significa que un modelo de IA tenga una 'ventana de contexto' de un millón de tokens?",
+      "opts": [
+        "Que puede tener en cuenta hasta esa cantidad de tokens de texto (entrada y lo generado hasta el momento) en una sola conversación o petición",
+        "Que necesita un millón de ejemplos de entrenamiento como mínimo",
+        "Que puede responder a un millón de preguntas distintas por segundo",
+        "Que su base de conocimiento se actualiza cada millón de consultas"
+      ],
+      "correct": 0,
+      "explanation": "La ventana de contexto es la cantidad máxima de texto, medida en tokens, que un modelo puede 'ver' a la vez en una conversación o documento; superar ese límite hace que las partes más antiguas dejen de estar disponibles para el modelo."
     }
   ]
 }

@@ -1,0 +1,112 @@
+{
+  "date": "2026-11-24",
+  "questions": [
+    {
+      "type": "identify",
+      "lang": "Python",
+      "question": "¿Qué imprime este código?",
+      "code": "nums = [3, 1, 4, 1, 5, 9, 2, 6]\nprint(nums.count(1))",
+      "options": [
+        "2",
+        "1",
+        "4",
+        "Error"
+      ],
+      "correct": 0,
+      "hint": "count() cuenta cuántas veces aparece el valor indicado en la lista.",
+      "explanation": "nums.count(1) recorre la lista y cuenta las apariciones del valor 1, que aparece dos veces (en los índices 1 y 3), por lo que imprime 2."
+    },
+    {
+      "type": "complete",
+      "lang": "JavaScript",
+      "question": "¿Qué método falta para aplanar el array hasta 2 niveles de profundidad?",
+      "code": "const arr = [1, [2, 3], [4, [5, 6]]];\nconst flat = arr.____(2);\nconsole.log(flat); // [1, 2, 3, 4, 5, 6]",
+      "options": [
+        "flat",
+        "flatMap",
+        "concat",
+        "join"
+      ],
+      "correct": 0,
+      "hint": "Necesitas un método que aplane niveles anidados del array, indicando cuántos niveles aplanar.",
+      "explanation": "arr.flat(2) aplana el array hasta 2 niveles de profundidad, convirtiendo los subarrays anidados en elementos sueltos del array resultante."
+    },
+    {
+      "type": "identify",
+      "lang": "TypeScript",
+      "question": "¿Qué imprime este código?",
+      "code": "function identity<T>(x: T): T {\n  return x;\n}\nconst result = identity(42);\nconsole.log(typeof result);",
+      "options": [
+        "number",
+        "string",
+        "T",
+        "Error de compilación"
+      ],
+      "correct": 0,
+      "hint": "TypeScript infiere T automáticamente a partir del argumento, pero en tiempo de ejecución solo existen los tipos de JavaScript.",
+      "explanation": "TypeScript infiere T como number a partir de 42, pero esa información de tipos desaparece al compilar a JavaScript; en tiempo de ejecución typeof 42 es simplemente 'number'."
+    },
+    {
+      "type": "complete",
+      "lang": "Java",
+      "question": "¿Qué método falta para sumar 1 al valor existente de la clave \"a\"?",
+      "code": "Map<String, Integer> counts = new HashMap<>();\ncounts.put(\"a\", 1);\ncounts.____(\"a\", 1, Integer::sum);\nSystem.out.println(counts.get(\"a\"));\n// imprime 2",
+      "options": [
+        "merge",
+        "put",
+        "putIfAbsent",
+        "replace"
+      ],
+      "correct": 0,
+      "hint": "Necesitas combinar el valor existente con uno nuevo usando una función, no solo sobrescribirlo.",
+      "explanation": "merge(key, value, remappingFunction) combina el valor existente con el nuevo usando la función dada (aquí Integer::sum), sumando 1 al 1 ya guardado y dejando 2."
+    },
+    {
+      "type": "identify",
+      "lang": "SQL",
+      "question": "¿Qué calcula la columna 'diferencia' para el primer empleado contratado?",
+      "code": "SELECT name, salary,\n       salary - LAG(salary, 1, salary) OVER (ORDER BY hire_date) AS diferencia\nFROM employees;",
+      "options": [
+        "0, porque LAG usa el propio salario como valor por defecto cuando no hay fila anterior",
+        "NULL, porque no existe una fila anterior",
+        "La diferencia con el salario más alto de la tabla",
+        "Un error, porque LAG no acepta un tercer argumento"
+      ],
+      "correct": 0,
+      "hint": "El tercer argumento de LAG() es el valor por defecto a usar cuando no existe una fila anterior.",
+      "explanation": "LAG(salary, 1, salary) usa como valor por defecto el propio salario de la fila actual cuando no hay fila anterior (como ocurre con el primer empleado por fecha de contratación), por lo que la diferencia calculada es salary - salary = 0."
+    }
+  ],
+  "tips": [
+    {
+      "text": "Usa 'git blame -w' para ignorar cambios de solo espacios en blanco al buscar quién tocó una línea por última vez.",
+      "explanation": "Un reformateo automático (cambiar tabulaciones por espacios, por ejemplo) hace que un git blame normal señale ese commit de formato en lugar del cambio real de lógica anterior. La opción -w le dice a blame que ignore esas diferencias de espacio y siga buscando hacia atrás hasta el cambio sustantivo.",
+      "link": "https://git-scm.com/docs/git-blame",
+      "linkLabel": "Git SCM: documentación de git blame"
+    },
+    {
+      "text": "En Python, usa 'collections.defaultdict' en lugar de comprobar manualmente 'if clave not in diccionario' antes de contar o agrupar.",
+      "explanation": "defaultdict crea automáticamente un valor inicial (como una lista vacía o un cero) la primera vez que se accede a una clave nueva, eliminando la comprobación repetitiva y el riesgo de olvidarla en algún punto del código. Es especialmente útil para contar apariciones o agrupar elementos por una clave.",
+      "link": "https://docs.python.org/3/library/collections.html#collections.defaultdict",
+      "linkLabel": "Documentación oficial de Python: collections.defaultdict"
+    },
+    {
+      "text": "En CSS, usa 'clamp(mínimo, preferido, máximo)' para que un tamaño de texto o espaciado se adapte de forma fluida, en lugar de apilar varias media queries.",
+      "explanation": "clamp() calcula un valor que crece o se encoge con el tamaño de la ventana pero nunca sale del rango que le indiques, lo que sustituye a menudo varias reglas @media repetidas solo para ajustar un tamaño de letra. El resultado es un diseño responsive con menos código y transiciones más suaves entre tamaños de pantalla.",
+      "link": "https://developer.mozilla.org/en-US/docs/Web/CSS/clamp",
+      "linkLabel": "MDN: la función CSS clamp()"
+    },
+    {
+      "text": "En JavaScript, registra un listener para el evento 'unhandledrejection' en lugar de confiar solo en los try/catch sueltos de tu código.",
+      "explanation": "Una promesa rechazada que nadie captura con .catch() o try/catch no detiene el programa ni aparece siempre de forma clara en la consola, lo que puede esconder errores reales durante mucho tiempo. Escuchar 'unhandledrejection' (o 'unhandledRejection' en Node.js) te permite registrar o reportar esos fallos silenciosos en un único sitio.",
+      "link": "https://developer.mozilla.org/en-US/docs/Web/API/Window/unhandledrejection_event",
+      "linkLabel": "MDN: el evento unhandledrejection"
+    },
+    {
+      "text": "No guardes cantidades de dinero en una variable de tipo float: usa un tipo decimal exacto o cuenta en la unidad más pequeña (como céntimos) con un entero.",
+      "explanation": "Los números de coma flotante no pueden representar con exactitud la mayoría de cantidades decimales, así que sumar precios repetidamente con float puede acumular pequeños errores de redondeo que, en un sistema de pagos real, se traducen en céntimos que no cuadran. Tipos como Decimal en Python, o trabajar directamente en céntimos como enteros, evitan ese problema de raíz.",
+      "link": "https://docs.python.org/3/library/decimal.html",
+      "linkLabel": "Documentación oficial de Python: el módulo decimal"
+    }
+  ]
+}
