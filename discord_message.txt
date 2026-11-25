@@ -1,1 +1,1 @@
-Ya está listo el boletín de hoy: la imagen de arriba resume lo importante y en la web tienes todo completo, con tests y temario para seguir practicando. Échale un vistazo en [Abrir PilaPila News](<https://sei2425.github.io/Automation/>).
+La entrega de hoy de PilaPila News ya está lista, con las noticias de IA, los recursos de programación y los tests del día. La imagen adjunta resume lo más destacado, y en la web tienes todo completo. [Abrir PilaPila News](<https://sei2425.github.io/Automation/>)

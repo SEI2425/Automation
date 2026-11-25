@@ -1,0 +1,87 @@
+{
+  "date": "2026-11-25",
+  "questions": [
+    {
+      "type": "identify",
+      "lang": "Python",
+      "question": "¿Cuántas veces imprime 'Hola' este código?",
+      "code": "def repetir(n):\n    def decorador(func):\n        def envoltura(*args):\n            for _ in range(n):\n                func(*args)\n        return envoltura\n    return decorador\n\n@repetir(3)\ndef saludar():\n    print(\"Hola\")\n\nsaludar()",
+      "options": ["3 veces", "1 vez", "0 veces", "Error de sintaxis"],
+      "correct": 0,
+      "hint": "El decorador envuelve la función para llamarla n veces dentro de un bucle.",
+      "explanation": "@repetir(3) sustituye saludar por la función envoltura, que llama a la función original 3 veces dentro de un bucle for, así que 'Hola' se imprime tres veces."
+    },
+    {
+      "type": "identify",
+      "lang": "SQL",
+      "question": "¿Qué devuelve PERCENT_RANK() para la primera fila (la de menor score) en este orden?",
+      "code": "SELECT name, score,\n       PERCENT_RANK() OVER (ORDER BY score) AS percentil\nFROM students;",
+      "options": ["0 (cero)", "1", "0.5", "NULL"],
+      "correct": 0,
+      "hint": "PERCENT_RANK() siempre da 0 para la primera fila de un ORDER BY, sin importar los datos.",
+      "explanation": "La fórmula de PERCENT_RANK() es (rank-1)/(total filas-1); para la primera fila el rank es 1, así que (1-1)/(n-1) = 0, sin importar cuántas filas haya."
+    },
+    {
+      "type": "complete",
+      "lang": "Git",
+      "question": "¿Qué comando falta para reescribir interactivamente los dos últimos commits?",
+      "code": "git commit -m \"primer cambio\"\ngit commit -m \"segundo cambio\"\ngit ____ -i HEAD~2\n# abre un editor para reescribir, combinar o eliminar los dos ultimos commits uno a uno",
+      "options": ["rebase", "merge", "cherry-pick", "reset"],
+      "correct": 0,
+      "hint": "El rebase interactivo (-i) permite editar, combinar (squash) o eliminar commits uno a uno.",
+      "explanation": "git rebase -i HEAD~2 abre un editor con los dos últimos commits listados, permitiendo reordenarlos, combinarlos con squash o eliminarlos antes de aplicarlos de nuevo."
+    },
+    {
+      "type": "identify",
+      "lang": "Bash",
+      "question": "¿Qué imprime este script?",
+      "code": "nums=(3 7 1 9 4)\necho \"${nums[@]: -2}\"\n# imprime \"9 4\"",
+      "options": ["9 4", "1 9 4", "3 7", "Error de sintaxis"],
+      "correct": 0,
+      "hint": "${array[@]: -N} toma los últimos N elementos del array.",
+      "explanation": "${nums[@]: -2} extrae los dos últimos elementos del array (9 y 4) usando un desplazamiento negativo, de forma similar a un slicing con índice negativo."
+    },
+    {
+      "type": "complete",
+      "lang": "HTML/CSS",
+      "question": "¿Qué función falta para que las columnas se ajusten automáticamente al espacio disponible?",
+      "code": ".grid {\n  display: grid;\n  grid-template-columns: ____(auto-fit, minmax(150px, 1fr));\n}\n/* las columnas se ajustan automaticamente al ancho disponible sin escribir ninguna media query */",
+      "options": ["repeat", "minmax", "fit-content", "calc"],
+      "correct": 0,
+      "hint": "repeat() combinado con auto-fit genera tantas columnas como quepan, usando minmax() para fijar su tamaño mínimo y máximo.",
+      "explanation": "repeat(auto-fit, minmax(150px, 1fr)) crea automáticamente tantas columnas de al menos 150px como quepan en el contenedor, repartiendo el espacio restante entre ellas, sin necesidad de media queries."
+    }
+  ],
+  "tips": [
+    {
+      "text": "No uses expresiones regulares complejas sobre texto que escribe un usuario sin comprobar antes su complejidad.",
+      "explanation": "Ciertos patrones con backtracking catastrófico pueden colgar tu servidor con una sola petición diseñada a propósito para explotarlos (un ataque conocido como ReDoS), incluso si la expresión regular en sí parece inofensiva en pruebas normales.",
+      "link": "https://owasp.org/www-community/attacks/Regular_expression_Denial_of_Service_-_ReDoS",
+      "linkLabel": "OWASP: ataques de denegación de servicio por expresiones regulares (ReDoS)"
+    },
+    {
+      "text": "Usa 'git blame archivo' para ver quién cambió cada línea y en qué commit, antes de preguntar en el chat del equipo.",
+      "explanation": "git blame señala el autor y el commit exacto de cada línea del archivo, lo que te lleva directo al mensaje de ese commit o al pull request donde se explicó por qué se hizo el cambio, sin tener que interrumpir a nadie.",
+      "link": "https://git-scm.com/docs/git-blame",
+      "linkLabel": "Git SCM: documentación de git blame"
+    },
+    {
+      "text": "Si publicas una API propia, limita cuántas peticiones puede hacer cada cliente por minuto (rate limiting).",
+      "explanation": "Sin ese límite, un solo cliente con un error en un bucle, o alguien con mala intención, puede saturar tu servidor y dejarlo sin recursos para el resto de usuarios; un límite por cliente contiene el daño sin afectar al uso normal.",
+      "link": "https://cloud.google.com/architecture/rate-limiting-strategies-techniques",
+      "linkLabel": "Google Cloud: estrategias y técnicas de limitación de peticiones"
+    },
+    {
+      "text": "Si descargas un archivo importante de internet, como un instalador, comprueba su checksum (hash) antes de ejecutarlo.",
+      "explanation": "Un hash SHA-256 publicado junto al archivo te permite confirmar que la descarga no se corrompió ni fue alterada por alguien en el camino, algo que el tamaño del archivo por sí solo no garantiza.",
+      "link": "https://en.wikipedia.org/wiki/Checksum",
+      "linkLabel": "Wikipedia: qué es un checksum"
+    },
+    {
+      "text": "No sustituyas con mocks cada pieza de tu código en los tests: deja que al menos algunos ejerciten la integración real entre partes.",
+      "explanation": "Un test que simula (mockea) absolutamente todo puede seguir pasando aunque dos piezas reales ya no se entiendan entre sí, dando una falsa sensación de seguridad; un test de integración detecta ese tipo de fallo que los tests unitarios aislados no pueden ver.",
+      "link": "https://martinfowler.com/bliki/TestPyramid.html",
+      "linkLabel": "Martin Fowler: la pirámide de tests"
+    }
+  ]
+}

@@ -1,0 +1,65 @@
+{
+  "date": "2026-11-25",
+  "items": [
+    {
+      "tag": "Impacto",
+      "title": "Una ola de estafas con IA se prepara para el Black Friday de 2026",
+      "url": "https://www.pcworld.com/article/2967560/black-friday-traps-new-ai-scams-are-plaguing-this-shopping-season.html",
+      "summary": "Varios medios especializados en seguridad informan de un repunte de estafas generadas con IA, como tiendas falsas y vídeos con voces e imágenes clonadas de famosos, justo antes del Black Friday de este año, que cae el 27 de noviembre. Los expertos citados recomiendan comprobar siempre la URL real de una tienda antes de pagar, ya que estas páginas falsas son cada vez más difíciles de distinguir de las auténticas a simple vista."
+    },
+    {
+      "tag": "Impacto",
+      "title": "Organizaciones medioambientales usan IA pese a sus propias dudas sobre el impacto de los centros de datos",
+      "url": "https://www.thestar.com.my/tech/tech-news/2026/11/07/environmental-groups-embrace-ai-even-as-they-warn-of-data-center-impacts",
+      "summary": "Reuters entrevistó a 15 organizaciones ambientales y de conservación, y todas dijeron usar ya la IA en su trabajo diario mientras expresaban preocupación por la huella ambiental de los centros de datos que la sostienen. El reportaje señala que empresas como Microsoft, Amazon y Google han reconocido aumentos de emisiones vinculados en parte a esa expansión, lo que complica sus propios objetivos climáticos."
+    },
+    {
+      "tag": "Impacto",
+      "title": "Una vulnerabilidad crítica en la pasarela de IA LiteLLM sigue siendo explotada activamente meses después de su parche",
+      "url": "https://letsdatascience.com/news/litellm-vulnerability-enables-unauthenticated-remote-code-ex-4e0ae69b",
+      "summary": "La vulnerabilidad CVE-2026-42271 en LiteLLM, una herramienta muy usada como pasarela para conectar aplicaciones con modelos de IA, permite ejecutar código de forma remota sin autenticación al combinarse con un fallo en Starlette, y sigue en la lista de vulnerabilidades explotadas activamente de la agencia de ciberseguridad estadounidense CISA. El Internet Storm Center de SANS informó el 16 de noviembre de que sigue detectando intentos de explotación contra servidores sin actualizar, meses después de que existiera una corrección disponible."
+    },
+    {
+      "tag": "Impacto",
+      "title": "Isomorphic Labs, la spin-off de IA de Alphabet, cierra una ronda de 5.000 millones de dólares y suma a Merck como socio",
+      "url": "https://www.isomorphiclabs.com/press/isomorphic-labs-funding",
+      "summary": "Isomorphic Labs, la empresa de diseño de fármacos con IA nacida de Google DeepMind, anunció el 17 de noviembre una ronda Serie C de 5.000 millones de dólares, con la que sus financiaciones de 2026 superan los 7.100 millones. Días después, el 19 de noviembre, la farmacéutica Merck se unió como socia para usar la plataforma de la empresa en el diseño de un candidato oncológico, aunque todavía no hay resultados clínicos de esa colaboración."
+    },
+    {
+      "tag": "Lanzamiento",
+      "title": "La startup Edge0 publica en abierto un modelo de 145.000 millones de parámetros que corre en un solo ordenador",
+      "url": "https://letsdatascience.com/news/edge0-open-sources-145b-on-device-model-for-laptops-e25b70af",
+      "summary": "Edge0 publicó a mediados de noviembre los pesos de Edge0-145B y Edge0-120B, modelos de mezcla de expertos que la empresa presenta como los primeros de este tamaño pensados para ejecutarse por completo en un solo ordenador, sin depender de un centro de datos. La propia empresa asegura que el modelo grande necesita unos 29 GB de memoria y supera los 80 tokens por segundo en una sola tarjeta gráfica de consumo, aunque esas cifras de rendimiento son pruebas propias de Edge0, no verificadas de forma independiente."
+    },
+    {
+      "tag": "Interactivo",
+      "title": "SQLZoo: practica SQL con ejercicios interactivos gratuitos sobre bases de datos reales",
+      "url": "https://sqlzoo.net/",
+      "summary": "Esta plataforma gratuita propone ejercicios de SQL organizados por dificultad, desde SELECT básico hasta subconsultas y funciones de ventana, sobre varias bases de datos de ejemplo distintas. Cada ejercicio se corrige al instante dentro del propio navegador, sin necesidad de instalar nada ni crear una cuenta para empezar."
+    },
+    {
+      "tag": "Curso",
+      "title": "Alison: cursos interactivos gratuitos de Python con laboratorios de código en el navegador",
+      "url": "https://alison.com/tag/python-coding",
+      "summary": "Esta plataforma educativa gratuita lanzó en octubre sus primeros laboratorios de código interactivos, donde se puede escribir y ejecutar Python real directamente dentro de cada lección, sin instalar nada. Los cursos son gratuitos para estudiar, con la opción de pagar un certificado o diploma solo si se quiere acreditar el aprendizaje al terminar."
+    },
+    {
+      "tag": "Interactivo",
+      "title": "Kotlin Koans: aprende Kotlin corrigiendo pequeños ejercicios de código oficiales de JetBrains",
+      "url": "https://play.kotlinlang.org/koans",
+      "summary": "Mantenidos por el propio equipo de JetBrains, los Kotlin Koans son una colección de ejercicios cortos que empiezan con código que falla y que hay que corregir para que pase, cubriendo desde la sintaxis básica hasta las funciones de ámbito. Se resuelven directamente en un editor dentro del navegador, sin instalar nada, y cada ejercicio muestra la solución si te quedas atascado."
+    },
+    {
+      "tag": "Curso",
+      "title": "Git Immersion: el recorrido guiado gratuito para aprender Git paso a paso",
+      "url": "https://gitimmersion.com/",
+      "summary": "Este recorrido gratuito propone más de 50 pasos guiados que combinan una breve explicación con un comando real de Git para ejecutar en tu propia terminal, empezando por crear un repositorio desde cero. Está pensado para quien prefiere aprender escribiendo los comandos uno a uno en lugar de leer toda la teoría de golpe."
+    },
+    {
+      "tag": "Curso",
+      "title": "Elements of AI: el curso gratuito de la Universidad de Helsinki para entender la inteligencia artificial sin necesidad de programar",
+      "url": "https://www.elementsofai.com/",
+      "summary": "Creado por la Universidad de Helsinki y la empresa finlandesa MinnaLearn, este curso gratuito explica los conceptos fundamentales de la IA (qué puede y qué no puede hacer, cómo se entrena, sus implicaciones éticas) sin exigir conocimientos previos de programación ni matemáticas avanzadas. Incluye ejercicios interactivos cortos en cada capítulo y un certificado gratuito al completarlo."
+    }
+  ]
+}

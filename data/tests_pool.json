@@ -681,6 +681,17 @@
       ],
       "correct": 0,
       "explanation": "El literal {1,2,2,3,3,3} crea un set, que elimina automáticamente los duplicados, dejando solo {1,2,3}, cuya longitud es 3."
+    },
+    {
+      "q": "¿Qué tipo de objeto es '...' (Ellipsis) en Python?",
+      "opts": [
+        "Un objeto singleton incorporado al lenguaje, usado a menudo como marcador de posición en slicing avanzado o como cuerpo de una función todavía sin implementar",
+        "Un error de sintaxis que Python ignora",
+        "Un operador que repite tres veces el valor anterior",
+        "Un alias de None"
+      ],
+      "correct": 0,
+      "explanation": "Ellipsis es un objeto único incorporado al lenguaje, escrito con tres puntos '...', que se usa sobre todo como marcador de posición en slicing avanzado (por ejemplo con NumPy) o para indicar que el cuerpo de una función todavía no está implementado."
     }
   ],
   "javascript": [
@@ -1365,6 +1376,17 @@
       ],
       "correct": 0,
       "explanation": "Boolean('false') convierte un string no vacío a booleano; cualquier string no vacío, incluido el texto 'false', se convierte en true, porque solo la cadena vacía '' es falsy."
+    },
+    {
+      "q": "¿Qué devuelve `(() => {}).constructor.name` en JavaScript?",
+      "opts": [
+        "\"Function\"",
+        "\"ArrowFunction\"",
+        "\"Object\"",
+        "undefined"
+      ],
+      "correct": 0,
+      "explanation": "Las funciones flecha no tienen un constructor propio distinto: a nivel del lenguaje siguen siendo del tipo Function, así que su propiedad constructor.name es la cadena 'Function', igual que una función normal."
     }
   ],
   "typescript": [
@@ -2049,6 +2071,17 @@
       ],
       "correct": 0,
       "explanation": "protected funciona como private (solo accesible dentro de la clase) pero además permite el acceso desde las subclases que heredan de ella, a diferencia de public, que no restringe nada."
+    },
+    {
+      "q": "¿Qué aporta escribir 'const' delante de un parámetro de tipo genérico en TypeScript 5.0, como en `function f<const T>(x: T)`?",
+      "opts": [
+        "Hace que el compilador infiera el tipo literal más específico posible para el argumento, el mismo efecto que lograría 'as const' pero automático",
+        "Impide pasar cualquier argumento que no sea una constante del código fuente",
+        "Convierte el parámetro en de solo lectura en tiempo de ejecución",
+        "Solo es válido cuando T es de tipo string"
+      ],
+      "correct": 0,
+      "explanation": "Los parámetros de tipo 'const', añadidos en TypeScript 5.0, le piden al compilador que infiera para T el tipo literal más preciso posible a partir del argumento recibido, evitando tener que escribir 'as const' manualmente en cada llamada."
     }
   ],
   "java": [
@@ -2733,6 +2766,17 @@
       ],
       "correct": 0,
       "explanation": "Java usa la palabra clave 'final' para declarar variables cuyo valor no se puede reasignar tras su inicialización; 'const' es una palabra reservada pero no se usa para esto, y 'readonly' no existe en Java."
+    },
+    {
+      "q": "¿Qué ocurre si una clase Java implementa dos interfaces que definen el mismo método 'default' con cuerpos distintos?",
+      "opts": [
+        "El compilador da error y obliga a sobrescribir ese método explícitamente en la clase que implementa ambas interfaces",
+        "Java elige automáticamente el método de la primera interfaz declarada",
+        "Se lanza una excepción en tiempo de ejecución la primera vez que se llama al método",
+        "Los dos métodos se ejecutan uno detrás del otro"
+      ],
+      "correct": 0,
+      "explanation": "Cuando dos interfaces aportan un método default con la misma firma, Java no elige una por defecto: obliga a la clase que las implementa a sobrescribir el método explícitamente, resolviendo a mano el conflicto entre ambas implementaciones."
     }
   ],
   "kotlin": [
@@ -3417,6 +3461,17 @@
       ],
       "correct": 0,
       "explanation": "El operador de aserción no nula (!!) le dice al compilador que confíe en que el valor no es null; si en tiempo de ejecución resulta serlo, Kotlin lanza una NullPointerException en vez de evitarla de forma segura."
+    },
+    {
+      "q": "¿Qué hace el operador '::' delante del nombre de una función en Kotlin, como en `val f = ::sumar`?",
+      "opts": [
+        "Crea una referencia a esa función que se puede guardar en una variable o pasar como argumento a otra función",
+        "Llama inmediatamente a la función sin ningún argumento",
+        "Convierte la función en una extensión de otra clase",
+        "Solo es válido delante de nombres de clase, nunca de función"
+      ],
+      "correct": 0,
+      "explanation": "El operador '::' crea una referencia a una función (o propiedad) ya existente, permitiendo tratarla como un valor que se puede guardar en una variable, pasar a una función de orden superior o invocar más adelante."
     }
   ],
   "sql": [
@@ -4101,6 +4156,17 @@
       ],
       "correct": 0,
       "explanation": "UNIQUE garantiza que no haya dos filas con el mismo valor en esa columna, pero por sí sola no prohíbe NULL (la mayoría de motores permiten varios NULL en una columna UNIQUE, ya que NULL no se considera igual a otro NULL)."
+    },
+    {
+      "q": "¿Qué tipo de resultado produce este patrón, conocido como 'anti-join'? `SELECT c.name FROM customers c LEFT JOIN orders o ON c.id = o.customer_id WHERE o.id IS NULL;`",
+      "opts": [
+        "Los clientes que no tienen ningún pedido asociado",
+        "Los clientes que tienen al menos un pedido",
+        "Todos los clientes sin excepción",
+        "Los pedidos que no tienen cliente asignado"
+      ],
+      "correct": 0,
+      "explanation": "El LEFT JOIN conserva todos los clientes aunque no tengan ningún pedido, dejando las columnas de orders en NULL en ese caso; filtrar después por o.id IS NULL deja solo los clientes para los que no existió ningún pedido que emparejar, el patrón conocido como anti-join."
     }
   ],
   "git": [
@@ -4785,6 +4851,17 @@
       ],
       "correct": 0,
       "explanation": "git mv es un atajo que renombra o mueve el archivo en el sistema de archivos y, a la vez, deja ese cambio ya preparado (staged) para el commit, equivalente a hacerlo a mano con mv y luego git add."
+    },
+    {
+      "q": "¿Qué diferencia hay entre una etiqueta (tag) anotada (`git tag -a v1.0 -m \"version 1.0\"`) y una ligera (`git tag v1.0`)?",
+      "opts": [
+        "La anotada se guarda como un objeto propio en Git con autor, fecha y mensaje; la ligera es solo un puntero simple a un commit, sin esos datos",
+        "La ligera ocupa más espacio en el repositorio que la anotada",
+        "Solo las etiquetas anotadas se pueden subir con git push",
+        "No hay ninguna diferencia real entre ambas"
+      ],
+      "correct": 0,
+      "explanation": "Una etiqueta anotada crea un objeto propio en la base de datos de Git, con su autor, fecha y mensaje, pensada para marcar versiones oficiales; una etiqueta ligera es solo un nombre que apunta a un commit, sin esa información adicional."
     }
   ],
   "htmlcss": [
@@ -5469,6 +5546,17 @@
       ],
       "correct": 0,
       "explanation": "aspect-ratio fija la relación entre el ancho y el alto de la caja del elemento; si solo se define, por ejemplo, el ancho, el navegador calcula el alto automáticamente para mantener esa proporción de 16:9."
+    },
+    {
+      "q": "¿Qué hace la propiedad CSS 'backdrop-filter: blur(10px)' aplicada a un elemento semitransparente?",
+      "opts": [
+        "Difumina lo que se ve detrás del elemento a través de su transparencia, sin afectar al contenido propio del elemento",
+        "Difumina el contenido interno del propio elemento",
+        "Solo funciona si el elemento tiene position: fixed",
+        "Hace que el elemento desaparezca de forma gradual"
+      ],
+      "correct": 0,
+      "explanation": "backdrop-filter aplica un efecto, en este caso desenfoque, a lo que se ve a través de la parte transparente o semitransparente de un elemento, sin modificar el contenido propio de ese elemento, el efecto típico de un panel de 'vidrio esmerilado' (glassmorphism)."
     }
   ],
   "bash": [
@@ -6153,6 +6241,17 @@
       ],
       "correct": 0,
       "explanation": "diff compara línea a línea dos archivos de texto y muestra solo las diferencias entre ellos, indicando qué líneas habría que añadir o quitar para convertir uno en el otro."
+    },
+    {
+      "q": "¿Qué diferencia práctica hay entre `$(comando)` y las comillas invertidas en Bash para capturar la salida de un comando?",
+      "opts": [
+        "Hacen lo mismo (sustitución de comandos), pero $(...) se anida con facilidad dentro de otro $(...), mientras que las comillas invertidas anidadas obligan a escaparlas",
+        "Las comillas invertidas se ejecutan más rápido",
+        "$(comando) solo funciona con comandos externos, nunca con funciones de Bash",
+        "Las comillas invertidas devuelven un array y $(...) devuelve solo texto"
+      ],
+      "correct": 0,
+      "explanation": "Ambas sintaxis capturan la salida de un comando como texto, pero $(...) es más moderna y se anida sin complicaciones, mientras que anidar comillas invertidas obliga a escapar las interiores con una barra invertida para que Bash no las confunda con el cierre."
     }
   ],
   "ia": [
@@ -6826,6 +6925,17 @@
       ],
       "correct": 0,
       "explanation": "La ventana de contexto es la cantidad máxima de texto, medida en tokens, que un modelo puede 'ver' a la vez en una conversación o documento; superar ese límite hace que las partes más antiguas dejen de estar disponibles para el modelo."
+    },
+    {
+      "q": "¿Qué son los 'guardrails' (barreras de seguridad) en un sistema construido sobre un modelo de IA?",
+      "opts": [
+        "Reglas o filtros adicionales, fuera del propio modelo, que revisan sus entradas o salidas para bloquear contenido peligroso o que viole una política antes de llegar al usuario",
+        "Los límites de velocidad de peticiones de la API del modelo",
+        "El nombre técnico de la ventana de contexto del modelo",
+        "Un tipo de alucinación que el modelo no puede evitar por diseño"
+      ],
+      "correct": 0,
+      "explanation": "Los guardrails son capas de comprobación añadidas alrededor de un modelo de IA, por ejemplo para filtrar peticiones peligrosas o validar el formato de una respuesta, actuando como una red de seguridad adicional en lugar de confiar únicamente en el comportamiento aprendido del modelo."
     }
   ]
 }
