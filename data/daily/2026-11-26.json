@@ -1,0 +1,112 @@
+{
+  "date": "2026-11-26",
+  "questions": [
+    {
+      "type": "identify",
+      "lang": "Python",
+      "question": "¿Qué imprime este código?",
+      "code": "d = {\"a\": 1, \"b\": 2}\nprint(d.get(\"c\", 0) + d.get(\"a\", 0))",
+      "options": [
+        "1",
+        "3",
+        "0",
+        "Error"
+      ],
+      "correct": 0,
+      "hint": "dict.get devuelve un valor por defecto si la clave no existe, en vez de lanzar un error como d[\"c\"].",
+      "explanation": "d.get(clave, valor_por_defecto) devuelve el valor por defecto si la clave no existe; 'c' no está, así que da 0, y 'a' vale 1, así que la suma es 1."
+    },
+    {
+      "type": "complete",
+      "lang": "JavaScript",
+      "question": "¿Qué método falta para aplanar el array un nivel usando map y flatten en un solo paso?",
+      "code": "const arr = [[1,2],[3,4]];\nconst result = arr.____(x => x);\nconsole.log(result); // [1, 2, 3, 4]",
+      "options": [
+        "flatMap",
+        "map",
+        "flat",
+        "forEach"
+      ],
+      "correct": 0,
+      "hint": "Es un método que combina map y flat(1) en una sola operación.",
+      "explanation": "flatMap() aplica la función a cada elemento y luego aplana el resultado un nivel, equivalente a usar map() seguido de flat(1) pero en una sola pasada."
+    },
+    {
+      "type": "identify",
+      "lang": "SQL",
+      "question": "¿Qué devuelve esta consulta?",
+      "code": "SELECT email FROM newsletter_subscribers\nEXCEPT\nSELECT email FROM unsubscribed;",
+      "options": [
+        "Los suscriptores que no están en la lista de dados de baja",
+        "Los suscriptores dados de baja",
+        "Todos los correos de ambas tablas sin repetir",
+        "Los correos que aparecen en ambas tablas"
+      ],
+      "correct": 0,
+      "hint": "EXCEPT elimina de la primera consulta las filas que también aparecen en la segunda.",
+      "explanation": "EXCEPT devuelve las filas de la primera consulta que no aparecen en la segunda; aquí selecciona los correos de los suscriptores que no figuran entre los dados de baja."
+    },
+    {
+      "type": "complete",
+      "lang": "Git",
+      "question": "¿Qué flag falta para ver qué archivos y carpetas sin seguimiento se borrarían, sin borrar nada todavía?",
+      "code": "git clean -____ -d\n# muestra qué se borraría, sin ejecutar ningún cambio real",
+      "options": [
+        "n",
+        "f",
+        "x",
+        "e"
+      ],
+      "correct": 0,
+      "hint": "Es el flag que simula la operación sin ejecutar ningún cambio real.",
+      "explanation": "git clean -n (o --dry-run) muestra qué archivos sin seguimiento se eliminarían sin borrar nada realmente; para borrarlos de verdad hay que sustituir -n por -f."
+    },
+    {
+      "type": "identify",
+      "lang": "Kotlin",
+      "question": "¿Qué imprime este código?",
+      "code": "class Persona {\n    var nombre = \"\"\n    var edad = 0\n}\nval p = Persona().apply {\n    nombre = \"Ana\"\n    edad = 30\n}\nprintln(p.nombre)",
+      "options": [
+        "Ana",
+        "null",
+        "Error de compilación",
+        "\"\""
+      ],
+      "correct": 0,
+      "hint": "apply() te da el objeto como receptor dentro del bloque y devuelve ese mismo objeto al terminar.",
+      "explanation": "apply ejecuta el bloque con el objeto recién creado como receptor (this), lo que permite configurar sus propiedades, y devuelve el propio objeto; por eso p queda con nombre=\"Ana\" y edad=30."
+    }
+  ],
+  "tips": [
+    {
+      "text": "Si necesitas trabajar en dos ramas de Git a la vez, usa 'git worktree' en lugar de clonar el repositorio dos veces.",
+      "explanation": "git worktree crea una segunda carpeta de trabajo vinculada al mismo repositorio, compartiendo el historial y los objetos de Git, así que no gastas espacio duplicando el proyecto entero. Es útil cuando necesitas probar una rama distinta sin perder los cambios sin confirmar de la rama en la que estabas trabajando.",
+      "link": "https://git-scm.com/docs/git-worktree",
+      "linkLabel": "Git SCM: documentación de git worktree"
+    },
+    {
+      "text": "Si una petición web dispara una tarea lenta (enviar un correo, procesar un vídeo), no la ejecutes dentro de la misma petición HTTP: ponla en una cola de trabajos.",
+      "explanation": "Si el usuario tiene que esperar a que termine una tarea lenta antes de recibir respuesta, la aplicación parece congelada, y un fallo a mitad de camino puede dejar todo en un estado confuso. Una cola de trabajos en segundo plano responde al usuario de inmediato y procesa la tarea por separado, reintentándola si falla.",
+      "link": "https://en.wikipedia.org/wiki/Message_queue",
+      "linkLabel": "Wikipedia: colas de mensajes"
+    },
+    {
+      "text": "En Java, no captures una excepción 'checked' solo para que el código compile sin pensar si de verdad puedes recuperarte de ese error.",
+      "explanation": "El compilador de Java obliga a declarar o capturar las excepciones 'checked', pero un bloque catch vacío o que solo imprime el error esconde fallos reales en lugar de solucionarlos. Antes de capturar una excepción, pregúntate si tu código puede hacer algo útil con ese error o si es mejor dejar que se propague.",
+      "link": "https://docs.oracle.com/javase/tutorial/essential/exceptions/runtime.html",
+      "linkLabel": "Oracle: tutorial de excepciones en Java"
+    },
+    {
+      "text": "Si tu proyecto usa Docker, pasa tu Dockerfile por un linter como hadolint antes de construir la imagen.",
+      "explanation": "Un Dockerfile mal escrito puede generar imágenes mucho más pesadas de lo necesario o con malas prácticas de seguridad, como ejecutar la aplicación como usuario root sin necesidad. Un linter detecta estos problemas en segundos, antes de que la imagen llegue a producción.",
+      "link": "https://github.com/hadolint/hadolint",
+      "linkLabel": "GitHub: hadolint, el linter de Dockerfiles"
+    },
+    {
+      "text": "No calcules a mano diferencias de fechas o si un año es bisiesto: usa siempre la librería de fechas de tu lenguaje.",
+      "explanation": "Las fechas tienen muchísimos casos límite (años bisiestos, husos horarios, el cambio de horario de verano) que ya están resueltos y probados en la librería estándar de cualquier lenguaje moderno. Reinventar esa lógica a mano casi siempre acaba fallando en algún caso que no probaste.",
+      "link": "https://docs.python.org/3/library/datetime.html",
+      "linkLabel": "Documentación oficial de Python: el módulo datetime"
+    }
+  ]
+}

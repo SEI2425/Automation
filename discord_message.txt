@@ -1,1 +1,1 @@
-La entrega de hoy de PilaPila News ya está lista, con las noticias de IA, los recursos de programación y los tests del día. La imagen adjunta resume lo más destacado, y en la web tienes todo completo. [Abrir PilaPila News](<https://sei2425.github.io/Automation/>)
+Ya está el boletín de hoy: la imagen de arriba resume las 3 noticias más importantes y el tip del día. El resto —las 10 noticias, los recursos, las preguntas de código y el temario— te espera completo en la web. [Abrir PilaPila News](<https://sei2425.github.io/Automation/>)

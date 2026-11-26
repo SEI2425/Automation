@@ -692,6 +692,17 @@
       ],
       "correct": 0,
       "explanation": "Ellipsis es un objeto único incorporado al lenguaje, escrito con tres puntos '...', que se usa sobre todo como marcador de posición en slicing avanzado (por ejemplo con NumPy) o para indicar que el cuerpo de una función todavía no está implementado."
+    },
+    {
+      "q": "¿Qué devuelve `list(range(5, 0, -1))` en Python?",
+      "opts": [
+        "[5, 4, 3, 2, 1]",
+        "[0, 1, 2, 3, 4, 5]",
+        "[5, 4, 3, 2, 1, 0]",
+        "Error de sintaxis"
+      ],
+      "correct": 0,
+      "explanation": "range(5, 0, -1) empieza en 5, se detiene antes de llegar a 0, y decrece de uno en uno, dando 5, 4, 3, 2 y 1."
     }
   ],
   "javascript": [
@@ -1387,6 +1398,17 @@
       ],
       "correct": 0,
       "explanation": "Las funciones flecha no tienen un constructor propio distinto: a nivel del lenguaje siguen siendo del tipo Function, así que su propiedad constructor.name es la cadena 'Function', igual que una función normal."
+    },
+    {
+      "q": "¿Qué devuelve `typeof NaN` en JavaScript?",
+      "opts": [
+        "'number'",
+        "'NaN'",
+        "'undefined'",
+        "'object'"
+      ],
+      "correct": 0,
+      "explanation": "Aunque NaN significa 'Not a Number', JavaScript lo clasifica como parte del tipo numérico, así que typeof NaN devuelve la cadena 'number'."
     }
   ],
   "typescript": [
@@ -2082,6 +2104,17 @@
       ],
       "correct": 0,
       "explanation": "Los parámetros de tipo 'const', añadidos en TypeScript 5.0, le piden al compilador que infiera para T el tipo literal más preciso posible a partir del argumento recibido, evitando tener que escribir 'as const' manualmente en cada llamada."
+    },
+    {
+      "q": "¿Qué hace el modificador `readonly` aplicado a una propiedad de una interfaz en TypeScript?",
+      "opts": [
+        "Impide reasignar esa propiedad después de crear el objeto, solo en tiempo de compilación",
+        "Impide leer esa propiedad en tiempo de ejecución",
+        "Convierte la propiedad en opcional",
+        "La excluye del objeto compilado a JavaScript"
+      ],
+      "correct": 0,
+      "explanation": "readonly es una comprobación que solo existe durante la compilación: TypeScript marca como error intentar reasignar esa propiedad, pero el JavaScript final no impide nada en tiempo de ejecución."
     }
   ],
   "java": [
@@ -2777,6 +2810,17 @@
       ],
       "correct": 0,
       "explanation": "Cuando dos interfaces aportan un método default con la misma firma, Java no elige una por defecto: obliga a la clase que las implementa a sobrescribir el método explícitamente, resolviendo a mano el conflicto entre ambas implementaciones."
+    },
+    {
+      "q": "¿Qué palabra clave de Java permite que una subclase ejecute el constructor de su clase padre explícitamente?",
+      "opts": [
+        "super",
+        "this",
+        "extends",
+        "override"
+      ],
+      "correct": 0,
+      "explanation": "super(...) llama al constructor de la superclase desde el constructor de la subclase, y debe ser la primera línea del constructor si se usa."
     }
   ],
   "kotlin": [
@@ -3472,6 +3516,17 @@
       ],
       "correct": 0,
       "explanation": "El operador '::' crea una referencia a una función (o propiedad) ya existente, permitiendo tratarla como un valor que se puede guardar en una variable, pasar a una función de orden superior o invocar más adelante."
+    },
+    {
+      "q": "¿Qué devuelve `listOf(1,2,3).sumOf { it * it }` en Kotlin?",
+      "opts": [
+        "14",
+        "6",
+        "9",
+        "Error de compilación"
+      ],
+      "correct": 0,
+      "explanation": "sumOf aplica la función a cada elemento y suma los resultados: 1*1 + 2*2 + 3*3 = 1+4+9 = 14."
     }
   ],
   "sql": [
@@ -4167,6 +4222,17 @@
       ],
       "correct": 0,
       "explanation": "El LEFT JOIN conserva todos los clientes aunque no tengan ningún pedido, dejando las columnas de orders en NULL en ese caso; filtrar después por o.id IS NULL deja solo los clientes para los que no existió ningún pedido que emparejar, el patrón conocido como anti-join."
+    },
+    {
+      "q": "¿Qué hace la cláusula `WITH RECURSIVE` en una consulta SQL?",
+      "opts": [
+        "Define una tabla temporal (CTE) que puede referirse a sí misma, útil para recorrer jerarquías como un árbol de categorías",
+        "Repite la misma consulta varias veces de forma automática",
+        "Elimina las filas duplicadas de forma recursiva",
+        "Bloquea la tabla mientras se ejecuta la consulta"
+      ],
+      "correct": 0,
+      "explanation": "WITH RECURSIVE crea una tabla común (CTE) que puede incluir una referencia a sí misma, lo que permite recorrer estructuras jerárquicas, como un árbol de empleados y sus subordinados, en una sola consulta."
     }
   ],
   "git": [
@@ -4862,6 +4928,17 @@
       ],
       "correct": 0,
       "explanation": "Una etiqueta anotada crea un objeto propio en la base de datos de Git, con su autor, fecha y mensaje, pensada para marcar versiones oficiales; una etiqueta ligera es solo un nombre que apunta a un commit, sin esa información adicional."
+    },
+    {
+      "q": "¿Qué hace `git worktree add ../hotfix hotfix`?",
+      "opts": [
+        "Crea una nueva carpeta de trabajo en ../hotfix con la rama hotfix activa, sin clonar el repositorio de nuevo",
+        "Crea una nueva rama llamada hotfix y la fusiona con main",
+        "Elimina la rama hotfix del repositorio",
+        "Copia todo el repositorio a una carpeta llamada hotfix"
+      ],
+      "correct": 0,
+      "explanation": "git worktree add crea una carpeta de trabajo adicional vinculada al mismo repositorio, con la rama indicada ya activa, para poder trabajar en dos ramas a la vez sin clonar el proyecto dos veces."
     }
   ],
   "htmlcss": [
@@ -5557,6 +5634,17 @@
       ],
       "correct": 0,
       "explanation": "backdrop-filter aplica un efecto, en este caso desenfoque, a lo que se ve a través de la parte transparente o semitransparente de un elemento, sin modificar el contenido propio de ese elemento, el efecto típico de un panel de 'vidrio esmerilado' (glassmorphism)."
+    },
+    {
+      "q": "¿Qué hace la propiedad CSS `object-fit: cover` aplicada a una imagen dentro de un contenedor de tamaño fijo?",
+      "opts": [
+        "Recorta la imagen para llenar todo el contenedor sin deformarla, manteniendo su proporción original",
+        "Estira la imagen para llenar el contenedor, deformándola si es necesario",
+        "Encoge la imagen hasta que quepa entera, dejando espacio vacío",
+        "Oculta la imagen por completo"
+      ],
+      "correct": 0,
+      "explanation": "object-fit: cover escala la imagen para cubrir todo el contenedor manteniendo su proporción original (aspect ratio), recortando las partes que no encajen, sin deformarla."
     }
   ],
   "bash": [
@@ -6252,6 +6340,17 @@
       ],
       "correct": 0,
       "explanation": "Ambas sintaxis capturan la salida de un comando como texto, pero $(...) es más moderna y se anida sin complicaciones, mientras que anidar comillas invertidas obliga a escapar las interiores con una barra invertida para que Bash no las confunda con el cierre."
+    },
+    {
+      "q": "¿Qué hace el comando `command1 && command2` en Bash?",
+      "opts": [
+        "Ejecuta command2 solo si command1 terminó con éxito (código de salida 0)",
+        "Ejecuta ambos comandos siempre, uno detrás del otro",
+        "Ejecuta command2 solo si command1 falló",
+        "Ejecuta command1 y command2 en paralelo"
+      ],
+      "correct": 0,
+      "explanation": "El operador && encadena comandos de forma condicional: command2 solo se ejecuta si command1 terminó con éxito, es decir, con un código de salida igual a 0."
     }
   ],
   "ia": [
@@ -6936,6 +7035,17 @@
       ],
       "correct": 0,
       "explanation": "Los guardrails son capas de comprobación añadidas alrededor de un modelo de IA, por ejemplo para filtrar peticiones peligrosas o validar el formato de una respuesta, actuando como una red de seguridad adicional en lugar de confiar únicamente en el comportamiento aprendido del modelo."
+    },
+    {
+      "q": "¿Qué significa que un modelo de IA sea 'open weights' (de pesos abiertos)?",
+      "opts": [
+        "Que cualquiera puede descargar los parámetros entrenados del modelo y ejecutarlo en su propia infraestructura, aunque el código de entrenamiento o los datos puedan seguir siendo privados",
+        "Que el código fuente completo del modelo, incluidos los datos de entrenamiento, es público",
+        "Que el modelo es gratuito de usar solo a través de la API oficial",
+        "Que el modelo se entrena en tiempo real con las preguntas de los usuarios"
+      ],
+      "correct": 0,
+      "explanation": "Un modelo de pesos abiertos permite descargar los parámetros ya entrenados para ejecutarlos donde quieras, pero eso no implica necesariamente que los datos de entrenamiento o el código usado para crearlo también sean públicos, a diferencia de un proyecto totalmente de código abierto."
     }
   ]
 }

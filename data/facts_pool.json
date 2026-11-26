@@ -62,7 +62,8 @@
     "El módulo 'this' de la biblioteca estándar, al importarlo con `import this`, imprime el Zen de Python, un poema con 19 principios de diseño del lenguaje incluido como un huevo de pascua oficial desde Python 2.2.",
     "El operador de desempaquetado doble ** en una llamada a función, como f(**config), convierte cada clave de un diccionario en un argumento nombrado, siempre que coincida con un parámetro de la función.",
     "El operador de división entera //, se introdujo en Python 2.2 (2001) como forma explícita de división entera, en previsión del cambio en Python 3 que hizo que / devolviera siempre un resultado decimal.",
-    "El decorador functools.singledispatch, incorporado en Python 3.4 (2014), permite definir una función genérica que se comporta de forma distinta según el tipo de su primer argumento, sin necesidad de encadenar varias comprobaciones con isinstance()."
+    "El decorador functools.singledispatch, incorporado en Python 3.4 (2014), permite definir una función genérica que se comporta de forma distinta según el tipo de su primer argumento, sin necesidad de encadenar varias comprobaciones con isinstance().",
+    "El módulo 'this' de Python, al importarlo con `import this`, imprime 'El Zen de Python', un poema de 19 principios de diseño del propio lenguaje escrito por Tim Peters en 1999."
   ],
   "javascript": [
     "El metodo Array.prototype.copyWithin(), disponible desde ES2015 pero poco conocido, copia una parte de un array dentro del mismo array sin crear uno nuevo, sobrescribiendo los valores en el destino.",
@@ -127,7 +128,8 @@
     "El método Array.prototype.at(), incorporado en 2022, permite usar índices negativos para acceder a un array desde el final, algo que la notación con corchetes (arr[-1]) no hace en JavaScript, a diferencia de Python.",
     "El método Object.groupBy, estandarizado en 2024, se llamó originalmente Array.prototype.group durante su desarrollo, pero TC39 lo renombró tras descubrir que ese nombre ya chocaba con código de páginas web reales.",
     "El operador de coalescencia nula (??), estandarizado en 2020, no se puede combinar directamente con && o || sin paréntesis: escribir algo como 'a || b ?? c' sin agrupar lanza un SyntaxError, para evitar ambigüedades sobre qué operador se evalúa primero.",
-    "El método Function.prototype.bind(), disponible desde ES5 (2009), crea una nueva función con un valor de 'this' fijado de antemano sin ejecutarla inmediatamente, a diferencia de call() y apply(), que invocan la función en el momento."
+    "El método Function.prototype.bind(), disponible desde ES5 (2009), crea una nueva función con un valor de 'this' fijado de antemano sin ejecutarla inmediatamente, a diferencia de call() y apply(), que invocan la función en el momento.",
+    "El operador de encadenamiento opcional (?.) de JavaScript, estandarizado en 2020, se puede combinar con llamadas a función, como en `obj.metodo?.()`, para evitar un error si ese método no existe."
   ],
   "typescript": [
     "El modificador 'protected' en TypeScript permite que una propiedad sea accesible desde la propia clase y desde sus subclases, pero no desde fuera de esa jerarquia, a diferencia de 'private', que la restringe solo a la clase donde se declara.",
@@ -192,7 +194,8 @@
     "El tipo utilitario `Record<K, V>` de TypeScript, muy usado para tipar diccionarios u objetos de configuración, se implementa internamente como un tipo mapeado (`{ [P in K]: V }`), la misma herramienta que cualquiera puede escribir a mano.",
     "TypeScript no comprueba tipos en tiempo de ejecución: todas sus anotaciones se eliminan al compilar a JavaScript, por lo que un valor puede no coincidir con su tipo declarado si llega de una fuente externa sin validar.",
     "TypeScript introdujo el tipo 'unknown' en la versión 3.0 (2018) como alternativa más segura a 'any', ya que obliga a comprobar de qué tipo es realmente un valor antes de poder usarlo.",
-    "El tipo 'unique symbol' en TypeScript es una variante especial de symbol usada para crear identificadores de propiedad verdaderamente únicos a nivel de tipos, de forma que ni siquiera otro symbol creado de la misma manera se considera del mismo tipo."
+    "El tipo 'unique symbol' en TypeScript es una variante especial de symbol usada para crear identificadores de propiedad verdaderamente únicos a nivel de tipos, de forma que ni siquiera otro symbol creado de la misma manera se considera del mismo tipo.",
+    "El operador `as const` de TypeScript, introducido en la versión 3.4 (2019), convierte un array o un objeto literal en un tipo de solo lectura con sus valores exactos, en lugar de inferir tipos más generales como `string[]`."
   ],
   "java": [
     "El metodo Collectors.groupingBy(), parte de la API de Streams desde Java 8, permite agrupar los elementos de una coleccion segun una funcion clave y devolver directamente un Map con los grupos resultantes, sin necesidad de escribir el bucle manual.",
@@ -257,7 +260,8 @@
     "El método List.of(), incorporado en Java 9, crea una lista inmutable que lanza una excepción si se intenta modificar, a diferencia de Arrays.asList(), que permite cambiar elementos existentes pero no el tamaño de la lista.",
     "Java no permite la sobrecarga de operadores definida por el usuario, salvo el + para concatenar String, una decisión de diseño deliberada para evitar código donde un operador simple esconda lógica compleja.",
     "En Java, cualquier operación de desplazamiento de bits sobre un byte o un short promueve automáticamente esos operandos a int antes de aplicar el operador, igual que ocurre con la mayoría de operaciones aritméticas entre tipos numéricos pequeños.",
-    "Los arrays de objetos en Java son covariantes: se puede asignar un array de String[] a una variable declarada como Object[], pero si después se intenta guardar en ella un valor de un tipo incompatible, Java lo detecta en tiempo de ejecución lanzando una ArrayStoreException, no en tiempo de compilación."
+    "Los arrays de objetos en Java son covariantes: se puede asignar un array de String[] a una variable declarada como Object[], pero si después se intenta guardar en ella un valor de un tipo incompatible, Java lo detecta en tiempo de ejecución lanzando una ArrayStoreException, no en tiempo de compilación.",
+    "El recolector de basura de Java nunca garantiza cuándo se ejecutará exactamente: llamar a `System.gc()` solo sugiere al entorno de ejecución que considere liberar memoria, pero la JVM puede ignorar la petición por completo."
   ],
   "kotlin": [
     "La funcion 'with(objeto) { ... }' de Kotlin permite ejecutar un bloque de codigo usando un objeto como receptor implicito, evitando repetir su nombre antes de cada llamada a sus propiedades o metodos.",
@@ -322,7 +326,8 @@
     "Kotlin permite declarar funciones de infijo con la palabra clave 'infix', lo que hace posible escribir expresiones como '1 to 2' (para crear un Pair) sin paréntesis ni punto, como si fueran un operador propio del lenguaje.",
     "Kotlin compila a bytecode de la JVM, pero también a JavaScript y a binarios nativos con Kotlin/JS y Kotlin/Native, lo que permite llamar directamente a código Java existente desde Kotlin sin ninguna capa de conversión.",
     "Kotlin no tiene una palabra clave 'new' para crear instancias de una clase: basta con escribir el nombre de la clase seguido de paréntesis, como en Persona(\"Ana\"), igual que al llamar a una función normal.",
-    "Las funciones 'inline' de Kotlin, combinadas con la palabra clave 'reified' en un parámetro de tipo genérico, permiten acceder en tiempo de ejecución al tipo real pasado como T, algo que normalmente no es posible debido al borrado de tipos genéricos."
+    "Las funciones 'inline' de Kotlin, combinadas con la palabra clave 'reified' en un parámetro de tipo genérico, permiten acceder en tiempo de ejecución al tipo real pasado como T, algo que normalmente no es posible debido al borrado de tipos genéricos.",
+    "En Kotlin, las clases 'object' declaran un singleton: solo existe una única instancia de esa clase en todo el programa, creada de forma perezosa la primera vez que se usa."
   ],
   "sql": [
     "La clausula QUALIFY, soportada por motores como Snowflake y BigQuery pero ausente del estandar SQL oficial, permite filtrar directamente el resultado de una funcion de ventana sin tener que envolver la consulta en una subconsulta solo para aplicar ese filtro.",
@@ -387,7 +392,8 @@
     "El estándar SQL distingue entre NULL y una cadena vacía ('') excepto en Oracle, donde por una decisión histórica de implementación ambos se tratan como NULL, lo que sorprende a quien migra código desde PostgreSQL o MySQL.",
     "El estándar SQL define cuatro niveles de aislamiento de transacciones (READ UNCOMMITTED, READ COMMITTED, REPEATABLE READ y SERIALIZABLE), y cada motor de base de datos implementa algunos de ellos con un comportamiento ligeramente distinto al estándar.",
     "La palabra INNER delante de JOIN es completamente opcional en el estándar SQL: escribir solo JOIN equivale siempre a INNER JOIN en cualquier motor de base de datos que siga el estándar.",
-    "La cláusula 'ON CONFLICT DO UPDATE' de PostgreSQL, equivalente al 'ON DUPLICATE KEY UPDATE' de MySQL, permite insertar una fila o, si ya existe una con la misma clave, actualizarla en su lugar, todo dentro de una sola instrucción atómica conocida como UPSERT."
+    "La cláusula 'ON CONFLICT DO UPDATE' de PostgreSQL, equivalente al 'ON DUPLICATE KEY UPDATE' de MySQL, permite insertar una fila o, si ya existe una con la misma clave, actualizarla en su lugar, todo dentro de una sola instrucción atómica conocida como UPSERT.",
+    "El estándar SQL original de 1986 no incluía el tipo de dato BOOLEAN; muchos motores como SQL Server todavía no lo tienen de forma nativa y usan un entero (BIT o TINYINT) para representar verdadero o falso."
   ],
   "git": [
     "El comando 'git range-diff', incorporado en Git 2.19 (2018), compara dos versiones distintas de la misma serie de commits (por ejemplo antes y despues de un rebase) mostrando que cambio realmente en cada commit equivalente, en lugar de solo comparar el estado final de ambas ramas.",
@@ -452,7 +458,8 @@
     "El comando 'git commit --fixup' combinado con 'git rebase --autosquash' permite corregir un commit antiguo sin reescribir su mensaje a mano: Git reordena y fusiona automáticamente el commit de corrección con el original durante el rebase.",
     "El propio Linus Torvalds explicó que el nombre 'git' es argot británico para una persona desagradable, una broma sobre sí mismo, aunque también funciona como acrónimo de 'global information tracker'.",
     "A diferencia de muchos sistemas de control de versiones anteriores, Git no guarda diferencias (deltas) entre versiones de un archivo: guarda una instantánea completa y comprimida de cada versión, y solo calcula diferencias cuando necesita mostrarlas.",
-    "Al ejecutar 'git checkout <hash-de-commit>' directamente sobre un commit, sin nombre de rama, Git entra en estado de 'HEAD separado' (detached HEAD): se puede explorar ese punto exacto del historial, pero cualquier commit nuevo hecho ahí se pierde si se cambia de rama sin crear antes una rama que lo conserve."
+    "Al ejecutar 'git checkout <hash-de-commit>' directamente sobre un commit, sin nombre de rama, Git entra en estado de 'HEAD separado' (detached HEAD): se puede explorar ese punto exacto del historial, pero cualquier commit nuevo hecho ahí se pierde si se cambia de rama sin crear antes una rama que lo conserve.",
+    "El comando `git blame` puede ignorar un commit concreto (por ejemplo, uno que solo reformateó el código) si se le pasa con la opción `--ignore-rev`, mostrando en su lugar quién escribió esa línea antes de ese cambio cosmético."
   ],
   "htmlcss": [
     "La pseudo-clase CSS ':has()', que permite seleccionar un elemento segun lo que contiene dentro, se conoce como el 'selector padre' que CSS no tuvo durante decadas, y llego a todos los navegadores principales recien en 2023.",
@@ -517,7 +524,8 @@
     "La pseudo-clase CSS `:not()` acepta desde CSS Selectors Level 4 una lista de selectores separados por comas, como `:not(.a, .b)`, lo que antes obligaba a encadenar varias pseudo-clases `:not()` seguidas.",
     "El atributo loading=\"lazy\", soportado por los navegadores modernos desde 2020, no afecta a las imágenes ya visibles al cargar la página: el navegador las descarga de inmediato igualmente, sin importar el atributo.",
     "El atributo 'contenteditable' de HTML, soportado desde hace más de una década en todos los navegadores modernos, convierte cualquier elemento en un campo editable por el usuario sin necesitar un <input> ni JavaScript adicional para capturar el texto.",
-    "La función CSS 'var(--color, azul)' acepta un segundo argumento como valor de reserva (fallback): si la variable personalizada '--color' no está definida en ningún sitio, el navegador usa 'azul' en su lugar en vez de dejar la propiedad sin ningún valor."
+    "La función CSS 'var(--color, azul)' acepta un segundo argumento como valor de reserva (fallback): si la variable personalizada '--color' no está definida en ningún sitio, el navegador usa 'azul' en su lugar en vez de dejar la propiedad sin ningún valor.",
+    "El atributo `loading=\"lazy\"` de la etiqueta `<img>`, soportado por los navegadores modernos desde 2020, retrasa la carga de una imagen hasta que está cerca de entrar en la pantalla visible, ahorrando datos en imágenes que el usuario quizá nunca llegue a ver."
   ],
   "bash": [
     "El operador de redireccion '>>' en Bash anade la salida de un comando al final de un archivo existente sin borrar su contenido previo, a diferencia de un unico '>', que sobrescribe el archivo entero cada vez.",
@@ -582,7 +590,8 @@
     "El comando `command -v nombre` es la forma recomendada por el estándar POSIX para comprobar si un programa existe antes de ejecutarlo en un script, más portable entre distintos shells que `which`, que no está definido por POSIX.",
     "El símbolo ~ en Bash solo se expande al directorio personal cuando aparece sin comillas al principio de una palabra; dentro de comillas simples o dobles, Bash lo trata como texto literal y no lo expande.",
     "El carácter '!' activa la expansión del historial de comandos en Bash, lo que puede causar errores inesperados incluso dentro de comillas dobles: una sesión interactiva puede fallar al escribir algo como echo \"Hola!\" porque Bash intenta interpretar el signo como una referencia al historial.",
-    "El modificador 'declare -A' en Bash crea un array asociativo, donde los índices son cadenas de texto en lugar de números consecutivos, una característica que no existía en versiones de Bash anteriores a la 4.0 (2009)."
+    "El modificador 'declare -A' en Bash crea un array asociativo, donde los índices son cadenas de texto en lugar de números consecutivos, una característica que no existía en versiones de Bash anteriores a la 4.0 (2009).",
+    "El comando `yes`, parte de las utilidades estándar de Unix, imprime la letra 'y' (o el texto que le pases) de forma indefinida hasta que se interrumpe, pensado originalmente para responder automáticamente a programas que piden confirmación."
   ],
   "ia": [
     "El termino 'RAG' (Retrieval-Augmented Generation, o generacion aumentada por recuperacion), que combina un modelo de lenguaje con una busqueda en una base de datos externa antes de responder, se formalizo en un articulo de investigadores de Facebook AI Research publicado en 2020.",
@@ -647,6 +656,7 @@
     "La técnica RAG (Retrieval-Augmented Generation), descrita por primera vez por investigadores de Facebook AI en 2020, permite que un modelo de lenguaje consulte documentos externos antes de responder, reduciendo alucinaciones sin necesidad de reentrenar el modelo completo.",
     "El término 'alucinación', usado para describir cuando un modelo de IA genera información falsa con total seguridad, se popularizó en la investigación de IA a partir de 2018 tomando prestada una palabra ya usada en psicología.",
     "El término 'red neuronal' proviene de una analogía con las neuronas biológicas propuesta en 1943 por Warren McCulloch y Walter Pitts, décadas antes de que existiera el aprendizaje profundo moderno.",
-    "Un modelo de IA 'multimodal' puede procesar y combinar más de un tipo de dato a la vez, como texto, imágenes, audio o vídeo, en lugar de limitarse únicamente a texto, lo que le permite por ejemplo describir una foto o responder preguntas sobre un vídeo."
+    "Un modelo de IA 'multimodal' puede procesar y combinar más de un tipo de dato a la vez, como texto, imágenes, audio o vídeo, en lugar de limitarse únicamente a texto, lo que le permite por ejemplo describir una foto o responder preguntas sobre un vídeo.",
+    "El término 'alucinación', usado para describir cuando un modelo de IA genera información falsa con apariencia convincente, se popularizó en la investigación de IA a partir de 2018, antes de extenderse al lenguaje común tras la llegada de los chatbots generativos."
   ]
 }

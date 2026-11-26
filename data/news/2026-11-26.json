@@ -1,0 +1,65 @@
+{
+  "date": "2026-11-26",
+  "items": [
+    {
+      "tag": "Impacto",
+      "title": "AbbVie amplía su apuesta por el diseño de fármacos con IA de la startup Iambic Therapeutics",
+      "url": "https://news.abbvie.com/2026-09-21-AbbVie-and-Iambic-Announce-Collaboration-to-Accelerate-AI-Driven-Drug-Discovery",
+      "summary": "AbbVie anunció una colaboración plurianual con la startup Iambic Therapeutics para usar su plataforma de IA en el diseño de moléculas pequeñas contra enfermedades de neurociencia, oncología e inmunología. Según los documentos que Iambic presentó ante el regulador bursátil de EEUU, la empresa recibió en octubre un pago inicial de 47 millones de dólares, además de futuros hitos y regalías ligados al avance de los candidatos."
+    },
+    {
+      "tag": "Impacto",
+      "title": "Un investigador de Google usa 48 agentes de IA para 'descubrir' un yacimiento maya que ya estaba publicado",
+      "url": "https://techradar.com/ai-platforms-assistants/google-researcher-discovers-unmapped-maya-site-in-mexico-using-48-ai-agents-project-takes-less-than-72-hours-after-agents-scour-nasa-lidar-data",
+      "summary": "Pietro Miotti, ingeniero de Google, puso a 48 agentes de IA a analizar datos públicos de lidar de la NASA y en 72 horas señalaron un posible yacimiento maya no catalogado en México, que él mismo notificó al instituto de antropología del país. Arqueólogos señalaron después que el lugar ya figuraba en un estudio académico de 2025 que los propios agentes no detectaron al revisar la bibliografía, un recordatorio de los límites de la IA para sustituir la revisión experta."
+    },
+    {
+      "tag": "Impacto",
+      "title": "Bancos mexicanos alertan de que los agentes de compra con IA pueden facilitar la suplantación de identidad en el Buen Fin",
+      "url": "https://www.unotv.com/ciencia-y-tecnologia/vas-a-usar-a-la-ia-como-asistente-de-compras-en-el-buen-fin-mucho-cuidado-con-estos-fraudes/",
+      "summary": "Un análisis publicado el 12 de noviembre advierte de que usar agentes de inteligencia artificial como asistentes de compra durante el Buen Fin mexicano aumenta el riesgo de suplantación de identidad y otros fraudes digitales, ya que estos sistemas a veces necesitan acceso a datos de pago para completar una compra en nombre del usuario. Los especialistas recomiendan verificar siempre qué permisos se conceden a estos asistentes antes de dejarlos comprar de forma autónoma."
+    },
+    {
+      "tag": "Impacto",
+      "title": "Nvidia abre la búsqueda de un nuevo consejero delegado tras la salida de Jensen Huang",
+      "url": "https://nvidianews.nvidia.com/news/nvidia-announces-ceo-transition",
+      "summary": "El consejo de Nvidia confirmó que la directora financiera Colette Kress ejerce como consejera delegada interina mientras la empresa busca un sucesor permanente para Jensen Huang, que dimitió el 12 de noviembre tras la investigación sobre sus vínculos con una presunta operación de espionaje chino. El veterano consejero Harvey C. Jones asumió como primer presidente del consejo de la historia de la compañía para liderar ese proceso, que según medios estadounidenses evalúa tanto candidatos internos como externos."
+    },
+    {
+      "tag": "Lanzamiento",
+      "title": "OpenAI lanza GPT-Image-2.6 Flare y Sunburst, sus nuevos modelos de generación de imágenes",
+      "url": "https://www.digitalapplied.com/blog/gpt-image-2-6-flare-sunburst-api-guide",
+      "summary": "OpenAI presentó el 4 de noviembre dos modelos de generación de imágenes dentro de ChatGPT, la API y Codex: Flare, pensado para iterar rápido, y Sunburst, para trabajos que exigen más detalle y precisión. La empresa asegura que ambos generan imágenes más rápido que la generación anterior y añaden funciones como animaciones GIF, exportación a SVG y ediciones guiadas por anotaciones, al mismo precio por token que GPT-Image-2.5."
+    },
+    {
+      "tag": "Interactivo",
+      "title": "CodinGame: mejora tus habilidades de programación resolviendo retos y juegos en más de 25 lenguajes",
+      "url": "https://www.codingame.com/start",
+      "summary": "Esta plataforma gratuita propone retos de programación con forma de juego, desde puzles cortos hasta programar bots que compiten entre sí, en más de 25 lenguajes distintos. Está pensada para practicar y afianzar conceptos que ya conoces, no como primer contacto con la programación desde cero."
+    },
+    {
+      "tag": "Interactivo",
+      "title": "Exercism: practica Scheme con ejercicios interactivos y mentoría gratuita",
+      "url": "https://exercism.org/tracks/scheme",
+      "summary": "Este recorrido gratuito de Exercism ofrece ejercicios del lenguaje Scheme, un dialecto de Lisp usado a menudo para enseñar los fundamentos de la programación funcional, con corrección automática de tu código nada más enviarlo. Como en el resto de la plataforma, también puedes pedir mentoría gratuita de programadores voluntarios que comentan tu solución."
+    },
+    {
+      "tag": "Curso",
+      "title": "Khan Academy: Intro to HTML/CSS, el curso gratuito para crear tus primeras páginas web",
+      "url": "https://www.khanacademy.org/computing/computer-programming/html-css",
+      "summary": "Este curso gratuito de Khan Academy enseña a construir páginas web desde cero combinando HTML y CSS, con vídeos cortos y un editor integrado donde se ve el resultado al instante. Cubre desde el texto y las imágenes básicas hasta los enlaces, las tablas y los primeros conceptos de maquetación con div y posicionamiento."
+    },
+    {
+      "tag": "Curso",
+      "title": "Codecademy: Learn SQL, el curso gratuito para aprender a consultar bases de datos",
+      "url": "https://www.codecademy.com/learn/learn-sql",
+      "summary": "Este curso gratuito de Codecademy enseña a gestionar y analizar grandes conjuntos de datos con SQL, desde consultas básicas hasta combinar varias tablas con joins y uniones. Las lecciones se corrigen al instante dentro del propio navegador, sin necesidad de instalar nada."
+    },
+    {
+      "tag": "Interactivo",
+      "title": "W3Schools: tutorial interactivo de Pandas con editor en el navegador",
+      "url": "https://www.w3schools.com/python/pandas/default.asp",
+      "summary": "Este tutorial gratuito enseña Pandas, la librería de Python para analizar, limpiar y explorar conjuntos de datos, con un editor 'Try it Yourself' en cada página para escribir y ejecutar tu propio código sin instalar nada. Cada bloque de temas termina con un ejercicio y un cuestionario corto para comprobar lo aprendido."
+    }
+  ]
+}
