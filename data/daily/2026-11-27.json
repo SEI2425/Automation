@@ -1,0 +1,112 @@
+{
+  "date": "2026-11-27",
+  "questions": [
+    {
+      "type": "identify",
+      "lang": "Python",
+      "question": "¿Qué imprime este código?",
+      "code": "nums = (str(n) for n in range(1, 4))\nprint(\"-\".join(nums))",
+      "options": [
+        "1-2-3",
+        "123",
+        "1 2 3",
+        "Error"
+      ],
+      "correct": 0,
+      "hint": "join inserta el separador entre cada elemento del iterable que recibe.",
+      "explanation": "El generador produce los textos '1', '2' y '3'; join los une colocando un guion entre cada uno, dando '1-2-3'."
+    },
+    {
+      "type": "complete",
+      "lang": "JavaScript",
+      "question": "¿Qué método falta para transformar y aplanar el array en un solo paso?",
+      "code": "const arr = [1, 2, 3];\nconst result = arr.____(n => [n, n * 2]);\nconsole.log(result); // [1, 2, 2, 4, 3, 6]",
+      "options": [
+        "flatMap",
+        "map",
+        "filter",
+        "reduce"
+      ],
+      "correct": 0,
+      "hint": "Necesitas un método que mapee y aplane el resultado un nivel, en un solo paso.",
+      "explanation": "flatMap aplica la función a cada elemento y aplana el resultado un nivel; map produciría un array anidado como [[1,2],[2,4],[3,6]]."
+    },
+    {
+      "type": "identify",
+      "lang": "TypeScript",
+      "question": "¿Qué hace el operador '!' en 's!.length', y qué imprime este código?",
+      "code": "function getLength(s: string | null): number {\n  return s!.length;\n}\nconsole.log(getLength(\"hola\"));",
+      "options": [
+        "Le dice al compilador que confíe en que s no es null en ese punto; imprime 4",
+        "Comprueba en tiempo de ejecución que s no es null y lanza un error si lo es",
+        "Convierte s en una cadena vacía si es null",
+        "Es un error de sintaxis en TypeScript"
+      ],
+      "correct": 0,
+      "hint": "El operador de aserción no nula solo afecta a la comprobación de tipos en tiempo de compilación.",
+      "explanation": "El operador '!' (non-null assertion) elimina 'null' y 'undefined' del tipo solo para el compilador, sin añadir ninguna comprobación real en tiempo de ejecución; con \"hola\" simplemente devuelve su longitud, 4."
+    },
+    {
+      "type": "identify",
+      "lang": "SQL",
+      "question": "¿Qué hace esta consulta?",
+      "code": "SELECT product, price\nFROM items\nWHERE price = ANY (SELECT price FROM discounted_items);",
+      "options": [
+        "Selecciona los productos cuyo precio coincide con el precio de al menos un producto en descuento",
+        "Selecciona los productos cuyo precio es mayor que todos los precios en descuento",
+        "Selecciona todos los productos sin excepción",
+        "Elimina los productos que están en descuento"
+      ],
+      "correct": 0,
+      "hint": "'= ANY(subconsulta)' se comporta igual que usar IN con esa misma subconsulta.",
+      "explanation": "ANY devuelve verdadero si el valor coincide con cualquiera de los valores que devuelve la subconsulta, lo que aquí equivale a comprobar si ese precio aparece también entre los productos en descuento."
+    },
+    {
+      "type": "complete",
+      "lang": "Git",
+      "question": "¿Qué falta para mover la etiqueta v1.0 al commit anterior en lugar del actual?",
+      "code": "git commit -m \"add feature\"\ngit tag v1.0\n# te das cuenta de que el tag se puso en el commit equivocado\ngit tag -d v1.0\ngit tag v1.0 ____",
+      "options": [
+        "HEAD~1",
+        "HEAD",
+        "--force",
+        "-m"
+      ],
+      "correct": 0,
+      "hint": "Necesitas referirte al commit anterior, no al actual.",
+      "explanation": "HEAD~1 apunta al commit padre del actual; al crear de nuevo la etiqueta indicando ese commit, v1.0 queda apuntando ahí en lugar del último commit."
+    }
+  ],
+  "tips": [
+    {
+      "text": "Si tu proyecto se comparte entre Windows y Linux o macOS, configura un archivo .gitattributes para normalizar los finales de línea.",
+      "explanation": "Windows termina cada línea con retorno de carro y salto de línea (CRLF), mientras que Linux y macOS solo usan salto de línea (LF); sin esa normalización, Git puede marcar como modificado un archivo entero solo porque alguien lo abrió en un sistema distinto. Un .gitattributes con la regla 'text=auto' deja que Git convierta los finales de línea de forma coherente para todo el equipo.",
+      "link": "https://git-scm.com/docs/gitattributes",
+      "linkLabel": "Git SCM: documentación de gitattributes"
+    },
+    {
+      "text": "Aprende la diferencia entre PUT y PATCH en una API REST antes de elegir uno al azar: PUT reemplaza el recurso entero, PATCH solo los campos que envías.",
+      "explanation": "Usar PUT para enviar solo dos campos puede borrar sin darte cuenta el resto de los datos de ese recurso, porque la convención es que PUT sustituye el objeto completo. PATCH, en cambio, está pensado para actualizaciones parciales, y elegir el verbo equivocado puede confundir a quien consuma tu API o provocar pérdida de datos.",
+      "link": "https://developer.mozilla.org/en-US/docs/Web/HTTP/Methods/PATCH",
+      "linkLabel": "MDN: el método HTTP PATCH"
+    },
+    {
+      "text": "Usa un multiplexor de terminal como tmux para mantener tus sesiones vivas aunque se cierre la conexión.",
+      "explanation": "Si trabajas en un servidor remoto por SSH y la conexión se corta, cualquier proceso que estuvieras ejecutando en una terminal normal se detiene con ella. tmux mantiene esas sesiones corriendo en segundo plano en el propio servidor, para que puedas reconectarte y seguir exactamente donde lo dejaste.",
+      "link": "https://github.com/tmux/tmux/wiki/Getting-Started",
+      "linkLabel": "tmux: guía oficial de introducción"
+    },
+    {
+      "text": "No sustituyas con mocks cada dependencia externa de tus tests: escribe al menos una prueba de integración real.",
+      "explanation": "Un test que simula todas las respuestas de la base de datos o de una API puede pasar perfectamente aunque la integración real esté rota, porque nunca llega a comprobar cómo se comportan esos sistemas de verdad. Tener aunque sea una prueba que hable con una base de datos o un servicio real de pruebas detecta fallos que un mock nunca podría revelar.",
+      "link": "https://martinfowler.com/bliki/IntegrationTest.html",
+      "linkLabel": "Martin Fowler: qué es un test de integración"
+    },
+    {
+      "text": "Si tu aplicación guarda una sesión en una cookie, márcala siempre con los atributos HttpOnly y Secure.",
+      "explanation": "HttpOnly impide que un script de JavaScript (incluido uno inyectado por un ataque XSS) pueda leer esa cookie, y Secure evita que el navegador la envíe nunca por una conexión HTTP sin cifrar. Olvidar cualquiera de los dos deja la puerta abierta a que alguien robe la sesión de un usuario con relativa facilidad.",
+      "link": "https://owasp.org/www-community/HttpOnly",
+      "linkLabel": "OWASP: el atributo HttpOnly"
+    }
+  ]
+}

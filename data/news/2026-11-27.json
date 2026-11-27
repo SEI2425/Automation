@@ -1,0 +1,65 @@
+{
+  "date": "2026-11-27",
+  "items": [
+    {
+      "tag": "Impacto",
+      "title": "Oregón demanda a OpenAI pidiendo más de 2.000 millones de dólares por la seguridad de ChatGPT para menores",
+      "url": "https://www.techrepublic.com/article/news-oregon-openai-chatgpt-teen-safety-lawsuit/",
+      "summary": "El fiscal general de Oregón presentó el 18 de noviembre una demanda contra OpenAI que reclama al menos 2.035 millones de dólares, alegando que las medidas de seguridad de ChatGPT para usuarios menores de edad resultaron insuficientes. La demanda se suma a una ola de litigios de varios estados de EEUU contra la empresa por los posibles daños del chatbot a adolescentes."
+    },
+    {
+      "tag": "Impacto",
+      "title": "Algunas tiendas online bloquean a los agentes de compra con IA justo antes del Black Friday",
+      "url": "https://www.marketplace.org/story/2026/11/10/some-retailers-try-blocking-agentic-ai-shoppers",
+      "summary": "Varios comercios electrónicos, entre ellos Amazon, han empezado a bloquear a los agentes de IA de terceros que compran en nombre de los usuarios, mientras otros sitios sí los aceptan de cara a la temporada de compras. La tensión refleja el temor de los minoristas a perder el control sobre la relación directa con sus clientes frente a asistentes como ChatGPT o Gemini."
+    },
+    {
+      "tag": "Impacto",
+      "title": "Un equipo médico de Florida completa la primera cirugía telerrobótica totalmente nacional de EEUU",
+      "url": "https://www.mddionline.com/robotics/we-just-made-telerobotic-surgery-history-let-s-not-rush-it-",
+      "summary": "El 2 de noviembre, el doctor Vipul Patel operó a un paciente a varios kilómetros de distancia controlando un robot quirúrgico desde Celebration (Florida), con un robot y una conexión de respaldo preparados por si fallaba el sistema principal. Es un cirujano humano quien sigue controlando cada movimiento a distancia, no una IA autónoma, pero el caso muestra cómo la robótica ya permite operar sin estar físicamente junto al paciente."
+    },
+    {
+      "tag": "Impacto",
+      "title": "Un informe calcula que tres de cada cuatro tiendas falsas detectadas este Black Friday usan contenido generado con IA",
+      "url": "https://www.malwarebytes.com/blog/threat-intel/2026/11/holiday-shopping-in-a-world-of-fakes-how-ai-is-changing-the-game",
+      "summary": "El informe Scamwise, que analizó más de 250.000 sitios de compras denunciados por usuarios, encontró que el 75% de las tiendas falsas detectadas usa imágenes, textos o catálogos completos generados con IA para parecer negocios reales. Los autores advierten que la IA ya permite montar una tienda falsa entera, con política de devoluciones y campaña de anuncios incluida, no solo un producto aislado."
+    },
+    {
+      "tag": "Lanzamiento",
+      "title": "Runway publica en abierto Praxis-1, un modelo de IA que predice vídeo y acciones para robots",
+      "url": "https://runway.com/news/praxis-1-is-now-available",
+      "summary": "Runway liberó los pesos completos de Praxis-1, un modelo de 27.000 millones de parámetros bajo licencia Apache 2.0 pensado para que los robots predigan a la vez el vídeo de una escena y las acciones necesarias para actuar en ella. La empresa asegura que supera a otros modelos abiertos de su categoría en una prueba de referencia de Nvidia, aunque esas cifras son pruebas propias sin verificación independiente."
+    },
+    {
+      "tag": "Curso",
+      "title": "Microsoft Learn: Get started with TypeScript, la ruta gratuita para dar tus primeros pasos en el lenguaje",
+      "url": "https://learn.microsoft.com/en-us/training/modules/typescript-get-started/",
+      "summary": "Este módulo gratuito de Microsoft explica por qué TypeScript mejora JavaScript para el desarrollo web, cómo elegir un editor y cómo instalar y configurar un primer proyecto en Visual Studio Code. Está pensado para quien ya conoce JavaScript básico y quiere dar el salto al tipado estático sin coste."
+    },
+    {
+      "tag": "Interactivo",
+      "title": "GitHub Skills: aprende Git y GitHub Actions con cursos gratuitos que se completan en tus propios repositorios",
+      "url": "https://skills.github.com/",
+      "summary": "Esta plataforma gratuita de GitHub propone cursos cortos que se resuelven dentro de un repositorio real creado automáticamente para ti, donde cada lección se corrige sola al completar un pull request o un commit. Cubre desde los fundamentos de Git y GitHub hasta flujos de trabajo con GitHub Actions, sin necesidad de instalar nada."
+    },
+    {
+      "tag": "Interactivo",
+      "title": "CheckiO: resuelve puzles de programación en Python o JavaScript dentro de un juego",
+      "url": "https://checkio.org/",
+      "summary": "Esta plataforma gratuita plantea retos de programación con forma de puzle, donde cada solución correcta desbloquea el siguiente dentro de un mapa de juego, disponible en Python y JavaScript. Al resolver un reto se pueden ver las soluciones de otros usuarios, una forma rápida de comparar estilos distintos para el mismo problema."
+    },
+    {
+      "tag": "Interactivo",
+      "title": "Project Euler: cientos de problemas matemáticos gratuitos para resolver programando en el lenguaje que prefieras",
+      "url": "https://projecteuler.net/",
+      "summary": "Esta plataforma gratuita propone problemas que combinan matemáticas y programación, donde la dificultad no está en la sintaxis sino en encontrar un algoritmo lo bastante eficiente para dar la respuesta correcta a tiempo. No importa qué lenguaje uses para resolverlos: solo hay que introducir el número final que calcule tu programa."
+    },
+    {
+      "tag": "Interactivo",
+      "title": "Vim Adventures: aprende los movimientos de Vim jugando a un videojuego gratuito",
+      "url": "https://vim-adventures.com/",
+      "summary": "Este juego gratuito enseña los comandos de movimiento y edición del editor Vim guiando a un personaje por un mapa, donde cada nivel introduce una tecla o combinación nueva para avanzar. Es una forma más entretenida de perder el miedo a Vim que leer su documentación, aunque los niveles más avanzados del juego completo son de pago."
+    }
+  ]
+}
