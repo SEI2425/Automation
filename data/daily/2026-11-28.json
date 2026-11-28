@@ -1,0 +1,87 @@
+{
+  "date": "2026-11-28",
+  "questions": [
+    {
+      "type": "identify",
+      "lang": "Python",
+      "question": "¿Cuántas veces se imprime 'Hola' al ejecutar este código?",
+      "code": "def repetir(n):\n    def decorador(func):\n        def wrapper(*args, **kwargs):\n            for _ in range(n):\n                func(*args, **kwargs)\n        return wrapper\n    return decorador\n\n@repetir(3)\ndef saludar():\n    print(\"Hola\")\n\nsaludar()",
+      "options": ["Una vez", "Tres veces", "Nunca, porque falta algo", "Da un error de sintaxis"],
+      "correct": 1,
+      "hint": "El decorador repetir(n) envuelve la función original y la llama n veces dentro de wrapper.",
+      "explanation": "repetir(3) crea un decorador que ejecuta la función original 3 veces dentro de un bucle for, por lo que 'Hola' se imprime tres veces."
+    },
+    {
+      "type": "identify",
+      "lang": "JavaScript",
+      "question": "¿Qué imprime este código?",
+      "code": "function contador() {\n  let n = 0;\n  return function () {\n    n++;\n    return n;\n  };\n}\nconst c1 = contador();\nconst c2 = contador();\nconsole.log(c1(), c1(), c2());",
+      "options": ["1 2 1", "1 1 1", "1 2 3", "Error"],
+      "correct": 0,
+      "hint": "Cada llamada a contador() crea un nuevo cierre (closure) con su propia variable n.",
+      "explanation": "c1 y c2 son closures independientes, cada uno con su propia variable n; c1() se llama dos veces (da 1 y luego 2) y c2() se llama una vez empezando de nuevo en 1."
+    },
+    {
+      "type": "complete",
+      "lang": "TypeScript",
+      "question": "¿Qué tipo utilitario falta para quitar la propiedad 'email' de Usuario?",
+      "code": "interface Usuario {\n  id: number;\n  nombre: string;\n  email: string;\n}\n\ntype UsuarioPublico = ____<Usuario, \"email\">;\n\nconst u: UsuarioPublico = { id: 1, nombre: \"Ana\" };",
+      "options": ["Omit", "Pick", "Partial", "Exclude"],
+      "correct": 0,
+      "hint": "Necesitas un tipo que elimine una propiedad concreta de otro tipo, no que elija solo algunas.",
+      "explanation": "Omit<Usuario, 'email'> genera un nuevo tipo con todas las propiedades de Usuario excepto 'email'; Pick haría lo contrario, quedarse solo con las propiedades indicadas."
+    },
+    {
+      "type": "complete",
+      "lang": "Git",
+      "question": "¿Qué falta para que git log muestre solo los commits que modificaron app.py?",
+      "code": "# quieres ver solo los commits que tocaron el archivo app.py\ngit log ____ app.py",
+      "options": ["--", "-m", "-p", "--stat"],
+      "correct": 0,
+      "hint": "El doble guion separa las opciones del comando de la ruta de archivo que quieres filtrar.",
+      "explanation": "'git log -- app.py' limita la salida a los commits que afectaron a ese archivo concreto; el '--' separa claramente las opciones de git log del nombre del archivo."
+    },
+    {
+      "type": "identify",
+      "lang": "Bash",
+      "question": "¿Qué hace este script?",
+      "code": "#!/bin/bash\ncount=0\nwhile read -r line; do\n  count=$((count + 1))\ndone < archivo.txt\necho \"Lineas: $count\"",
+      "options": ["Cuenta cuántas líneas tiene archivo.txt", "Imprime cada línea de archivo.txt en mayúsculas", "Elimina las líneas vacías de archivo.txt", "Cuenta cuántas palabras tiene archivo.txt"],
+      "correct": 0,
+      "hint": "El bucle while read lee una línea cada vez hasta llegar al final del archivo.",
+      "explanation": "El bucle 'while read -r line' se ejecuta una vez por cada línea del archivo, incrementando count en cada vuelta; al terminar, count contiene el número total de líneas."
+    }
+  ],
+  "tips": [
+    {
+      "text": "Antes de dar por terminada una página web, pasa un comprobador automático de accesibilidad, no solo la mires tú.",
+      "explanation": "Un comprobador como el de la W3C detecta en segundos problemas de contraste, texto alternativo o etiquetas que una revisión visual rápida no revela, y que pueden dejar fuera a personas que usan un lector de pantalla u otra ayuda técnica. Es un paso gratuito y rápido que casi nadie hace por costumbre.",
+      "link": "https://www.w3.org/WAI/test-evaluate/",
+      "linkLabel": "W3C: herramientas para evaluar la accesibilidad web"
+    },
+    {
+      "text": "Intenta que tu entorno de desarrollo se parezca lo más posible al de producción, con las mismas versiones de lenguaje y herramientas.",
+      "explanation": "Diferencias pequeñas entre tu ordenador y el servidor, como una versión distinta del lenguaje o del sistema operativo, son una causa habitual de que algo funcione en tu máquina y falle nada más desplegarlo. Herramientas como Docker, o simplemente fijar versiones en un archivo, ayudan a reducir esa distancia.",
+      "link": "https://12factor.net/dev-prod-parity",
+      "linkLabel": "The Twelve-Factor App: paridad entre desarrollo y producción"
+    },
+    {
+      "text": "No confíes solo en el disco de tu ordenador: sube tu código a un repositorio remoto, aunque sea privado.",
+      "explanation": "Un repositorio Git local protege el historial de cambios, pero si el único sitio donde existe tu proyecto es tu disco duro, un fallo de hardware puede borrarlo todo sin que lo puedas recuperar. Subir tu repositorio a un servicio como GitHub, aunque sea privado, es una copia de seguridad gratuita además de un historial.",
+      "link": "https://docs.github.com/en/repositories/creating-and-managing-repositories/about-remote-repositories",
+      "linkLabel": "GitHub Docs: repositorios remotos"
+    },
+    {
+      "text": "No le tengas miedo a borrar y reescribir una función entera si, después de varios parches, ya no la entiendes ni tú.",
+      "explanation": "Cuando una función acumula parche tras parche hasta volverse difícil de seguir, muchas veces es más rápido y más seguro reescribirla desde cero con lo que ya sabes ahora que seguir añadiendo capas sobre una base confusa. Tus tests, si los tienes, te confirman que la nueva versión sigue haciendo lo mismo.",
+      "link": "https://refactoring.guru/refactoring/why-refactor",
+      "linkLabel": "Refactoring Guru: por qué refactorizar"
+    },
+    {
+      "text": "Cuando aprendas un concepto nuevo, intenta explicárselo a alguien que no programa, no solo repetirlo con las palabras del curso.",
+      "explanation": "Si consigues explicar una idea, como qué es un bucle o una variable, con palabras sencillas y un ejemplo cotidiano, es una señal fuerte de que la entendiste de verdad, mucho más fiable que solo haber seguido los pasos de un ejercicio. Si te atascas explicándolo, suele ser la pista de qué parte todavía no te queda clara.",
+      "link": "https://fs.blog/feynman-technique/",
+      "linkLabel": "Farnam Street: la técnica Feynman"
+    }
+  ]
+}

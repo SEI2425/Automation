@@ -1,0 +1,65 @@
+{
+  "date": "2026-11-28",
+  "items": [
+    {
+      "tag": "Impacto",
+      "title": "Un enzima diseñado con IA acelera un paso clave en la fabricación de un fármaco contra el VIH",
+      "url": "https://www.manchester.ac.uk/about/news/ai-designed-enzyme-for-drug-synthesis/",
+      "summary": "Investigadores de la Universidad de Manchester, junto al Instituto de Diseño de Proteínas, probaron el 22 de octubre enzimas generadas con el modelo de IA RFdiffusion/Proteina, desarrollado con Nvidia, para simplificar un paso químico en la fabricación de lenacapavir, un fármaco de prevención del VIH. El enzima diseñado reemplaza una reacción que antes requería un proceso más lento y costoso. El trabajo es todavía un paso de síntesis en laboratorio, no un ensayo clínico con pacientes."
+    },
+    {
+      "tag": "Impacto",
+      "title": "La FAO calcula que los desastres han costado 3,26 billones de dólares a la agricultura mundial en tres décadas",
+      "url": "https://www.fao.org/newsroom/detail/disasters-cost-global-agriculture--3.26-trillion-over-three-decades--fao-report-reveals/en",
+      "summary": "Un informe de la FAO calcula que los desastres naturales han costado 3,26 billones de dólares a la agricultura mundial en los últimos treinta años, y señala la transformación digital, incluida la inteligencia artificial, como una vía clave para reducir ese riesgo. El informe advierte de que más de 2.600 millones de personas siguen sin acceso a internet, muchas en zonas rurales especialmente expuestas a desastres, lo que limita el alcance real de esas herramientas. La propia FAO pide invertir más en infraestructura y alfabetización digital en el campo antes de que la IA pueda cumplir esa promesa."
+    },
+    {
+      "tag": "Impacto",
+      "title": "Un programa de avisos por SMS con IA reduce las pérdidas de cosecha de pequeños agricultores en Asia",
+      "url": "https://www.weforum.org/stories/food-water-air/ai-agriculture-future-of-food/",
+      "summary": "Según el Foro Económico Mundial, la empresa Cropin, junto al Centro Asiático de Preparación ante Desastres, envió avisos agrícolas generados con IA por SMS a más de 8.200 pequeños agricultores de Asia, adaptados a cada parcela. Los agricultores que siguieron esos avisos lograron un aumento del 30% en su cosecha y una reducción del 23% en las pérdidas por el mal tiempo, según la propia organización. El artículo recuerda que esta herramienta todavía depende de que exista suficiente cobertura móvil y datos locales fiables para funcionar bien."
+    },
+    {
+      "tag": "Impacto",
+      "title": "Un informe de la Fundación Americana para Ciegos analiza cómo la IA ayuda y limita a las personas con discapacidad",
+      "url": "https://afb.org/AIAssistiveTech",
+      "summary": "La American Foundation for the Blind publicó en agosto un informe, basado en una encuesta a 1.070 personas con discapacidad y 665 personas sin discapacidad, sobre el uso de la IA como tecnología de apoyo: descripciones automáticas de imágenes, subtítulos generados y sistemas de comunicación aumentativa. El informe reconoce que estas herramientas se diseñan sobre todo pensando en personas ciegas o con baja visión, dejando a menudo fuera a quienes tienen otras discapacidades, como dificultades de reconocimiento facial o procesamiento visual. Los autores piden que el diseño de estas herramientas incluya desde el principio a personas con discapacidades distintas a las más habituales."
+    },
+    {
+      "tag": "Lanzamiento",
+      "title": "Mistral AI amplía su plataforma Studio con agentes gestionados y un creador visual de flujos de trabajo",
+      "url": "https://mistral.ai/news/ai-studio",
+      "summary": "Mistral AI anunció el 5 de noviembre una ampliación de su plataforma Studio con agentes gestionados, un kit de desarrollo de agentes en Python (mistralai-agents), un creador visual de flujos de trabajo ya disponible de forma general, y aplicaciones alojadas, todo construido sobre su modelo Mistral Large 4. La mayoría de estas funciones están en vista previa pública, y la empresa prevé ofrecer despliegue en nube privada y en las propias instalaciones del cliente a finales de noviembre."
+    },
+    {
+      "tag": "Interactivo",
+      "title": "freeCodeCamp lleva el currículo de The Odin Project a un formato interactivo en el navegador",
+      "url": "https://www.freecodecamp.org/news/the-odin-project-interactive-version/",
+      "summary": "freeCodeCamp anunció una versión interactiva de The Odin Project, el currículo gratuito y de código abierto para desarrollo full stack, que ahora incluye pruebas dentro del propio navegador en lugar de depender solo de proyectos por tu cuenta. La nueva certificación incorpora decenas de talleres interactivos, vídeos y laboratorios prácticos, todo de forma gratuita."
+    },
+    {
+      "tag": "Interactivo",
+      "title": "Exercism: practica TypeScript con ejercicios interactivos y mentoría gratuita",
+      "url": "https://exercism.org/tracks/typescript",
+      "summary": "Este recorrido gratuito de Exercism ofrece ejercicios de TypeScript creados por la comunidad, con corrección automática de tu código nada más enviarlo. Como en el resto de la plataforma, también puedes pedir mentoría gratuita de programadores voluntarios que comentan tu solución."
+    },
+    {
+      "tag": "Interactivo",
+      "title": "W3Schools: tutorial interactivo de jQuery con editor en el navegador",
+      "url": "https://www.w3schools.com/jquery/",
+      "summary": "Este tutorial gratuito enseña los fundamentos de jQuery (seleccionar elementos, eventos, efectos, peticiones AJAX) con un editor 'Try it Yourself' en cada página para escribir y ejecutar tu propio código sin instalar nada. Cada capítulo incluye ejercicios cortos y un cuestionario de autoevaluación."
+    },
+    {
+      "tag": "Curso",
+      "title": "Codecademy: Learn HTML, el curso gratuito para dar tus primeros pasos en el lenguaje de marcado",
+      "url": "https://www.codecademy.com/learn/learn-html",
+      "summary": "Este curso gratuito de Codecademy enseña los fundamentos de HTML (etiquetas, enlaces, listas, tablas, formularios) con lecciones cortas y ejercicios de código que se corrigen al instante en el navegador. Está pensado como primer contacto con la estructura básica de cualquier página web, sin necesidad de instalar nada."
+    },
+    {
+      "tag": "Curso",
+      "title": "CS50 for Scratch: el curso gratuito de Harvard para dar tus primeros pasos en programación con bloques",
+      "url": "https://cs50.harvard.edu/scratch/",
+      "summary": "Impartido por el equipo de CS50, este curso gratuito de Harvard enseña los fundamentos de la programación (bucles, condicionales, variables) usando el lenguaje visual Scratch, pensado para quien nunca ha programado antes. Se puede seguir de forma gratuita en modo auditoría, con un certificado de pago opcional al terminar."
+    }
+  ]
+}

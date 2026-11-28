@@ -714,6 +714,17 @@
       ],
       "correct": 0,
       "explanation": "Una lista vacía se evalúa como falsa en un contexto booleano; cualquier colección vacía (lista, tupla, diccionario, cadena) es 'falsy' en Python."
+    },
+    {
+      "q": "¿Qué devuelve `list(zip(*[[1, 2], [3, 4], [5, 6]]))`?",
+      "opts": [
+        "[(1, 3, 5), (2, 4, 6)]",
+        "[(1, 2), (3, 4), (5, 6)]",
+        "[1, 2, 3, 4, 5, 6]",
+        "Error"
+      ],
+      "correct": 0,
+      "explanation": "El operador * desempaqueta la lista de listas como argumentos separados de zip(), que agrupa el primer elemento de cada sublista, luego el segundo, etc., transponiendo la matriz: (1,3,5) y (2,4,6)."
     }
   ],
   "javascript": [
@@ -1431,6 +1442,17 @@
       ],
       "correct": 0,
       "explanation": "El método at() permite índices negativos para contar desde el final del array; at(-1) devuelve el último elemento, 3."
+    },
+    {
+      "q": "¿Qué imprime este código?\nconst arr = [3, 1, 2];\nconst copia = arr.toSorted();\nconsole.log(arr);\nconsole.log(copia);",
+      "opts": [
+        "[3, 1, 2]\n[1, 2, 3]",
+        "[1, 2, 3]\n[1, 2, 3]",
+        "[3, 1, 2]\n[3, 1, 2]",
+        "Error"
+      ],
+      "correct": 0,
+      "explanation": "toSorted() devuelve una copia ordenada del array sin modificar el original, a diferencia de sort(), que ordena el array sobre el que se llama."
     }
   ],
   "typescript": [
@@ -2148,6 +2170,17 @@
       ],
       "correct": 0,
       "explanation": "Omit<T, K> construye un tipo que incluye todas las propiedades de T excepto las indicadas en K, útil para reutilizar una interfaz quitando solo algunos campos."
+    },
+    {
+      "q": "¿Qué imprime este código?\ntype Resultado = { ok: true; valor: number } | { ok: false; error: string };\nfunction procesar(r: Resultado): string {\n  if (r.ok) {\n    return `Valor: ${r.valor}`;\n  }\n  return `Error: ${r.error}`;\n}\nconsole.log(procesar({ ok: false, error: \"fallo\" }));",
+      "opts": [
+        "Error: fallo",
+        "Valor: undefined",
+        "Error de compilación",
+        "undefined"
+      ],
+      "correct": 0,
+      "explanation": "TypeScript reduce (narrows) el tipo de r dentro de cada rama según el valor de 'ok'; como ok es false, r solo tiene la propiedad 'error', y la función devuelve 'Error: fallo'."
     }
   ],
   "java": [
@@ -2865,6 +2898,17 @@
       ],
       "correct": 0,
       "explanation": "Declarar una clase como 'final' impide que cualquier otra clase la extienda; intentar heredar de ella produce un error de compilación."
+    },
+    {
+      "q": "¿Qué imprime este código?\nList<String> nombres = List.of(\"Ana\", \"Pedro\", \"Zoe\", \"Eva\");\nlong total = nombres.stream().filter(n -> n.length() == 3).count();\nSystem.out.println(total);",
+      "opts": [
+        "3",
+        "4",
+        "1",
+        "2"
+      ],
+      "correct": 0,
+      "explanation": "stream().filter() conserva solo los elementos que cumplen la condición (longitud 3: 'Ana', 'Zoe' y 'Eva'), y count() devuelve cuántos quedan: 3."
     }
   ],
   "kotlin": [
@@ -3582,6 +3626,17 @@
       ],
       "correct": 0,
       "explanation": "Un 'companion object' asocia ese objeto a la clase que lo contiene, permitiendo llamar a sus propiedades y funciones usando el nombre de la clase, de forma parecida a los miembros estáticos de otros lenguajes."
+    },
+    {
+      "q": "¿Qué permite declarar `infix fun Int.suma(otro: Int) = this + otro` en Kotlin, usado después como `3 suma 4`?",
+      "opts": [
+        "Llamar a la función sin punto ni paréntesis, como si fuera un operador propio del lenguaje",
+        "Convertir la función en un método estático",
+        "Hacer que la función solo acepte un argumento de tipo Int",
+        "Impedir que la función se pueda sobrescribir"
+      ],
+      "correct": 0,
+      "explanation": "El modificador 'infix' permite llamar a una función de un solo parámetro sin punto ni paréntesis, como 'receptor funcion argumento', una sintaxis que la propia librería estándar de Kotlin usa en casos como '1 to 2'."
     }
   ],
   "sql": [
@@ -4299,6 +4354,17 @@
       ],
       "correct": 0,
       "explanation": "CAST convierte explícitamente el texto '123' a un número entero antes de la suma, dando como resultado 124."
+    },
+    {
+      "q": "¿Qué hace la función de ventana `FIRST_VALUE(salary) OVER (PARTITION BY department ORDER BY salary DESC)` en una consulta SQL?",
+      "opts": [
+        "Devuelve, en cada fila, el salario más alto dentro de su propio departamento",
+        "Calcula el salario promedio de cada departamento",
+        "Elimina los departamentos con un solo empleado",
+        "Cuenta cuántos empleados hay en cada departamento"
+      ],
+      "correct": 0,
+      "explanation": "FIRST_VALUE() OVER (...) devuelve el primer valor según el orden indicado dentro de cada partición; PARTITION BY department reinicia el cálculo en cada departamento y ORDER BY salary DESC hace que ese primer valor sea el salario más alto de ese grupo, repetido en cada una de sus filas."
     }
   ],
   "git": [
@@ -5016,6 +5082,17 @@
       ],
       "correct": 0,
       "explanation": "Un commit 'fixup' se marca para fusionarse con el commit referenciado; al ejecutar 'git rebase -i --autosquash', Git los combina automáticamente sin tener que reordenarlos a mano."
+    },
+    {
+      "q": "¿Qué hace el comando `git log --grep=\"fix\"` en un repositorio?",
+      "opts": [
+        "Muestra solo los commits cuyo mensaje contiene la palabra 'fix'",
+        "Busca la palabra 'fix' dentro del contenido de los archivos del repositorio",
+        "Elimina los commits que contienen 'fix' en su mensaje",
+        "Crea una nueva rama llamada 'fix'"
+      ],
+      "correct": 0,
+      "explanation": "--grep filtra el historial de commits dejando solo aquellos cuyo mensaje coincide con el patrón indicado, sin tocar el contenido de los archivos."
     }
   ],
   "htmlcss": [
@@ -5733,6 +5810,17 @@
       ],
       "correct": 0,
       "explanation": "aspect-ratio establece una proporción entre ancho y alto; si solo se fija el ancho, el navegador calcula automáticamente el alto para mantener esa proporción, evitando saltos de diseño mientras carga la imagen."
+    },
+    {
+      "q": "¿Qué hace `grid-template-columns: repeat(3, 1fr);` dentro de un contenedor con `display: grid`?",
+      "opts": [
+        "Crea tres columnas que se reparten el espacio disponible en partes iguales",
+        "Crea tres filas de altura fija de 1 pixel",
+        "Repite el contenido del contenedor tres veces",
+        "Limita el contenedor a un máximo de tres elementos hijos"
+      ],
+      "correct": 0,
+      "explanation": "repeat(3, 1fr) es un atajo para escribir tres veces la unidad 1fr; cada fracción (fr) reparte el espacio disponible del contenedor en partes iguales entre las columnas definidas."
     }
   ],
   "bash": [
@@ -6450,6 +6538,17 @@
       ],
       "correct": 0,
       "explanation": "tee copia su entrada tanto a un archivo como a su salida estándar, lo que permite guardar una copia del resultado de command1 en disco mientras ese mismo resultado sigue fluyendo hacia command2 a través de la tubería."
+    },
+    {
+      "q": "¿Qué hace el comando `shift 2` dentro de un script de Bash que recibió los argumentos `a b c d`?",
+      "opts": [
+        "Descarta los dos primeros argumentos, de forma que $1 pasa a referirse a lo que antes era $3",
+        "Mueve los dos primeros argumentos al final de la lista",
+        "Duplica los dos primeros argumentos",
+        "Imprime los dos primeros argumentos y los elimina de la lista"
+      ],
+      "correct": 0,
+      "explanation": "shift n descarta los n primeros parámetros posicionales y renumera el resto; tras 'shift 2' con los argumentos a b c d, $1 pasa a ser 'c' y $2 pasa a ser 'd'."
     }
   ],
   "ia": [
@@ -7156,6 +7255,17 @@
       ],
       "correct": 0,
       "explanation": "La ventana de contexto es la cantidad máxima de texto, convertido a tokens, que el modelo puede 'tener presente' a la vez entre la conversación, los documentos adjuntos y su propia respuesta; superar ese límite hace que el modelo empiece a perder u olvidar la parte más antigua."
+    },
+    {
+      "q": "¿Qué describe el término 'alineación' (alignment) en inteligencia artificial?",
+      "opts": [
+        "Conseguir que el comportamiento de un modelo coincida con las intenciones y los valores de las personas que lo usan",
+        "Ajustar el tamaño de la ventana de contexto de un modelo",
+        "Entrenar un modelo para que ocupe menos memoria",
+        "Medir cuántos tokens procesa un modelo por segundo"
+      ],
+      "correct": 0,
+      "explanation": "La alineación busca que un modelo de IA actúe de acuerdo con las intenciones y valores humanos, un problema que se ha vuelto más visible con la llegada de modelos capaces de actuar como agentes autónomos, no solo de responder preguntas."
     }
   ]
 }
