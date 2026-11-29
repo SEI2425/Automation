@@ -65,7 +65,8 @@
     "El decorador functools.singledispatch, incorporado en Python 3.4 (2014), permite definir una función genérica que se comporta de forma distinta según el tipo de su primer argumento, sin necesidad de encadenar varias comprobaciones con isinstance().",
     "El módulo 'this' de Python, al importarlo con `import this`, imprime 'El Zen de Python', un poema de 19 principios de diseño del propio lenguaje escrito por Tim Peters en 1999.",
     "El tipo 'frozenset' de Python es una versión inmutable de un set: una vez creado no se pueden añadir ni quitar elementos, lo que permite usarlo como clave de un diccionario o como elemento de otro set, algo que un set normal no permite por ser mutable.",
-    "Desde Python 3 (PEP 3102), colocar un asterisco solo ('*') en la lista de parámetros de una función obliga a que todos los argumentos que vengan después se pasen por nombre, no por posición, evitando llamadas ambiguas con muchos parámetros."
+    "Desde Python 3 (PEP 3102), colocar un asterisco solo ('*') en la lista de parámetros de una función obliga a que todos los argumentos que vengan después se pasen por nombre, no por posición, evitando llamadas ambiguas con muchos parámetros.",
+    "El método str.translate(), combinado con str.maketrans(), permite sustituir varios caracteres de una cadena a la vez en una sola pasada, sin encadenar varias llamadas a replace()."
   ],
   "javascript": [
     "El metodo Array.prototype.copyWithin(), disponible desde ES2015 pero poco conocido, copia una parte de un array dentro del mismo array sin crear uno nuevo, sobrescribiendo los valores en el destino.",
@@ -133,7 +134,8 @@
     "El método Function.prototype.bind(), disponible desde ES5 (2009), crea una nueva función con un valor de 'this' fijado de antemano sin ejecutarla inmediatamente, a diferencia de call() y apply(), que invocan la función en el momento.",
     "El operador de encadenamiento opcional (?.) de JavaScript, estandarizado en 2020, se puede combinar con llamadas a función, como en `obj.metodo?.()`, para evitar un error si ese método no existe.",
     "El método Array.prototype.at(), incorporado en 2022, fue uno de los primeros métodos de array en JavaScript que acepta índices negativos de forma nativa para contar posiciones desde el final, algo que antes requería calcular 'length - 1' a mano.",
-    "Los campos privados de una clase en JavaScript, escritos con el prefijo '#' como en '#valor', se incorporaron de forma nativa al lenguaje en 2022 (ES2022), después de años en los que esa privacidad solo se simulaba por convención con un guion bajo."
+    "Los campos privados de una clase en JavaScript, escritos con el prefijo '#' como en '#valor', se incorporaron de forma nativa al lenguaje en 2022 (ES2022), después de años en los que esa privacidad solo se simulaba por convención con un guion bajo.",
+    "En JavaScript, 0.1 + 0.2 no da exactamente 0.3 debido a cómo se representan los números decimales en coma flotante de 64 bits (IEEE 754), el mismo estándar que usan la mayoría de lenguajes de programación."
   ],
   "typescript": [
     "El modificador 'protected' en TypeScript permite que una propiedad sea accesible desde la propia clase y desde sus subclases, pero no desde fuera de esa jerarquia, a diferencia de 'private', que la restringe solo a la clase donde se declara.",
@@ -201,7 +203,8 @@
     "El tipo 'unique symbol' en TypeScript es una variante especial de symbol usada para crear identificadores de propiedad verdaderamente únicos a nivel de tipos, de forma que ni siquiera otro symbol creado de la misma manera se considera del mismo tipo.",
     "El operador `as const` de TypeScript, introducido en la versión 3.4 (2019), convierte un array o un objeto literal en un tipo de solo lectura con sus valores exactos, en lugar de inferir tipos más generales como `string[]`.",
     "TypeScript no comprueba los tipos en tiempo de ejecución: todo el sistema de tipos se elimina por completo al compilar a JavaScript, por lo que un valor puede no coincidir realmente con el tipo declarado si llega desde fuera del código que TypeScript pudo analizar, como el resultado de una petición de red.",
-    "La bandera 'noImplicitAny' del compilador de TypeScript, que obliga a anotar explícitamente cualquier valor cuyo tipo no se pueda inferir, forma parte del lenguaje desde sus primeras versiones públicas en 2012, antes incluso de que existiera el modo agrupado 'strict'."
+    "La bandera 'noImplicitAny' del compilador de TypeScript, que obliga a anotar explícitamente cualquier valor cuyo tipo no se pueda inferir, forma parte del lenguaje desde sus primeras versiones públicas en 2012, antes incluso de que existiera el modo agrupado 'strict'.",
+    "TypeScript no comprueba tipos en tiempo de ejecución: todo su sistema de tipos se elimina (se 'borra') al compilar a JavaScript, por lo que un valor puede no cumplir su tipo declarado si llega de una fuente externa sin validar."
   ],
   "java": [
     "El metodo Collectors.groupingBy(), parte de la API de Streams desde Java 8, permite agrupar los elementos de una coleccion segun una funcion clave y devolver directamente un Map con los grupos resultantes, sin necesidad de escribir el bucle manual.",
@@ -269,7 +272,8 @@
     "Los arrays de objetos en Java son covariantes: se puede asignar un array de String[] a una variable declarada como Object[], pero si después se intenta guardar en ella un valor de un tipo incompatible, Java lo detecta en tiempo de ejecución lanzando una ArrayStoreException, no en tiempo de compilación.",
     "El recolector de basura de Java nunca garantiza cuándo se ejecutará exactamente: llamar a `System.gc()` solo sugiere al entorno de ejecución que considere liberar memoria, pero la JVM puede ignorar la petición por completo.",
     "La palabra clave 'synchronized' de Java, usada para proteger código de accesos concurrentes entre hilos, se basa en un mecanismo llamado 'monitor' asociado a cada objeto, el mismo concepto que propuso el científico C.A.R. Hoare en 1974, años antes de que existiera el propio Java.",
-    "La palabra clave 'assert' de Java, disponible desde la versión 1.4 (2002), está desactivada por defecto en tiempo de ejecución: hay que arrancar la JVM con el flag '-ea' para que esas comprobaciones lleguen a ejecutarse de verdad."
+    "La palabra clave 'assert' de Java, disponible desde la versión 1.4 (2002), está desactivada por defecto en tiempo de ejecución: hay que arrancar la JVM con el flag '-ea' para que esas comprobaciones lleguen a ejecutarse de verdad.",
+    "La máquina virtual de Java (JVM) no está limitada al propio lenguaje Java: lenguajes como Kotlin, Scala, Groovy o Clojure compilan al mismo bytecode y pueden ejecutarse sobre ella sin cambios."
   ],
   "kotlin": [
     "La funcion 'with(objeto) { ... }' de Kotlin permite ejecutar un bloque de codigo usando un objeto como receptor implicito, evitando repetir su nombre antes de cada llamada a sus propiedades o metodos.",
@@ -337,7 +341,8 @@
     "Las funciones 'inline' de Kotlin, combinadas con la palabra clave 'reified' en un parámetro de tipo genérico, permiten acceder en tiempo de ejecución al tipo real pasado como T, algo que normalmente no es posible debido al borrado de tipos genéricos.",
     "En Kotlin, las clases 'object' declaran un singleton: solo existe una única instancia de esa clase en todo el programa, creada de forma perezosa la primera vez que se usa.",
     "Kotlin no tiene miembros 'static' como Java: para conseguir un comportamiento equivalente usa los 'companion object', que además de contener funciones y propiedades compartidas, pueden implementar interfaces, algo que los campos estáticos de Java no pueden hacer.",
-    "Kotlin/Native, la variante del lenguaje que compila a binarios nativos sin depender de una máquina virtual, se construye sobre el compilador LLVM, el mismo que usan lenguajes como Swift o Rust."
+    "Kotlin/Native, la variante del lenguaje que compila a binarios nativos sin depender de una máquina virtual, se construye sobre el compilador LLVM, el mismo que usan lenguajes como Swift o Rust.",
+    "Kotlin permite declarar funciones directamente en el nivel superior de un archivo, sin envolverlas dentro de una clase; el compilador las empaqueta igualmente en una clase oculta para generar bytecode compatible con la JVM."
   ],
   "sql": [
     "La clausula QUALIFY, soportada por motores como Snowflake y BigQuery pero ausente del estandar SQL oficial, permite filtrar directamente el resultado de una funcion de ventana sin tener que envolver la consulta en una subconsulta solo para aplicar ese filtro.",
@@ -405,7 +410,8 @@
     "La cláusula 'ON CONFLICT DO UPDATE' de PostgreSQL, equivalente al 'ON DUPLICATE KEY UPDATE' de MySQL, permite insertar una fila o, si ya existe una con la misma clave, actualizarla en su lugar, todo dentro de una sola instrucción atómica conocida como UPSERT.",
     "El estándar SQL original de 1986 no incluía el tipo de dato BOOLEAN; muchos motores como SQL Server todavía no lo tienen de forma nativa y usan un entero (BIT o TINYINT) para representar verdadero o falso.",
     "El estándar SQL define cuatro niveles de aislamiento de transacciones (READ UNCOMMITTED, READ COMMITTED, REPEATABLE READ y SERIALIZABLE), pero no todos los motores implementan los cuatro de forma distinta: PostgreSQL, por ejemplo, trata READ UNCOMMITTED exactamente igual que READ COMMITTED.",
-    "Además de las sentencias para consultar y modificar datos, SQL incluye un subconjunto llamado DCL (Data Control Language) con los comandos GRANT y REVOKE, pensados para conceder o retirar permisos de acceso a usuarios concretos sobre una tabla o una base de datos."
+    "Además de las sentencias para consultar y modificar datos, SQL incluye un subconjunto llamado DCL (Data Control Language) con los comandos GRANT y REVOKE, pensados para conceder o retirar permisos de acceso a usuarios concretos sobre una tabla o una base de datos.",
+    "El estándar SQL se publicó por primera vez en 1986 por ANSI, y desde entonces ha recibido numerosas revisiones (SQL:1999, SQL:2003, SQL:2016...) que han añadido funciones de ventana, soporte de JSON y otras características modernas."
   ],
   "git": [
     "El comando 'git range-diff', incorporado en Git 2.19 (2018), compara dos versiones distintas de la misma serie de commits (por ejemplo antes y despues de un rebase) mostrando que cambio realmente en cada commit equivalente, en lugar de solo comparar el estado final de ambas ramas.",
@@ -473,7 +479,8 @@
     "Al ejecutar 'git checkout <hash-de-commit>' directamente sobre un commit, sin nombre de rama, Git entra en estado de 'HEAD separado' (detached HEAD): se puede explorar ese punto exacto del historial, pero cualquier commit nuevo hecho ahí se pierde si se cambia de rama sin crear antes una rama que lo conserve.",
     "El comando `git blame` puede ignorar un commit concreto (por ejemplo, uno que solo reformateó el código) si se le pasa con la opción `--ignore-rev`, mostrando en su lugar quién escribió esa línea antes de ese cambio cosmético.",
     "El comando 'git commit --fixup' existe desde 2013 (Git 1.8.3.4) y está pensado para corregir un commit anterior sin alterar el orden del historial a mano; combinado con 'git rebase --autosquash', Git mueve y fusiona automáticamente esos commits marcados durante el rebase interactivo.",
-    "El archivo '.mailmap' de un repositorio Git permite unificar bajo un único nombre y correo los commits que una misma persona hizo usando distintas identidades, sin reescribir el historial, algo útil en proyectos grandes con muchos colaboradores."
+    "El archivo '.mailmap' de un repositorio Git permite unificar bajo un único nombre y correo los commits que una misma persona hizo usando distintas identidades, sin reescribir el historial, algo útil en proyectos grandes con muchos colaboradores.",
+    "Git no guarda internamente diferencias (diffs) entre versiones de archivos: cada commit almacena una instantánea completa del árbol de archivos, aunque reutiliza de forma eficiente el contenido que no ha cambiado para no duplicarlo."
   ],
   "htmlcss": [
     "La pseudo-clase CSS ':has()', que permite seleccionar un elemento segun lo que contiene dentro, se conoce como el 'selector padre' que CSS no tuvo durante decadas, y llego a todos los navegadores principales recien en 2023.",
@@ -541,7 +548,8 @@
     "La función CSS 'var(--color, azul)' acepta un segundo argumento como valor de reserva (fallback): si la variable personalizada '--color' no está definida en ningún sitio, el navegador usa 'azul' en su lugar en vez de dejar la propiedad sin ningún valor.",
     "El atributo `loading=\"lazy\"` de la etiqueta `<img>`, soportado por los navegadores modernos desde 2020, retrasa la carga de una imagen hasta que está cerca de entrar en la pantalla visible, ahorrando datos en imágenes que el usuario quizá nunca llegue a ver.",
     "La propiedad CSS 'aspect-ratio', soportada en todos los navegadores modernos desde 2021, se creó específicamente para evitar el salto de diseño (layout shift) que ocurre cuando una imagen tarda en cargar y el navegador no sabe de antemano cuánto espacio reservarle.",
-    "La pseudo-clase CSS ':focus-within', soportada en los navegadores principales desde 2021, aplica un estilo a un elemento cuando alguno de sus descendientes tiene el foco, no solo cuando el propio elemento lo tiene."
+    "La pseudo-clase CSS ':focus-within', soportada en los navegadores principales desde 2021, aplica un estilo a un elemento cuando alguno de sus descendientes tiene el foco, no solo cuando el propio elemento lo tiene.",
+    "La etiqueta <marquee>, que desplazaba texto automáticamente por la pantalla, nunca llegó a formar parte del estándar HTML y hoy está obsoleta, aunque la mayoría de navegadores todavía la reconocen por compatibilidad con páginas antiguas."
   ],
   "bash": [
     "El operador de redireccion '>>' en Bash anade la salida de un comando al final de un archivo existente sin borrar su contenido previo, a diferencia de un unico '>', que sobrescribe el archivo entero cada vez.",
@@ -609,7 +617,8 @@
     "El modificador 'declare -A' en Bash crea un array asociativo, donde los índices son cadenas de texto en lugar de números consecutivos, una característica que no existía en versiones de Bash anteriores a la 4.0 (2009).",
     "El comando `yes`, parte de las utilidades estándar de Unix, imprime la letra 'y' (o el texto que le pases) de forma indefinida hasta que se interrumpe, pensado originalmente para responder automáticamente a programas que piden confirmación.",
     "El comando 'tee' de Unix, cuyo nombre viene de la forma de una T de fontanería que divide un tubo en dos direcciones, existe desde la primera versión de Unix en 1971, mucho antes de que existiera Bash.",
-    "El comando interno 'ulimit' de Bash permite consultar y limitar los recursos que puede usar un proceso, como el número máximo de archivos abiertos a la vez o el tamaño máximo de un archivo que puede crear."
+    "El comando interno 'ulimit' de Bash permite consultar y limitar los recursos que puede usar un proceso, como el número máximo de archivos abiertos a la vez o el tamaño máximo de un archivo que puede crear.",
+    "El nombre 'Bash' viene de 'Bourne Again SHell', un juego de palabras con el shell original de Unix creado por Stephen Bourne, al que Bash sustituyó y amplió."
   ],
   "ia": [
     "El termino 'RAG' (Retrieval-Augmented Generation, o generacion aumentada por recuperacion), que combina un modelo de lenguaje con una busqueda en una base de datos externa antes de responder, se formalizo en un articulo de investigadores de Facebook AI Research publicado en 2020.",
@@ -677,6 +686,7 @@
     "Un modelo de IA 'multimodal' puede procesar y combinar más de un tipo de dato a la vez, como texto, imágenes, audio o vídeo, en lugar de limitarse únicamente a texto, lo que le permite por ejemplo describir una foto o responder preguntas sobre un vídeo.",
     "El término 'alucinación', usado para describir cuando un modelo de IA genera información falsa con apariencia convincente, se popularizó en la investigación de IA a partir de 2018, antes de extenderse al lenguaje común tras la llegada de los chatbots generativos.",
     "Un 'token' no equivale siempre a una palabra completa: los modelos de lenguaje dividen el texto en fragmentos que pueden ser una palabra, parte de una palabra o incluso un solo carácter, por lo que una palabra larga o poco común puede ocupar varios tokens distintos.",
-    "El término 'modelo de frontera' (frontier model) se usa para describir los modelos de IA más grandes y capaces del momento, cuyo despliegue podría conllevar riesgos nuevos que los modelos anteriores no presentaban; lo popularizaron varias de las propias empresas de IA a partir de 2023."
+    "El término 'modelo de frontera' (frontier model) se usa para describir los modelos de IA más grandes y capaces del momento, cuyo despliegue podría conllevar riesgos nuevos que los modelos anteriores no presentaban; lo popularizaron varias de las propias empresas de IA a partir de 2023.",
+    "El término 'inteligencia artificial' se acuñó oficialmente en 1956, durante un taller de verano celebrado en el Dartmouth College (EEUU) y organizado por John McCarthy, Marvin Minsky y otros investigadores."
   ]
 }

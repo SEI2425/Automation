@@ -1,0 +1,112 @@
+{
+  "date": "2026-11-29",
+  "questions": [
+    {
+      "type": "identify",
+      "lang": "Python",
+      "question": "¿Qué imprime este código?",
+      "code": "def log_calls(fn):\n    def wrapper(*args):\n        print(f\"Llamando a {fn.__name__}\")\n        return fn(*args)\n    return wrapper\n\n@log_calls\ndef saludar(nombre):\n    return f\"Hola, {nombre}\"\n\nprint(saludar(\"Ana\"))",
+      "options": [
+        "Llamando a saludar\nHola, Ana",
+        "Hola, Ana",
+        "Llamando a saludar",
+        "Error de sintaxis"
+      ],
+      "correct": 0,
+      "hint": "El decorador @log_calls envuelve a saludar en wrapper, que imprime algo antes de llamar a la función original.",
+      "explanation": "wrapper() imprime 'Llamando a saludar' y después llama a la función original, que devuelve 'Hola, Ana'; ese valor lo imprime el print() exterior, dando dos líneas de salida."
+    },
+    {
+      "type": "complete",
+      "lang": "JavaScript",
+      "question": "¿Qué falta para invocar 'greet' solo si no es null, evitando un error, e imprimir undefined en su lugar?",
+      "code": "const obj = { greet: null };\nconsole.log(obj.greet____(\"hola\"));\n// imprime undefined, sin lanzar error",
+      "options": [
+        "?.",
+        ".",
+        "!.",
+        "??"
+      ],
+      "correct": 0,
+      "hint": "Existe una variante del encadenamiento opcional pensada específicamente para llamar a una función.",
+      "explanation": "obj.greet?.(\"hola\") es el encadenamiento opcional aplicado a una llamada de función: si greet es null o undefined, la expresión completa se corta y devuelve undefined en vez de lanzar un error."
+    },
+    {
+      "type": "identify",
+      "lang": "TypeScript",
+      "question": "¿Qué imprime este código?",
+      "code": "enum Direction {\n  Up = \"UP\",\n  Down = \"DOWN\",\n}\nconsole.log(Direction.Up);",
+      "options": [
+        "UP",
+        "0",
+        "Up",
+        "Error de compilación"
+      ],
+      "correct": 0,
+      "hint": "Direction es un enum de cadenas de texto, no un enum numérico.",
+      "explanation": "En un enum de cadenas, cada miembro guarda exactamente el texto literal que se le asignó; Direction.Up vale \"UP\", a diferencia de los enums numéricos, que se imprimirían como un número."
+    },
+    {
+      "type": "complete",
+      "lang": "Java",
+      "question": "¿Qué palabra falta para manejar una excepción tras un bloque try-with-resources?",
+      "code": "try (Scanner sc = new Scanner(System.in)) {\n    String linea = sc.nextLine();\n    System.out.println(linea);\n} ____ (Exception e) {\n    System.out.println(\"Error\");\n}",
+      "options": [
+        "catch",
+        "finally",
+        "except",
+        "throw"
+      ],
+      "correct": 0,
+      "hint": "Es la misma palabra clave que en cualquier bloque try normal de Java.",
+      "explanation": "catch captura la excepción si algo falla dentro del try; el try-with-resources únicamente añade el cierre automático de Scanner, no cambia la sintaxis para manejar errores."
+    },
+    {
+      "type": "identify",
+      "lang": "Kotlin",
+      "question": "¿Qué imprime este código?",
+      "code": "data class Persona(var nombre: String, var edad: Int)\n\nval p = Persona(\"Ana\", 25).apply {\n    edad = 26\n}\nprintln(p.edad)",
+      "options": [
+        "26",
+        "25",
+        "Error de compilación",
+        "null"
+      ],
+      "correct": 0,
+      "hint": "apply ejecuta el bloque usando el propio objeto como receptor ('this') y después devuelve ese mismo objeto.",
+      "explanation": "apply modifica el objeto recién creado (cambia edad a 26) y devuelve ese mismo objeto, que es el que se asigna a p; por eso p.edad vale 26, no 25."
+    }
+  ],
+  "tips": [
+    {
+      "text": "Cuando un programa se cuelgue o falle sin un mensaje de error claro, usa 'strace' (en Linux) para ver qué llamadas al sistema está haciendo realmente.",
+      "explanation": "strace muestra, línea por línea, cada llamada al sistema que hace un programa (abrir un archivo, conectar a una red, leer una variable de entorno) junto a su resultado, lo que revela en segundos un fallo que de otra forma solo se nota como 'el programa no hace nada'.",
+      "link": "https://www.howtoforge.com/linux-strace-command/",
+      "linkLabel": "HowtoForge: tutorial de strace para principiantes"
+    },
+    {
+      "text": "Activa la opción de 'renderizar espacios en blanco' de tu editor para ver espacios y tabulaciones invisibles que pueden causar errores de indentación.",
+      "explanation": "Un espacio de más, una tabulación mezclada con espacios o un salto de línea inesperado son invisibles a simple vista pero pueden romper la indentación en Python o generar diffs confusos en cualquier lenguaje; mostrarlos como puntos y flechas hace evidente el problema al instante.",
+      "link": "https://bobbyhadz.com/blog/render-whitespace-vscode",
+      "linkLabel": "Cómo activar 'Render Whitespace' en VS Code"
+    },
+    {
+      "text": "Si usas contenedores, no dejes que tu aplicación corra como root dentro del contenedor: crea un usuario sin privilegios en el Dockerfile.",
+      "explanation": "Por defecto, un contenedor Docker ejecuta sus procesos como root; si un atacante consigue escapar del contenedor, conserva ese mismo usuario en la máquina real, así que ejecutar la aplicación como un usuario sin privilegios limita mucho el daño posible de ese escape.",
+      "link": "https://www.docker.com/blog/understanding-the-docker-user-instruction/",
+      "linkLabel": "Docker: entendiendo la instrucción USER"
+    },
+    {
+      "text": "Antes de programar una tarea con cron, comprueba en qué zona horaria está configurado realmente el servidor, no asumas que coincide con la tuya.",
+      "explanation": "cron evalúa los horarios según la zona horaria del propio sistema, que en la mayoría de servidores en la nube es UTC por defecto; si programas una tarea pensando en tu hora local sin convertirla, puede ejecutarse varias horas antes o después de lo que esperabas.",
+      "link": "https://ohdear.app/docs/faq/what-timezone-is-your-server-configured-in",
+      "linkLabel": "Oh Dear: en qué zona horaria está tu servidor"
+    },
+    {
+      "text": "Antes de copiar un fragmento de código de internet a un proyecto comercial, comprueba si tiene una licencia y qué condiciones exige, no asumas que es libre de usar.",
+      "explanation": "Un fragmento de código de más de una o dos líneas puede estar protegido por derechos de autor igual que cualquier otro texto, y plataformas como Stack Overflow aplican su propia licencia a las respuestas salvo que el autor diga lo contrario; copiarlo sin comprobarlo puede crear un problema legal real en un producto que se vende.",
+      "link": "https://fossid.com/articles/open-source-software-license-risks-copying-code-stack-overflow/",
+      "linkLabel": "FossID: riesgos de licencia al reutilizar código de internet"
+    }
+  ]
+}

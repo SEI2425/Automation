@@ -1,0 +1,65 @@
+{
+  "date": "2026-11-29",
+  "items": [
+    {
+      "tag": "Impacto",
+      "title": "OpenAI cierra 11.000 millones de dólares de una ronda que valora la empresa en 1,25 billones",
+      "url": "https://letsdatascience.com/news/openai-reportedly-closes-11-billion-first-portion-of-round-a-43b7bec2",
+      "summary": "Bloomberg informó el 6 de noviembre que OpenAI cerró unos 11.000 millones de dólares de una ronda de financiación más amplia, que podría llegar a los 20.000 millones, a una valoración de 1,25 billones de dólares. La cifra llega apenas ocho meses después de que la empresa cerrara una ronda de 122.000 millones a una valoración de 852.000 millones, y varios medios dan cifras distintas sobre el tamaño final de la operación, que OpenAI no ha confirmado oficialmente."
+    },
+    {
+      "tag": "Impacto",
+      "title": "Un tribunal de Delaware sanciona a un abogado de un bufete destacado por citas inventadas por IA en un escrito",
+      "url": "https://news.bloomberglaw.com/ip-law/delaware-chancery-court-sanctions-attorney-for-ai-hallucinations",
+      "summary": "El 13 de noviembre, el Tribunal de Equidad de Delaware sancionó con 2.500 dólares a un socio del bufete Richards, Layton & Finger por presentar un escrito con citas legales inventadas por una herramienta de IA. La jueza Lori W. Will señaló que usar IA en la abogacía no está prohibido, pero que el abogado no verificó la precisión del texto pese a la política y la formación obligatoria de su propio despacho sobre el uso de estas herramientas."
+    },
+    {
+      "tag": "Impacto",
+      "title": "Un estudio de la Universidad de Birmingham advierte que la IA puede reducir o ampliar la brecha de empleo de las personas con discapacidad",
+      "url": "https://www.birmingham.ac.uk/news/2026/ai-can-help-close-disability-employment-gap-or-make-existing-inequalities-worse-study-finds",
+      "summary": "Publicado el 19 de noviembre, el informe de la Universidad de Birmingham reconoce que la IA tiene un potencial real para ayudar a las personas con discapacidad a acceder y mantenerse en un empleo. Sin embargo, advierte que sin una adopción pensada para incluirlas desde el diseño, la tecnología corre el riesgo de ampliar las desigualdades actuales, y cita que un 40% de las personas con discapacidad encuestadas teme que la IA discrimine en los procesos de selección."
+    },
+    {
+      "tag": "Impacto",
+      "title": "Probadores iniciales de GPT-6.2 Astra de OpenAI lo califican de 'inservible' pese a sus buenas puntuaciones en pruebas",
+      "url": "https://officechai.com/ai/gpt-6-2-astra-early-tester-harsh-reviews/",
+      "summary": "Varios desarrolladores que probaron GPT-6.2 Astra tras su lanzamiento el 17 de noviembre, entre ellos Matt Shumer y Theo Browne, lo describieron como 'esencialmente inservible' y hasta 'el peor modelo que OpenAI ha lanzado nunca' para tareas de programación real. El propio informe técnico de OpenAI reconoce que el modelo omite un obstáculo conocido en la respuesta final el 22% de las veces en tareas de código, el doble que su predecesor, aunque otros usuarios defienden que sus puntuaciones en pruebas de referencia siguen siendo buenas."
+    },
+    {
+      "tag": "Lanzamiento",
+      "title": "Anthropic lanza Claude for Manufacturing, un plugin con 17 funciones para fábricas",
+      "url": "https://claude.com/blog/claude-for-manufacturing",
+      "summary": "Anthropic presentó el 12 de noviembre Claude for Manufacturing, un plugin con 17 habilidades para tareas como presupuestar un pedido, investigar una inspección fallida o diagnosticar una máquina parada, conectado a herramientas como Autodesk Fusion, Microsoft 365 y Oracle NetSuite. La empresa ha diseñado el plugin para que termine siempre con la revisión de una persona, y aclara que no opera maquinaria directamente."
+    },
+    {
+      "tag": "Curso",
+      "title": "Python Programming MOOC 2026: el curso gratuito de la Universidad de Helsinki con ejercicios en el navegador",
+      "url": "https://programming-26.mooc.fi/part-1",
+      "summary": "Este curso gratuito de la Universidad de Helsinki enseña Python desde cero en 14 partes, cada una con teoría breve y unos 30 ejercicios que se resuelven y corrigen directamente en el navegador. No hace falta pagar nada para seguirlo ni para completar los ejercicios, solo crearse una cuenta gratuita en la plataforma del curso."
+    },
+    {
+      "tag": "Interactivo",
+      "title": "PGExercises: practica PostgreSQL con decenas de ejercicios interactivos gratuitos en el navegador",
+      "url": "https://pgexercises.com/",
+      "summary": "Esta plataforma gratuita propone ejercicios de SQL sobre una base de datos real de PostgreSQL, desde consultas SELECT básicas hasta joins, funciones de ventana y CTEs, todo ejecutado en un servidor al que se accede desde el propio navegador sin instalar nada. Cada ejercicio muestra la solución si te quedas atascado, pensada como complemento práctico a un libro o a la documentación oficial de Postgres."
+    },
+    {
+      "tag": "Interactivo",
+      "title": "Grid Garden: aprende CSS Grid regando una huerta de zanahorias",
+      "url": "https://codepip.com/games/grid-garden/",
+      "summary": "Creado por el mismo autor de Flexbox Froggy, este juego gratuito plantea 28 niveles en los que debes escribir propiedades reales de CSS Grid, como grid-template-columns o grid-area, para regar la zona correcta de un huerto virtual. No requiere cuenta ni instalar nada, y cada nivel introduce una propiedad nueva de Grid."
+    },
+    {
+      "tag": "Interactivo",
+      "title": "Linux Survival: aprende los comandos básicos de la terminal con un simulador gratuito en el navegador",
+      "url": "https://linuxsurvival.com/",
+      "summary": "Este tutorial gratuito enseña los comandos básicos de Linux y la terminal (navegar carpetas, copiar archivos, permisos) con una consola simulada en la que escribes comandos reales y ves el resultado al instante, sin arriesgarte a romper nada. Está pensado para quien nunca ha usado una terminal, cubriendo solo el puñado de comandos que hacen falta para las tareas más habituales."
+    },
+    {
+      "tag": "Interactivo",
+      "title": "TypeScript Exercises: aprende el sistema de tipos de TypeScript corrigiendo ejercicios interactivos",
+      "url": "https://typescript-exercises.github.io/",
+      "summary": "Este proyecto gratuito y de código abierto plantea una serie de ejercicios en los que hay que corregir errores de tipos reales, desde conceptos básicos hasta genéricos y aumento de módulos, directamente en un editor dentro del navegador. No pide registro ni instalar nada, y cada ejercicio incluye su solución para comparar enfoques."
+    }
+  ]
+}

@@ -725,6 +725,17 @@
       ],
       "correct": 0,
       "explanation": "El operador * desempaqueta la lista de listas como argumentos separados de zip(), que agrupa el primer elemento de cada sublista, luego el segundo, etc., transponiendo la matriz: (1,3,5) y (2,4,6)."
+    },
+    {
+      "q": "¿Qué devuelve `list(enumerate(['a', 'b', 'c'], start=1))`?",
+      "opts": [
+        "[(1, 'a'), (2, 'b'), (3, 'c')]",
+        "[(0, 'a'), (1, 'b'), (2, 'c')]",
+        "['a', 'b', 'c']",
+        "Error"
+      ],
+      "correct": 0,
+      "explanation": "El parámetro start de enumerate() fija el índice inicial; con start=1, la numeración empieza en 1 en vez de en 0 por defecto."
     }
   ],
   "javascript": [
@@ -1453,6 +1464,17 @@
       ],
       "correct": 0,
       "explanation": "toSorted() devuelve una copia ordenada del array sin modificar el original, a diferencia de sort(), que ordena el array sobre el que se llama."
+    },
+    {
+      "q": "¿Qué imprime `console.log(typeof NaN)`?",
+      "opts": [
+        "number",
+        "NaN",
+        "undefined",
+        "object"
+      ],
+      "correct": 0,
+      "explanation": "NaN es, técnicamente, un valor especial del tipo number en JavaScript, así que typeof NaN devuelve la cadena 'number', aunque represente 'no es un número'."
     }
   ],
   "typescript": [
@@ -2181,6 +2203,17 @@
       ],
       "correct": 0,
       "explanation": "TypeScript reduce (narrows) el tipo de r dentro de cada rama según el valor de 'ok'; como ok es false, r solo tiene la propiedad 'error', y la función devuelve 'Error: fallo'."
+    },
+    {
+      "q": "¿Qué hace el operador `!` al final de una expresión, como en `valor!.propiedad`?",
+      "opts": [
+        "Le dice al compilador que confíe en que valor no es null ni undefined, sin comprobarlo en tiempo de ejecución",
+        "Lanza un error si valor es null",
+        "Convierte valor a booleano",
+        "Es equivalente al operador ?."
+      ],
+      "correct": 0,
+      "explanation": "El operador de aserción no nula (!) solo silencia la comprobación del compilador; no añade ninguna verificación real cuando el programa se ejecuta, a diferencia del encadenamiento opcional (?.)."
     }
   ],
   "java": [
@@ -2909,6 +2942,17 @@
       ],
       "correct": 0,
       "explanation": "stream().filter() conserva solo los elementos que cumplen la condición (longitud 3: 'Ana', 'Zoe' y 'Eva'), y count() devuelve cuántos quedan: 3."
+    },
+    {
+      "q": "¿Qué imprime este código?\nint[] a = {1, 2, 3};\nint[] b = a;\nb[0] = 99;\nSystem.out.println(a[0]);",
+      "opts": [
+        "99",
+        "1",
+        "Error de compilación",
+        "0"
+      ],
+      "correct": 0,
+      "explanation": "Los arrays son objetos en Java; 'b = a' copia la referencia, no el contenido, así que a y b apuntan al mismo array y modificar b también cambia a."
     }
   ],
   "kotlin": [
@@ -3637,6 +3681,17 @@
       ],
       "correct": 0,
       "explanation": "El modificador 'infix' permite llamar a una función de un solo parámetro sin punto ni paréntesis, como 'receptor funcion argumento', una sintaxis que la propia librería estándar de Kotlin usa en casos como '1 to 2'."
+    },
+    {
+      "q": "¿Qué imprime `println(listOf(1, 2, 3).sum())`?",
+      "opts": [
+        "6",
+        "[1, 2, 3]",
+        "3",
+        "Error de compilación"
+      ],
+      "correct": 0,
+      "explanation": "sum() recorre la lista y suma todos sus elementos numéricos; 1+2+3 da 6."
     }
   ],
   "sql": [
@@ -4365,6 +4420,17 @@
       ],
       "correct": 0,
       "explanation": "FIRST_VALUE() OVER (...) devuelve el primer valor según el orden indicado dentro de cada partición; PARTITION BY department reinicia el cálculo en cada departamento y ORDER BY salary DESC hace que ese primer valor sea el salario más alto de ese grupo, repetido en cada una de sus filas."
+    },
+    {
+      "q": "¿Qué hace `SELECT DISTINCT country FROM customers;`?",
+      "opts": [
+        "Devuelve cada país una sola vez, sin repetir",
+        "Cuenta cuántos clientes hay por país",
+        "Ordena los países alfabéticamente",
+        "Elimina los clientes duplicados de la tabla"
+      ],
+      "correct": 0,
+      "explanation": "DISTINCT elimina los valores repetidos de la columna indicada en el resultado, dejando cada país una única vez aunque haya muchos clientes en el mismo."
     }
   ],
   "git": [
@@ -5093,6 +5159,17 @@
       ],
       "correct": 0,
       "explanation": "--grep filtra el historial de commits dejando solo aquellos cuyo mensaje coincide con el patrón indicado, sin tocar el contenido de los archivos."
+    },
+    {
+      "q": "¿Qué hace `git commit --amend --no-edit`?",
+      "opts": [
+        "Modifica el último commit añadiendo los cambios en staging, sin cambiar su mensaje",
+        "Crea un nuevo commit vacío",
+        "Deshace el último commit por completo",
+        "Cambia el autor de todos los commits del repositorio"
+      ],
+      "correct": 0,
+      "explanation": "--amend reescribe el último commit incorporando lo que haya en el área de staging; --no-edit evita que se abra el editor y conserva el mensaje que ya tenía."
     }
   ],
   "htmlcss": [
@@ -5821,6 +5898,17 @@
       ],
       "correct": 0,
       "explanation": "repeat(3, 1fr) es un atajo para escribir tres veces la unidad 1fr; cada fracción (fr) reparte el espacio disponible del contenedor en partes iguales entre las columnas definidas."
+    },
+    {
+      "q": "¿Qué hace la propiedad CSS `aspect-ratio: 16 / 9;` en un elemento?",
+      "opts": [
+        "Fuerza una relación entre el ancho y el alto del elemento, aunque solo se defina una de las dos dimensiones",
+        "Cambia el color de fondo según el tamaño de pantalla",
+        "Solo tiene efecto en elementos <img>",
+        "Es un alias de una propiedad 'ratio' ya obsoleta"
+      ],
+      "correct": 0,
+      "explanation": "aspect-ratio le dice al navegador que calcule automáticamente la dimensión que falta para mantener esa proporción, útil para vídeos o imágenes responsive sin necesidad de JavaScript."
     }
   ],
   "bash": [
@@ -6549,6 +6637,17 @@
       ],
       "correct": 0,
       "explanation": "shift n descarta los n primeros parámetros posicionales y renumera el resto; tras 'shift 2' con los argumentos a b c d, $1 pasa a ser 'c' y $2 pasa a ser 'd'."
+    },
+    {
+      "q": "¿Qué hace `comando1 && comando2`?",
+      "opts": [
+        "Ejecuta comando2 solo si comando1 terminó con éxito (código de salida 0)",
+        "Ejecuta ambos comandos siempre, uno tras otro",
+        "Ejecuta comando2 solo si comando1 falló",
+        "Combina la salida de ambos comandos en un solo archivo"
+      ],
+      "correct": 0,
+      "explanation": "&& es un operador condicional: el segundo comando solo se ejecuta si el primero terminó con código de salida 0, es decir, sin errores."
     }
   ],
   "ia": [
@@ -7266,6 +7365,17 @@
       ],
       "correct": 0,
       "explanation": "La alineación busca que un modelo de IA actúe de acuerdo con las intenciones y valores humanos, un problema que se ha vuelto más visible con la llegada de modelos capaces de actuar como agentes autónomos, no solo de responder preguntas."
+    },
+    {
+      "q": "En el contexto de los modelos de lenguaje, ¿qué es un 'token'?",
+      "opts": [
+        "Una unidad de texto (una palabra, parte de ella o un signo) en la que el modelo divide el texto para procesarlo",
+        "Una contraseña de acceso a la API del modelo",
+        "El nombre de cada parámetro entrenable del modelo",
+        "Un tipo de error del modelo"
+      ],
+      "correct": 0,
+      "explanation": "Antes de procesar un texto, un modelo de lenguaje lo divide en tokens (a menudo fragmentos de palabras) mediante un tokenizador, y genera su respuesta también token a token."
     }
   ]
 }
