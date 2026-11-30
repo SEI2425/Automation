@@ -736,6 +736,17 @@
       ],
       "correct": 0,
       "explanation": "El parámetro start de enumerate() fija el índice inicial; con start=1, la numeración empieza en 1 en vez de en 0 por defecto."
+    },
+    {
+      "q": "¿Qué imprime `print(bool([]))` en Python?",
+      "opts": [
+        "False",
+        "True",
+        "None",
+        "Error"
+      ],
+      "correct": 0,
+      "explanation": "Una lista vacía se considera un valor falsy en Python, igual que 0, '' o None; bool() sobre cualquiera de ellos devuelve False, mientras que una lista con al menos un elemento se considera truthy."
     }
   ],
   "javascript": [
@@ -1475,6 +1486,17 @@
       ],
       "correct": 0,
       "explanation": "NaN es, técnicamente, un valor especial del tipo number en JavaScript, así que typeof NaN devuelve la cadena 'number', aunque represente 'no es un número'."
+    },
+    {
+      "q": "¿Qué permite hacer una plantilla con etiqueta (tagged template) como en `miFuncion`Hola ${nombre}`` en JavaScript?",
+      "opts": [
+        "Llama a miFuncion pasándole las partes literales del texto y los valores interpolados por separado, para que la función decida cómo combinarlos",
+        "Convierte el texto en un objeto JSON automáticamente",
+        "Ejecuta miFuncion solo si nombre no es undefined",
+        "Es un error de sintaxis porque falta usar paréntesis después de miFuncion"
+      ],
+      "correct": 0,
+      "explanation": "Una plantilla con etiqueta pasa a la función el texto literal dividido en trozos y los valores interpolados como argumentos separados, en lugar de una cadena ya combinada; esto permite, por ejemplo, escapar automáticamente el HTML de los valores insertados, como hace la librería styled-components."
     }
   ],
   "typescript": [
@@ -2214,6 +2236,17 @@
       ],
       "correct": 0,
       "explanation": "El operador de aserción no nula (!) solo silencia la comprobación del compilador; no añade ninguna verificación real cuando el programa se ejecuta, a diferencia del encadenamiento opcional (?.)."
+    },
+    {
+      "q": "¿Qué tipo infiere TypeScript para la constante `const punto = { x: 1, y: 2 };` sin usar 'as const'?",
+      "opts": [
+        "{ x: number; y: number }",
+        "{ x: 1; y: 2 }",
+        "any",
+        "Error de compilación porque faltan anotaciones de tipo"
+      ],
+      "correct": 0,
+      "explanation": "Sin 'as const', TypeScript generaliza los valores literales de un objeto a su tipo primitivo más amplio (number en lugar de los literales exactos 1 y 2), a diferencia de lo que ocurre al usar 'as const', que conserva los valores literales exactos de solo lectura."
     }
   ],
   "java": [
@@ -2953,6 +2986,17 @@
       ],
       "correct": 0,
       "explanation": "Los arrays son objetos en Java; 'b = a' copia la referencia, no el contenido, así que a y b apuntan al mismo array y modificar b también cambia a."
+    },
+    {
+      "q": "¿Qué imprime este código?\nString a = \"Java\";\nString b = new String(\"Java\").intern();\nSystem.out.println(a == b);",
+      "opts": [
+        "true",
+        "false",
+        "Error de compilación",
+        "NullPointerException"
+      ],
+      "correct": 0,
+      "explanation": "intern() busca en el pool de cadenas literales una cadena con el mismo contenido y devuelve esa referencia compartida; como 'a' ya apunta a ese literal 'Java' en el pool, b pasa a ser la misma referencia que a, por lo que == da true."
     }
   ],
   "kotlin": [
@@ -3692,6 +3736,17 @@
       ],
       "correct": 0,
       "explanation": "sum() recorre la lista y suma todos sus elementos numéricos; 1+2+3 da 6."
+    },
+    {
+      "q": "¿Qué devuelve `listOf(1, 2, 3, 4).groupBy { it % 2 == 0 }` en Kotlin?",
+      "opts": [
+        "{false=[1, 3], true=[2, 4]}",
+        "[1, 2, 3, 4]",
+        "{true=[1, 3], false=[2, 4]}",
+        "Error de compilación"
+      ],
+      "correct": 0,
+      "explanation": "groupBy agrupa los elementos según el resultado de la función dada como clave; aquí la clave es si el número es par (true) o no (false), dando como resultado un mapa con los impares bajo 'false' y los pares bajo 'true', en el orden en que se encontraron."
     }
   ],
   "sql": [
@@ -4431,6 +4486,17 @@
       ],
       "correct": 0,
       "explanation": "DISTINCT elimina los valores repetidos de la columna indicada en el resultado, dejando cada país una única vez aunque haya muchos clientes en el mismo."
+    },
+    {
+      "q": "¿Qué hace la restricción `NOT NULL` aplicada a una columna en una tabla SQL?",
+      "opts": [
+        "Impide insertar o actualizar una fila dejando esa columna sin ningún valor",
+        "Impide que la columna tenga valores duplicados",
+        "Convierte automáticamente los valores NULL en 0",
+        "Solo se puede aplicar a columnas de tipo texto"
+      ],
+      "correct": 0,
+      "explanation": "NOT NULL obliga a que la columna tenga siempre un valor en cada fila; cualquier intento de insertar o actualizar una fila sin especificar esa columna, dejándola NULL, es rechazado por la base de datos."
     }
   ],
   "git": [
@@ -5170,6 +5236,17 @@
       ],
       "correct": 0,
       "explanation": "--amend reescribe el último commit incorporando lo que haya en el área de staging; --no-edit evita que se abra el editor y conserva el mensaje que ya tenía."
+    },
+    {
+      "q": "¿Qué diferencia hay entre `git clone` normal y `git clone --bare`?",
+      "opts": [
+        "--bare crea un repositorio sin directorio de trabajo, pensado para alojarlo en un servidor, no para editar archivos directamente en él",
+        "--bare descarga solo el último commit, sin el historial completo",
+        "--bare clona el repositorio sin sus ramas remotas",
+        "--bare es simplemente un alias más corto de 'git clone'"
+      ],
+      "correct": 0,
+      "explanation": "Un repositorio 'bare' contiene solo los datos internos de Git (objetos, referencias) sin ningún archivo de trabajo que se pueda editar, el formato habitual para alojar un repositorio central al que otros hacen push y pull."
     }
   ],
   "htmlcss": [
@@ -5909,6 +5986,17 @@
       ],
       "correct": 0,
       "explanation": "aspect-ratio le dice al navegador que calcule automáticamente la dimensión que falta para mantener esa proporción, útil para vídeos o imágenes responsive sin necesidad de JavaScript."
+    },
+    {
+      "q": "¿Qué hace la propiedad CSS `accent-color: purple;` aplicada a un `<input type=\"checkbox\">`?",
+      "opts": [
+        "Cambia a morado el color del control nativo del checkbox cuando está marcado, sin reconstruirlo con CSS personalizado",
+        "Cambia el color del texto que acompaña al checkbox",
+        "Oculta por completo el checkbox",
+        "Solo funciona si el checkbox tiene también la clase 'activo'"
+      ],
+      "correct": 0,
+      "explanation": "accent-color aplica un color de acento a elementos de formulario nativos como checkboxes, radio buttons y barras de progreso, cambiando su apariencia por defecto en el navegador sin tener que recrear el control entero con divs y CSS personalizado."
     }
   ],
   "bash": [
@@ -6648,6 +6736,17 @@
       ],
       "correct": 0,
       "explanation": "&& es un operador condicional: el segundo comando solo se ejecuta si el primero terminó con código de salida 0, es decir, sin errores."
+    },
+    {
+      "q": "¿Qué hace el comando `mapfile -t lineas < archivo.txt` en Bash?",
+      "opts": [
+        "Lee cada línea de archivo.txt y la guarda como un elemento del array 'lineas', quitando el salto de línea final de cada una",
+        "Cuenta cuántas líneas tiene archivo.txt",
+        "Combina todas las líneas de archivo.txt en una sola cadena de texto",
+        "Borra archivo.txt después de leerlo"
+      ],
+      "correct": 0,
+      "explanation": "mapfile (también llamado readarray) lee la entrada línea a línea y guarda cada una como un elemento distinto de un array; la opción -t elimina el carácter de salto de línea final de cada elemento guardado."
     }
   ],
   "ia": [
@@ -7376,6 +7475,17 @@
       ],
       "correct": 0,
       "explanation": "Antes de procesar un texto, un modelo de lenguaje lo divide en tokens (a menudo fragmentos de palabras) mediante un tokenizador, y genera su respuesta también token a token."
+    },
+    {
+      "q": "¿Qué significa que un modelo de lenguaje tenga una 'fecha de corte de conocimiento' (knowledge cutoff)?",
+      "opts": [
+        "Que sus datos de entrenamiento no incluyen información posterior a esa fecha, por lo que puede no conocer sucesos más recientes salvo que se le den como contexto",
+        "Que el modelo deja de funcionar después de esa fecha",
+        "Que esa es la fecha en que se publicó el modelo",
+        "Que el modelo borra automáticamente las conversaciones posteriores a esa fecha"
+      ],
+      "correct": 0,
+      "explanation": "La fecha de corte de conocimiento indica hasta cuándo llegan los datos con los que se entrenó el modelo; cualquier suceso posterior a esa fecha es desconocido para el modelo a menos que se le proporcione esa información en la propia conversación, por ejemplo mediante una búsqueda web o un documento adjunto."
     }
   ]
 }

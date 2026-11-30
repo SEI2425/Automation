@@ -1,0 +1,65 @@
+{
+  "date": "2026-11-30",
+  "items": [
+    {
+      "tag": "Impacto",
+      "title": "OpenAI, Google, Microsoft y Anthropic respaldan una señal común en robots.txt para bloquear el entrenamiento de IA",
+      "url": "https://ppc.land/google-microsoft-openai-and-anthropic-back-one-ai-training-opt-out/",
+      "summary": "El 30 de octubre, las cuatro empresas anunciaron que respetarán un mismo código en el archivo robots.txt (__usage_ai-training) para que cualquier web pueda bloquear de una vez el entrenamiento de sus modelos de IA, en lugar de configurar una regla distinta para cada compañía. Anthropic ya lo aplica, OpenAI prevé hacerlo en los próximos meses y Microsoft y Google lo dejan para 2027; la señal no retira el contenido ya usado para entrenar los modelos existentes."
+    },
+    {
+      "tag": "Impacto",
+      "title": "El Banco Mundial destaca cómo la 'IA pequeña' ya ayuda a agricultoras indias con teléfonos básicos",
+      "url": "https://www.worldbank.org/en/news/feature/2026/08/27/small-ai-transforms-farming-in-india",
+      "summary": "Un informe del Banco Mundial describe herramientas de IA ligeras, pensadas para funcionar en teléfonos sencillos y con poca conexión a internet, que ya ayudan a agricultoras de estados como Maharastra a identificar enfermedades de sus cultivos por voz o texto en su propio idioma. El propio organismo reconoce que la falta de personal capacitado sigue limitando cuánto puede escalar esta tecnología en algunas zonas rurales."
+    },
+    {
+      "tag": "Impacto",
+      "title": "Una investigación periodística descubre un software chino de deepfakes en tiempo real vendido a centros de estafa del sudeste asiático",
+      "url": "https://www.404media.co/hello-boss-inside-the-chinese-realtime-deepfake-software-powering-scams-around-the-world/",
+      "summary": "El medio 404 Media probó Haotian AI, un programa que sustituye la cara de quien lo usa en videollamadas reales de WhatsApp, y encontró capturas en las que se usaba para simular a agentes de policía. La investigación identificó al menos otras tres herramientas similares en chino, mientras el Senado de EEUU debate una ley para castigar penalmente la suplantación de identidad hecha con IA."
+    },
+    {
+      "tag": "Impacto",
+      "title": "Los ingresos trimestrales de OpenAI suben casi un 50% hasta los 10.000 millones de dólares, pero las pérdidas crecen todavía más",
+      "url": "https://news.bloombergtax.com/private-equity/openai-third-quarter-revenue-soars-nearly-50-to-10-billion",
+      "summary": "Según documentos internos citados por Reuters y el Wall Street Journal, OpenAI cerró el tercer trimestre con unos 10.000 millones de dólares de ingresos, casi un 50% más que el trimestre anterior gracias al crecimiento de sus ventas a empresas. La misma filtración reconoce una pérdida operativa ajustada de unos 10.900 millones de dólares, superior a los propios ingresos del trimestre."
+    },
+    {
+      "tag": "Lanzamiento",
+      "title": "Anthropic lleva a Claude a las videollamadas de Google Meet con Claude Meetings",
+      "url": "https://www.iphoneincanada.ca/2026/11/12/claude-meetings-google-meet-beta/",
+      "summary": "Desde el 12 de noviembre, Claude puede unirse como participante visible a una videollamada de Google Meet para tomar notas, responder preguntas y construir documentos o pizarras mientras se habla. La función está en beta solo para los planes Team y Enterprise, y de momento no llega a cuentas con configuraciones reforzadas de privacidad como ZDR o HIPAA."
+    },
+    {
+      "tag": "Interactivo",
+      "title": "Exercism: practica Awk con ejercicios interactivos y mentoría gratuita",
+      "url": "https://exercism.org/tracks/awk",
+      "summary": "Este recorrido gratuito de Exercism ofrece decenas de ejercicios del lenguaje Awk, muy usado para procesar texto directamente desde la terminal, con corrección automática de tu código nada más enviarlo. Como en el resto de la plataforma, también puedes pedir mentoría gratuita de programadores voluntarios que comentan tu solución."
+    },
+    {
+      "tag": "Interactivo",
+      "title": "W3Schools: tutorial interactivo de Sass con editor en el navegador",
+      "url": "https://www.w3schools.com/sass/default.asp",
+      "summary": "Este tutorial gratuito enseña Sass, un preprocesador que añade variables, anidación y funciones a CSS para evitar repetir el mismo código una y otra vez, con un editor que muestra a la vez el código y el resultado en cada página. Cada capítulo incluye ejercicios cortos para comprobar lo aprendido."
+    },
+    {
+      "tag": "Curso",
+      "title": "MDN: CSS text styling, el módulo gratuito para dar estilo a textos y tipografías",
+      "url": "https://developer.mozilla.org/en-US/docs/Learn/CSS/Styling_text",
+      "summary": "Este módulo gratuito de la documentación de Mozilla explica cómo dar estilo al texto con CSS: tipografía, listas, enlaces y fuentes web, con ejemplos de código en cada sección. Termina con un ejercicio práctico en el que hay que maquetar la página de inicio de un colegio ficticio."
+    },
+    {
+      "tag": "Curso",
+      "title": "Codecademy: Introduction to Linux - Bash Scripting, el curso gratuito para automatizar tareas en la terminal",
+      "url": "https://www.codecademy.com/learn/introduction-to-linux-bash-scripting",
+      "summary": "Este curso gratuito de Codecademy enseña a escribir tus propios scripts de Bash para moverte por el sistema operativo y automatizar tareas repetitivas, en unas tres horas. Las lecciones se corrigen al instante en un editor dentro del propio navegador, sin necesidad de instalar nada."
+    },
+    {
+      "tag": "Interactivo",
+      "title": "Microsoft Learn: Get started with the Linux command line and the Shell, la ruta gratuita de Microsoft",
+      "url": "https://learn.microsoft.com/en-us/training/paths/shell",
+      "summary": "Esta ruta de aprendizaje gratuita de Microsoft enseña a moverte por la terminal de Linux, gestionar archivos y usar la shell de Unix para explorar y filtrar datos, sin necesidad de experiencia previa. Cada módulo combina una breve explicación con una comprobación de conocimientos al final para verificar lo aprendido antes de avanzar."
+    }
+  ]
+}

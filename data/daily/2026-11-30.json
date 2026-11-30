@@ -1,0 +1,112 @@
+{
+  "date": "2026-11-30",
+  "questions": [
+    {
+      "type": "identify",
+      "lang": "Python",
+      "question": "¿Qué imprime este código?",
+      "code": "def f(x):\n    if x > 0:\n        return \"positivo\"\n    elif x < 0:\n        return \"negativo\"\n\nprint(f(0))",
+      "options": [
+        "None",
+        "0",
+        "positivo",
+        "Error"
+      ],
+      "correct": 0,
+      "hint": "Si ningún 'if' ni 'elif' se cumple y no hay 'else', la función no llega a ningún 'return' explícito.",
+      "explanation": "Como 0 no es mayor ni menor que 0, ninguna de las dos ramas se ejecuta; al no haber 'else' ni un 'return' final, la función termina sin devolver nada explícito, y Python devuelve None de forma implícita."
+    },
+    {
+      "type": "identify",
+      "lang": "JavaScript",
+      "question": "¿Qué imprime este código?",
+      "code": "let page = 0;\npage ||= 1;\nconsole.log(page);",
+      "options": [
+        "1",
+        "0",
+        "undefined",
+        "Error"
+      ],
+      "correct": 0,
+      "hint": "||= solo asigna el valor nuevo si el valor actual es falsy, como 0, '', null o undefined.",
+      "explanation": "El operador de asignación lógica OR (||=) comprueba si 'page' es falsy; como 0 lo es, le asigna 1. Si 'page' hubiera empezado valiendo, por ejemplo, 3, se habría quedado en 3 porque ese valor ya es truthy."
+    },
+    {
+      "type": "complete",
+      "lang": "Kotlin",
+      "question": "¿Qué operador falta para que, si nombre no es null, el resultado sea su versión en mayúsculas, y solo se use el texto alternativo cuando nombre sea null?",
+      "code": "val nombre: String? = \"Sofia\"\nval saludo = nombre?.uppercase() ____ \"SIN NOMBRE\"\nprintln(saludo)\n// imprime SOFIA",
+      "options": [
+        "?:",
+        "?.",
+        "!!",
+        "::"
+      ],
+      "correct": 0,
+      "hint": "El operador elvis da un valor alternativo solo cuando la expresión de la izquierda es null.",
+      "explanation": "nombre?.uppercase() devuelve 'SOFIA' porque nombre no es null; como ese resultado no es null, el operador elvis (?:) no necesita usar el valor alternativo 'SIN NOMBRE', y el resultado final es 'SOFIA'."
+    },
+    {
+      "type": "identify",
+      "lang": "SQL",
+      "question": "¿Qué hace esta sentencia?",
+      "code": "ALTER TABLE empleados RENAME COLUMN sueldo TO salario;",
+      "options": [
+        "Renombra la columna 'sueldo' a 'salario' sin tocar los datos que contiene",
+        "Elimina la columna 'sueldo' de la tabla",
+        "Crea una columna nueva llamada 'salario' además de 'sueldo'",
+        "Cambia el tipo de dato de la columna 'sueldo'"
+      ],
+      "correct": 0,
+      "hint": "RENAME COLUMN cambia solo el nombre, no el contenido ni el tipo de la columna.",
+      "explanation": "ALTER TABLE ... RENAME COLUMN cambia el nombre de una columna ya existente sin modificar los valores que contiene, sin crear una columna nueva ni tocar su tipo de dato."
+    },
+    {
+      "type": "complete",
+      "lang": "Bash",
+      "question": "¿Qué operador falta para comprobar si la ruta indicada existe, sin importar si es un archivo normal, una carpeta u otro tipo?",
+      "code": "archivo=\"notas.txt\"\nif [ ____ \"$archivo\" ]; then\n  echo \"El archivo existe\"\nfi",
+      "options": [
+        "-e",
+        "-z",
+        "-x",
+        "-d"
+      ],
+      "correct": 0,
+      "hint": "-e comprueba si la ruta existe, sin exigir que sea un tipo concreto de archivo.",
+      "explanation": "El operador -e de test (o [ ]) devuelve verdadero si la ruta indicada existe, sea un archivo regular, un directorio o cualquier otro tipo de entrada; -f exigiría además que fuera específicamente un archivo regular, y -d que fuera un directorio."
+    }
+  ],
+  "tips": [
+    {
+      "text": "Pon siempre los parámetros obligatorios de una función antes que los que tienen un valor por defecto.",
+      "explanation": "En la mayoría de lenguajes, un parámetro opcional no puede ir seguido de uno obligatorio: el lenguaje no sabría a cuál de los dos asignar un valor si solo escribes uno. Respetar ese orden desde el diseño de la función evita errores de sintaxis y hace más predecible cómo se llama.",
+      "link": "https://docs.python.org/3/tutorial/controlflow.html#default-argument-values",
+      "linkLabel": "Documentación oficial de Python: valores por defecto de los argumentos"
+    },
+    {
+      "text": "Si conviertes una lista en un conjunto (set) para quitar duplicados, recuerda que pierdes el orden original de los elementos.",
+      "explanation": "Un set no garantiza mantener el orden en que insertaste los elementos, así que una lista como [3, 1, 2] puede acabar en cualquier orden al pasar por un set. Si el orden te importa, quita los duplicados de otra forma, por ejemplo recorriendo la lista y guardando solo los valores que no has visto antes.",
+      "link": "https://docs.python.org/3/tutorial/datastructures.html#sets",
+      "linkLabel": "Documentación oficial de Python: conjuntos (sets)"
+    },
+    {
+      "text": "Cuando una función te devuelva 'None' o 'null' sin que lo esperaras, comprueba primero si olvidaste un 'return' en alguna rama del código.",
+      "explanation": "Es un error muy común entre quienes empiezan: escribir toda la lógica dentro de un 'if' pero olvidar devolver algo en el 'else', de forma que la función termina devolviendo nada en ese camino. Antes de sospechar de bugs más complicados, repasa que cada camino posible de tu función realmente termine con un valor devuelto.",
+      "link": "https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Statements/return",
+      "linkLabel": "MDN: la sentencia return"
+    },
+    {
+      "text": "Cuando copies un bloque de código para adaptarlo a un caso nuevo, revisa también los comentarios que lo acompañaban.",
+      "explanation": "Un comentario que describía el propósito original del código copiado deja de ser cierto en el nuevo contexto, y mantenerlo sin revisar confunde a cualquiera que lo lea después, incluido tú mismo meses más tarde. Revisar el comentario junto con el código es tan importante como revisar la propia lógica.",
+      "link": "https://blog.codinghorror.com/code-tells-you-how-comments-tell-you-why/",
+      "linkLabel": "Coding Horror: el código te dice el cómo, los comentarios te dicen el por qué"
+    },
+    {
+      "text": "Si tu programa tarda mucho procesando un archivo grande, comprueba si lo estás cargando entero en memoria en vez de leerlo poco a poco.",
+      "explanation": "Leer un archivo completo de golpe (por ejemplo con read() en vez de iterar línea a línea) funciona bien con archivos pequeños, pero con archivos de varios gigabytes puede agotar la memoria disponible o ralentizar mucho el programa antes de que llegue a procesar nada. La mayoría de lenguajes permiten iterar un archivo línea a línea sin cargarlo entero de una vez.",
+      "link": "https://docs.python.org/3/tutorial/inputoutput.html#methods-of-file-objects",
+      "linkLabel": "Documentación oficial de Python: métodos de los objetos de archivo"
+    }
+  ]
+}
