@@ -1,0 +1,92 @@
+{
+  "date": "2026-12-01",
+  "questions": [
+    {
+      "type": "identify",
+      "lang": "Python",
+      "question": "¿Qué imprime este código?",
+      "code": "def f(lst):\n    return lst[1:3]\n\nprint(f([10, 20, 30, 40, 50]))",
+      "options": ["[20, 30]", "[20, 30, 40]", "[10, 20, 30]", "Error"],
+      "correct": 0,
+      "hint": "El slicing [1:3] incluye el índice 1 pero no el 3.",
+      "explanation": "lst[1:3] toma los elementos en las posiciones 1 y 2 (contando desde 0), es decir 20 y 30, sin incluir la posición 3."
+    },
+    {
+      "type": "complete",
+      "lang": "JavaScript",
+      "question": "¿Qué método falta para sumar todos los valores del objeto?",
+      "code": "const obj = { a: 1, b: 2, c: 3 };\nconst total = Object.values(obj).____((sum, n) => sum + n, 0);\nconsole.log(total); // 6",
+      "options": ["reduce", "map", "filter", "forEach"],
+      "correct": 0,
+      "hint": "Object.values() da un array de los valores; necesitas acumularlos en un único número.",
+      "explanation": "Object.values(obj) convierte el objeto en el array [1, 2, 3], y reduce() los acumula sumándolos: 0+1+2+3=6."
+    },
+    {
+      "type": "identify",
+      "lang": "Java",
+      "question": "¿Qué imprime este código?",
+      "code": "int a = 5;\nint b = (a++) + (++a);\nSystem.out.println(a + \" \" + b);",
+      "options": ["7 12", "6 12", "7 11", "6 11"],
+      "correct": 0,
+      "hint": "a++ usa el valor antes de incrementar; ++a incrementa antes de usar el valor.",
+      "explanation": "(a++) devuelve 5 y deja a en 6; (++a) incrementa a a 7 y devuelve ese 7; la suma 5+7 da 12, y a queda en 7."
+    },
+    {
+      "type": "complete",
+      "lang": "SQL",
+      "question": "¿Qué falta para quedarte solo con los 5 salarios más altos?",
+      "code": "SELECT name, salary\nFROM employees\nORDER BY salary DESC\n____ 5;",
+      "options": ["LIMIT", "TOP", "OFFSET", "FETCH"],
+      "correct": 0,
+      "hint": "La palabra clave estándar de MySQL y PostgreSQL para limitar filas va después de ORDER BY.",
+      "explanation": "LIMIT 5 restringe el resultado a las primeras 5 filas tras ordenar los salarios de mayor a menor."
+    },
+    {
+      "type": "identify",
+      "lang": "Git",
+      "question": "Tras este merge, ¿qué tipo de commit crea Git en la rama main?",
+      "code": "git commit -m \"A\"\ngit commit -m \"B\"\ngit checkout -b feature\ngit commit -m \"C\"\ngit checkout main\ngit commit -m \"D\"\ngit merge feature",
+      "options": [
+        "Un commit de fusión (merge commit), porque main avanzó con D después de que feature se creara",
+        "Ninguno: Git mueve main directamente sin crear un commit nuevo (fast-forward)",
+        "Un error, porque no se puede fusionar si main tiene commits nuevos",
+        "Los commits C y D se eliminan automáticamente"
+      ],
+      "correct": 0,
+      "hint": "Un merge solo avanza sin crear commit (fast-forward) cuando la rama destino no tiene commits propios desde la bifurcación.",
+      "explanation": "Como main recibió el commit D después de que la rama feature se creara, Git no puede simplemente mover el puntero: crea un commit de fusión que une ambas historias."
+    }
+  ],
+  "tips": [
+    {
+      "text": "Reduce tu código al ejemplo más pequeño que siga repitiendo el error antes de pedir ayuda a nadie.",
+      "explanation": "Quitar poco a poco líneas de código que no afectan al error obliga a entender mejor qué parte del programa falla realmente, y casi siempre revela la causa antes incluso de terminar de simplificarlo. Además, un ejemplo mínimo es mucho más fácil de leer para cualquiera que intente ayudarte, sea una persona o una IA.",
+      "link": "https://stackoverflow.com/help/minimal-reproducible-example",
+      "linkLabel": "Stack Overflow: qué es un ejemplo mínimo reproducible"
+    },
+    {
+      "text": "No reutilices el mismo nombre de variable para dos cosas distintas dentro de la misma función, aunque el lenguaje no te lo impida.",
+      "explanation": "Cuando una variable interna 'oculta' (shadowing) a otra con el mismo nombre que viene de fuera de la función, es fácil leer o modificar por error la que no querías, sobre todo en funciones largas. Elegir un nombre distinto para cada una, aunque sea solo añadiendo una palabra, evita ese tipo de confusión silenciosa.",
+      "link": "https://developer.mozilla.org/en-US/docs/Glossary/Shadowing",
+      "linkLabel": "MDN: qué es el shadowing de variables"
+    },
+    {
+      "text": "Antes de actualizar una librería a una versión mayor, lee su registro de cambios (changelog), no te fíes solo del número de versión.",
+      "explanation": "El número de versión te avisa de que algo importante cambió, pero solo el changelog explica qué cambió exactamente y cómo adaptar tu código a ello. Saltarte ese paso es la forma más común de que una actualización rompa algo que funcionaba bien el día anterior.",
+      "link": "https://keepachangelog.com/es-ES/1.1.0/",
+      "linkLabel": "Keep a Changelog: por qué llevar un registro de cambios"
+    },
+    {
+      "text": "Si una función tiene más de tres niveles de indentación anidados (un if dentro de un if dentro de un bucle...), es buena señal para dividirla en funciones más pequeñas.",
+      "explanation": "Cada nivel de anidación obliga a quien lee el código a recordar en qué condición está metido, y a partir del tercero o cuarto nivel esa carga mental se vuelve difícil de seguir. Sacar cada bloque anidado a su propia función, con un nombre que explique qué hace, suele dejar el mismo código mucho más fácil de leer sin cambiar su comportamiento.",
+      "link": "https://refactoring.guru/smells/long-method",
+      "linkLabel": "Refactoring Guru: el code smell 'método largo'"
+    },
+    {
+      "text": "Configura tu editor para que un linter corrija automáticamente los errores de estilo al guardar el archivo, en lugar de arreglarlos a mano uno por uno.",
+      "explanation": "Repasar a mano el formato de cada archivo (espacios, comillas, punto y coma) consume tiempo que podrías dedicar a la lógica real del programa, y es fácil olvidarse de hacerlo antes de un commit. La mayoría de editores permiten activar esa corrección automática con una sola opción, sin que tengas que acordarte de ejecutar nada.",
+      "link": "https://eslint.org/docs/latest/use/getting-started",
+      "linkLabel": "ESLint: guía de introducción"
+    }
+  ]
+}

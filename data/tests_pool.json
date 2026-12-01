@@ -747,6 +747,17 @@
       ],
       "correct": 0,
       "explanation": "Una lista vacía se considera un valor falsy en Python, igual que 0, '' o None; bool() sobre cualquiera de ellos devuelve False, mientras que una lista con al menos un elemento se considera truthy."
+    },
+    {
+      "q": "¿Qué devuelve `list(enumerate(['a', 'b', 'c'], start=1))` en Python?",
+      "opts": [
+        "[(1, 'a'), (2, 'b'), (3, 'c')]",
+        "[(0, 'a'), (1, 'b'), (2, 'c')]",
+        "['a', 'b', 'c']",
+        "Error de sintaxis"
+      ],
+      "correct": 0,
+      "explanation": "El parámetro start de enumerate() fija desde qué número empieza a contar, en este caso 1 en lugar del 0 por defecto."
     }
   ],
   "javascript": [
@@ -1497,6 +1508,17 @@
       ],
       "correct": 0,
       "explanation": "Una plantilla con etiqueta pasa a la función el texto literal dividido en trozos y los valores interpolados como argumentos separados, en lugar de una cadena ya combinada; esto permite, por ejemplo, escapar automáticamente el HTML de los valores insertados, como hace la librería styled-components."
+    },
+    {
+      "q": "¿Qué muestra `console.log(typeof function(){})` en JavaScript?",
+      "opts": [
+        "function",
+        "object",
+        "undefined",
+        "Error"
+      ],
+      "correct": 0,
+      "explanation": "A diferencia de los objetos normales, typeof sobre una función siempre devuelve el texto 'function', aunque las funciones en JavaScript sean técnicamente un tipo de objeto."
     }
   ],
   "typescript": [
@@ -2247,6 +2269,17 @@
       ],
       "correct": 0,
       "explanation": "Sin 'as const', TypeScript generaliza los valores literales de un objeto a su tipo primitivo más amplio (number en lugar de los literales exactos 1 y 2), a diferencia de lo que ocurre al usar 'as const', que conserva los valores literales exactos de solo lectura."
+    },
+    {
+      "q": "En TypeScript, ¿qué tipo tiene la variable x tras `let x = [1, 2, 3] as const;`?",
+      "opts": [
+        "Una tupla de solo lectura con esos valores exactos (readonly [1, 2, 3])",
+        "number[]",
+        "any",
+        "[number, number, number] mutable"
+      ],
+      "correct": 0,
+      "explanation": "El operador 'as const' congela el array como una tupla de solo lectura con sus valores literales exactos, en lugar de inferirlo como el tipo más general number[]."
     }
   ],
   "java": [
@@ -2997,6 +3030,17 @@
       ],
       "correct": 0,
       "explanation": "intern() busca en el pool de cadenas literales una cadena con el mismo contenido y devuelve esa referencia compartida; como 'a' ya apunta a ese literal 'Java' en el pool, b pasa a ser la misma referencia que a, por lo que == da true."
+    },
+    {
+      "q": "¿Qué imprime este código?\nint a = 5;\nint b = (a++) + (++a);\nSystem.out.println(a + \" \" + b);",
+      "opts": [
+        "7 12",
+        "6 12",
+        "7 11",
+        "6 11"
+      ],
+      "correct": 0,
+      "explanation": "(a++) devuelve 5 y deja a en 6; (++a) incrementa a a 7 y devuelve ese 7; la suma 5+7 da 12, y a queda en 7."
     }
   ],
   "kotlin": [
@@ -3747,6 +3791,17 @@
       ],
       "correct": 0,
       "explanation": "groupBy agrupa los elementos según el resultado de la función dada como clave; aquí la clave es si el número es par (true) o no (false), dando como resultado un mapa con los impares bajo 'false' y los pares bajo 'true', en el orden en que se encontraron."
+    },
+    {
+      "q": "¿Qué imprime `println(listOf(1, 2, 3).sum())` en Kotlin?",
+      "opts": [
+        "6",
+        "[1, 2, 3]",
+        "3",
+        "Error de compilación"
+      ],
+      "correct": 0,
+      "explanation": "sum() es una función de extensión de la librería estándar de Kotlin que suma todos los elementos numéricos de una colección, aquí 1+2+3=6."
     }
   ],
   "sql": [
@@ -4497,6 +4552,17 @@
       ],
       "correct": 0,
       "explanation": "NOT NULL obliga a que la columna tenga siempre un valor en cada fila; cualquier intento de insertar o actualizar una fila sin especificar esa columna, dejándola NULL, es rechazado por la base de datos."
+    },
+    {
+      "q": "¿Qué hace `SELECT DISTINCT department FROM employees;`?",
+      "opts": [
+        "Devuelve cada departamento una sola vez, sin repetir valores duplicados",
+        "Cuenta cuántos empleados hay en cada departamento",
+        "Elimina los departamentos duplicados de la tabla permanentemente",
+        "Ordena los departamentos alfabéticamente"
+      ],
+      "correct": 0,
+      "explanation": "DISTINCT elimina las filas duplicadas del resultado de la consulta, devolviendo cada valor de department una sola vez, sin modificar la tabla original."
     }
   ],
   "git": [
@@ -5247,6 +5313,17 @@
       ],
       "correct": 0,
       "explanation": "Un repositorio 'bare' contiene solo los datos internos de Git (objetos, referencias) sin ningún archivo de trabajo que se pueda editar, el formato habitual para alojar un repositorio central al que otros hacen push y pull."
+    },
+    {
+      "q": "¿Qué hace el comando `git stash list`?",
+      "opts": [
+        "Muestra todos los cambios guardados temporalmente con git stash",
+        "Elimina todos los stashes guardados",
+        "Aplica el último stash guardado",
+        "Crea un nuevo stash vacío"
+      ],
+      "correct": 0,
+      "explanation": "git stash list muestra una lista de todos los conjuntos de cambios que se han guardado temporalmente con git stash, sin aplicarlos ni borrarlos."
     }
   ],
   "htmlcss": [
@@ -5997,6 +6074,17 @@
       ],
       "correct": 0,
       "explanation": "accent-color aplica un color de acento a elementos de formulario nativos como checkboxes, radio buttons y barras de progreso, cambiando su apariencia por defecto en el navegador sin tener que recrear el control entero con divs y CSS personalizado."
+    },
+    {
+      "q": "¿Qué hace la propiedad CSS `aspect-ratio: 16 / 9;` aplicada a una imagen?",
+      "opts": [
+        "Fija la proporción entre ancho y alto del elemento, aunque cambie su tamaño",
+        "Recorta la imagen a exactamente 16 por 9 píxeles",
+        "Solo afecta a vídeos, no a imágenes",
+        "Invierte el ancho y el alto de la imagen"
+      ],
+      "correct": 0,
+      "explanation": "aspect-ratio establece una proporción fija entre el ancho y el alto de un elemento, útil para reservar espacio y evitar saltos de diseño mientras carga una imagen."
     }
   ],
   "bash": [
@@ -6747,6 +6835,17 @@
       ],
       "correct": 0,
       "explanation": "mapfile (también llamado readarray) lee la entrada línea a línea y guarda cada una como un elemento distinto de un array; la opción -t elimina el carácter de salto de línea final de cada elemento guardado."
+    },
+    {
+      "q": "¿Qué hace `comando1 && comando2` en Bash?",
+      "opts": [
+        "Ejecuta comando2 solo si comando1 terminó con éxito (código de salida 0)",
+        "Ejecuta ambos comandos siempre, uno detrás del otro",
+        "Ejecuta comando2 solo si comando1 falló",
+        "Ejecuta los dos comandos en paralelo"
+      ],
+      "correct": 0,
+      "explanation": "El operador && encadena comandos de forma que el segundo solo se ejecuta si el primero terminó sin errores, es decir, con un código de salida igual a 0."
     }
   ],
   "ia": [
@@ -7486,6 +7585,17 @@
       ],
       "correct": 0,
       "explanation": "La fecha de corte de conocimiento indica hasta cuándo llegan los datos con los que se entrenó el modelo; cualquier suceso posterior a esa fecha es desconocido para el modelo a menos que se le proporcione esa información en la propia conversación, por ejemplo mediante una búsqueda web o un documento adjunto."
+    },
+    {
+      "q": "En el contexto de los grandes modelos de lenguaje, ¿qué es un 'token'?",
+      "opts": [
+        "Un fragmento de texto (una palabra, parte de una palabra o un símbolo) que el modelo procesa como unidad mínima",
+        "Una contraseña que se necesita para usar el modelo",
+        "Un tipo de error que comete el modelo al generar texto",
+        "El nombre de cada parámetro entrenable del modelo"
+      ],
+      "correct": 0,
+      "explanation": "Los modelos de lenguaje no procesan letras ni palabras completas directamente, sino tokens: fragmentos de texto que pueden ser una palabra entera, parte de una palabra o un signo de puntuación."
     }
   ]
 }

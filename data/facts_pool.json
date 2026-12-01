@@ -67,7 +67,8 @@
     "El tipo 'frozenset' de Python es una versión inmutable de un set: una vez creado no se pueden añadir ni quitar elementos, lo que permite usarlo como clave de un diccionario o como elemento de otro set, algo que un set normal no permite por ser mutable.",
     "Desde Python 3 (PEP 3102), colocar un asterisco solo ('*') en la lista de parámetros de una función obliga a que todos los argumentos que vengan después se pasen por nombre, no por posición, evitando llamadas ambiguas con muchos parámetros.",
     "El método str.translate(), combinado con str.maketrans(), permite sustituir varios caracteres de una cadena a la vez en una sola pasada, sin encadenar varias llamadas a replace().",
-    "La variable de clase `__slots__` en Python permite declarar de antemano los atributos que tendrán las instancias de una clase, ahorrando memoria al evitar que cada objeto cree su propio diccionario interno (__dict__) para guardar sus atributos."
+    "La variable de clase `__slots__` en Python permite declarar de antemano los atributos que tendrán las instancias de una clase, ahorrando memoria al evitar que cada objeto cree su propio diccionario interno (__dict__) para guardar sus atributos.",
+    "El método sorted() de Python acepta un parámetro 'key' para decidir cómo comparar los elementos, lo que evita tener que definir un método de comparación completo dentro de la propia clase."
   ],
   "javascript": [
     "El metodo Array.prototype.copyWithin(), disponible desde ES2015 pero poco conocido, copia una parte de un array dentro del mismo array sin crear uno nuevo, sobrescribiendo los valores en el destino.",
@@ -137,7 +138,8 @@
     "El método Array.prototype.at(), incorporado en 2022, fue uno de los primeros métodos de array en JavaScript que acepta índices negativos de forma nativa para contar posiciones desde el final, algo que antes requería calcular 'length - 1' a mano.",
     "Los campos privados de una clase en JavaScript, escritos con el prefijo '#' como en '#valor', se incorporaron de forma nativa al lenguaje en 2022 (ES2022), después de años en los que esa privacidad solo se simulaba por convención con un guion bajo.",
     "En JavaScript, 0.1 + 0.2 no da exactamente 0.3 debido a cómo se representan los números decimales en coma flotante de 64 bits (IEEE 754), el mismo estándar que usan la mayoría de lenguajes de programación.",
-    "Las plantillas con etiqueta (tagged templates), introducidas junto a las plantillas de texto normales en ES2015, permiten que una función reciba por separado el texto literal y los valores interpolados, la misma técnica que usa la librería styled-components para escribir CSS dentro de JavaScript."
+    "Las plantillas con etiqueta (tagged templates), introducidas junto a las plantillas de texto normales en ES2015, permiten que una función reciba por separado el texto literal y los valores interpolados, la misma técnica que usa la librería styled-components para escribir CSS dentro de JavaScript.",
+    "El método Array.prototype.toLocaleString(), disponible desde las primeras versiones del lenguaje, formatea cada número del array según la configuración regional del navegador, por ejemplo usando comas o puntos distintos para los decimales."
   ],
   "typescript": [
     "El modificador 'protected' en TypeScript permite que una propiedad sea accesible desde la propia clase y desde sus subclases, pero no desde fuera de esa jerarquia, a diferencia de 'private', que la restringe solo a la clase donde se declara.",
@@ -207,7 +209,8 @@
     "TypeScript no comprueba los tipos en tiempo de ejecución: todo el sistema de tipos se elimina por completo al compilar a JavaScript, por lo que un valor puede no coincidir realmente con el tipo declarado si llega desde fuera del código que TypeScript pudo analizar, como el resultado de una petición de red.",
     "La bandera 'noImplicitAny' del compilador de TypeScript, que obliga a anotar explícitamente cualquier valor cuyo tipo no se pueda inferir, forma parte del lenguaje desde sus primeras versiones públicas en 2012, antes incluso de que existiera el modo agrupado 'strict'.",
     "TypeScript no comprueba tipos en tiempo de ejecución: todo su sistema de tipos se elimina (se 'borra') al compilar a JavaScript, por lo que un valor puede no cumplir su tipo declarado si llega de una fuente externa sin validar.",
-    "La utilidad de tipos `Awaited<T>`, incorporada en TypeScript 4.5 (2021), extrae el tipo que resuelve una Promise aunque esté anidada dentro de otras promesas, el mismo mecanismo que usa el propio compilador para inferir el tipo de retorno de una función async."
+    "La utilidad de tipos `Awaited<T>`, incorporada en TypeScript 4.5 (2021), extrae el tipo que resuelve una Promise aunque esté anidada dentro de otras promesas, el mismo mecanismo que usa el propio compilador para inferir el tipo de retorno de una función async.",
+    "TypeScript incorporó en su versión 4.0 (2020) las 'etiquetas de tupla con nombre', que permiten escribir algo como [nombre: string, edad: number] solo para mejorar la legibilidad en el editor, sin que cambien el comportamiento en tiempo de ejecución."
   ],
   "java": [
     "El metodo Collectors.groupingBy(), parte de la API de Streams desde Java 8, permite agrupar los elementos de una coleccion segun una funcion clave y devolver directamente un Map con los grupos resultantes, sin necesidad de escribir el bucle manual.",
@@ -277,7 +280,8 @@
     "La palabra clave 'synchronized' de Java, usada para proteger código de accesos concurrentes entre hilos, se basa en un mecanismo llamado 'monitor' asociado a cada objeto, el mismo concepto que propuso el científico C.A.R. Hoare en 1974, años antes de que existiera el propio Java.",
     "La palabra clave 'assert' de Java, disponible desde la versión 1.4 (2002), está desactivada por defecto en tiempo de ejecución: hay que arrancar la JVM con el flag '-ea' para que esas comprobaciones lleguen a ejecutarse de verdad.",
     "La máquina virtual de Java (JVM) no está limitada al propio lenguaje Java: lenguajes como Kotlin, Scala, Groovy o Clojure compilan al mismo bytecode y pueden ejecutarse sobre ella sin cambios.",
-    "El método `String.intern()`, presente desde las primeras versiones de Java, permite mover manualmente al pool de cadenas literales una cadena creada con 'new String()', haciendo que dos cadenas con el mismo contenido puedan compararse después con == como si fueran el mismo literal."
+    "El método `String.intern()`, presente desde las primeras versiones de Java, permite mover manualmente al pool de cadenas literales una cadena creada con 'new String()', haciendo que dos cadenas con el mismo contenido puedan compararse después con == como si fueran el mismo literal.",
+    "La anotación @Deprecated de Java, presente en la biblioteca estándar desde sus primeras versiones, no impide compilar ni ejecutar el código que la usa: solo hace que el compilador muestre un aviso al utilizarlo."
   ],
   "kotlin": [
     "La funcion 'with(objeto) { ... }' de Kotlin permite ejecutar un bloque de codigo usando un objeto como receptor implicito, evitando repetir su nombre antes de cada llamada a sus propiedades o metodos.",
@@ -347,7 +351,8 @@
     "Kotlin no tiene miembros 'static' como Java: para conseguir un comportamiento equivalente usa los 'companion object', que además de contener funciones y propiedades compartidas, pueden implementar interfaces, algo que los campos estáticos de Java no pueden hacer.",
     "Kotlin/Native, la variante del lenguaje que compila a binarios nativos sin depender de una máquina virtual, se construye sobre el compilador LLVM, el mismo que usan lenguajes como Swift o Rust.",
     "Kotlin permite declarar funciones directamente en el nivel superior de un archivo, sin envolverlas dentro de una clase; el compilador las empaqueta igualmente en una clase oculta para generar bytecode compatible con la JVM.",
-    "Kotlin permite declarar funciones 'inline' que reciben otra función como parámetro sin el coste extra de crear un objeto función en cada llamada, ya que el compilador copia el cuerpo de la función directamente en el lugar donde se invoca."
+    "Kotlin permite declarar funciones 'inline' que reciben otra función como parámetro sin el coste extra de crear un objeto función en cada llamada, ya que el compilador copia el cuerpo de la función directamente en el lugar donde se invoca.",
+    "Kotlin permite declarar funciones directamente en un archivo, fuera de cualquier clase, a diferencia de Java, donde todo método debe vivir obligatoriamente dentro de una clase."
   ],
   "sql": [
     "La clausula QUALIFY, soportada por motores como Snowflake y BigQuery pero ausente del estandar SQL oficial, permite filtrar directamente el resultado de una funcion de ventana sin tener que envolver la consulta en una subconsulta solo para aplicar ese filtro.",
@@ -417,7 +422,8 @@
     "El estándar SQL define cuatro niveles de aislamiento de transacciones (READ UNCOMMITTED, READ COMMITTED, REPEATABLE READ y SERIALIZABLE), pero no todos los motores implementan los cuatro de forma distinta: PostgreSQL, por ejemplo, trata READ UNCOMMITTED exactamente igual que READ COMMITTED.",
     "Además de las sentencias para consultar y modificar datos, SQL incluye un subconjunto llamado DCL (Data Control Language) con los comandos GRANT y REVOKE, pensados para conceder o retirar permisos de acceso a usuarios concretos sobre una tabla o una base de datos.",
     "El estándar SQL se publicó por primera vez en 1986 por ANSI, y desde entonces ha recibido numerosas revisiones (SQL:1999, SQL:2003, SQL:2016...) que han añadido funciones de ventana, soporte de JSON y otras características modernas.",
-    "DuckDB, un motor de base de datos pensado para analizar archivos CSV o Parquet directamente con consultas SQL sin montar ningún servidor, apareció en 2019 y se popularizó rápido entre analistas de datos por poder ejecutarse embebido dentro de un simple script de Python."
+    "DuckDB, un motor de base de datos pensado para analizar archivos CSV o Parquet directamente con consultas SQL sin montar ningún servidor, apareció en 2019 y se popularizó rápido entre analistas de datos por poder ejecutarse embebido dentro de un simple script de Python.",
+    "El estándar SQL original, publicado en 1986 por ANSI, no incluía la sintaxis moderna de 'INNER JOIN ... ON': esa forma explícita de unir tablas no se estandarizó hasta la revisión conocida como SQL-92."
   ],
   "git": [
     "El comando 'git range-diff', incorporado en Git 2.19 (2018), compara dos versiones distintas de la misma serie de commits (por ejemplo antes y despues de un rebase) mostrando que cambio realmente en cada commit equivalente, en lugar de solo comparar el estado final de ambas ramas.",
@@ -487,7 +493,8 @@
     "El comando 'git commit --fixup' existe desde 2013 (Git 1.8.3.4) y está pensado para corregir un commit anterior sin alterar el orden del historial a mano; combinado con 'git rebase --autosquash', Git mueve y fusiona automáticamente esos commits marcados durante el rebase interactivo.",
     "El archivo '.mailmap' de un repositorio Git permite unificar bajo un único nombre y correo los commits que una misma persona hizo usando distintas identidades, sin reescribir el historial, algo útil en proyectos grandes con muchos colaboradores.",
     "Git no guarda internamente diferencias (diffs) entre versiones de archivos: cada commit almacena una instantánea completa del árbol de archivos, aunque reutiliza de forma eficiente el contenido que no ha cambiado para no duplicarlo.",
-    "Los hooks de Git, los scripts que se ejecutan automáticamente antes o después de ciertas acciones, no se transmiten al clonar un repositorio: cada copia local debe configurarlos por su cuenta, salvo que el equipo use una herramienta externa como pre-commit o Husky para instalarlos automáticamente."
+    "Los hooks de Git, los scripts que se ejecutan automáticamente antes o después de ciertas acciones, no se transmiten al clonar un repositorio: cada copia local debe configurarlos por su cuenta, salvo que el equipo use una herramienta externa como pre-commit o Husky para instalarlos automáticamente.",
+    "Git fue creado por Linus Torvalds en 2005 en poco más de una semana, después de que BitKeeper, el sistema que usaba hasta entonces el desarrollo del kernel de Linux, retirara su licencia gratuita para el proyecto."
   ],
   "htmlcss": [
     "La pseudo-clase CSS ':has()', que permite seleccionar un elemento segun lo que contiene dentro, se conoce como el 'selector padre' que CSS no tuvo durante decadas, y llego a todos los navegadores principales recien en 2023.",
@@ -557,7 +564,8 @@
     "La propiedad CSS 'aspect-ratio', soportada en todos los navegadores modernos desde 2021, se creó específicamente para evitar el salto de diseño (layout shift) que ocurre cuando una imagen tarda en cargar y el navegador no sabe de antemano cuánto espacio reservarle.",
     "La pseudo-clase CSS ':focus-within', soportada en los navegadores principales desde 2021, aplica un estilo a un elemento cuando alguno de sus descendientes tiene el foco, no solo cuando el propio elemento lo tiene.",
     "La etiqueta <marquee>, que desplazaba texto automáticamente por la pantalla, nunca llegó a formar parte del estándar HTML y hoy está obsoleta, aunque la mayoría de navegadores todavía la reconocen por compatibilidad con páginas antiguas.",
-    "La propiedad CSS `accent-color`, incorporada en los navegadores principales en 2021, permite cambiar el color de checkboxes, radio buttons y barras de progreso nativas sin tener que reconstruir esos controles desde cero con HTML y CSS personalizados."
+    "La propiedad CSS `accent-color`, incorporada en los navegadores principales en 2021, permite cambiar el color de checkboxes, radio buttons y barras de progreso nativas sin tener que reconstruir esos controles desde cero con HTML y CSS personalizados.",
+    "La propiedad CSS 'aspect-ratio', pensada para reservar espacio antes de que cargue una imagen o un vídeo, no llegó a los navegadores principales hasta 2021, pese a que el problema del salto de diseño (layout shift) existe desde los primeros sitios web con imágenes."
   ],
   "bash": [
     "El operador de redireccion '>>' en Bash anade la salida de un comando al final de un archivo existente sin borrar su contenido previo, a diferencia de un unico '>', que sobrescribe el archivo entero cada vez.",
@@ -627,7 +635,8 @@
     "El comando 'tee' de Unix, cuyo nombre viene de la forma de una T de fontanería que divide un tubo en dos direcciones, existe desde la primera versión de Unix en 1971, mucho antes de que existiera Bash.",
     "El comando interno 'ulimit' de Bash permite consultar y limitar los recursos que puede usar un proceso, como el número máximo de archivos abiertos a la vez o el tamaño máximo de un archivo que puede crear.",
     "El nombre 'Bash' viene de 'Bourne Again SHell', un juego de palabras con el shell original de Unix creado por Stephen Bourne, al que Bash sustituyó y amplió.",
-    "El comando `mapfile` (también llamado `readarray`), incorporado en Bash 4.0 (2009), permite leer todas las líneas de un archivo directamente en un array sin necesidad de escribir a mano un bucle 'while read'."
+    "El comando `mapfile` (también llamado `readarray`), incorporado en Bash 4.0 (2009), permite leer todas las líneas de un archivo directamente en un array sin necesidad de escribir a mano un bucle 'while read'.",
+    "Bash, publicado por primera vez en 1989 por Brian Fox para el proyecto GNU, toma su nombre de 'Bourne Again SHell', un juego de palabras con el shell Bourne (sh) al que sustituía."
   ],
   "ia": [
     "El termino 'RAG' (Retrieval-Augmented Generation, o generacion aumentada por recuperacion), que combina un modelo de lenguaje con una busqueda en una base de datos externa antes de responder, se formalizo en un articulo de investigadores de Facebook AI Research publicado en 2020.",
@@ -697,6 +706,7 @@
     "Un 'token' no equivale siempre a una palabra completa: los modelos de lenguaje dividen el texto en fragmentos que pueden ser una palabra, parte de una palabra o incluso un solo carácter, por lo que una palabra larga o poco común puede ocupar varios tokens distintos.",
     "El término 'modelo de frontera' (frontier model) se usa para describir los modelos de IA más grandes y capaces del momento, cuyo despliegue podría conllevar riesgos nuevos que los modelos anteriores no presentaban; lo popularizaron varias de las propias empresas de IA a partir de 2023.",
     "El término 'inteligencia artificial' se acuñó oficialmente en 1956, durante un taller de verano celebrado en el Dartmouth College (EEUU) y organizado por John McCarthy, Marvin Minsky y otros investigadores.",
-    "El término 'knowledge cutoff' (fecha de corte de conocimiento) describe hasta qué fecha llegan los datos de entrenamiento de un modelo de lenguaje; por eso muchos asistentes combinan su conocimiento interno con herramientas de búsqueda web en tiempo real para responder sobre sucesos posteriores a esa fecha."
+    "El término 'knowledge cutoff' (fecha de corte de conocimiento) describe hasta qué fecha llegan los datos de entrenamiento de un modelo de lenguaje; por eso muchos asistentes combinan su conocimiento interno con herramientas de búsqueda web en tiempo real para responder sobre sucesos posteriores a esa fecha.",
+    "El término 'inteligencia artificial' se usó públicamente por primera vez en 1956, durante un taller de verano en el Dartmouth College organizado por John McCarthy, Marvin Minsky y otros investigadores."
   ]
 }
