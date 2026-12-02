@@ -1,0 +1,92 @@
+{
+  "date": "2026-12-02",
+  "questions": [
+    {
+      "type": "identify",
+      "lang": "Python",
+      "question": "¿Qué imprime este código?",
+      "code": "d = {\"a\": 1, \"b\": 2}\nprint(d.get(\"c\", 0) + d.get(\"a\", 0))",
+      "options": ["1", "0", "3", "Error"],
+      "correct": 0,
+      "hint": "get() devuelve el segundo argumento si la clave no existe en el diccionario.",
+      "explanation": "d.get('c', 0) devuelve 0 porque 'c' no está en el diccionario, y d.get('a', 0) devuelve 1; la suma final es 1."
+    },
+    {
+      "type": "complete",
+      "lang": "JavaScript",
+      "question": "¿Qué método falta para extraer los tres primeros caracteres del texto?",
+      "code": "const nombre = \"Sofia\";\nconsole.log(nombre.____(0, 3));\n// imprime \"Sof\"",
+      "options": ["slice", "concat", "trim", "padStart"],
+      "correct": 0,
+      "hint": "Necesitas extraer una parte de la cadena entre dos índices.",
+      "explanation": "slice(0, 3) extrae los caracteres desde el índice 0 hasta el 3 sin incluirlo, dando como resultado 'Sof'."
+    },
+    {
+      "type": "identify",
+      "lang": "TypeScript",
+      "question": "¿Qué imprime este código?",
+      "code": "function doble(x: number): number {\n  return x * 2;\n}\nconst resultado = doble(5) as unknown as string;\nconsole.log(typeof resultado);",
+      "options": ["number", "string", "Error de compilación", "undefined"],
+      "correct": 0,
+      "hint": "Las aserciones de tipo (as) no cambian el valor real en tiempo de ejecución, solo lo que ve el compilador.",
+      "explanation": "Aunque 'as unknown as string' le dice al compilador que trate resultado como string, en tiempo de ejecución sigue siendo el número 10, así que typeof devuelve 'number'."
+    },
+    {
+      "type": "complete",
+      "lang": "Java",
+      "question": "¿Qué falta para que max termine conteniendo el valor más grande del array?",
+      "code": "int[] nums = {4, 9, 2, 7};\nint max = nums[0];\nfor (int n : nums) {\n    if (n > max) max = ____;\n}\nSystem.out.println(max);",
+      "options": ["n", "max", "nums[0]", "0"],
+      "correct": 0,
+      "hint": "Quieres actualizar max con el valor más grande encontrado hasta ahora.",
+      "explanation": "Cada vez que n supera a max, hay que asignarle ese nuevo valor a max; al final max contiene el mayor de todos: 9."
+    },
+    {
+      "type": "identify",
+      "lang": "SQL",
+      "question": "¿Qué devuelve esta consulta?",
+      "code": "SELECT department, AVG(salary) AS avg_salary\nFROM employees\nGROUP BY department\nORDER BY avg_salary ASC\nLIMIT 1;",
+      "options": [
+        "El departamento con el salario promedio más bajo",
+        "El departamento con el salario promedio más alto",
+        "El empleado con el salario más bajo",
+        "Todos los departamentos ordenados alfabéticamente"
+      ],
+      "correct": 0,
+      "hint": "ASC ordena de menor a mayor; LIMIT 1 se queda con el primero de esa ordenación.",
+      "explanation": "GROUP BY agrupa por departamento, AVG calcula el promedio de cada uno, y ORDER BY avg_salary ASC LIMIT 1 deja solo el departamento con el promedio más bajo."
+    }
+  ],
+  "tips": [
+    {
+      "text": "No pegues ni ejecutes un comando copiado de una página web sin leerlo primero, sobre todo si esa web te pide abrir la terminal o pulsar Win+R.",
+      "explanation": "Una técnica llamada ClickFix hace que el sitio copie a tu portapapeles un comando distinto al texto que ves en pantalla, y ese comando se ejecuta en cuanto lo pegas, instalando malware que roba contraseñas sin que lo notes de inmediato.",
+      "link": "https://www.malwarebytes.com/blog/scams/2025/01/fake-captcha-websites-hijack-your-clipboard-to-install-information-stealers",
+      "linkLabel": "Malwarebytes: cómo las webs con CAPTCHA falso secuestran tu portapapeles"
+    },
+    {
+      "text": "No guardes contraseñas ni tokens de sesión en el localStorage del navegador.",
+      "explanation": "Cualquier script que logre ejecutarse en tu página, por un fallo de seguridad tipo XSS o una extensión con permisos amplios, puede leer el localStorage sin ninguna restricción, mientras que una cookie bien configurada puede protegerse para que ni siquiera JavaScript acceda a ella.",
+      "link": "https://cheatsheetseries.owasp.org/cheatsheets/HTML5_Security_Cheat_Sheet.html",
+      "linkLabel": "OWASP: guía de seguridad de HTML5 y almacenamiento en el navegador"
+    },
+    {
+      "text": "Antes de instalar una extensión de navegador, revisa qué permisos pide, sobre todo si incluye 'leer y cambiar todos tus datos en todos los sitios web'.",
+      "explanation": "Una extensión con ese permiso puede ver y modificar cualquier página que visites, incluidas tus conversaciones con un asistente de IA; varias extensiones gratuitas de VPN ya han vendido así el historial de chats de millones de personas a cambio de dinero.",
+      "link": "https://www.techzine.eu/news/security/137399/ai-conversations-of-8-million-users-leaked-via-browser-extensions",
+      "linkLabel": "Techzine: extensiones de navegador que vendieron conversaciones de IA de 8 millones de usuarios"
+    },
+    {
+      "text": "Si necesitas depurar un programa del que no tienes el código fuente, prueba una herramienta como 'strace' en Linux para ver qué hace realmente por dentro.",
+      "explanation": "strace muestra cada llamada al sistema que hace un programa en tiempo real: qué archivos intenta abrir, a qué servidores se conecta o qué permiso le falta, información que casi nunca aparece en los mensajes de error que muestra la propia aplicación.",
+      "link": "https://man7.org/linux/man-pages/man1/strace.1.html",
+      "linkLabel": "man7.org: documentación oficial del comando strace"
+    },
+    {
+      "text": "Antes de instalar una librería que te sugiera un asistente de IA, comprueba que ese paquete existe de verdad en el registro oficial, como PyPI o npm.",
+      "explanation": "Los modelos de IA generativa a veces inventan nombres de paquetes que no existen, un fenómeno conocido como 'alucinación de paquetes', y ya hay atacantes que registran esos nombres falsos con malware real, a la espera de que alguien instale justo lo que la IA le recomendó.",
+      "link": "https://cheatsheetseries.owasp.org/cheatsheets/Secure_Coding_with_AI_Cheat_Sheet.html",
+      "linkLabel": "OWASP: guía de programación segura con asistentes de IA"
+    }
+  ]
+}

@@ -758,6 +758,17 @@
       ],
       "correct": 0,
       "explanation": "El parámetro start de enumerate() fija desde qué número empieza a contar, en este caso 1 en lugar del 0 por defecto."
+    },
+    {
+      "q": "¿Qué imprime `print(sorted(['banana', 'kiwi', 'fig'], key=len, reverse=True))` en Python?",
+      "opts": [
+        "['banana', 'kiwi', 'fig']",
+        "['fig', 'kiwi', 'banana']",
+        "['kiwi', 'fig', 'banana']",
+        "Error de sintaxis"
+      ],
+      "correct": 0,
+      "explanation": "key=len ordena por longitud de palabra, y reverse=True invierte el orden a descendente: banana (6), kiwi (4) y fig (3)."
     }
   ],
   "javascript": [
@@ -1519,6 +1530,17 @@
       ],
       "correct": 0,
       "explanation": "A diferencia de los objetos normales, typeof sobre una función siempre devuelve el texto 'function', aunque las funciones en JavaScript sean técnicamente un tipo de objeto."
+    },
+    {
+      "q": "¿Qué devuelve `[1, 2, 3].every(n => n > 0)` en JavaScript?",
+      "opts": [
+        "true",
+        "false",
+        "undefined",
+        "Error"
+      ],
+      "correct": 0,
+      "explanation": "every() devuelve true solo si todos los elementos del array cumplen la condición dada; los tres números son mayores que 0."
     }
   ],
   "typescript": [
@@ -2280,6 +2302,17 @@
       ],
       "correct": 0,
       "explanation": "El operador 'as const' congela el array como una tupla de solo lectura con sus valores literales exactos, en lugar de inferirlo como el tipo más general number[]."
+    },
+    {
+      "q": "En TypeScript, ¿qué tipo tiene `x` tras `function f(): void {} let x = f();`?",
+      "opts": [
+        "void",
+        "undefined",
+        "never",
+        "any"
+      ],
+      "correct": 0,
+      "explanation": "Una función con tipo de retorno void indica que no se espera usar su valor devuelto; el tipo de x es void, aunque en tiempo de ejecución valga undefined."
     }
   ],
   "java": [
@@ -3041,6 +3074,17 @@
       ],
       "correct": 0,
       "explanation": "(a++) devuelve 5 y deja a en 6; (++a) incrementa a a 7 y devuelve ese 7; la suma 5+7 da 12, y a queda en 7."
+    },
+    {
+      "q": "¿Qué imprime este código?\nSystem.out.println(10 % 3 + 2 * 3);",
+      "opts": [
+        "7",
+        "12",
+        "9",
+        "16"
+      ],
+      "correct": 0,
+      "explanation": "La precedencia de operadores evalúa primero % y *: 10 % 3 da 1 y 2 * 3 da 6; la suma final 1 + 6 da 7."
     }
   ],
   "kotlin": [
@@ -3802,6 +3846,17 @@
       ],
       "correct": 0,
       "explanation": "sum() es una función de extensión de la librería estándar de Kotlin que suma todos los elementos numéricos de una colección, aquí 1+2+3=6."
+    },
+    {
+      "q": "¿Qué imprime `println(listOf(1, 2, 3, 4).count { it % 2 == 0 })` en Kotlin?",
+      "opts": [
+        "2",
+        "4",
+        "[2, 4]",
+        "Error de compilación"
+      ],
+      "correct": 0,
+      "explanation": "count con una condición cuenta cuántos elementos la cumplen; solo 2 y 4 son pares, así que el resultado es 2."
     }
   ],
   "sql": [
@@ -4563,6 +4618,17 @@
       ],
       "correct": 0,
       "explanation": "DISTINCT elimina las filas duplicadas del resultado de la consulta, devolviendo cada valor de department una sola vez, sin modificar la tabla original."
+    },
+    {
+      "q": "¿Qué hace `SELECT name FROM products WHERE price IS NOT NULL;`?",
+      "opts": [
+        "Devuelve los productos que sí tienen un precio asignado",
+        "Devuelve los productos sin precio asignado",
+        "Elimina los productos sin precio",
+        "Cuenta cuántos productos tienen precio"
+      ],
+      "correct": 0,
+      "explanation": "IS NOT NULL filtra las filas donde esa columna tiene algún valor, excluyendo las que no tienen ningún precio asignado."
     }
   ],
   "git": [
@@ -5324,6 +5390,17 @@
       ],
       "correct": 0,
       "explanation": "git stash list muestra una lista de todos los conjuntos de cambios que se han guardado temporalmente con git stash, sin aplicarlos ni borrarlos."
+    },
+    {
+      "q": "¿Qué hace el comando `git diff --staged`?",
+      "opts": [
+        "Muestra los cambios que ya están en el área de staging, listos para el próximo commit",
+        "Muestra los cambios sin confirmar que todavía no se han añadido con git add",
+        "Elimina los cambios del área de staging",
+        "Compara la rama actual con el repositorio remoto"
+      ],
+      "correct": 0,
+      "explanation": "git diff --staged (o --cached) muestra las diferencias entre el último commit y lo que ya está preparado con git add, a diferencia de git diff sin opciones."
     }
   ],
   "htmlcss": [
@@ -6085,6 +6162,17 @@
       ],
       "correct": 0,
       "explanation": "aspect-ratio establece una proporción fija entre el ancho y el alto de un elemento, útil para reservar espacio y evitar saltos de diseño mientras carga una imagen."
+    },
+    {
+      "q": "¿Qué hace la propiedad CSS `object-fit: cover;` aplicada a una imagen dentro de un contenedor de tamaño fijo?",
+      "opts": [
+        "Recorta la imagen para llenar el contenedor manteniendo su proporción, sin deformarla",
+        "Estira la imagen para llenar el contenedor, deformándola si hace falta",
+        "Reduce la imagen hasta que quepa entera sin recortar nada",
+        "Centra la imagen sin cambiar su tamaño"
+      ],
+      "correct": 0,
+      "explanation": "object-fit: cover escala la imagen para cubrir todo el contenedor manteniendo su proporción original, recortando el sobrante si no coincide con las dimensiones exactas del contenedor."
     }
   ],
   "bash": [
@@ -6846,6 +6934,17 @@
       ],
       "correct": 0,
       "explanation": "El operador && encadena comandos de forma que el segundo solo se ejecuta si el primero terminó sin errores, es decir, con un código de salida igual a 0."
+    },
+    {
+      "q": "¿Qué hace `grep -c \"error\" log.txt`?",
+      "opts": [
+        "Cuenta cuántas líneas de log.txt contienen la palabra 'error'",
+        "Elimina las líneas que contienen 'error'",
+        "Muestra el número de línea de cada coincidencia",
+        "Reemplaza 'error' por otra palabra"
+      ],
+      "correct": 0,
+      "explanation": "La opción -c de grep no muestra las líneas coincidentes, sino el número total de líneas que contienen el patrón buscado."
     }
   ],
   "ia": [
@@ -7596,6 +7695,17 @@
       ],
       "correct": 0,
       "explanation": "Los modelos de lenguaje no procesan letras ni palabras completas directamente, sino tokens: fragmentos de texto que pueden ser una palabra entera, parte de una palabra o un signo de puntuación."
+    },
+    {
+      "q": "En el contexto de los modelos de IA, ¿qué significa que un modelo esté publicado con 'pesos abiertos' (open weight)?",
+      "opts": [
+        "Que cualquiera puede descargar los parámetros ya entrenados del modelo y ejecutarlo en su propia infraestructura",
+        "Que el código fuente del programa de entrenamiento es público",
+        "Que el modelo es gratuito de usar solo a través de la API oficial",
+        "Que el modelo se entrenó únicamente con datos de dominio público"
+      ],
+      "correct": 0,
+      "explanation": "Un modelo de pesos abiertos publica los parámetros ya entrenados para que cualquiera los descargue y ejecute donde quiera, independientemente de si el código de entrenamiento o los datos usados son también públicos."
     }
   ]
 }

@@ -1,0 +1,65 @@
+{
+  "date": "2026-12-02",
+  "items": [
+    {
+      "tag": "Impacto",
+      "title": "TSMC invierte hasta 1.000 millones de dólares en Anthropic y OpenAI antes de su salida a bolsa",
+      "url": "https://stockanalysis.com/news/tsmc-invest-1-billion-anthropic-openai/",
+      "summary": "El consejo de TSMC aprobó el 10 de noviembre destinar hasta 500 millones de dólares a comprar acciones de Anthropic al precio de su salida a bolsa y otros 500 millones a acciones preferentes de OpenAI, una apuesta por dos de sus mayores clientes de chips de IA. La operación con Anthropic solo se cierra si la oferta pública sigue adelante, y TSMC no ha dicho a qué precio entrará en OpenAI; algunas fuentes citan un compromiso total de 1.500 millones de dólares si se suma un fondo aparte para semiconductores."
+    },
+    {
+      "tag": "Impacto",
+      "title": "Apple amplía su demanda contra OpenAI por robo de secretos comerciales y pide bloquear su futuro dispositivo de IA",
+      "url": "https://techcrunch.com/2026/08/04/apple-says-more-ex-employees-may-have-taken-confidential-data-to-openai/",
+      "summary": "Tras demandar a OpenAI en julio, Apple presentó el 4 de agosto una ampliación de su caso ante un tribunal federal de California, alegando que al menos once antiguos empleados más pudieron llevarse información confidencial, y pidió una orden cautelar para bloquear el dispositivo de IA que OpenAI prepara con la antigua división de Jony Ive. OpenAI respondió que no tiene ni quiere los secretos de Apple y pidió desestimar el caso, que sigue abierto ante el juez Edward Davila."
+    },
+    {
+      "tag": "Impacto",
+      "title": "Nvidia y SpaceX llevarán sus chips de IA Vera Rubin a la órbita a partir de 2027",
+      "url": "https://nvidianews.nvidia.com/news/space-computing",
+      "summary": "Nvidia anunció que la unidad de IA de SpaceX desplegará un sistema Vera Rubin NVL72 rediseñado para funcionar en el espacio, como parte de su satélite Starmind, con un primer lanzamiento previsto para 2027 y una escala significativa en 2028. La propia empresa reconoce que llevar estos chips a órbita exige rediseñar por completo la refrigeración, la energía y la red del sistema, algo que todavía no se ha demostrado funcionando a gran escala."
+    },
+    {
+      "tag": "Impacto",
+      "title": "Un accionista de Alphabet demanda a Sundar Pichai por entrenar la IA musical de Google con obras protegidas",
+      "url": "https://www.musicbusinessworldwide.com/alphabet-shareholder-sues-sundar-pichai-and-12-others-over-training-googles-ai-including-lyria-on-copyrighted-works/",
+      "summary": "El accionista Phil Rosen demandó el 30 de octubre a Sundar Pichai, Larry Page, Sergey Brin y otros diez directivos de Alphabet ante un tribunal federal de Chicago, alegando que permitieron entrenar modelos como Lyria, la IA musical de Google, con libros, voces e imágenes protegidas sin autorización. Al ser una demanda derivada, cualquier indemnización iría a parar a la propia Alphabet, no a los músicos afectados, y todas las acusaciones siguen sin probarse ante el tribunal."
+    },
+    {
+      "tag": "Impacto",
+      "title": "La policía griega desmantela una red que clonaba voces con IA para robar más de un millón de euros a familias",
+      "url": "https://www.euronews.com/my-europe/2026/09/18/greece-police-bust-gang-using-ai-to-clone-relatives-voices-for-cash",
+      "summary": "La policía griega detuvo en septiembre a dos personas acusadas de usar IA para clonar la voz de familiares de las víctimas y pedirles dinero urgente por teléfono, en una red que habría empezado a operar en julio y que llegó a robar más de un millón de euros. El caso se suma a una ola de estafas similares en varios países que usan voces sintéticas cada vez más convincentes para suplantar a un pariente en apuros."
+    },
+    {
+      "tag": "Interactivo",
+      "title": "OverTheWire: Vortex, el wargame gratuito para practicar explotación de binarios más avanzada en Linux",
+      "url": "https://overthewire.org/wargames/vortex/",
+      "summary": "Vortex es una serie de niveles gratuitos de OverTheWire pensada para quien ya domina los wargames básicos como Bandit o Leviathan y quiere dar el salto a vulnerabilidades más realistas en programas de Linux. Cada nivel se juega conectándose por SSH a un servidor real, sin necesidad de instalar nada en tu propio ordenador."
+    },
+    {
+      "tag": "Interactivo",
+      "title": "SoloLearn: aprende a programar en el móvil con lecciones interactivas gratuitas en decenas de lenguajes",
+      "url": "https://www.sololearn.com/",
+      "summary": "Esta aplicación y web gratuita ofrece cursos cortos e interactivos de Python, JavaScript, SQL, Kotlin y muchos otros lenguajes, con un editor de código integrado y una comunidad donde comparar tu solución con la de otros usuarios. El contenido principal de cada curso es gratuito, con una suscripción de pago opcional para ejercicios y certificados ampliados."
+    },
+    {
+      "tag": "Curso",
+      "title": "CS50P: el curso gratuito de Harvard dedicado por completo a aprender Python desde cero",
+      "url": "https://cs50.harvard.edu/python/",
+      "summary": "Impartido también por David J. Malan, este curso gratuito de Harvard enseña Python en nueve semanas de clases en vídeo, con problem sets evaluados automáticamente, como alternativa a CS50x para quien quiere centrarse solo en este lenguaje. Se puede seguir de forma gratuita en modo auditoría a través de edX, con un certificado de pago opcional al terminar."
+    },
+    {
+      "tag": "Curso",
+      "title": "Python for Everybody: la especialización gratuita de la Universidad de Michigan para aprender Python desde cero",
+      "url": "https://www.coursera.org/specializations/python",
+      "summary": "Impartida por el profesor Charles Severance, esta serie de cursos gratuitos en modo auditoría enseña Python aplicado a recuperar, analizar y visualizar datos, con ejercicios de código evaluados automáticamente en cada módulo. Seguir todo el contenido y hacer los ejercicios es gratis; solo el certificado final de Coursera tiene coste."
+    },
+    {
+      "tag": "Interactivo",
+      "title": "W3Schools: tutorial interactivo de TypeScript con editor en el navegador",
+      "url": "https://www.w3schools.com/typescript/",
+      "summary": "Este tutorial gratuito cubre los fundamentos de TypeScript (tipos básicos, interfaces, funciones) con un editor 'Try it Yourself' en cada página para escribir y ejecutar código sin instalar nada. Cada capítulo incluye ejercicios cortos y un cuestionario de autoevaluación, con un examen de certificación opcional de pago al terminar."
+    }
+  ]
+}
