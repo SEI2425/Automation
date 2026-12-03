@@ -1,0 +1,112 @@
+{
+  "date": "2026-12-03",
+  "questions": [
+    {
+      "type": "identify",
+      "lang": "Python",
+      "question": "¿Qué imprime este código?",
+      "code": "nums = [1, 2, 3]\nprint(*nums, sep='-')",
+      "options": [
+        "1-2-3",
+        "1 2 3",
+        "[1, 2, 3]",
+        "Error"
+      ],
+      "correct": 0,
+      "hint": "El operador * dentro de print() pasa cada elemento como un argumento separado.",
+      "explanation": "El operador * desempaqueta la lista en argumentos independientes para print(), y sep='-' coloca un guion entre cada uno, dando '1-2-3'."
+    },
+    {
+      "type": "identify",
+      "lang": "JavaScript",
+      "question": "¿Qué imprime este código?",
+      "code": "try {\n  JSON.parse(\"{bad json\");\n} catch {\n  console.log(\"fallo\");\n}",
+      "options": [
+        "fallo",
+        "Error: Unexpected token",
+        "undefined",
+        "Error de sintaxis en el catch"
+      ],
+      "correct": 0,
+      "hint": "Desde ES2019, un bloque catch puede omitir el parámetro si no se necesita usar el objeto de error.",
+      "explanation": "El 'optional catch binding' de ES2019 permite escribir catch sin paréntesis cuando no se necesita el objeto de error; igualmente se captura la excepción de JSON.parse y se imprime 'fallo'."
+    },
+    {
+      "type": "identify",
+      "lang": "TypeScript",
+      "question": "¿Qué imprime este código?",
+      "code": "type Flags<T> = { [K in keyof T]: boolean };\ninterface Config { dark: string; wide: number; }\nconst f: Flags<Config> = { dark: true, wide: false };\nconsole.log(typeof f.dark);",
+      "options": [
+        "boolean",
+        "string",
+        "number",
+        "Error de compilación"
+      ],
+      "correct": 0,
+      "hint": "El tipo mapeado Flags<T> convierte cada propiedad en boolean, sin importar su tipo original.",
+      "explanation": "El tipo mapeado { [K in keyof T]: boolean } recorre las claves de Config y les asigna a todas el tipo boolean, por lo que f.dark es boolean aunque en Config esa misma clave fuera string."
+    },
+    {
+      "type": "complete",
+      "lang": "SQL",
+      "question": "¿Qué falta para que la sentencia devuelva el id de la fila recién insertada sin una consulta SELECT aparte?",
+      "code": "INSERT INTO users (name) VALUES ('Ana')\n____ id;",
+      "options": [
+        "RETURNING",
+        "OUTPUT",
+        "RETURN",
+        "YIELD"
+      ],
+      "correct": 0,
+      "hint": "PostgreSQL y SQLite soportan esta cláusula estándar al final de un INSERT, UPDATE o DELETE.",
+      "explanation": "RETURNING (soportada en PostgreSQL y SQLite) devuelve las columnas indicadas de la fila afectada en la misma sentencia, sin necesitar una consulta SELECT posterior."
+    },
+    {
+      "type": "identify",
+      "lang": "Bash",
+      "question": "¿Qué imprime este script?",
+      "code": "arr=(a b c d e)\necho \"${arr[@]:1:2}\"",
+      "options": [
+        "b c",
+        "a b",
+        "c d e",
+        "Error de sintaxis"
+      ],
+      "correct": 0,
+      "hint": "La sintaxis ${array[@]:offset:length} extrae una porción del array empezando en 'offset'.",
+      "explanation": "${arr[@]:1:2} toma 2 elementos empezando en el índice 1 (contando desde 0), es decir 'b' y 'c'."
+    }
+  ],
+  "tips": [
+    {
+      "text": "Antes de optimizar una consulta SQL lenta, mira su plan de ejecución con EXPLAIN en lugar de adivinar dónde está el cuello de botella.",
+      "explanation": "El plan de ejecución muestra qué índices usa realmente el motor, cuántas filas revisa en cada paso y dónde se concentra el tiempo, algo imposible de deducir solo leyendo el texto de la consulta. Sin él es fácil 'optimizar' una parte que no era el problema real y dejar intacta la que sí lo era.",
+      "link": "https://www.postgresql.org/docs/current/using-explain.html",
+      "linkLabel": "Documentación de PostgreSQL: usando EXPLAIN"
+    },
+    {
+      "text": "Evita las ramas de Git de larga duración: fusiona tu trabajo con la rama principal lo más seguido posible.",
+      "explanation": "Cuanto más tiempo vive una rama separada, más diverge del resto del código y más dolorosos se vuelven los conflictos al fusionarla. Integrar cambios pequeños y frecuentes mantiene esos conflictos manejables y detecta antes si algo choca con el trabajo de otra persona.",
+      "link": "https://trunkbaseddevelopment.com/",
+      "linkLabel": "Trunk Based Development: la guía sobre desarrollo basado en tronco"
+    },
+    {
+      "text": "Aprende a usar una herramienta de búsqueda en código como ripgrep en vez de abrir archivo por archivo a mano.",
+      "explanation": "Buscar un texto o una función en un proyecto con cientos de archivos a mano es lento y poco fiable. Una herramienta como ripgrep busca en todo el proyecto en milisegundos y respeta automáticamente el .gitignore, evitando perder tiempo con resultados de carpetas que ni siquiera forman parte del código real.",
+      "link": "https://github.com/BurntSushi/ripgrep",
+      "linkLabel": "GitHub: ripgrep, el buscador de código rápido"
+    },
+    {
+      "text": "Si publicas una API propia, pon un límite al número de peticiones que puede hacer un mismo cliente en poco tiempo.",
+      "explanation": "Sin ese límite (rate limiting), un error en el código de quien consume tu API, o directamente un abuso deliberado, puede saturar tu servidor y afectar a todos los demás usuarios a la vez. OWASP incluye la falta de límites de recursos entre los riesgos más comunes de seguridad en APIs.",
+      "link": "https://owasp.org/API-Security/editions/2023/en/0xa4-unrestricted-resource-consumption/",
+      "linkLabel": "OWASP API Security: consumo de recursos sin restricción"
+    },
+    {
+      "text": "Nombra tus commits y tus ramas de Git siguiendo un prefijo consistente, como feat/, fix/ o chore/.",
+      "explanation": "Estos prefijos permiten generar automáticamente un registro de cambios y filtrar rápidamente el historial por tipo de cambio, además de dejar claro antes de abrir una rama o un commit qué clase de trabajo contiene, sin tener que leer todo el mensaje.",
+      "link": "https://www.conventionalcommits.org/",
+      "linkLabel": "Conventional Commits: la especificación"
+    }
+  ]
+}

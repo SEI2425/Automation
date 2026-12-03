@@ -769,6 +769,17 @@
       ],
       "correct": 0,
       "explanation": "key=len ordena por longitud de palabra, y reverse=True invierte el orden a descendente: banana (6), kiwi (4) y fig (3)."
+    },
+    {
+      "q": "¿Qué imprime la segunda llamada a agregar(2)?",
+      "opts": [
+        "[1, 2]",
+        "[2]",
+        "[1]",
+        "Error"
+      ],
+      "correct": 0,
+      "explanation": "El valor por defecto de una lista se crea una sola vez cuando se define la función, no en cada llamada; ambas llamadas comparten la misma lista, así que los valores se acumulan: primero queda [1] y después [1, 2]."
     }
   ],
   "javascript": [
@@ -1541,6 +1552,17 @@
       ],
       "correct": 0,
       "explanation": "every() devuelve true solo si todos los elementos del array cumplen la condición dada; los tres números son mayores que 0."
+    },
+    {
+      "q": "¿Qué imprime este código?\nconst arr = new Array(3);\nconsole.log(arr.length);\nconsole.log(arr[0]);",
+      "opts": [
+        "3\nundefined",
+        "0\nundefined",
+        "3\n0",
+        "Error"
+      ],
+      "correct": 0,
+      "explanation": "new Array(3) crea un array disperso (sparse) con longitud 3 pero sin ningún elemento real asignado, así que acceder a arr[0] da undefined aunque length ya valga 3."
     }
   ],
   "typescript": [
@@ -2313,6 +2335,17 @@
       ],
       "correct": 0,
       "explanation": "Una función con tipo de retorno void indica que no se espera usar su valor devuelto; el tipo de x es void, aunque en tiempo de ejecución valga undefined."
+    },
+    {
+      "q": "¿Qué ocurre al intentar compilar este código?\ninterface Persona { nombre: string; edad: number; }\ntype Valor = Persona[\"edad\"];\nconst x: Valor = \"treinta\";",
+      "opts": [
+        "Error de compilación, porque Valor es number y \"treinta\" es un string",
+        "Compila sin problemas",
+        "x queda undefined",
+        "Solo falla en tiempo de ejecución, no al compilar"
+      ],
+      "correct": 0,
+      "explanation": "Persona[\"edad\"] es un tipo de acceso indexado que extrae el tipo exacto de esa propiedad (number); asignarle un string como \"treinta\" no cumple ese tipo, así que TypeScript lo rechaza al compilar."
     }
   ],
   "java": [
@@ -3085,6 +3118,17 @@
       ],
       "correct": 0,
       "explanation": "La precedencia de operadores evalúa primero % y *: 10 % 3 da 1 y 2 * 3 da 6; la suma final 1 + 6 da 7."
+    },
+    {
+      "q": "¿Qué imprime este código?\nint[] nums = {1, 2, 3};\nfor (int n : nums) {\n    n = n * 10;\n}\nSystem.out.println(nums[0]);",
+      "opts": [
+        "1",
+        "10",
+        "30",
+        "Error de compilación"
+      ],
+      "correct": 0,
+      "explanation": "En un bucle for-each sobre un array de primitivos, la variable n es una copia local de cada elemento; modificarla dentro del bucle no cambia el array original, así que nums[0] sigue siendo 1."
     }
   ],
   "kotlin": [
@@ -3857,6 +3901,17 @@
       ],
       "correct": 0,
       "explanation": "count con una condición cuenta cuántos elementos la cumplen; solo 2 y 4 son pares, así que el resultado es 2."
+    },
+    {
+      "q": "¿Qué ocurre al ejecutar este código?\nfun dividir(a: Int, b: Int): Int {\n    require(b != 0) { \"b no puede ser cero\" }\n    return a / b\n}\nprintln(dividir(10, 0))",
+      "opts": [
+        "Lanza una IllegalArgumentException con el mensaje \"b no puede ser cero\"",
+        "Imprime \"b no puede ser cero\" y continúa",
+        "Devuelve 0",
+        "Error de compilación"
+      ],
+      "correct": 0,
+      "explanation": "require() lanza una IllegalArgumentException con el mensaje indicado en cuanto su condición es falsa, deteniendo la función antes de llegar a ejecutar la división."
     }
   ],
   "sql": [
@@ -4629,6 +4684,17 @@
       ],
       "correct": 0,
       "explanation": "IS NOT NULL filtra las filas donde esa columna tiene algún valor, excluyendo las que no tienen ningún precio asignado."
+    },
+    {
+      "q": "¿Qué diferencia práctica tiene el operador 'IS DISTINCT FROM' frente a '<>' al comparar dos columnas que pueden contener NULL?",
+      "opts": [
+        "IS DISTINCT FROM trata dos NULL como iguales, en vez de devolver NULL como hace <>",
+        "IS DISTINCT FROM es exactamente igual que <>, solo cambia la sintaxis",
+        "IS DISTINCT FROM solo funciona con columnas numéricas",
+        "IS DISTINCT FROM elimina automáticamente las filas con NULL"
+      ],
+      "correct": 0,
+      "explanation": "IS DISTINCT FROM compara tratando a NULL como un valor comparable consigo mismo, por lo que siempre da verdadero o falso; en cambio, <> devuelve NULL en cuanto cualquiera de los dos valores comparados es NULL."
     }
   ],
   "git": [
@@ -5401,6 +5467,17 @@
       ],
       "correct": 0,
       "explanation": "git diff --staged (o --cached) muestra las diferencias entre el último commit y lo que ya está preparado con git add, a diferencia de git diff sin opciones."
+    },
+    {
+      "q": "¿Qué hace esta búsqueda con la opción -S de git log?\ngit log -S\"API_KEY\" --oneline",
+      "opts": [
+        "Busca en todo el historial los commits que añadieron o quitaron esa cadena exacta de texto en el código",
+        "Busca commits cuyo mensaje contiene la palabra API_KEY",
+        "Elimina del historial cualquier commit que contenga esa cadena",
+        "Muestra solo el commit más reciente que tocó el archivo actual"
+      ],
+      "correct": 0,
+      "explanation": "La búsqueda 'pickaxe' (-S) de git log recorre todo el historial buscando los commits en los que el número de apariciones de esa cadena exacta cambió, es decir, donde se añadió o se eliminó del código, sin mirar el mensaje del commit."
     }
   ],
   "htmlcss": [
@@ -6173,6 +6250,17 @@
       ],
       "correct": 0,
       "explanation": "object-fit: cover escala la imagen para cubrir todo el contenedor manteniendo su proporción original, recortando el sobrante si no coincide con las dimensiones exactas del contenedor."
+    },
+    {
+      "q": "¿Qué texto aparece antes de cada elemento de esta lista?\n<style>\n  ol { counter-reset: item; list-style: none; }\n  li::before {\n    counter-increment: item;\n    content: counter(item) \". \";\n  }\n</style>\n<ol><li>Pan</li><li>Leche</li></ol>",
+      "opts": [
+        "1. y 2. generados por el contador CSS, ya que list-style está desactivado",
+        "Ningún número, porque list-style: none elimina toda numeración",
+        "a. y b. en formato alfabético",
+        "El mismo número 1. repetido en ambos elementos"
+      ],
+      "correct": 0,
+      "explanation": "counter-reset inicializa el contador 'item' en el <ol>, y counter-increment lo aumenta en 1 cada vez que se genera un li::before; content: counter(item) muestra ese valor, dando 1. y 2. aunque list-style: none haya quitado la numeración nativa."
     }
   ],
   "bash": [
@@ -6945,6 +7033,17 @@
       ],
       "correct": 0,
       "explanation": "La opción -c de grep no muestra las líneas coincidentes, sino el número total de líneas que contienen el patrón buscado."
+    },
+    {
+      "q": "¿Qué hace '${!precios[@]}' en este bucle?\ndeclare -A precios=( [manzana]=2 [pera]=3 )\nfor clave in \"${!precios[@]}\"; do\n  echo \"$clave: ${precios[$clave]}\"\ndone",
+      "opts": [
+        "Devuelve las claves del array asociativo, para poder recorrerlas e indexar los valores",
+        "Devuelve los valores del array, ignorando las claves",
+        "Cuenta cuántos elementos tiene el array",
+        "Ordena las claves alfabéticamente antes de devolverlas"
+      ],
+      "correct": 0,
+      "explanation": "El prefijo ! delante del nombre de un array, como en ${!precios[@]}, devuelve la lista de claves (índices) en vez de los valores, lo que permite recorrer cada clave y usarla para acceder a su valor con ${precios[$clave]}."
     }
   ],
   "ia": [
@@ -7706,6 +7805,17 @@
       ],
       "correct": 0,
       "explanation": "Un modelo de pesos abiertos publica los parámetros ya entrenados para que cualquiera los descargue y ejecute donde quiera, independientemente de si el código de entrenamiento o los datos usados son también públicos."
+    },
+    {
+      "q": "¿Qué es el 'prompt caching' (o 'context caching') al usar un modelo de lenguaje mediante una API?",
+      "opts": [
+        "Una técnica que reutiliza el procesamiento ya hecho de una parte repetida del prompt entre varias peticiones, reduciendo coste y tiempo de respuesta",
+        "Un método para borrar automáticamente el historial de una conversación tras cada respuesta",
+        "Una forma de guardar las respuestas del modelo en una base de datos para no generarlas nunca más",
+        "Un límite de seguridad que impide que el modelo repita la misma respuesta dos veces"
+      ],
+      "correct": 0,
+      "explanation": "El prompt caching, ofrecido por varios proveedores de modelos de lenguaje, permite reutilizar el procesamiento ya hecho de una parte fija y repetida del prompt (como las instrucciones del sistema) entre distintas llamadas a la API, en lugar de volver a procesarla desde cero cada vez."
     }
   ]
 }

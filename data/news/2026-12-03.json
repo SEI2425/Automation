@@ -1,0 +1,65 @@
+{
+  "date": "2026-12-03",
+  "items": [
+    {
+      "tag": "Impacto",
+      "title": "Visa documenta un salto del 62% en los ataques a proveedores de pago impulsados por IA",
+      "url": "https://investor.visa.com/news/news-details/2026/Visa-Report-AI-Enabled-Fraud-and-Third-Party-Attacks-Are-Scaling-Worldwide/default.aspx",
+      "summary": "El informe semestral de amenazas de Visa, publicado el 17 de noviembre, concluye que la IA no crea categorías de fraude nuevas sino que acelera y afina las que ya existían. La compañía registra un aumento del 62% en los incidentes contra proveedores externos de pagos, que ya concentran el 56% de las credenciales de pago comprometidas detectadas en el primer semestre de 2026. El propio informe advierte de que agentes de IA cada vez más autónomos podrían automatizar cadenas de ataque completas en el futuro."
+    },
+    {
+      "tag": "Impacto",
+      "title": "John Deere compra la startup de visión artificial Orchard AI para vigilar cosechas árbol a árbol",
+      "url": "https://www.freshplaza.com/article/9894864/john-deere-acquires-orchard-ai-to-expand-crop-monitoring-technology/",
+      "summary": "John Deere anunció el 19 de noviembre la compra de Orchard AI (antes Orchard Robotics), cuyas cámaras montadas en vehículos agrícolas analizan cientos de imágenes por árbol para estimar el tamaño, el color y el volumen de la cosecha en huertos y viñedos. La empresa no ha hecho públicos los términos económicos del acuerdo. Deere planea integrar esos datos planta por planta con su propio equipo, como las pantallas de cabina y la pulverización dirigida, para automatizar decisiones que hasta ahora dependían de un muestreo manual."
+    },
+    {
+      "tag": "Impacto",
+      "title": "Egipto respalda la agricultura de precisión con IA en una conferencia africana sobre seguridad alimentaria",
+      "url": "https://wisevoter.com/world/2026/12/01/egypt-backs-ai-precision-farming-african-food-security",
+      "summary": "La autoridad egipcia de teledetección respaldó el uso de inteligencia artificial y agricultura de precisión durante la cuarta Conferencia Africana de Agricultura de Precisión, celebrada en Cairo del 1 al 3 de diciembre. El impulso coincide con un informe de la Comisión Europea que propone un piloto de 'coagricultor' con IA en 10.000 granjas europeas, aunque un investigador de la Universidad de Wageningen critica que el plan presta poca atención a la mejora vegetal y que la falta de intercambio de datos sigue frenando su alcance real."
+    },
+    {
+      "tag": "Impacto",
+      "title": "El sistema GUARDIAN de la NASA detecta un tsunami 32 minutos antes que los sensores tradicionales",
+      "url": "https://www.jpl.nasa.gov/news/see-nasas-guardian-catch-a-tsunami/",
+      "summary": "GUARDIAN Scout, la extensión con IA del sistema GUARDIAN del Laboratorio de Propulsión a Chorro de la NASA, detecta automáticamente las perturbaciones que un terremoto o un tsunami provocan en la ionosfera a partir de señales GPS. Durante un terremoto frente a Kamchatka en marzo de 2026, el sistema avisó a Hawái 32 minutos antes de que lo hicieran los mareógrafos tradicionales. La propia NASA aclara que sigue siendo un sistema de investigación en desarrollo, que todavía no sustituye a los centros oficiales de alerta de tsunamis."
+    },
+    {
+      "tag": "Impacto",
+      "title": "Una app con IA de Harvard reduce un 72% las correcciones que necesitan las personas ciegas para orientarse",
+      "url": "https://www.digitaltrends.com/cool-tech/harvard-developers-have-made-an-ai-app-to-help-visually-impaired-users-navigate/",
+      "summary": "Investigadores de la Escuela de Ingeniería y Ciencias Aplicadas de Harvard presentaron el 25 de agosto Mobilio, una aplicación que combina los sensores del teléfono con IA para guiar a personas ciegas o con baja visión por una ruta y entre obstáculos. En una prueba con 14 voluntarios del Carroll Center for the Blind de Newton (Massachusetts), usar Mobilio junto a un bastón redujo un 13% el tiempo de navegación y un 72% las correcciones verbales frente a guiarse solo con Google Maps y el bastón. El estudio, publicado en Nature Biomedical Engineering, reconoce que se trata de un trabajo experimental con una muestra todavía pequeña."
+    },
+    {
+      "tag": "Interactivo",
+      "title": "Anthropic Prompt Engineering Interactive Tutorial: aprende a escribir mejores instrucciones para la IA",
+      "url": "https://github.com/anthropics/prompt-eng-interactive-tutorial",
+      "summary": "Este tutorial gratuito y oficial de Anthropic enseña a escribir mejores instrucciones (prompts) para un modelo de IA mediante cuadernos interactivos, con capítulos sobre la estructura de un prompt, el uso de roles, delimitadores y el formato de la salida. Cada capítulo incluye ejercicios con solución para practicar la técnica explicada, sin necesidad de pagar nada ni crear una cuenta especial."
+    },
+    {
+      "tag": "Interactivo",
+      "title": "Mode SQL Tutorial: aprende SQL con un editor de consultas real en el navegador",
+      "url": "https://mode.com/sql-tutorial/",
+      "summary": "Este tutorial gratuito de SQL cubre desde las consultas básicas hasta las funciones de agregación, GROUP BY y los distintos tipos de JOIN, con un editor de consultas integrado para ejecutar cada ejemplo directamente sobre datos reales. No pide tarjeta de pago ni crear una cuenta para seguir todo el contenido."
+    },
+    {
+      "tag": "Interactivo",
+      "title": "LearnShell.org: aprende Bash y la terminal con ejercicios que se corrigen al instante",
+      "url": "https://www.learnshell.org/",
+      "summary": "Esta plataforma gratuita enseña programación en Bash y el uso de la terminal Unix/Linux con lecciones cortas seguidas de un objetivo práctico que se comprueba automáticamente en el propio navegador. Está pensada tanto para quien nunca ha abierto una terminal como para quien ya conoce lo básico y quiere repasar scripts algo más avanzados."
+    },
+    {
+      "tag": "Curso",
+      "title": "javascript.info: el tutorial moderno y gratuito para dominar JavaScript a fondo",
+      "url": "https://javascript.info/",
+      "summary": "Este tutorial gratuito y muy detallado cubre JavaScript desde los fundamentos hasta temas avanzados como la asincronía, las clases y el DOM, con explicaciones centradas en entender bien el propio lenguaje. Cada capítulo incluye tareas con solución para practicar, y todo el contenido se lee online sin coste, salvo la versión descargable en PDF."
+    },
+    {
+      "tag": "Interactivo",
+      "title": "CSSBattle: compite escribiendo el CSS más corto posible para replicar una imagen",
+      "url": "https://cssbattle.dev/",
+      "summary": "Este juego gratuito propone reproducir una imagen objetivo escribiendo el código CSS más corto posible, con retos diarios y clasificaciones para comparar tu solución con la de otros jugadores. No pide registro para empezar a jugar, y es una forma distinta de dominar selectores y propiedades de CSS compitiendo por la puntuación."
+    }
+  ]
+}
