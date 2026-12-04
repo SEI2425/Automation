@@ -780,6 +780,17 @@
       ],
       "correct": 0,
       "explanation": "El valor por defecto de una lista se crea una sola vez cuando se define la función, no en cada llamada; ambas llamadas comparten la misma lista, así que los valores se acumulan: primero queda [1] y después [1, 2]."
+    },
+    {
+      "q": "¿Qué devuelve la expresión `list(range(2, 10, 3))` en Python?",
+      "opts": [
+        "[2, 5, 8]",
+        "[2, 5, 8, 11]",
+        "[2, 3, 4, 5, 6, 7, 8, 9]",
+        "[3, 6, 9]"
+      ],
+      "correct": 0,
+      "explanation": "range(inicio, fin, paso) genera números desde 2 hasta antes de 10, sumando 3 cada vez: 2, 5 y 8; el 11 ya supera el límite de 10 y no se incluye."
     }
   ],
   "javascript": [
@@ -1563,6 +1574,17 @@
       ],
       "correct": 0,
       "explanation": "new Array(3) crea un array disperso (sparse) con longitud 3 pero sin ningún elemento real asignado, así que acceder a arr[0] da undefined aunque length ya valga 3."
+    },
+    {
+      "q": "¿Qué valor imprime `console.log(typeof undefined)` en JavaScript?",
+      "opts": [
+        "\"undefined\"",
+        "\"object\"",
+        "undefined",
+        "\"null\""
+      ],
+      "correct": 0,
+      "explanation": "El operador typeof siempre devuelve una cadena de texto describiendo el tipo; para un valor undefined, esa cadena es exactamente \"undefined\" (a diferencia de typeof null, que da \"object\")."
     }
   ],
   "typescript": [
@@ -2346,6 +2368,17 @@
       ],
       "correct": 0,
       "explanation": "Persona[\"edad\"] es un tipo de acceso indexado que extrae el tipo exacto de esa propiedad (number); asignarle un string como \"treinta\" no cumple ese tipo, así que TypeScript lo rechaza al compilar."
+    },
+    {
+      "q": "¿Qué hace el modificador 'readonly' aplicado a una propiedad de una interfaz en TypeScript?",
+      "opts": [
+        "Impide reasignar esa propiedad después de crear el objeto, solo en tiempo de compilación",
+        "Hace que la propiedad sea privada en tiempo de ejecución",
+        "Convierte la propiedad en una constante global",
+        "Elimina la propiedad del objeto al compilar"
+      ],
+      "correct": 0,
+      "explanation": "readonly es una comprobación que hace el compilador de TypeScript; impide reasignar esa propiedad después de la creación del objeto, pero no genera ninguna protección real en el JavaScript compilado, donde se podría modificar igual."
     }
   ],
   "java": [
@@ -3129,6 +3162,17 @@
       ],
       "correct": 0,
       "explanation": "En un bucle for-each sobre un array de primitivos, la variable n es una copia local de cada elemento; modificarla dentro del bucle no cambia el array original, así que nums[0] sigue siendo 1."
+    },
+    {
+      "q": "¿Qué palabra clave de Java se usa para indicar que una clase no puede tener subclases?",
+      "opts": [
+        "final",
+        "static",
+        "abstract",
+        "sealed"
+      ],
+      "correct": 0,
+      "explanation": "La palabra clave 'final' aplicada a una clase impide que cualquier otra clase la extienda; 'sealed', introducida en Java 17, sí permite herencia pero solo a clases explícitamente permitidas."
     }
   ],
   "kotlin": [
@@ -3912,6 +3956,17 @@
       ],
       "correct": 0,
       "explanation": "require() lanza una IllegalArgumentException con el mensaje indicado en cuanto su condición es falsa, deteniendo la función antes de llegar a ejecutar la división."
+    },
+    {
+      "q": "En Kotlin, ¿qué palabra clave hay que añadir a una clase para que SÍ se pueda heredar de ella, ya que por defecto está prohibido?",
+      "opts": [
+        "open",
+        "sealed",
+        "final",
+        "public"
+      ],
+      "correct": 0,
+      "explanation": "A diferencia de Java, en Kotlin todas las clases son 'final' (no heredables) por defecto; hay que marcarlas explícitamente como 'open' para permitir que otras clases las extiendan."
     }
   ],
   "sql": [
@@ -4695,6 +4750,17 @@
       ],
       "correct": 0,
       "explanation": "IS DISTINCT FROM compara tratando a NULL como un valor comparable consigo mismo, por lo que siempre da verdadero o falso; en cambio, <> devuelve NULL en cuanto cualquiera de los dos valores comparados es NULL."
+    },
+    {
+      "q": "¿Qué hace la restricción UNIQUE aplicada a una columna en SQL?",
+      "opts": [
+        "Impide que dos filas tengan el mismo valor en esa columna",
+        "Obliga a que la columna nunca sea NULL",
+        "Convierte la columna en la clave primaria automáticamente",
+        "Ordena automáticamente la tabla por esa columna"
+      ],
+      "correct": 0,
+      "explanation": "La restricción UNIQUE garantiza que no haya dos filas con el mismo valor en esa columna, aunque a diferencia de la clave primaria, sí permite un valor NULL (en la mayoría de motores, solo una vez)."
     }
   ],
   "git": [
@@ -5478,6 +5544,17 @@
       ],
       "correct": 0,
       "explanation": "La búsqueda 'pickaxe' (-S) de git log recorre todo el historial buscando los commits en los que el número de apariciones de esa cadena exacta cambió, es decir, donde se añadió o se eliminó del código, sin mirar el mensaje del commit."
+    },
+    {
+      "q": "¿Qué diferencia hay entre 'git fetch' y 'git pull'?",
+      "opts": [
+        "git fetch descarga los cambios remotos sin fusionarlos; git pull los descarga y los fusiona automáticamente",
+        "git fetch sube cambios locales al remoto; git pull los descarga",
+        "No hay ninguna diferencia, son sinónimos",
+        "git pull solo funciona en la rama main"
+      ],
+      "correct": 0,
+      "explanation": "git fetch actualiza las referencias remotas locales sin tocar tu rama actual, mientras que git pull es un atajo que hace ese fetch y a continuación fusiona (o rebasa) automáticamente los cambios en tu rama."
     }
   ],
   "htmlcss": [
@@ -6261,6 +6338,17 @@
       ],
       "correct": 0,
       "explanation": "counter-reset inicializa el contador 'item' en el <ol>, y counter-increment lo aumenta en 1 cada vez que se genera un li::before; content: counter(item) muestra ese valor, dando 1. y 2. aunque list-style: none haya quitado la numeración nativa."
+    },
+    {
+      "q": "¿Qué hace la propiedad CSS 'overflow: hidden' en un contenedor?",
+      "opts": [
+        "Oculta cualquier contenido del elemento que se desborde fuera de su caja",
+        "Oculta por completo el elemento, como display: none",
+        "Añade una barra de desplazamiento siempre visible",
+        "Hace invisible el texto pero mantiene las imágenes"
+      ],
+      "correct": 0,
+      "explanation": "overflow: hidden recorta y oculta cualquier contenido que sobresalga de los límites del elemento, sin añadir barras de desplazamiento ni afectar a si el propio elemento es visible."
     }
   ],
   "bash": [
@@ -7044,6 +7132,17 @@
       ],
       "correct": 0,
       "explanation": "El prefijo ! delante del nombre de un array, como en ${!precios[@]}, devuelve la lista de claves (índices) en vez de los valores, lo que permite recorrer cada clave y usarla para acceder a su valor con ${precios[$clave]}."
+    },
+    {
+      "q": "¿Qué hace el comando 'chmod +x script.sh' en Bash?",
+      "opts": [
+        "Da permiso de ejecución al archivo script.sh",
+        "Cambia el propietario del archivo a root",
+        "Elimina todos los permisos del archivo",
+        "Convierte el archivo en un enlace simbólico"
+      ],
+      "correct": 0,
+      "explanation": "chmod +x añade el permiso de ejecución (execute) al archivo indicado, necesario para poder correr un script directamente como ./script.sh en lugar de pasarlo como argumento a bash."
     }
   ],
   "ia": [
@@ -7816,6 +7915,17 @@
       ],
       "correct": 0,
       "explanation": "El prompt caching, ofrecido por varios proveedores de modelos de lenguaje, permite reutilizar el procesamiento ya hecho de una parte fija y repetida del prompt (como las instrucciones del sistema) entre distintas llamadas a la API, en lugar de volver a procesarla desde cero cada vez."
+    },
+    {
+      "q": "¿Qué significa que un modelo de IA sea 'multimodal'?",
+      "opts": [
+        "Que puede recibir y/o generar más de un tipo de contenido, como texto, imágenes o audio, no solo texto",
+        "Que puede ejecutarse en varios ordenadores a la vez",
+        "Que tiene varias versiones distintas con el mismo nombre",
+        "Que solo funciona con varios idiomas distintos"
+      ],
+      "correct": 0,
+      "explanation": "Un modelo multimodal combina distintos tipos de datos (texto, imagen, audio, vídeo) tanto en lo que puede recibir de entrada como en lo que puede generar, en contraste con un modelo que solo trabaja con texto."
     }
   ]
 }

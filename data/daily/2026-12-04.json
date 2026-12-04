@@ -1,0 +1,87 @@
+{
+  "date": "2026-12-04",
+  "questions": [
+    {
+      "type": "identify",
+      "lang": "Python",
+      "question": "¿Qué imprime este código?",
+      "code": "palabras = [\"uno\", \"dos\", \"tres\"]\nprint(\"-\".join(palabras))",
+      "options": ["uno-dos-tres", "uno dos tres", "['uno', 'dos', 'tres']", "Error de sintaxis"],
+      "correct": 0,
+      "hint": "join() une los elementos de una lista de texto usando la cadena como separador.",
+      "explanation": "\"-\".join(palabras) coloca el guion entre cada elemento de la lista, uniendo 'uno', 'dos' y 'tres' en un único texto: 'uno-dos-tres'."
+    },
+    {
+      "type": "complete",
+      "lang": "JavaScript",
+      "question": "¿Qué método falta para rellenar el texto con ceros a la izquierda hasta 3 caracteres?",
+      "code": "const codigo = \"7\";\nconsole.log(codigo.____(3, \"0\")); // \"007\"",
+      "options": ["padStart", "padEnd", "repeat", "trim"],
+      "correct": 0,
+      "hint": "Necesitas rellenar por el lado izquierdo del texto, no por el derecho.",
+      "explanation": "padStart(longitud, relleno) añade el carácter de relleno al principio del texto hasta alcanzar la longitud indicada; aquí convierte '7' en '007'."
+    },
+    {
+      "type": "identify",
+      "lang": "TypeScript",
+      "question": "¿Qué imprime este código?",
+      "code": "const edades: Record<string, number> = { ana: 30, leo: 25 };\nconsole.log(edades[\"leo\"]);",
+      "options": ["25", "30", "undefined", "Error de compilación"],
+      "correct": 0,
+      "hint": "Record<string, number> describe un objeto cuyas claves son texto y cuyos valores son números.",
+      "explanation": "Record<string, number> solo describe la forma del objeto; edades[\"leo\"] accede normalmente a la propiedad 'leo', cuyo valor es 25."
+    },
+    {
+      "type": "identify",
+      "lang": "SQL",
+      "question": "¿Qué hace esta instrucción?",
+      "code": "DELETE FROM customers\nWHERE last_order_date < '2020-01-01';",
+      "options": ["Elimina los clientes cuyo último pedido fue antes del 1 de enero de 2020", "Elimina la columna last_order_date de la tabla", "Actualiza la fecha de los clientes antiguos a 2020-01-01", "Selecciona los clientes antiguos sin borrar nada"],
+      "correct": 0,
+      "hint": "DELETE FROM borra filas completas que cumplen la condición del WHERE.",
+      "explanation": "DELETE FROM customers borra por completo las filas de la tabla customers cuya fecha de último pedido sea anterior al 1 de enero de 2020."
+    },
+    {
+      "type": "identify",
+      "lang": "Git",
+      "question": "¿Qué hace el comando 'git clean -n'?",
+      "code": "git clean -n",
+      "options": ["Muestra qué archivos sin seguimiento se borrarían, sin borrar nada todavía", "Borra inmediatamente todos los archivos sin seguimiento", "Crea una nueva rama limpia sin historial", "Elimina las ramas ya fusionadas"],
+      "correct": 0,
+      "hint": "La opción -n significa 'dry run': simula la acción sin ejecutarla de verdad.",
+      "explanation": "git clean -n (dry run) solo muestra una lista de los archivos sin seguimiento que se borrarían con git clean, sin eliminar nada realmente, lo que permite revisar antes de usar -f para borrarlos de verdad."
+    }
+  ],
+  "tips": [
+    {
+      "text": "Si tu programa maneja dinero, nunca uses números de coma flotante para los céntimos: usa enteros o un tipo Decimal.",
+      "explanation": "Los números de coma flotante no pueden representar con exactitud casi ninguna cantidad decimal, y esos pequeños errores de redondeo se acumulan en cálculos financieros hasta producir diferencias de céntimos reales. Un tipo Decimal, o trabajar directamente en céntimos como enteros, evita ese problema por completo.",
+      "link": "https://docs.python.org/3/library/decimal.html",
+      "linkLabel": "Documentación oficial de Python: el módulo decimal"
+    },
+    {
+      "text": "Antes de subir una imagen a tu proyecto web, comprime o redimensiona el archivo.",
+      "explanation": "Una foto de varios megabytes sin optimizar puede multiplicar el tiempo de carga de una página, sobre todo en una conexión móvil, aunque en tu propio ordenador con fibra apenas lo notes. Herramientas de compresión gratuitas reducen el peso del archivo sin que se note apenas la diferencia visual.",
+      "link": "https://web.dev/articles/optimize-lcp",
+      "linkLabel": "web.dev: guía para optimizar el tiempo de carga de imágenes"
+    },
+    {
+      "text": "Al comparar dos textos ignorando mayúsculas y minúsculas, normaliza los dos lados con lower() o toLowerCase(), no solo uno.",
+      "explanation": "Comparar un texto ya convertido a minúsculas contra otro que sigue con sus mayúsculas originales nunca va a coincidir, aunque a simple vista ambos 'digan lo mismo'. Es un error muy común al validar lo que escribe un usuario, como un nombre de usuario o un correo electrónico.",
+      "link": "https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/String/toLowerCase",
+      "linkLabel": "MDN: String.prototype.toLowerCase()"
+    },
+    {
+      "text": "No olvides escribir 'await' delante de una llamada a una función asíncrona cuyo resultado necesitas usar.",
+      "explanation": "Sin 'await', tu código sigue ejecutándose de inmediato con una Promise pendiente en la mano en lugar del valor final, y cualquier intento de usar ese resultado falla o da un dato sin sentido. Es uno de los errores silenciosos más comunes al empezar con código asíncrono en JavaScript.",
+      "link": "https://developer.mozilla.org/en-US/docs/Learn_web_development/Extensions/Async_JS/Promises",
+      "linkLabel": "MDN: introducción a las Promises en JavaScript"
+    },
+    {
+      "text": "Si vas a dejar un proceso largo corriendo en un servidor remoto, usa 'tmux' o 'screen' en lugar de confiar en que la terminal se quede abierta.",
+      "explanation": "Si se corta la conexión SSH o cierras la terminal por accidente, un proceso normal se cancela junto con la sesión y puedes perder horas de trabajo ya avanzado. Un multiplexor de terminal como tmux sigue ejecutando tu proceso en segundo plano aunque te desconectes, y puedes volver a conectarte más tarde para ver cómo va.",
+      "link": "https://github.com/tmux/tmux/wiki",
+      "linkLabel": "tmux: wiki oficial del proyecto"
+    }
+  ]
+}

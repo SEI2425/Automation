@@ -1,1 +1,1 @@
-Hoy la IA aparece en el campo, contra el fraude y hasta en las alertas de tsunami, y hay cinco sitios nuevos para practicar código. La imagen trae lo más destacado del día y el tip; para verlo todo entra en [Abrir PilaPila News](<https://sei2425.github.io/Automation/>).
+Hoy el repaso trae criptografía poscuántica, un zero-day médico hallado por agentes de IA y nuevos retos de Git, Java y Kotlin. La imagen de arriba resume lo esencial del día, y en la web está todo completo. [Abrir PilaPila News](<https://sei2425.github.io/Automation/>)

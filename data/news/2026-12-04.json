@@ -1,0 +1,65 @@
+{
+  "date": "2026-12-04",
+  "items": [
+    {
+      "tag": "Impacto",
+      "title": "Un estudio de Harvard halla que la IA identifica casi todos los mensajes urgentes de pacientes en el portal del hospital",
+      "url": "https://medicalxpress.com/news/2026-12-ai-tools-hospitals-urgent-patient.html",
+      "summary": "Investigadores de Mass General Brigham probaron seis modelos de lenguaje con 1.303 mensajes reales de pacientes, publicados en npj Digital Medicine el 3 de diciembre. Cuatro de los seis modelos detectaron correctamente al menos 97 de cada 100 mensajes que los médicos consideraban urgentes, y los modelos alojados en los propios servidores del hospital rindieron igual que los comerciales en la nube. El sistema todavía no se usa en la práctica clínica real."
+    },
+    {
+      "tag": "Impacto",
+      "title": "La investigación de Anthropic sobre criptografía reabre el debate sobre la seguridad poscuántica y lleva al Congreso de EEUU a pedir explicaciones",
+      "url": "https://www.defenseone.com/threats/2026/12/anthropic-research-raises-questions-about-security-post-quantum-encryption/417494/",
+      "summary": "Anthropic publicó el 1 de diciembre cuatro artículos sobre criptografía basada en retículos que señalan un posible ataque teórico contra los problemas matemáticos detrás de dos estándares poscuánticos del NIST. Otros criptógrafos, citados por CIO y CSO, discrepan sobre la gravedad real del hallazgo y afirman que ninguno de los dos estándares queda roto en la práctica. Un comité de la Cámara de Representantes de EEUU ha pedido ya informes confidenciales a Anthropic y OpenAI sobre el riesgo de que la IA ayude a romper el cifrado actual."
+    },
+    {
+      "tag": "Impacto",
+      "title": "Agentes de IA autónomos encuentran y explotan un fallo desconocido en un programa de imágenes médicas en solo 11 minutos",
+      "url": "https://thehackernews.com/2026/11/attackers-ai-agents-found-zero-day-in.html",
+      "summary": "Amazon reveló el 20 de noviembre que un atacante presuntamente vinculado a China usó agentes de IA autónomos, basados en el framework de código abierto Cairn, para localizar y explotar un fallo de día cero en MONAI Label, un servidor de anotación de imágenes médicas de código abierto. Según Amazon, los agentes pasaron de explorar la API a conseguir escritura de archivos en unos 11 minutos, y más tarde lograron acceso de administrador en un servidor universitario. La autenticación de MONAI Label viene desactivada por defecto, y no se ha reportado ninguna filtración de datos de pacientes."
+    },
+    {
+      "tag": "Impacto",
+      "title": "Un tribunal de Quebec autoriza una demanda colectiva contra Google por anuncios con un deepfake del primer ministro Carney",
+      "url": "https://www.cbc.ca/news/canada/montreal/class-action-lawsuit-google-carney-deepfakes-cryptocurrency-9.7443779",
+      "summary": "El Tribunal Superior de Quebec autorizó el 17 de noviembre una demanda colectiva contra Google por alojar anuncios en YouTube con vídeos falsificados con IA del primer ministro Mark Carney promocionando una estafa de criptomonedas. El demandante principal perdió 31.500 dólares canadienses tras ver uno de esos anuncios, y Google se defiende alegando que solo actúa como intermediario, sin responsabilidad sobre el contenido. El caso todavía debe resolverse en una vista posterior."
+    },
+    {
+      "tag": "Impacto",
+      "title": "Un estudio halla que el uso de IA generativa en hospitales de EEUU se ha más que duplicado en un año",
+      "url": "https://dailyaibrief.com/news/us-hospitals-generative-ai-adoption-2025-study-S8neNBOt",
+      "summary": "Un análisis publicado en Health Affairs Scholar, basado en datos de la encuesta de la Asociación Americana de Hospitales sobre 2.203 centros de agudos, encontró que el 81% de los hospitales de EEUU ya usaba IA en 2025 y el 77% usaba específicamente IA generativa. Esa cifra de IA generativa es más del doble que la registrada en 2024, lo que muestra una adopción mucho más rápida que la de otras tecnologías hospitalarias anteriores. El estudio no detalla qué tareas concretas resuelven esos sistemas en cada hospital."
+    },
+    {
+      "tag": "Interactivo",
+      "title": "W3Schools: tutorial interactivo de Git con editor en el navegador",
+      "url": "https://www.w3schools.com/git/",
+      "summary": "Este tutorial gratuito cubre los comandos básicos de Git (init, commit, branch, merge) con un editor 'Try it Yourself' en cada página para practicar sin instalar nada en tu propio ordenador. Cada capítulo incluye ejercicios cortos y un cuestionario de autoevaluación al final."
+    },
+    {
+      "tag": "Interactivo",
+      "title": "W3Schools: tutorial interactivo de Java con editor en el navegador",
+      "url": "https://www.w3schools.com/java/",
+      "summary": "Este tutorial gratuito cubre los fundamentos de Java (clases, tipos de datos, bucles, POO básica) con un editor integrado en cada página para escribir y ejecutar código sin instalar nada. Incluye ejercicios y un examen de certificación opcional de pago al terminar todo el temario."
+    },
+    {
+      "tag": "Interactivo",
+      "title": "Exercism: practica COBOL con ejercicios interactivos y mentoría gratuita",
+      "url": "https://exercism.org/tracks/cobol",
+      "summary": "Este recorrido gratuito de Exercism ofrece ejercicios del lenguaje COBOL, todavía muy usado en sistemas bancarios y administrativos antiguos, con corrección automática de tu código nada más enviarlo. Como en el resto de la plataforma, también puedes pedir mentoría gratuita de programadores voluntarios que comentan tu solución."
+    },
+    {
+      "tag": "Curso",
+      "title": "Codecademy: Learn Kotlin, el curso gratuito para dar tus primeros pasos en el lenguaje",
+      "url": "https://www.codecademy.com/learn/learn-kotlin",
+      "summary": "Este curso gratuito de Codecademy enseña los fundamentos de Kotlin (variables, tipos, funciones, clases) con lecciones cortas y ejercicios de código que se corrigen al instante en el navegador. Está pensado como primer contacto con el lenguaje, sin necesidad de instalar Android Studio."
+    },
+    {
+      "tag": "Curso",
+      "title": "Google: Machine Learning Crash Course, el curso gratuito con ejercicios interactivos sobre IA",
+      "url": "https://developers.google.com/machine-learning/crash-course",
+      "summary": "Este curso gratuito de Google explica los conceptos fundamentales del aprendizaje automático (regresión, clasificación, redes neuronales) combinando vídeos cortos con ejercicios y cuadernos de código interactivos que se ejecutan en el navegador. No hace falta pagar nada ni crear una cuenta especial de Google Cloud para seguirlo."
+    }
+  ]
+}
