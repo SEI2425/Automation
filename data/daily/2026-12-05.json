@@ -1,0 +1,87 @@
+{
+  "date": "2026-12-05",
+  "questions": [
+    {
+      "type": "identify",
+      "lang": "Python",
+      "code": "data = {\"x\": 10, \"y\": 20, \"z\": 30}\ntotal = sum(v for k, v in data.items() if k != \"y\")",
+      "question": "¿Qué contiene la variable total después de ejecutar este código?",
+      "options": ["40", "60", "30", "Error de sintaxis"],
+      "correct": 0,
+      "hint": "El filtro descarta el par cuya clave es 'y'.",
+      "explanation": "El generador recorre los pares clave-valor del diccionario y, al excluir la clave 'y', solo quedan los valores 10 y 30, cuya suma es 40."
+    },
+    {
+      "type": "complete",
+      "lang": "JavaScript",
+      "code": "const palabras = [\"hola mundo\", \"adios\"];\nconst letras = palabras.____(p => p.split(\" \"));\nconsole.log(letras); // [\"hola\", \"mundo\", \"adios\"]",
+      "question": "¿Qué método falta para que el array quede aplanado en un único nivel?",
+      "options": ["flatMap", "map", "filter", "forEach"],
+      "correct": 0,
+      "hint": "Necesitas transformar cada elemento en un array y luego aplanar un nivel automáticamente.",
+      "explanation": "flatMap() aplica la función a cada elemento y aplana un nivel el resultado, por lo que las dos palabras de 'hola mundo' quedan sueltas junto a 'adios'; map() dejaría un array anidado dentro de otro."
+    },
+    {
+      "type": "identify",
+      "lang": "Kotlin",
+      "code": "fun main() {\n    val lista = listOf(3, 7, 1, 9)\n    val resultado = lista.maxByOrNull { it % 4 }\n    println(resultado)\n}",
+      "question": "¿Qué imprime este código?",
+      "options": ["3", "7", "9", "1"],
+      "correct": 0,
+      "hint": "maxByOrNull compara el resultado de aplicar la función a cada elemento, y en caso de empate se queda con el primero.",
+      "explanation": "El resto de dividir entre 4 da 3, 3, 1 y 1 respectivamente; como 3 es el valor más alto y aparece primero en el elemento 3, maxByOrNull devuelve ese elemento."
+    },
+    {
+      "type": "complete",
+      "lang": "SQL",
+      "code": "SELECT name, score,\n       ____() OVER (ORDER BY score DESC) AS percentil\nFROM students;",
+      "question": "Completa la consulta para calcular la posición relativa (entre 0 y 1) de cada estudiante según su puntuación.",
+      "options": ["PERCENT_RANK", "COUNT", "SUM", "AVG"],
+      "correct": 0,
+      "hint": "Necesitas una función de ventana que calcule una posición relativa entre 0 y 1, no un total.",
+      "explanation": "PERCENT_RANK() OVER (ORDER BY ...) calcula la posición relativa de cada fila dentro del conjunto ordenado, como un valor entre 0 y 1, a diferencia de funciones agregadas como COUNT, SUM o AVG."
+    },
+    {
+      "type": "identify",
+      "lang": "Bash",
+      "code": "for i in {1..5}; do\n  if (( i % 2 == 0 )); then\n    continue\n  fi\n  echo \"$i\"\ndone",
+      "question": "¿Qué imprime este script?",
+      "options": ["1\n3\n5", "2\n4", "1\n2\n3\n4\n5", "Nada, porque {1..5} no es válido"],
+      "correct": 0,
+      "hint": "continue salta la iteración actual sin ejecutar el resto del cuerpo del bucle, aquí cuando i es par.",
+      "explanation": "El bucle recorre 1 a 5; cuando i es par, continue salta el echo de ese número, por lo que solo se imprimen los impares 1, 3 y 5."
+    }
+  ],
+  "tips": [
+    {
+      "text": "Aprende a resolver un conflicto de fusión de Git a mano, editando el archivo marcado con <<<<<<<, en lugar de depender siempre del botón de tu editor.",
+      "explanation": "Comprender esos marcadores te permite decidir con criterio qué versión del código conservar, en lugar de aceptar a ciegas lo que sugiere la interfaz, que a veces elige mal cuando ambos cambios son importantes. Es una habilidad que tarde o temprano necesitas en cualquier proyecto con más de una persona escribiendo código.",
+      "link": "https://docs.github.com/en/pull-requests/collaborating-with-pull-requests/addressing-merge-conflicts/resolving-a-merge-conflict-using-the-command-line",
+      "linkLabel": "GitHub Docs: resolver un conflicto de fusión desde la línea de comandos"
+    },
+    {
+      "text": "Nunca escribas una contraseña o un dato de pago en un formulario cuya página no use HTTPS.",
+      "explanation": "Sin cifrado, cualquier persona en la misma red puede leer esos datos mientras viajan hasta el servidor, igual que si los escribieras en una postal en lugar de un sobre cerrado. Los navegadores actuales ya avisan con un icono de 'no seguro' en la barra de direcciones cuando una página no usa HTTPS, una señal que conviene no ignorar nunca.",
+      "link": "https://developer.mozilla.org/en-US/docs/Web/Security/Transport_Layer_Security",
+      "linkLabel": "MDN: qué es TLS y por qué importa HTTPS"
+    },
+    {
+      "text": "Usa un multiplexor de terminal como tmux para que tu sesión siga trabajando aunque se corte la conexión SSH.",
+      "explanation": "Sin esto, cerrar por accidente la ventana de la terminal o perder la conexión a un servidor remoto mata también cualquier proceso que estuvieras ejecutando ahí, como una instalación larga o un servidor de pruebas. Con tmux puedes 'desconectarte' de la sesión y volver a conectarte más tarde exactamente donde la dejaste, desde el mismo ordenador o desde otro distinto.",
+      "link": "https://github.com/tmux/tmux/wiki/Getting-Started",
+      "linkLabel": "tmux: guía oficial para empezar"
+    },
+    {
+      "text": "Antes de abrir tu primer Pull Request en un proyecto en equipo, describe qué cambia y cómo probarlo, no solo pongas un título corto.",
+      "explanation": "Una descripción clara ahorra a quien revisa tu código tener que adivinar tu intención leyendo el diff entero, y reduce las rondas de preguntas antes de poder fusionar el cambio. Muchos proyectos incluso traen una plantilla automática con esas preguntas ya escritas, pensada para que no se te olvide ningún detalle importante.",
+      "link": "https://docs.github.com/en/communities/using-templates-to-encourage-useful-issues-and-pull-requests/creating-a-pull-request-template-for-your-repository",
+      "linkLabel": "GitHub Docs: plantillas de Pull Request"
+    },
+    {
+      "text": "Si la terminal te dice 'permission denied', comprueba primero con 'ls -l' quién es el propietario del archivo antes de ejecutar el comando con sudo.",
+      "explanation": "Muchos principiantes reaccionan a este error poniendo sudo delante del comando sin pensarlo, lo que a veces soluciona el síntoma pero crea archivos con el propietario equivocado y nuevos problemas de permisos más adelante. Revisar primero quién es el propietario y qué permisos tiene cada nivel de la ruta evita ese atajo arriesgado.",
+      "link": "https://www.redhat.com/sysadmin/linux-file-permissions-explained",
+      "linkLabel": "Red Hat: permisos de archivos en Linux explicados"
+    }
+  ]
+}

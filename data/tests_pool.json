@@ -791,6 +791,17 @@
       ],
       "correct": 0,
       "explanation": "range(inicio, fin, paso) genera números desde 2 hasta antes de 10, sumando 3 cada vez: 2, 5 y 8; el 11 ya supera el límite de 10 y no se incluye."
+    },
+    {
+      "q": "¿Qué imprime este código?\nnums = [1, 2, 3]\nnums *= 2\nprint(nums)",
+      "opts": [
+        "[1, 2, 3, 1, 2, 3]",
+        "[2, 4, 6]",
+        "[1, 2, 3]",
+        "Error"
+      ],
+      "correct": 0,
+      "explanation": "El operador *= sobre una lista repite sus elementos ese número de veces; multiplicar por 2 duplica la lista completa en lugar de multiplicar cada número por separado."
     }
   ],
   "javascript": [
@@ -1585,6 +1596,17 @@
       ],
       "correct": 0,
       "explanation": "El operador typeof siempre devuelve una cadena de texto describiendo el tipo; para un valor undefined, esa cadena es exactamente \"undefined\" (a diferencia de typeof null, que da \"object\")."
+    },
+    {
+      "q": "¿Qué imprime este código?\nconst user = { name: \"Ana\" };\nconst { name, age = 30 } = user;\nconsole.log(age);",
+      "opts": [
+        "30",
+        "undefined",
+        "Error",
+        "0"
+      ],
+      "correct": 0,
+      "explanation": "Como el objeto user no tiene la propiedad age, la desestructuración usa su valor por defecto, 30, en lugar de dejarla en undefined."
     }
   ],
   "typescript": [
@@ -2379,6 +2401,17 @@
       ],
       "correct": 0,
       "explanation": "readonly es una comprobación que hace el compilador de TypeScript; impide reasignar esa propiedad después de la creación del objeto, pero no genera ninguna protección real en el JavaScript compilado, donde se podría modificar igual."
+    },
+    {
+      "q": "¿Qué hace la sintaxis 'valor is string' como tipo de retorno en esta función?\nfunction esCadena(valor: unknown): valor is string {\n  return typeof valor === \"string\";\n}",
+      "opts": [
+        "Declara un type guard: si la función devuelve true, TypeScript reduce el tipo de 'valor' a string dentro de ese bloque",
+        "Convierte automáticamente 'valor' a string sin comprobar nada en tiempo de ejecución",
+        "Es un error de sintaxis porque 'is' no existe en TypeScript",
+        "Solo afecta a los comentarios del editor, no al comportamiento del compilador"
+      ],
+      "correct": 0,
+      "explanation": "Un type guard definido con 'is' le dice al compilador que, cuando la función devuelve true, el tipo del parámetro se reduce (narrows) al tipo indicado, lo que permite usar 'valor' como string en el código que sigue sin que el compilador se queje."
     }
   ],
   "java": [
@@ -3173,6 +3206,17 @@
       ],
       "correct": 0,
       "explanation": "La palabra clave 'final' aplicada a una clase impide que cualquier otra clase la extienda; 'sealed', introducida en Java 17, sí permite herencia pero solo a clases explícitamente permitidas."
+    },
+    {
+      "q": "¿Qué imprime este código?\nclass Contador {\n    static int total = 0;\n    Contador() { total++; }\n}\n\npublic class Main {\n    public static void main(String[] args) {\n        new Contador();\n        new Contador();\n        new Contador();\n        System.out.println(Contador.total);\n    }\n}",
+      "opts": [
+        "3",
+        "0",
+        "1",
+        "Error de compilación"
+      ],
+      "correct": 0,
+      "explanation": "Al ser 'static', la variable total pertenece a la clase y no a cada instancia; cada vez que se crea un nuevo Contador, el constructor incrementa esa misma variable compartida, por lo que tras crear tres objetos vale 3."
     }
   ],
   "kotlin": [
@@ -3967,6 +4011,17 @@
       ],
       "correct": 0,
       "explanation": "A diferencia de Java, en Kotlin todas las clases son 'final' (no heredables) por defecto; hay que marcarlas explícitamente como 'open' para permitir que otras clases las extiendan."
+    },
+    {
+      "q": "¿Qué función falta para separar la lista en pares e impares?\nval numeros = listOf(1, 2, 3, 4, 5)\nval (pares, impares) = numeros.____ { it % 2 == 0 }",
+      "opts": [
+        "partition",
+        "filter",
+        "groupBy",
+        "map"
+      ],
+      "correct": 0,
+      "explanation": "partition() recorre la lista y devuelve un par de listas: la primera con los elementos que cumplen la condición y la segunda con el resto, a diferencia de filter(), que solo devolvería una lista."
     }
   ],
   "sql": [
@@ -4761,6 +4816,17 @@
       ],
       "correct": 0,
       "explanation": "La restricción UNIQUE garantiza que no haya dos filas con el mismo valor en esa columna, aunque a diferencia de la clave primaria, sí permite un valor NULL (en la mayoría de motores, solo una vez)."
+    },
+    {
+      "q": "¿Qué hace el operador || en esta consulta?\nSELECT first_name, last_name\nFROM employees\nWHERE first_name || ' ' || last_name = 'Ana Gomez';",
+      "opts": [
+        "Concatena el nombre y el apellido en un único texto para compararlo",
+        "Compara si alguno de los dos campos coincide, como un OR lógico",
+        "Divide el nombre entre el apellido",
+        "Ordena los resultados alfabéticamente"
+      ],
+      "correct": 0,
+      "explanation": "En el estándar SQL, || es el operador de concatenación de cadenas de texto, no un operador lógico OR como en otros lenguajes; aquí une el nombre y el apellido con un espacio entre medio para compararlos con el texto completo."
     }
   ],
   "git": [
@@ -5555,6 +5621,17 @@
       ],
       "correct": 0,
       "explanation": "git fetch actualiza las referencias remotas locales sin tocar tu rama actual, mientras que git pull es un atajo que hace ese fetch y a continuación fusiona (o rebasa) automáticamente los cambios en tu rama."
+    },
+    {
+      "q": "Tienes una etiqueta creada con 'git tag v1.0'. ¿Qué comando usarías para ver el commit exacto al que apunta, junto a su mensaje y su diff?",
+      "opts": [
+        "git show v1.0",
+        "git branch v1.0",
+        "git clone v1.0",
+        "git status v1.0"
+      ],
+      "correct": 0,
+      "explanation": "git show v1.0 muestra la información completa del commit al que apunta esa etiqueta (autor, mensaje y diff), igual que si se pasara directamente el hash de ese commit."
     }
   ],
   "htmlcss": [
@@ -6349,6 +6426,17 @@
       ],
       "correct": 0,
       "explanation": "overflow: hidden recorta y oculta cualquier contenido que sobresalga de los límites del elemento, sin añadir barras de desplazamiento ni afectar a si el propio elemento es visible."
+    },
+    {
+      "q": "¿Cuándo se aplica el borde rojo en este código?\n<style>\n  input:invalid {\n    border: 2px solid red;\n  }\n</style>\n<input type=\"email\" required>",
+      "opts": [
+        "Cuando el valor escrito no tiene formato de correo válido, o el campo se deja vacío",
+        "Solo después de enviar el formulario",
+        "Siempre, desde que se carga la página",
+        "Nunca, porque :invalid no es una pseudo-clase real"
+      ],
+      "correct": 0,
+      "explanation": "La pseudo-clase :invalid se activa automáticamente en cuanto el valor del campo no cumple las reglas de validación del navegador, como el formato de email o el atributo required, sin esperar a que se envíe el formulario."
     }
   ],
   "bash": [
@@ -7143,6 +7231,17 @@
       ],
       "correct": 0,
       "explanation": "chmod +x añade el permiso de ejecución (execute) al archivo indicado, necesario para poder correr un script directamente como ./script.sh en lugar de pasarlo como argumento a bash."
+    },
+    {
+      "q": "¿Qué opción falta para que el bucle se repita mientras contador sea menor que 5?\ncontador=0\nwhile [ $contador ____ 5 ]; do\n  echo $contador\n  contador=$((contador + 1))\ndone",
+      "opts": [
+        "-lt",
+        "-eq",
+        "-gt",
+        "-ne"
+      ],
+      "correct": 0,
+      "explanation": "-lt comprueba si el primer número es menor que el segundo; el bucle se repite mientras contador sea menor que 5, imprimiendo 0, 1, 2, 3 y 4 antes de detenerse."
     }
   ],
   "ia": [
@@ -7926,6 +8025,17 @@
       ],
       "correct": 0,
       "explanation": "Un modelo multimodal combina distintos tipos de datos (texto, imagen, audio, vídeo) tanto en lo que puede recibir de entrada como en lo que puede generar, en contraste con un modelo que solo trabaja con texto."
+    },
+    {
+      "q": "En la generación de texto de un modelo de lenguaje, ¿qué controla el parámetro 'top-p' (o 'nucleus sampling')?",
+      "opts": [
+        "Limita la elección de la siguiente palabra al conjunto más pequeño de opciones cuya probabilidad acumulada supera el valor p",
+        "El número máximo de palabras que puede generar el modelo en total",
+        "Cuántas veces revisa el modelo su propia respuesta antes de mostrarla",
+        "El idioma en el que responde el modelo"
+      ],
+      "correct": 0,
+      "explanation": "Top-p restringe las palabras candidatas a las que, ordenadas de más a menos probables, acumulan entre todas una probabilidad de al menos p; dentro de ese conjunto reducido el modelo elige con algo de aleatoriedad, lo que ayuda a evitar respuestas repetitivas sin volverlas erráticas."
     }
   ]
 }

@@ -1,0 +1,65 @@
+{
+  "date": "2026-12-05",
+  "items": [
+    {
+      "tag": "Impacto",
+      "title": "Un informe de la OMS halla que casi tres de cada cuatro países de la UE ya usan IA para apoyar diagnósticos médicos",
+      "url": "https://www.who.int/malta/publications/i/item/WHO-EURO-2026-12707-52481-81471",
+      "summary": "La Organización Mundial de la Salud publicó en 2026 el primer informe centrado solo en los 27 países de la Unión Europea sobre el uso de inteligencia artificial en sus sistemas de salud, basado en una encuesta realizada entre junio de 2024 y marzo de 2025. El informe halla que casi tres de cada cuatro países ya usan IA para apoyar diagnósticos, sobre todo en imagen médica, y que un 81% ya involucra a distintos actores en la gobernanza de estas herramientas. La propia OMS advierte de que los estándares de responsabilidad legal cuando la IA se equivoca siguen siendo poco frecuentes entre los países encuestados."
+    },
+    {
+      "tag": "Impacto",
+      "title": "Unos estafadores clonan con IA la voz de un abogado y logran que un banco italiano transfiera 95 millones de euros",
+      "url": "https://www.techradar.com/pro/security/italys-top-bank-hit-by-an-ai-messaging-scam-which-cost-it-nearly-eur100-million",
+      "summary": "Según informó Reuters, unos estafadores enviaron primero un mensaje de WhatsApp fingiendo ser un antiguo presidente de Fideuram, la banca privada de Intesa Sanpaolo, y después llamaron por teléfono usando una voz clonada con IA de un abogado real para autorizar transferencias por unos 95 millones de euros a cuentas en el extranjero. El banco ya ha recuperado alrededor de 53 millones de euros, mientras la fiscalía de Milán investiga a al menos una persona residente fuera de Europa por fraude informático; el abogado cuya voz se imitó no participó en el engaño."
+    },
+    {
+      "tag": "Impacto",
+      "title": "Una IA de la Clínica Mayo detecta el cáncer de páncreas hasta tres años antes del diagnóstico habitual",
+      "url": "https://newsnetwork.mayoclinic.org/discussion/mayo-clinic-ai-detects-pancreatic-cancer-up-to-3-years-before-diagnosis-in-landmark-validation-study/",
+      "summary": "Investigadores de la Clínica Mayo probaron REDMOD, un modelo de IA que revisa escáneres de tomografía computarizada ya considerados normales, y encontró que detectó el 73% de los cánceres de páncreas diagnosticados después, con una antelación media de unos 16 meses, el doble que los radiólogos sin ayuda de la IA. La propia Clínica Mayo insiste en que REDMOD es todavía una herramienta de investigación, sin aprobación de las autoridades sanitarias de EEUU para uso clínico, y que haría falta probarla en poblaciones más amplias antes de usarla para cribado."
+    },
+    {
+      "tag": "Lanzamiento",
+      "title": "Anthropic lanza Claude Haiku 5.5 con una rebaja de hasta el 90% en el precio de su API",
+      "url": "https://www.techrepublic.com/article/news-anthropic-claude-haiku-5-5-api-pricing/",
+      "summary": "Anthropic presentó el 7 de octubre Claude Haiku 5.5, su modelo más rápido y barato, con un precio de 0,10 dólares por millón de tokens de entrada para peticiones de hasta 100.000 tokens, una rebaja de hasta el 90% frente a Haiku 4.5. La propia empresa reconoce que su nuevo tokenizador necesita alrededor de un 30% más de tokens para procesar el mismo texto, lo que compensa parte del ahorro real frente al precio anterior."
+    },
+    {
+      "tag": "Lanzamiento",
+      "title": "Google amplía a 63 idiomas la traducción simultánea con IA de Google Meet",
+      "url": "https://workspaceupdates.googleblog.com/2026/10/real-time-speech-translation-in-google-Meet-expands-to-63-languages-with-automatic-language-detection.html",
+      "summary": "Google anunció el 22 de octubre que la traducción de voz en tiempo real de Gemini Live Translate en Google Meet pasa de cubrir solo cinco idiomas a 63, con detección automática del idioma que habla cada persona, disponible en web, móvil y en los propios dispositivos de hardware de Meet. La función se apoya en el mismo modelo que Google ya ofrece de forma general en su app de Google Translate para Android e iOS."
+    },
+    {
+      "tag": "Curso",
+      "title": "freeCodeCamp: certificación gratuita de aprendizaje automático con Python",
+      "url": "https://www.freecodecamp.org/learn/machine-learning-with-python/",
+      "summary": "Esta certificación gratuita de freeCodeCamp enseña a construir redes neuronales con Python y TensorFlow a través de varios proyectos prácticos, como un clasificador de mensajes de texto por SMS. Al completar los proyectos obligatorios y el examen final se obtiene una certificación gratuita y verificable, sin necesidad de pagar nada."
+    },
+    {
+      "tag": "Curso",
+      "title": "Microsoft Learn: Python for beginners, la ruta gratuita de Microsoft para dar tus primeros pasos en el lenguaje",
+      "url": "https://learn.microsoft.com/en-us/training/paths/beginner-python",
+      "summary": "Esta ruta gratuita de Microsoft enseña los fundamentos de Python (tipos de datos, cadenas de texto, operaciones matemáticas, listas, bucles, diccionarios y funciones) sin necesidad de experiencia previa en programación. Cada módulo combina una breve explicación con una comprobación de conocimientos al final para verificar lo aprendido antes de avanzar."
+    },
+    {
+      "tag": "Interactivo",
+      "title": "Codédex: aprende a programar jugando con cursos gratuitos de Python, JavaScript y HTML/CSS",
+      "url": "https://codedex.io",
+      "summary": "Esta plataforma gratuita enseña a programar con un formato de aventura por niveles, con cursos como 'The Legend of Python' que se resuelven directamente en el navegador sin instalar nada. El contenido principal de cada curso es gratuito, con una suscripción de pago opcional para desbloquear proyectos y cursos adicionales."
+    },
+    {
+      "tag": "Interactivo",
+      "title": "CS Circles: el curso gratuito de la Universidad de Waterloo para aprender Python en el navegador",
+      "url": "https://cscircles.cemc.uwaterloo.ca/",
+      "summary": "Este curso gratuito, creado por el Centro de Educación en Matemáticas e Informática de la Universidad de Waterloo, combina lecciones cortas con ejercicios que se corrigen automáticamente en el propio navegador, sin instalar nada. Incluye un visualizador para ver paso a paso cómo se ejecuta tu propio código, pensado especialmente para quien nunca ha programado antes."
+    },
+    {
+      "tag": "Interactivo",
+      "title": "DataLemur: practica preguntas gratuitas de SQL con un tutorial interactivo en el navegador",
+      "url": "https://datalemur.com",
+      "summary": "Esta plataforma ofrece un tutorial gratuito de SQL y una selección de preguntas gratuitas inspiradas en entrevistas reales de empresas como Google o Amazon, con un editor de consultas integrado en el navegador. El banco completo de preguntas con pistas y soluciones detalladas requiere una suscripción de pago."
+    }
+  ]
+}

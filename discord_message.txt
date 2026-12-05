@@ -1,1 +1,1 @@
-Hoy el repaso trae criptografía poscuántica, un zero-day médico hallado por agentes de IA y nuevos retos de Git, Java y Kotlin. La imagen de arriba resume lo esencial del día, y en la web está todo completo. [Abrir PilaPila News](<https://sei2425.github.io/Automation/>)
+Hoy: un estudio real sobre IA en medicina y un fraude bancario con voz clonada, más recursos nuevos para programar gratis. La imagen de arriba resume lo esencial del día. El resto -noticias, tips, preguntas y temario- te espera en [Abrir PilaPila News](<https://sei2425.github.io/Automation/>)
