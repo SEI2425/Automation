@@ -802,6 +802,17 @@
       ],
       "correct": 0,
       "explanation": "El operador *= sobre una lista repite sus elementos ese número de veces; multiplicar por 2 duplica la lista completa en lugar de multiplicar cada número por separado."
+    },
+    {
+      "q": "¿Qué tipo de dato devuelve la expresión `3 / 2` en Python 3?",
+      "opts": [
+        "int",
+        "float",
+        "str",
+        "Error"
+      ],
+      "correct": 1,
+      "explanation": "En Python 3, el operador / siempre realiza división real y devuelve un float (1.5), a diferencia de // que hace división entera y sí puede devolver un int."
     }
   ],
   "javascript": [
@@ -1607,6 +1618,17 @@
       ],
       "correct": 0,
       "explanation": "Como el objeto user no tiene la propiedad age, la desestructuración usa su valor por defecto, 30, en lugar de dejarla en undefined."
+    },
+    {
+      "q": "¿Qué muestra `console.log(typeof NaN)` en JavaScript?",
+      "opts": [
+        "number",
+        "NaN",
+        "undefined",
+        "object"
+      ],
+      "correct": 0,
+      "explanation": "Aunque NaN significa 'Not a Number', su tipo en JavaScript es 'number', ya que forma parte del mismo conjunto de valores numéricos de doble precisión del lenguaje."
     }
   ],
   "typescript": [
@@ -2412,6 +2434,17 @@
       ],
       "correct": 0,
       "explanation": "Un type guard definido con 'is' le dice al compilador que, cuando la función devuelve true, el tipo del parámetro se reduce (narrows) al tipo indicado, lo que permite usar 'valor' como string en el código que sigue sin que el compilador se queje."
+    },
+    {
+      "q": "¿Qué hace el tipo utilitario `Pick<Persona, 'nombre' | 'edad'>` en TypeScript?",
+      "opts": [
+        "Crea un nuevo tipo que contiene solo las propiedades 'nombre' y 'edad' de Persona",
+        "Elimina las propiedades 'nombre' y 'edad' de Persona",
+        "Convierte todas las propiedades de Persona en opcionales",
+        "Comprueba si Persona tiene exactamente esas dos propiedades"
+      ],
+      "correct": 0,
+      "explanation": "Pick<T, K> construye un nuevo tipo seleccionando solo las propiedades indicadas en K de un tipo ya existente T, útil cuando solo necesitas una parte de una interfaz más grande."
     }
   ],
   "java": [
@@ -3217,6 +3250,17 @@
       ],
       "correct": 0,
       "explanation": "Al ser 'static', la variable total pertenece a la clase y no a cada instancia; cada vez que se crea un nuevo Contador, el constructor incrementa esa misma variable compartida, por lo que tras crear tres objetos vale 3."
+    },
+    {
+      "q": "¿Qué modificador de acceso en Java hace que un atributo o método solo sea visible dentro de la propia clase donde se declara?",
+      "opts": [
+        "private",
+        "public",
+        "protected",
+        "static"
+      ],
+      "correct": 0,
+      "explanation": "private restringe el acceso exclusivamente a la clase donde se declara; ni siquiera las subclases pueden acceder directamente a un miembro private, a diferencia de protected."
     }
   ],
   "kotlin": [
@@ -4022,6 +4066,17 @@
       ],
       "correct": 0,
       "explanation": "partition() recorre la lista y devuelve un par de listas: la primera con los elementos que cumplen la condición y la segunda con el resto, a diferencia de filter(), que solo devolvería una lista."
+    },
+    {
+      "q": "¿Qué genera automáticamente el compilador de Kotlin al declarar una 'data class'?",
+      "opts": [
+        "Los métodos equals(), hashCode(), toString() y copy() basados en sus propiedades",
+        "Solo un constructor vacío sin parámetros",
+        "Una interfaz gráfica automática para esa clase",
+        "Un método main() de entrada al programa"
+      ],
+      "correct": 0,
+      "explanation": "Al marcar una clase como 'data class', Kotlin genera automáticamente equals(), hashCode(), toString() y copy() a partir de las propiedades declaradas en el constructor, evitando escribir ese código repetitivo a mano."
     }
   ],
   "sql": [
@@ -4827,6 +4882,17 @@
       ],
       "correct": 0,
       "explanation": "En el estándar SQL, || es el operador de concatenación de cadenas de texto, no un operador lógico OR como en otros lenguajes; aquí une el nombre y el apellido con un espacio entre medio para compararlos con el texto completo."
+    },
+    {
+      "q": "¿Qué hace la cláusula `LIMIT 5` al final de una consulta SQL?",
+      "opts": [
+        "Restringe el resultado a un máximo de 5 filas",
+        "Selecciona solo la columna número 5",
+        "Elimina las 5 primeras filas del resultado",
+        "Agrupa los resultados en bloques de 5"
+      ],
+      "correct": 0,
+      "explanation": "LIMIT restringe el número máximo de filas que devuelve la consulta, útil por ejemplo para ver solo una muestra de una tabla muy grande sin traer todos sus registros."
     }
   ],
   "git": [
@@ -5632,6 +5698,17 @@
       ],
       "correct": 0,
       "explanation": "git show v1.0 muestra la información completa del commit al que apunta esa etiqueta (autor, mensaje y diff), igual que si se pasara directamente el hash de ese commit."
+    },
+    {
+      "q": "¿Qué diferencia principal hay entre 'git merge' y 'git rebase' al combinar los cambios de una rama con otra?",
+      "opts": [
+        "git merge crea un commit de fusión que conserva el historial de ambas ramas; git rebase reescribe los commits de una rama para colocarlos como si partieran del final de la otra",
+        "Son exactamente lo mismo, solo cambia el nombre del comando",
+        "git rebase solo funciona con ramas remotas, nunca con ramas locales",
+        "git merge borra automáticamente la rama de origen al terminar"
+      ],
+      "correct": 0,
+      "explanation": "git merge añade un commit que une el historial de ambas ramas tal cual, mientras que git rebase reescribe los commits de una rama para que parezca que partieron del último commit de la otra, dejando un historial más lineal pero distinto al original."
     }
   ],
   "htmlcss": [
@@ -6437,6 +6514,17 @@
       ],
       "correct": 0,
       "explanation": "La pseudo-clase :invalid se activa automáticamente en cuanto el valor del campo no cumple las reglas de validación del navegador, como el formato de email o el atributo required, sin esperar a que se envíe el formulario."
+    },
+    {
+      "q": "¿Qué diferencia hay entre las propiedades CSS 'padding' y 'margin'?",
+      "opts": [
+        "padding es el espacio interno entre el borde del elemento y su contenido; margin es el espacio externo entre el elemento y los elementos vecinos",
+        "Son sinónimos, hacen exactamente lo mismo",
+        "padding solo funciona en imágenes; margin solo en texto",
+        "margin se mide siempre en porcentaje y padding siempre en píxeles"
+      ],
+      "correct": 0,
+      "explanation": "padding define el espacio interno entre el borde del elemento y su propio contenido, mientras que margin controla el espacio externo entre ese elemento y los que lo rodean."
     }
   ],
   "bash": [
@@ -7242,6 +7330,17 @@
       ],
       "correct": 0,
       "explanation": "-lt comprueba si el primer número es menor que el segundo; el bucle se repite mientras contador sea menor que 5, imprimiendo 0, 1, 2, 3 y 4 antes de detenerse."
+    },
+    {
+      "q": "¿Qué comando de Bash muestra, por defecto, las últimas 10 líneas de un archivo de texto?",
+      "opts": [
+        "tail",
+        "head",
+        "more",
+        "cut"
+      ],
+      "correct": 0,
+      "explanation": "tail muestra, por defecto, las últimas 10 líneas de un archivo; head, en cambio, muestra las primeras 10. Ambos aceptan un número para cambiar esa cantidad."
     }
   ],
   "ia": [
@@ -8036,6 +8135,17 @@
       ],
       "correct": 0,
       "explanation": "Top-p restringe las palabras candidatas a las que, ordenadas de más a menos probables, acumulan entre todas una probabilidad de al menos p; dentro de ese conjunto reducido el modelo elige con algo de aleatoriedad, lo que ayuda a evitar respuestas repetitivas sin volverlas erráticas."
+    },
+    {
+      "q": "¿Qué término describe el fenómeno en el que un modelo de IA genera información falsa o inventada presentándola como si fuera cierta?",
+      "opts": [
+        "Alucinación",
+        "Overfitting",
+        "Sobreentrenamiento",
+        "Regularización"
+      ],
+      "correct": 0,
+      "explanation": "Una 'alucinación' en IA ocurre cuando un modelo genera contenido incorrecto o inventado (como una cita, un dato o un enlace que no existen) pero lo presenta con la misma seguridad que una respuesta correcta."
     }
   ]
 }

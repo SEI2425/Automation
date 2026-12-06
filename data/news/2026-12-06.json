@@ -1,0 +1,65 @@
+{
+  "date": "2026-12-06",
+  "items": [
+    {
+      "tag": "Impacto",
+      "title": "La jefa del MI6 advierte de que la IA podría provocar 'riesgos catastróficos' para la seguridad global",
+      "url": "https://www.usnews.com/news/business/articles/2026-12-05/british-spy-chief-warns-of-ai-peril-and-cyber-disruption-ahead",
+      "summary": "Blaise Metreweli, jefa del servicio de inteligencia exterior británico MI6, advirtió el 5 de diciembre en el Foro de Doha de que la inteligencia artificial podría usarse para ataques biológicos, químicos o contra infraestructuras críticas, y pidió a Occidente y China que acuerden líneas directas de crisis y pruebas de seguridad compartidas. La propia Metreweli reconoció que ese riesgo todavía no se ha materializado en un ataque real de esa magnitud, pero insistió en que la ventana para prepararse se está cerrando."
+    },
+    {
+      "tag": "Impacto",
+      "title": "El senador Bernie Sanders declara la IA una 'emergencia nacional' en EEUU y pide pausar el desarrollo de los modelos más avanzados",
+      "url": "https://www.axios.com/2026/12/02/bernie-sanders-ai-national-emergency",
+      "summary": "El 2 de diciembre, el senador independiente Bernie Sanders calificó a la inteligencia artificial de 'emergencia nacional' en un discurso en el pleno del Senado de EEUU, citando advertencias de investigadores como Geoffrey Hinton y Yoshua Bengio sobre el riesgo para la humanidad. Sanders pidió aprobar una ley que prohíba el desarrollo de superinteligencia, aunque la declaración no tiene efecto legal real, ya que solo el presidente puede decretar una emergencia nacional, y el proyecto de ley sigue bloqueado en comisión desde septiembre."
+    },
+    {
+      "tag": "Impacto",
+      "title": "El Foro Económico Mundial destaca cómo la telemedicina con IA de El Salvador ya resuelve más del 80% de las consultas sin derivar a un médico",
+      "url": "https://www.weforum.org/stories/artificial-intelligence/ai-healthcare-el-salvador-doctorsv-telemedicine-access",
+      "summary": "DoctorSV, el servicio público de telemedicina de El Salvador construido con modelos de IA de Google adaptados al contexto local, ha gestionado ya más de 2,3 millones de consultas médicas, y una evaluación preliminar encuentra que más del 80% se resuelven sin necesidad de derivar a un médico presencial. El propio informe del Foro Económico Mundial advierte de que los resultados completos todavía están pendientes de revisión por pares, y varios críticos cuestionan que gran parte de los datos sanitarios del país queden en manos de una empresa privada extranjera."
+    },
+    {
+      "tag": "Lanzamiento",
+      "title": "Google DeepMind presenta CellGemma, un modelo abierto que predice cómo reaccionan las células a un tratamiento contra el cáncer",
+      "url": "https://blog.google/innovation-and-ai/models-and-research/google-deepmind/cellgemma/",
+      "summary": "Presentado el 1 de diciembre, CellGemma es un modelo de IA de pesos abiertos que predice cómo se comporta una célula ante un fármaco o un cambio genético, construido sobre la arquitectura Gemma y entrenado con más de 564 millones de perfiles de células individuales. En una simulación con casi 20.000 genes y 15.000 compuestos, el modelo señaló fármacos capaces de hacer visible una proteína en células de cáncer de tiroides, y pruebas posteriores en laboratorio confirmaron que esas células pasaban a ser vulnerables a células inmunitarias CAR-T diseñadas contra esa proteína."
+    },
+    {
+      "tag": "Lanzamiento",
+      "title": "Google DeepMind añade a su herramienta Antigravity un verificador de citas científicas y un extractor automático de datos de artículos",
+      "url": "https://deepmind.google/blog/scientific-data-curation-citation-verification-with-google-antigravity",
+      "summary": "Desde el 1 de diciembre, el plugin de literatura científica de Google Antigravity incluye un 'Citation Checker', que comprueba si una cita realmente respalda la afirmación del texto, y un 'Dataset Curator', que extrae datos de tablas y gráficos de artículos científicos vinculando cada valor a su fuente exacta. Google reconoce que la comprobación automática completa solo funciona con un máximo de 10 documentos y 100 páginas a la vez, y que los casos de cita más sutiles siguen necesitando revisión humana."
+    },
+    {
+      "tag": "Curso",
+      "title": "Codecademy: Learn Java, el curso gratuito para dar tus primeros pasos en el lenguaje",
+      "url": "https://www.codecademy.com/learn/learn-java",
+      "summary": "Este curso gratuito de Codecademy enseña los fundamentos de Java (variables, tipos de datos, bucles, programación orientada a objetos básica) con lecciones cortas y ejercicios de código que se corrigen al instante en el navegador. Está pensado como primer contacto con uno de los lenguajes más usados en aplicaciones empresariales y Android, sin necesidad de instalar nada en tu ordenador."
+    },
+    {
+      "tag": "Curso",
+      "title": "fast.ai: Practical Deep Learning for Coders, el curso gratuito para aplicar aprendizaje profundo sin necesidad de un doctorado",
+      "url": "https://course.fast.ai/",
+      "summary": "Este curso gratuito, creado por la organización sin ánimo de lucro fast.ai, enseña a construir y entrenar modelos reales de aprendizaje profundo usando cuadernos interactivos gratuitos en Google Colab, sin coste de hardware propio. Está pensado para quien ya programa un poco y quiere aplicar la IA a problemas prácticos, como clasificar imágenes, antes de entender toda la matemática que hay detrás."
+    },
+    {
+      "tag": "Interactivo",
+      "title": "SQL Island: aprende SQL sobreviviendo a un naufragio en una isla, con un juego gratuito en el navegador",
+      "url": "https://sql-island.informatik.uni-kl.de/",
+      "summary": "Creado por la Universidad de Kaiserslautern, este juego gratuito plantea que tu personaje ha sobrevivido a un accidente de avión en una isla, y solo puede avanzar en la historia escribiendo tus propias consultas SQL para consultar los datos del juego. Está disponible también en español, no exige instalar nada, y cada nivel introduce una cláusula nueva de SQL mientras la propia historia te obliga a usarla."
+    },
+    {
+      "tag": "Interactivo",
+      "title": "VisuAlgo: visualiza paso a paso cómo funcionan los algoritmos de ordenación y las estructuras de datos, gratis en el navegador",
+      "url": "https://visualgo.net/",
+      "summary": "Creado originalmente por un profesor de la Universidad Nacional de Singapur, este sitio gratuito anima visualmente decenas de algoritmos y estructuras de datos, desde la ordenación básica hasta grafos y árboles, permitiendo introducir tus propios datos de entrada en lugar de solo ver un ejemplo fijo. Cada módulo incluye además un cuestionario corto para comprobar si de verdad entendiste el funcionamiento del algoritmo."
+    },
+    {
+      "tag": "Curso",
+      "title": "web.dev: Learn CSS, el curso gratuito de Google para dominar CSS a fondo",
+      "url": "https://web.dev/learn/css",
+      "summary": "Este curso gratuito, escrito junto a especialistas como Rachel Andrew, cubre desde el modelo de caja y la cascada hasta Flexbox, Grid y técnicas más recientes como las container queries, con ejemplos de código en cada módulo. Cada tema incluye además un episodio de podcast como forma alternativa de repasar el contenido, y está pensado tanto para quien empieza con CSS como para quien ya lo usa y quiere entenderlo mejor."
+    }
+  ]
+}

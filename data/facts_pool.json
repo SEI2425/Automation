@@ -72,7 +72,8 @@
     "La función integrada any() de Python se detiene en cuanto encuentra el primer elemento verdadero del iterable, sin recorrer el resto, igual que all() se detiene en el primer elemento falso.",
     "La función print() de Python acepta un parámetro 'flush' (print(x, flush=True)) que fuerza a mostrar la salida de inmediato sin esperar al búfer interno, útil en scripts que escriben en tiempo real a un archivo de registro.",
     "El módulo 'shelve' de la biblioteca estándar de Python permite guardar objetos de Python en un archivo como si fuera un diccionario persistente, sin tener que serializarlos manualmente con pickle.",
-    "La función integrada compile() de Python convierte código fuente en un objeto de código que después se puede ejecutar con exec() o eval(), el mismo mecanismo interno que usa el propio intérprete para ejecutar un script."
+    "La función integrada compile() de Python convierte código fuente en un objeto de código que después se puede ejecutar con exec() o eval(), el mismo mecanismo interno que usa el propio intérprete para ejecutar un script.",
+    "El módulo 'functools' incluye desde Python 3.9 el decorador 'cache', una versión simplificada de lru_cache sin límite de tamaño, pensada para memorizar resultados de una función sin tener que fijar un máximo de entradas."
   ],
   "javascript": [
     "El metodo Array.prototype.copyWithin(), disponible desde ES2015 pero poco conocido, copia una parte de un array dentro del mismo array sin crear uno nuevo, sobrescribiendo los valores en el destino.",
@@ -147,7 +148,8 @@
     "El operador de igualdad débil (==) de JavaScript puede dar resultados poco intuitivos como que '[] == false' sea verdadero, porque el array vacío se convierte primero a una cadena vacía y luego a 0 antes de compararlo con false.",
     "El método console.table(), soportado en los navegadores modernos y en Node.js, imprime un array de objetos como una tabla con columnas, mucho más fácil de inspeccionar durante la depuración que leer el mismo dato como un JSON plano.",
     "El método String.prototype.normalize(), introducido en ES2015, permite unificar distintas representaciones Unicode de un mismo carácter acentuado, evitando que dos cadenas que se ven idénticas fallen al compararlas con ===.",
-    "El método String.prototype.padStart(), incorporado en ES2017, rellena un texto con caracteres (por defecto espacios) hasta un ancho fijo, útil por ejemplo para escribir '09:05' en lugar de '9:5' sin recurrir a plantillas de texto."
+    "El método String.prototype.padStart(), incorporado en ES2017, rellena un texto con caracteres (por defecto espacios) hasta un ancho fijo, útil por ejemplo para escribir '09:05' en lugar de '9:5' sin recurrir a plantillas de texto.",
+    "El estándar ECMAScript no obliga a los motores a optimizar las llamadas recursivas de cola (tail calls): aunque Safari las implementa parcialmente, la mayoría de motores, incluido V8 (usado por Chrome y Node.js), no lo hacen, por lo que una función recursiva muy profunda puede seguir desbordando la pila."
   ],
   "typescript": [
     "El modificador 'protected' en TypeScript permite que una propiedad sea accesible desde la propia clase y desde sus subclases, pero no desde fuera de esa jerarquia, a diferencia de 'private', que la restringe solo a la clase donde se declara.",
@@ -222,7 +224,8 @@
     "TypeScript permite marcar un parámetro de función como opcional añadiendo un signo de interrogación tras su nombre, como en 'function f(x?: number)', sin tener que asignarle manualmente undefined como valor por defecto.",
     "Los tipos de acceso indexado de TypeScript, como Persona['edad'], permiten extraer el tipo exacto de una propiedad ya declarada en otro tipo, en lugar de tener que repetirlo a mano si ese tipo cambia más adelante.",
     "TypeScript incorporó en su versión 2.7 (2018) la aserción de asignación definida, escrita como 'nombre!: string' en una propiedad de clase, que le dice al compilador que confíe en que esa propiedad se inicializará antes de usarse, aunque no ocurra dentro del constructor.",
-    "El modificador 'readonly' de TypeScript, aplicado por ejemplo a un array como 'readonly number[]', impide llamar a métodos que lo modifican (como push o splice) en tiempo de compilación, pero esa protección desaparece al compilar a JavaScript, donde el array sigue siendo mutable."
+    "El modificador 'readonly' de TypeScript, aplicado por ejemplo a un array como 'readonly number[]', impide llamar a métodos que lo modifican (como push o splice) en tiempo de compilación, pero esa protección desaparece al compilar a JavaScript, donde el array sigue siendo mutable.",
+    "TypeScript introdujo en su versión 4.1 (2020) los tipos condicionales recursivos, que permiten que un tipo condicional se refiera a sí mismo, aunque el propio compilador limita la profundidad de esa recursión para evitar cálculos de tipos interminables."
   ],
   "java": [
     "El metodo Collectors.groupingBy(), parte de la API de Streams desde Java 8, permite agrupar los elementos de una coleccion segun una funcion clave y devolver directamente un Map con los grupos resultantes, sin necesidad de escribir el bucle manual.",
@@ -297,7 +300,8 @@
     "El método Objects.requireNonNull(), incorporado en Java 7 (2011), lanza de inmediato una NullPointerException con un mensaje personalizado si el valor recibido es null, en lugar de dejar que ese null provoque un fallo más adelante y más difícil de rastrear.",
     "El modificador 'transient' de Java le indica a la serialización por defecto (Serializable) que debe ignorar ese campo al convertir el objeto a bytes, útil para datos que no tiene sentido guardar, como una conexión abierta.",
     "El método List.copyOf(), incorporado en Java 10 (2018), crea una lista inmutable a partir de una colección existente, lanzando una excepción si más adelante se intenta modificarla.",
-    "Java no permite crear directamente un array de un tipo genérico, como 'new List<String>[10]', porque el compilador no puede garantizar la seguridad de tipos en tiempo de ejecución una vez que el borrado de tipos (type erasure) elimina esa información."
+    "Java no permite crear directamente un array de un tipo genérico, como 'new List<String>[10]', porque el compilador no puede garantizar la seguridad de tipos en tiempo de ejecución una vez que el borrado de tipos (type erasure) elimina esa información.",
+    "El tipo 'record', incorporado como función estable en Java 16 (2021), genera automáticamente los métodos equals(), hashCode() y toString() a partir de sus componentes, pensado para modelar datos inmutables sin escribir ese código repetitivo a mano."
   ],
   "kotlin": [
     "La funcion 'with(objeto) { ... }' de Kotlin permite ejecutar un bloque de codigo usando un objeto como receptor implicito, evitando repetir su nombre antes de cada llamada a sus propiedades o metodos.",
@@ -372,7 +376,8 @@
     "La función 'repeat(n) { ... }' de la librería estándar de Kotlin ejecuta un bloque de código n veces, pasando el índice de la iteración actual (empezando en 0) como parámetro implícito 'it', sin necesidad de escribir un bucle for tradicional.",
     "La función require() de Kotlin lanza una IllegalArgumentException si la condición indicada es falsa, mientras que check() lanza una IllegalStateException; ambas están pensadas para validar precondiciones al principio de una función.",
     "La función 'apply' de la librería estándar de Kotlin devuelve el propio objeto receptor tras ejecutar el bloque indicado, lo que permite configurar varias propiedades de un objeto recién creado en una sola expresión encadenada.",
-    "Kotlin permite declarar funciones con 'context receivers', una característica experimental introducida en la versión 1.6.20 (2022) pensada para que una función pueda usar varios receptores implícitos a la vez, útil para inyectar dependencias sin pasarlas como parámetro explícito."
+    "Kotlin permite declarar funciones con 'context receivers', una característica experimental introducida en la versión 1.6.20 (2022) pensada para que una función pueda usar varios receptores implícitos a la vez, útil para inyectar dependencias sin pasarlas como parámetro explícito.",
+    "Kotlin, anunciado por JetBrains en 2011, toma su nombre de la isla de Kotlin, cerca de San Petersburgo, siguiendo una tradición informal de nombrar lenguajes de programación en honor a islas, como ya había hecho Java con la isla indonesia del mismo nombre."
   ],
   "sql": [
     "La clausula QUALIFY, soportada por motores como Snowflake y BigQuery pero ausente del estandar SQL oficial, permite filtrar directamente el resultado de una funcion de ventana sin tener que envolver la consulta en una subconsulta solo para aplicar ese filtro.",
@@ -447,7 +452,8 @@
     "La cláusula WITH RECURSIVE, parte del estándar SQL desde su revisión de 1999, permite escribir una consulta que se refiere a sí misma para recorrer datos jerárquicos, como un árbol de categorías o un organigrama de empleados, algo que una consulta normal no puede hacer en un solo paso.",
     "La cláusula 'GENERATED ALWAYS AS (expresión) STORED', parte del estándar SQL e implementada por PostgreSQL desde su versión 12 (2019) y por MySQL desde la 5.7, permite definir una columna cuyo valor se calcula solo a partir de otras columnas de la misma fila, sin que la aplicación tenga que mantenerlo sincronizado a mano.",
     "La cláusula 'LATERAL', parte del estándar SQL, permite que una subconsulta en el FROM haga referencia a columnas de una tabla anterior en la misma consulta, algo que una subconsulta normal no puede hacer.",
-    "Añadir una columna con un valor por defecto a una tabla ya existente fue durante años una operación lenta en PostgreSQL porque reescribía toda la tabla entera; desde la versión 11 (2018) el motor puede añadir esa columna de forma casi instantánea sin tocar las filas ya guardadas."
+    "Añadir una columna con un valor por defecto a una tabla ya existente fue durante años una operación lenta en PostgreSQL porque reescribía toda la tabla entera; desde la versión 11 (2018) el motor puede añadir esa columna de forma casi instantánea sin tocar las filas ya guardadas.",
+    "La cláusula WITH para crear tablas temporales (CTE, Common Table Expressions) se incorporó al estándar SQL en la revisión SQL:1999, aunque muchos motores de bases de datos no la soportaron de forma completa hasta más de una década después."
   ],
   "git": [
     "El comando 'git range-diff', incorporado en Git 2.19 (2018), compara dos versiones distintas de la misma serie de commits (por ejemplo antes y despues de un rebase) mostrando que cambio realmente en cada commit equivalente, en lugar de solo comparar el estado final de ambas ramas.",
@@ -522,7 +528,8 @@
     "El comando 'git shortlog -sn' resume el historial de un repositorio contando cuántos commits ha hecho cada autor, ordenados de mayor a menor, útil para ver de un vistazo quién ha contribuido más a un proyecto.",
     "El comando 'git sparse-checkout', disponible desde Git 2.25 (2020), permite clonar y trabajar solo con una parte concreta de un repositorio muy grande, sin descargar en el disco local los archivos de las carpetas que no se necesitan.",
     "El comando 'git blame -L 10,20 archivo' limita la información de autoría solo a las líneas 10 a 20 del archivo, en lugar de mostrar el archivo completo línea por línea.",
-    "El comando 'git log --follow -- archivo' permite seguir el historial completo de un archivo incluso a través de los commits donde fue renombrado, algo que Git no hace por defecto porque no registra el renombrado como una operación propia, solo como un borrado y una creación."
+    "El comando 'git log --follow -- archivo' permite seguir el historial completo de un archivo incluso a través de los commits donde fue renombrado, algo que Git no hace por defecto porque no registra el renombrado como una operación propia, solo como un borrado y una creación.",
+    "Git identifica cada versión de un archivo internamente como un objeto comprimido cuyo nombre es el hash SHA-1 de su propio contenido, no el nombre del archivo, lo que permite detectar si dos archivos distintos del repositorio tienen exactamente el mismo contenido."
   ],
   "htmlcss": [
     "La pseudo-clase CSS ':has()', que permite seleccionar un elemento segun lo que contiene dentro, se conoce como el 'selector padre' que CSS no tuvo durante decadas, y llego a todos los navegadores principales recien en 2023.",
@@ -597,7 +604,8 @@
     "La propiedad CSS 'scroll-snap-type', con soporte amplio en los navegadores desde 2019, permite crear un carrusel o una galería que se 'engancha' a cada elemento al hacer scroll, sin escribir ninguna línea de JavaScript.",
     "La pseudo-clase CSS ':empty' selecciona un elemento que no tiene ningún nodo hijo, ni siquiera texto o espacios en blanco, por lo que un elemento con solo un salto de línea dentro ya deja de considerarse vacío.",
     "La propiedad CSS 'object-fit', con valores como 'cover' o 'contain', controla cómo se recorta o escala una imagen o vídeo dentro de su contenedor sin deformarla, de forma parecida a background-size pero para elementos reales como <img>.",
-    "La propiedad CSS 'mix-blend-mode' permite combinar visualmente un elemento con el fondo que tiene detrás usando los mismos modos de fusión que un programa de edición de imágenes, como 'multiply' o 'screen', sin necesidad de editar las imágenes de antemano."
+    "La propiedad CSS 'mix-blend-mode' permite combinar visualmente un elemento con el fondo que tiene detrás usando los mismos modos de fusión que un programa de edición de imágenes, como 'multiply' o 'screen', sin necesidad de editar las imágenes de antemano.",
+    "El elemento <marquee>, que hacía desplazarse texto automáticamente por la pantalla, fue muy usado en las páginas web de los años noventa pero nunca llegó a formar parte del estándar HTML, y hoy los navegadores lo mantienen solo por compatibilidad con páginas antiguas."
   ],
   "bash": [
     "El operador de redireccion '>>' en Bash anade la salida de un comando al final de un archivo existente sin borrar su contenido previo, a diferencia de un unico '>', que sobrescribe el archivo entero cada vez.",
@@ -672,7 +680,8 @@
     "El comando 'history' de Bash guarda los últimos comandos ejecutados en la sesión según el límite fijado por la variable de entorno HISTSIZE, que suele venir configurada por defecto entre 500 y 1000 líneas según la distribución.",
     "A diferencia de 'echo', el comando 'printf' de Bash no interpreta de forma distinta las secuencias de escape según el sistema o la shell, lo que lo hace más portable para dar formato a la salida de un script entre distintos entornos Unix.",
     "El comando 'xargs', muy usado junto a find o grep, convierte la salida de un comando en argumentos para otro comando, permitiendo por ejemplo borrar o mover muchos archivos encontrados de una sola vez.",
-    "El comando 'comm', incluido en las utilidades estándar de Unix, compara dos archivos de texto ya ordenados y muestra en columnas separadas las líneas exclusivas de cada uno y las que comparten, a diferencia de 'diff', que se centra en los cambios línea a línea."
+    "El comando 'comm', incluido en las utilidades estándar de Unix, compara dos archivos de texto ya ordenados y muestra en columnas separadas las líneas exclusivas de cada uno y las que comparten, a diferencia de 'diff', que se centra en los cambios línea a línea.",
+    "El shell Bash, publicado por primera vez en 1989 por Brian Fox para el proyecto GNU, toma su nombre de 'Bourne Again SHell', un juego de palabras con el shell Bourne (sh) al que estaba destinado a sustituir."
   ],
   "ia": [
     "El termino 'RAG' (Retrieval-Augmented Generation, o generacion aumentada por recuperacion), que combina un modelo de lenguaje con una busqueda en una base de datos externa antes de responder, se formalizo en un articulo de investigadores de Facebook AI Research publicado en 2020.",
@@ -747,6 +756,7 @@
     "La 'ventana de contexto' de un modelo de lenguaje es la cantidad máxima de texto, medida en tokens, que puede tener en cuenta a la vez al generar una respuesta, incluyendo tanto la conversación previa como su propia respuesta parcial.",
     "La 'decodificación especulativa' (speculative decoding) acelera la generación de texto de un modelo de lenguaje usando un modelo pequeño y rápido para proponer varios tokens por adelantado, que el modelo grande verifica de golpe en vez de generar cada token uno por uno, multiplicando la velocidad sin cambiar la respuesta final.",
     "El término 'alucinación' en inteligencia artificial describe cuando un modelo de lenguaje genera información que suena convincente y bien formada pero que es objetivamente falsa o inventada, sin ninguna intención de engañar.",
-    "El concepto de 'red neuronal residual' (ResNet), presentado por Microsoft Research en 2015, introdujo las conexiones de salto (skip connections) que permitieron entrenar redes de cientos de capas sin que el rendimiento empeorara al añadir más profundidad."
+    "El concepto de 'red neuronal residual' (ResNet), presentado por Microsoft Research en 2015, introdujo las conexiones de salto (skip connections) que permitieron entrenar redes de cientos de capas sin que el rendimiento empeorara al añadir más profundidad.",
+    "El término 'inteligencia artificial' se acuñó oficialmente en 1956 durante la conferencia de Dartmouth, organizada por John McCarthy, Marvin Minsky, Nathaniel Rochester y Claude Shannon, considerada el punto de partida formal del campo como disciplina de estudio."
   ]
 }

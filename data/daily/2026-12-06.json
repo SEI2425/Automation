@@ -1,0 +1,112 @@
+{
+  "date": "2026-12-06",
+  "questions": [
+    {
+      "type": "identify",
+      "lang": "Python",
+      "question": "¿Qué imprime este código?",
+      "code": "nums = [1, 2, 3]\nnums += [4, 5]\nprint(nums)",
+      "options": [
+        "[1, 2, 3, 4, 5]",
+        "[1, 2, 3, [4, 5]]",
+        "Error",
+        "[4, 5]"
+      ],
+      "correct": 0,
+      "hint": "El operador += sobre una lista se comporta como extend(), no como anadir el iterable entero como un unico elemento.",
+      "explanation": "nums += [4, 5] extiende la lista original anadiendo cada elemento del iterable de la derecha, igual que nums.extend([4, 5]), dejando la lista como [1, 2, 3, 4, 5]."
+    },
+    {
+      "type": "complete",
+      "lang": "JavaScript",
+      "question": "¿Qué método falta para transformar cada sublista y aplanar el resultado en un solo nivel?",
+      "code": "const arr = [[1, 2], [3, 4]];\nconst result = arr.____(x => x.map(n => n * 2));\nconsole.log(result); // [2, 4, 6, 8]",
+      "options": [
+        "flatMap",
+        "map",
+        "flat",
+        "reduce"
+      ],
+      "correct": 0,
+      "hint": "Necesitas un método que combine map() y flat(1) en una sola llamada.",
+      "explanation": "flatMap() aplica la función de mapeo a cada elemento y después aplana el resultado un nivel, por lo que las dos sublistas transformadas [2,4] y [6,8] quedan unidas en un único array [2, 4, 6, 8]."
+    },
+    {
+      "type": "identify",
+      "lang": "TypeScript",
+      "question": "¿Qué imprime este código?",
+      "code": "function identity<T>(x: T): T {\n  return x;\n}\nconst a = identity(true);\nconsole.log(typeof a);",
+      "options": [
+        "boolean",
+        "true",
+        "unknown",
+        "Error de compilación"
+      ],
+      "correct": 0,
+      "hint": "T se infiere automáticamente a partir del tipo del argumento que le pasas a la función.",
+      "explanation": "Al llamar a identity(true), TypeScript infiere T como boolean; la función devuelve el mismo valor recibido, y en tiempo de ejecución typeof de un booleano es siempre la cadena 'boolean'."
+    },
+    {
+      "type": "identify",
+      "lang": "Kotlin",
+      "question": "¿Qué imprime este código?",
+      "code": "val lista = mutableListOf(1, 2, 3)\nval eliminado = lista.removeAt(1)\nprintln(eliminado)\nprintln(lista)",
+      "options": [
+        "2\n[1, 3]",
+        "1\n[2, 3]",
+        "2\n[1, 2, 3]",
+        "Error de compilación"
+      ],
+      "correct": 0,
+      "hint": "removeAt() devuelve el elemento eliminado, no su índice, y la lista queda sin ese elemento.",
+      "explanation": "removeAt(1) elimina el elemento situado en el índice 1 (el valor 2) y lo devuelve como resultado; la lista queda como [1, 3] tras el borrado."
+    },
+    {
+      "type": "identify",
+      "lang": "SQL",
+      "question": "¿Qué devuelve esta consulta?",
+      "code": "SELECT product_id\nFROM order_items\nGROUP BY product_id\nHAVING COUNT(DISTINCT order_id) >= 2;",
+      "options": [
+        "Los productos que aparecen en al menos 2 pedidos distintos",
+        "Los productos que aparecen en como mucho 2 pedidos",
+        "El número total de pedidos registrados",
+        "Los pedidos que contienen al menos 2 productos distintos"
+      ],
+      "correct": 0,
+      "hint": "COUNT(DISTINCT order_id) cuenta pedidos distintos, no líneas de pedido repetidas.",
+      "explanation": "GROUP BY agrupa las filas por producto, y HAVING COUNT(DISTINCT order_id) >= 2 conserva solo los productos que aparecen en dos o más pedidos diferentes, ignorando si aparecen varias veces dentro del mismo pedido."
+    }
+  ],
+  "tips": [
+    {
+      "text": "Aprende el atajo de tu editor para seleccionar varias ocurrencias a la vez (multi-cursor) en lugar de copiar y pegar letra por letra.",
+      "explanation": "Cuando necesitas cambiar el mismo nombre en varios sitios de un archivo, seleccionar todas las ocurrencias a la vez y escribir una sola vez evita errores de copiar y pegar y ahorra mucho tiempo. La mayoría de editores modernos, como VS Code, lo activan con Ctrl+D (o Cmd+D en Mac) sobre la palabra ya seleccionada.",
+      "link": "https://code.visualstudio.com/docs/editing/codebasics#_multiple-selections-multicursor",
+      "linkLabel": "VS Code: selecciones múltiples y multi-cursor"
+    },
+    {
+      "text": "Antes de intentar convertir la respuesta de una petición HTTP a JSON, comprueba su cabecera Content-Type.",
+      "explanation": "Si el servidor responde con un error en formato HTML o texto plano en lugar del JSON esperado, tu código fallará al intentar interpretarlo con un mensaje de error confuso. Revisar la cabecera Content-Type antes de parsear te dice de antemano qué formato esperar realmente.",
+      "link": "https://developer.mozilla.org/en-US/docs/Web/HTTP/Headers/Content-Type",
+      "linkLabel": "MDN: la cabecera Content-Type"
+    },
+    {
+      "text": "Si tu servidor no arranca por un error de 'puerto en uso', averigua primero qué proceso lo está ocupando antes de cambiar el puerto a ciegas.",
+      "explanation": "A veces el proceso que ocupa el puerto es una versión anterior de tu propio servidor que no se cerró bien, y cambiar el puerto solo esconde el problema sin resolverlo. Comandos como lsof en Linux o Mac te muestran exactamente qué programa está usando ese puerto y con qué identificador puedes cerrarlo.",
+      "link": "https://linuxize.com/post/how-to-find-which-process-is-using-a-port/",
+      "linkLabel": "Linuxize: cómo averiguar qué proceso usa un puerto"
+    },
+    {
+      "text": "Pasa un analizador de accesibilidad como axe sobre tu página antes de darla por terminada, no solo un linter de JavaScript.",
+      "explanation": "Un linter normal revisa la sintaxis y el estilo del código, pero no detecta problemas como un botón sin texto alternativo o un contraste de color insuficiente para alguien con baja visión. axe-core es una librería gratuita y de código abierto, usada también por las propias herramientas de desarrollador de Chrome, que revisa automáticamente decenas de reglas de accesibilidad en segundos.",
+      "link": "https://github.com/dequelabs/axe-core",
+      "linkLabel": "axe-core: motor de pruebas de accesibilidad de código abierto"
+    },
+    {
+      "text": "Cuando sigas un tutorial de programación, instala la misma versión de la librería que usa el autor antes de empezar.",
+      "explanation": "Una librería puede cambiar su comportamiento, su sintaxis o incluso eliminar una función entre versiones, así que el código de un tutorial escrito para una versión antigua puede fallar sin explicación con la más reciente. Fijar la misma versión que usa el autor, al menos mientras aprendes, evita perder tiempo depurando un error que no es tuyo sino de un simple desajuste de versiones.",
+      "link": "https://docs.npmjs.com/about-semantic-versioning",
+      "linkLabel": "npm Docs: versionado semántico"
+    }
+  ]
+}
