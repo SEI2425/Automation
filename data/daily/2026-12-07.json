@@ -1,0 +1,112 @@
+{
+  "date": "2026-12-07",
+  "questions": [
+    {
+      "type": "identify",
+      "lang": "Python",
+      "question": "¿Qué imprime este código?",
+      "code": "valores = (3, 5) + (7,)\nprint(valores)",
+      "options": [
+        "(3, 5, 7)",
+        "(3, 5, (7,))",
+        "Error de tipo",
+        "(15,)"
+      ],
+      "correct": 0,
+      "hint": "El operador + entre tuplas las concatena, igual que con las listas.",
+      "explanation": "Al sumar dos tuplas con +, Python las concatena creando una tupla nueva con todos los elementos de ambas: (3, 5, 7)."
+    },
+    {
+      "type": "complete",
+      "lang": "JavaScript",
+      "question": "¿Qué método falta para aplanar por completo un array con cualquier nivel de anidación?",
+      "code": "const arr = [1, [2, [3, 4]], 5];\nconst flat = arr.____(Infinity);\nconsole.log(flat); // [1, 2, 3, 4, 5]",
+      "options": [
+        "flat",
+        "flatMap",
+        "concat",
+        "join"
+      ],
+      "correct": 0,
+      "hint": "flat() acepta un número de niveles a aplanar; Infinity los aplana todos sin límite.",
+      "explanation": "Array.prototype.flat(Infinity) aplana el array sin importar cuántos niveles de anidación tenga, a diferencia de pasarle un número fijo."
+    },
+    {
+      "type": "identify",
+      "lang": "TypeScript",
+      "question": "¿Qué imprime este código?",
+      "code": "function primero<T>(arr: T[]): T | undefined {\n  return arr[0];\n}\nconsole.log(primero([]));",
+      "options": [
+        "undefined",
+        "Error de compilación",
+        "null",
+        "[]"
+      ],
+      "correct": 0,
+      "hint": "El tipo de retorno indica explícitamente que puede no haber primer elemento.",
+      "explanation": "Al pasar un array vacío, arr[0] vale undefined en tiempo de ejecución, y el tipo de retorno T | undefined ya contempla ese caso sin dar error de compilación."
+    },
+    {
+      "type": "complete",
+      "lang": "SQL",
+      "question": "¿Qué operador falta para encontrar los productos cuyo precio con un 21% de impuesto supera 100?",
+      "code": "SELECT name FROM products\nWHERE price * 1.21 ____ 100;",
+      "options": [
+        ">",
+        "=",
+        "LIKE",
+        "IN"
+      ],
+      "correct": 0,
+      "hint": "Necesitas comparar un valor calculado con un número, no buscar un texto.",
+      "explanation": "El operador > compara el precio ya multiplicado por 1.21 (con el impuesto incluido) frente al valor 100, seleccionando solo los que lo superan."
+    },
+    {
+      "type": "identify",
+      "lang": "Bash",
+      "question": "¿Qué imprime este comando?",
+      "code": "echo \"uno,dos,tres\" | cut -d',' -f2",
+      "options": [
+        "dos",
+        "uno",
+        "tres",
+        "uno,dos"
+      ],
+      "correct": 0,
+      "hint": "-d indica el delimitador y -f el número de campo a extraer, contando desde 1.",
+      "explanation": "cut -d',' -f2 corta la línea usando la coma como separador y se queda únicamente con el segundo campo, que es 'dos'."
+    }
+  ],
+  "tips": [
+    {
+      "text": "Antes de pedir ayuda a una IA con un error, pégale solo el fragmento de código relevante y el mensaje de error completo, no el proyecto entero.",
+      "explanation": "Pegar código de más distrae a la IA de la causa real del problema y aumenta el riesgo de compartir por accidente datos sensibles o claves que no deberían salir de tu ordenador. Un fragmento acotado, junto al error exacto, suele dar respuestas más precisas y más rápido.",
+      "link": "https://docs.claude.com/en/docs/build-with-claude/prompt-engineering/overview",
+      "linkLabel": "Documentación de Claude: guía de ingeniería de prompts"
+    },
+    {
+      "text": "Revisa el campo 'engines' de tu package.json para fijar qué versión de Node.js necesita tu proyecto.",
+      "explanation": "Sin esa indicación, cualquiera puede instalar las dependencias con una versión de Node distinta a la que probaste, y un cambio de comportamiento entre versiones puede introducir bugs difíciles de rastrear. Herramientas como npm pueden avisar o incluso bloquear la instalación si la versión no coincide.",
+      "link": "https://docs.npmjs.com/cli/v10/configuring-npm/package-json#engines",
+      "linkLabel": "npm Docs: el campo engines de package.json"
+    },
+    {
+      "text": "No reutilices la misma variable para guardar valores de tipos distintos en puntos distintos del programa.",
+      "explanation": "En lenguajes con tipado dinámico, una variable que primero guarda un número y después una lista obliga a recordar en todo momento qué tipo tiene en cada línea, lo que es una fuente habitual de errores sutiles. Usar una variable nueva con un nombre propio para cada cosa hace el código mucho más fácil de seguir.",
+      "link": "https://developer.mozilla.org/en-US/docs/Glossary/Type_coercion",
+      "linkLabel": "MDN: glosario sobre la coerción de tipos"
+    },
+    {
+      "text": "Revisa también la licencia de las imágenes, iconos y fuentes que usas en tu proyecto, no solo la de las librerías de código.",
+      "explanation": "Muchos recursos gráficos gratuitos exigen dar crédito al autor o prohíben su uso comercial, y pasarlo por alto puede generar el mismo tipo de problema legal que usar una librería de código con una licencia restrictiva sin darte cuenta.",
+      "link": "https://creativecommons.org/share-your-work/cclicenses/",
+      "linkLabel": "Creative Commons: tipos de licencia"
+    },
+    {
+      "text": "Antes de crear tu propia clase de excepción, comprueba si tu lenguaje ya tiene un tipo de error estándar que describa mejor ese caso.",
+      "explanation": "Usar las excepciones integradas que cualquiera ya conoce, como ValueError o TypeError, hace que tu código sea más predecible para otras personas que lo lean, en vez de obligarlas a aprender una jerarquía de errores inventada solo para tu proyecto.",
+      "link": "https://docs.python.org/3/library/exceptions.html",
+      "linkLabel": "Documentación oficial de Python: jerarquía de excepciones integradas"
+    }
+  ]
+}

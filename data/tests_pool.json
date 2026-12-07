@@ -813,6 +813,17 @@
       ],
       "correct": 1,
       "explanation": "En Python 3, el operador / siempre realiza división real y devuelve un float (1.5), a diferencia de // que hace división entera y sí puede devolver un int."
+    },
+    {
+      "q": "¿Qué devuelve `list(range(5, 0, -1))`?",
+      "opts": [
+        "[5, 4, 3, 2, 1]",
+        "[0, 1, 2, 3, 4, 5]",
+        "[5, 4, 3, 2, 1, 0]",
+        "Error"
+      ],
+      "correct": 0,
+      "explanation": "range(5, 0, -1) genera números empezando en 5 y bajando de uno en uno hasta llegar a 1, sin incluir el 0."
     }
   ],
   "javascript": [
@@ -1629,6 +1640,17 @@
       ],
       "correct": 0,
       "explanation": "Aunque NaN significa 'Not a Number', su tipo en JavaScript es 'number', ya que forma parte del mismo conjunto de valores numéricos de doble precisión del lenguaje."
+    },
+    {
+      "q": "¿Qué imprime `console.log(typeof function(){})`?",
+      "opts": [
+        "function",
+        "object",
+        "undefined",
+        "Error"
+      ],
+      "correct": 0,
+      "explanation": "El operador typeof aplicado a una función devuelve siempre la cadena 'function', aunque las funciones sean también objetos por debajo en JavaScript."
     }
   ],
   "typescript": [
@@ -2445,6 +2467,17 @@
       ],
       "correct": 0,
       "explanation": "Pick<T, K> construye un nuevo tipo seleccionando solo las propiedades indicadas en K de un tipo ya existente T, útil cuando solo necesitas una parte de una interfaz más grande."
+    },
+    {
+      "q": "¿Qué tipo tiene la variable `x` en `let x = [1, 2, 3] as const`?",
+      "opts": [
+        "readonly [1, 2, 3]",
+        "number[]",
+        "Array<number>",
+        "any"
+      ],
+      "correct": 0,
+      "explanation": "'as const' congela el array en una tupla de solo lectura con sus valores literales exactos, en lugar de inferirlo como el tipo más general number[]."
     }
   ],
   "java": [
@@ -3261,6 +3294,17 @@
       ],
       "correct": 0,
       "explanation": "private restringe el acceso exclusivamente a la clase donde se declara; ni siquiera las subclases pueden acceder directamente a un miembro private, a diferencia de protected."
+    },
+    {
+      "q": "¿Qué imprime `System.out.println(10 + 5 + \"a\" + 1 + 2);`?",
+      "opts": [
+        "15a12",
+        "10512",
+        "18a",
+        "Error de compilación"
+      ],
+      "correct": 0,
+      "explanation": "Java evalúa de izquierda a derecha: 10+5 da 15 (suma numérica), luego 15+\"a\" da \"15a\" (ya es texto), y después se van concatenando 1 y 2 como caracteres: \"15a12\"."
     }
   ],
   "kotlin": [
@@ -4077,6 +4121,17 @@
       ],
       "correct": 0,
       "explanation": "Al marcar una clase como 'data class', Kotlin genera automáticamente equals(), hashCode(), toString() y copy() a partir de las propiedades declaradas en el constructor, evitando escribir ese código repetitivo a mano."
+    },
+    {
+      "q": "¿Qué imprime este código?\nval texto: String? = null\nprintln(texto.orEmpty())",
+      "opts": [
+        "(una cadena vacía)",
+        "null",
+        "Error de compilación",
+        "NullPointerException"
+      ],
+      "correct": 0,
+      "explanation": "orEmpty() devuelve una cadena vacía cuando el valor original es null, en lugar de lanzar una excepción o imprimir la palabra null."
     }
   ],
   "sql": [
@@ -4893,6 +4948,17 @@
       ],
       "correct": 0,
       "explanation": "LIMIT restringe el número máximo de filas que devuelve la consulta, útil por ejemplo para ver solo una muestra de una tabla muy grande sin traer todos sus registros."
+    },
+    {
+      "q": "¿Qué devuelve `SELECT ROUND(3.14159, 2);`?",
+      "opts": [
+        "3.14",
+        "3.1",
+        "3",
+        "3.15"
+      ],
+      "correct": 0,
+      "explanation": "ROUND(valor, decimales) redondea el número al número de decimales indicado; con 2 decimales, 3.14159 se redondea a 3.14."
     }
   ],
   "git": [
@@ -5709,6 +5775,17 @@
       ],
       "correct": 0,
       "explanation": "git merge añade un commit que une el historial de ambas ramas tal cual, mientras que git rebase reescribe los commits de una rama para que parezca que partieron del último commit de la otra, dejando un historial más lineal pero distinto al original."
+    },
+    {
+      "q": "¿Qué hace el comando `git diff --staged`?",
+      "opts": [
+        "Muestra los cambios que ya están en el área de preparación (staging) pero todavía no se han confirmado",
+        "Muestra los cambios ya confirmados en el último commit",
+        "Elimina los archivos del área de preparación",
+        "Compara la rama actual con el remoto"
+      ],
+      "correct": 0,
+      "explanation": "git diff --staged (o --cached) compara el área de staging con el último commit, mostrando exactamente lo que se incluiría si ejecutaras 'git commit' en ese momento."
     }
   ],
   "htmlcss": [
@@ -6525,6 +6602,17 @@
       ],
       "correct": 0,
       "explanation": "padding define el espacio interno entre el borde del elemento y su propio contenido, mientras que margin controla el espacio externo entre ese elemento y los que lo rodean."
+    },
+    {
+      "q": "¿Qué hace la propiedad CSS `aspect-ratio: 16 / 9;` en un elemento?",
+      "opts": [
+        "Fuerza que el elemento mantenga esa proporción entre ancho y alto, aunque solo se defina una de las dos medidas",
+        "Cambia el color de fondo según la proporción de la pantalla",
+        "Solo funciona dentro de un contenedor flex",
+        "Convierte el elemento en una imagen de fondo"
+      ],
+      "correct": 0,
+      "explanation": "aspect-ratio calcula automáticamente la medida que falta (ancho o alto) para mantener esa proporción, muy útil para vídeos o imágenes que deben verse bien en cualquier tamaño."
     }
   ],
   "bash": [
@@ -7341,6 +7429,17 @@
       ],
       "correct": 0,
       "explanation": "tail muestra, por defecto, las últimas 10 líneas de un archivo; head, en cambio, muestra las primeras 10. Ambos aceptan un número para cambiar esa cantidad."
+    },
+    {
+      "q": "¿Qué imprime `echo $((2#1010))`?",
+      "opts": [
+        "10",
+        "1010",
+        "2",
+        "Error de sintaxis"
+      ],
+      "correct": 0,
+      "explanation": "La notación BASE#NUMERO en la aritmética de Bash interpreta el número en esa base; 1010 en base 2 (binario) equivale a 10 en decimal."
     }
   ],
   "ia": [
@@ -8146,6 +8245,17 @@
       ],
       "correct": 0,
       "explanation": "Una 'alucinación' en IA ocurre cuando un modelo genera contenido incorrecto o inventado (como una cita, un dato o un enlace que no existen) pero lo presenta con la misma seguridad que una respuesta correcta."
+    },
+    {
+      "q": "En el contexto de los modelos de lenguaje, ¿qué es un 'token'?",
+      "opts": [
+        "La unidad mínima de texto (una palabra, parte de ella o un símbolo) que el modelo procesa internamente",
+        "Una contraseña que da acceso a la API del modelo",
+        "El nombre de cada parámetro entrenable del modelo",
+        "Un tipo de error que comete el modelo al alucinar"
+      ],
+      "correct": 0,
+      "explanation": "Los modelos de lenguaje dividen el texto en tokens, fragmentos que pueden ser una palabra completa, parte de una palabra o un signo de puntuación, antes de procesarlo."
     }
   ]
 }

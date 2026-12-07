@@ -1,0 +1,65 @@
+{
+  "date": "2026-12-07",
+  "items": [
+    {
+      "tag": "Impacto",
+      "title": "El NHS británico aprueba una IA que predice infartos con una década de antelación",
+      "url": "https://www.itv.com/news/2026-12-01/nhs-approves-ai-tool-that-predicts-heart-attacks-a-decade-in-advance",
+      "summary": "El instituto británico NICE recomendó el 1 de diciembre el uso en el NHS de CaRi-Heart, una herramienta de IA de la spin-off de Oxford Caristo Diagnostics que analiza la grasa alrededor de las arterias coronarias en escáneres ya realizados para detectar inflamación oculta. La recomendación cubre a pacientes sin obstrucción visible en la angiografía, mientras que para quienes ya tienen una obstrucción importante el NHS financiará su uso durante tres años mientras se recopila más evidencia."
+    },
+    {
+      "tag": "Impacto",
+      "title": "DoorDash confirma que un ciberataque con herramientas de IA expuso datos de clientes y repartidores",
+      "url": "https://www.wcax.com/2026/12/04/doordash-customers-personal-information-exposed-ai-cyberattack-company-says/",
+      "summary": "DoorDash reveló a comienzos de diciembre que un atacante usó herramientas de inteligencia artificial para acceder sin autorización a datos de contacto y direcciones de entrega de una parte de sus clientes y repartidores. La empresa asegura que no se accedió a contraseñas ni a datos completos de pago, que ya cerró el acceso no autorizado y que no tiene pruebas de que la información se haya usado para causar daño, aunque no ha explicado qué vulnerabilidad exacta se aprovechó."
+    },
+    {
+      "tag": "Impacto",
+      "title": "Un estudio en 41 hospitales europeos halla 209 cánceres sin diagnosticar al revisar con IA radiografías de tórax rutinarias",
+      "url": "https://ascopost.com/articles/2026/12-december/ai-assisted-routine-chest-x-rays-may-expand-opportunities-for-lung-cancer-detection/",
+      "summary": "Presentado el 3 de diciembre en el Congreso ESMO de IA y Oncología Digital, un estudio multinacional aplicó un software de IA con marcado CE a 494.688 radiografías de tórax rutinarias de 41 hospitales de Europa central y oriental, tomadas entre enero de 2025 y agosto de 2026. El sistema señaló para revisión solo el 0,9% de las imágenes, y ese seguimiento permitió detectar 209 tumores pulmonares que no se habían diagnosticado antes, aunque los propios autores piden más evidencia comparando la lectura con IA frente a la lectura convencional en cada centro."
+    },
+    {
+      "tag": "Lanzamiento",
+      "title": "Amazon lanza Ergo, su primer modelo de IA de pesos abiertos, con 1,1 billones de parámetros",
+      "url": "https://www.cnbc.com/2026/12/01/aws-ergo-open-weight-ai-model.html",
+      "summary": "Amazon presentó el 1 de diciembre en su conferencia re:Invent Ergo, un modelo de mezcla de expertos de 1,1 billones de parámetros totales (unos 55.000 millones activos por token) centrado en programación y tareas de agentes, con una ventana de contexto de un millón de tokens. El modelo corre sobre los propios chips Trainium3 de Amazon, está disponible en Bedrock y Hugging Face, y la empresa asegura que supera a Claude Opus 5.5 en varias pruebas de programación, aunque esas cifras son mediciones propias sin verificación independiente."
+    },
+    {
+      "tag": "Lanzamiento",
+      "title": "Google lanza Gemini 4 Live, un asistente de voz que responde en 0,39 segundos",
+      "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-4-live-gemini-4-live-translate/",
+      "summary": "Google presentó el 2 de diciembre Gemini 4 Live y Gemini 4 Live Translate, que reducen a 0,39 segundos el tiempo hasta la primera respuesta de voz, más de tres veces más rápido que la versión anterior, y a menos de dos segundos el inicio de una traducción simultánea en más de 70 idiomas. Las nuevas funciones ya se están desplegando en la app de Gemini, el modo de voz de la Búsqueda, Google AI Studio y la API, aunque el acceso para desarrolladores sigue en fase de vista previa."
+    },
+    {
+      "tag": "Curso",
+      "title": "MDN: JavaScript object basics, el módulo gratuito para entender los objetos del lenguaje",
+      "url": "https://developer.mozilla.org/en-US/docs/Learn_web_development/Core/Scripting/Object_basics",
+      "summary": "Este módulo gratuito de la documentación de Mozilla explica qué es un objeto en JavaScript, cómo crear propiedades y métodos, anidar objetos y arrays, y acceder a sus valores con punto o con corchetes. Incluye ejercicios prácticos para escribir en la propia consola del navegador, pensado para quien ya conoce lo más básico del lenguaje."
+    },
+    {
+      "tag": "Interactivo",
+      "title": "Scrimba: Learn JavaScript, un curso interactivo gratuito con más de 140 retos de código",
+      "url": "https://scrimba.com/learn/learnjavascript",
+      "summary": "Este curso gratuito, creado junto a Mozilla MDN, enseña los fundamentos de JavaScript combinando vídeo con un editor en el que se puede pausar al instructor y modificar su código en cualquier momento. Incluye más de 140 retos interactivos y la construcción de varios proyectos reales, como un juego y una extensión de navegador."
+    },
+    {
+      "tag": "Curso",
+      "title": "Codecademy: Learn TypeScript, el curso gratuito para dar tus primeros pasos en el lenguaje",
+      "url": "https://www.codecademy.com/learn/learn-typescript",
+      "summary": "Este curso gratuito de Codecademy enseña los fundamentos de TypeScript (tipos básicos, interfaces, tipos complejos) con lecciones cortas y ejercicios de código que se corrigen al instante en el navegador. Está pensado para quien ya conoce JavaScript y quiere dar el salto al tipado estático, sin necesidad de instalar nada."
+    },
+    {
+      "tag": "Interactivo",
+      "title": "W3Schools: tutorial interactivo de XML con editor en el navegador",
+      "url": "https://www.w3schools.com/xml/default.asp",
+      "summary": "Este tutorial gratuito cubre los fundamentos de XML (etiquetas, atributos, espacios de nombres) con ejemplos de código que se pueden editar y probar directamente en la página. Incluye además un entorno gratuito llamado Spaces para construir y validar documentos XML en tiempo real, sin instalar nada."
+    },
+    {
+      "tag": "Interactivo",
+      "title": "SPOJ: miles de problemas de programación gratuitos en más de 40 lenguajes",
+      "url": "https://www.spoj.com/",
+      "summary": "Sphere Online Judge (SPOJ) es un archivo gratuito de miles de problemas de algoritmos, muchos procedentes de concursos de programación anteriores, con un corrector automático que acepta soluciones en más de 40 lenguajes distintos. Solo hace falta crear una cuenta gratuita para empezar a enviar soluciones y ver tu posición frente a otros usuarios."
+    }
+  ]
+}
