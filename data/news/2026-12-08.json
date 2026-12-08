@@ -1,0 +1,65 @@
+{
+  "date": "2026-12-08",
+  "items": [
+    {
+      "tag": "Impacto",
+      "title": "Un modelo de IA de Weill Cornell identifica con precisión un subtipo agresivo de cáncer de próstata",
+      "url": "https://news.cornell.edu/node/334004",
+      "summary": "El modelo de aprendizaje profundo NEURAL-PC, presentado el 3 de diciembre, analiza imágenes estándar de cortes de tejido tumoral para detectar cáncer de próstata neuroendocrino, un subtipo agresivo y difícil de diagnosticar que no depende de la señal de andrógenos. En validación externa independiente alcanzó un área bajo la curva ROC de 0,921, y los propios autores piden probarlo en más hospitales antes de un uso clínico generalizado."
+    },
+    {
+      "tag": "Impacto",
+      "title": "Un fallo descubierto posiblemente con ayuda de IA permite el robo de unos 88 millones de dólares en bitcoin de monederos Coldcard",
+      "url": "https://www.bleepingcomputer.com/news/security/coldcard-wallet-rng-flaw-likely-linked-to-88-million-bitcoin-theft",
+      "summary": "Coinkite, el fabricante del monedero físico Coldcard, reveló que un cambio de firmware de 2021 debilitó la generación aleatoria de semillas en el modelo Mk3, reduciendo su espacio de búsqueda real de 128 a unos 40 bits. La propia empresa sospecha, sin poder confirmarlo, que un atacante pudo usar IA para encontrar el fallo, ya que su propia revisión con IA semanas antes no lo detectó; actualizar el firmware no protege las semillas ya generadas, así que los usuarios afectados deben migrar sus fondos a una semilla nueva."
+    },
+    {
+      "tag": "Impacto",
+      "title": "La Universidad de Florida presenta una guía sobre IA conversacional para evaluar daños de huracanes y riesgo de inundación en el campo",
+      "url": "https://ask.ifas.ufl.edu/publication/SS765",
+      "summary": "Publicada el 29 de noviembre, esta guía de extensión de la Universidad de Florida describe un sistema de IA conversacional pensado para acortar el tiempo entre un huracán y la decisión que debe tomar un agricultor, combinando evaluación de daños en cultivos con mapas de riesgo de inundación casi en tiempo real. Los propios autores reconocen que la limitación real no es la falta de datos, sino que muchos agricultores todavía no pueden acceder fácilmente a estas herramientas."
+    },
+    {
+      "tag": "Impacto",
+      "title": "Un investigador de Ethereum pide prepararse para un 'modo búnker' ante el riesgo de que la IA acabe rompiendo la criptografía de Bitcoin",
+      "url": "https://futurism.com/future-society/crypto-gurus-concerned-ai-crack-wallets",
+      "summary": "El investigador Justin Drake pidió el 17 de noviembre a la industria del blockchain empezar a planificar con calma un 'modo búnker' tras unos avances matemáticos recientes de agentes de IA que, según él, podrían acabar rompiendo el esquema de firma digital que usa Bitcoin. Otros expertos, como un investigador de Coinbase, calificaron la advertencia de alarmismo, y hasta ahora ningún sistema de IA ha logrado recuperar una clave privada generada correctamente ni falsificar una transacción real."
+    },
+    {
+      "tag": "Impacto",
+      "title": "Un programa de radio estadounidense repasa cómo la IA ya cambia la vida diaria de personas con discapacidad, y dónde todavía falla",
+      "url": "https://www.wbur.org/onpoint/2026/07/02/ai-tools-are-transforming-the-lives-of-people-with-disabilities",
+      "summary": "Emitido el 2 de julio, el programa On Point entrevistó a Kyle Keane, un investigador ciego de tecnología de apoyo de la Universidad de Bristol, sobre cómo las herramientas de IA ya describen espacios complejos y ayudan a orientarse sin depender siempre de otra persona. El propio programa reconoce que estas herramientas se han diseñado sobre todo pensando en la ceguera y la baja visión, dejando todavía atrás a personas con otro tipo de discapacidades."
+    },
+    {
+      "tag": "Curso",
+      "title": "freeCodeCamp: Coding Interview Prep, la sección gratuita para practicar antes de una entrevista técnica",
+      "url": "https://www.freecodecamp.org/learn/coding-interview-prep/",
+      "summary": "Esta sección gratuita de freeCodeCamp reúne ejercicios de algoritmos y estructuras de datos, además de los problemas de Project Euler y Rosetta Code, todo resuelto y corregido dentro del propio navegador. No hace falta pagar nada ni crear una cuenta especial para practicar, aunque a diferencia de otras certificaciones del sitio no emite un certificado final verificable."
+    },
+    {
+      "tag": "Interactivo",
+      "title": "Brilliant: aprende programación y ciencias de la computación resolviendo problemas interactivos, gratis en sus primeros niveles",
+      "url": "https://brilliant.org/cs/",
+      "summary": "Brilliant enseña conceptos de programación, algoritmos y los fundamentos de la inteligencia artificial sin depender de vídeos, resolviendo pequeños problemas interactivos paso a paso directamente en el navegador. Los primeros dos niveles de cada curso son gratuitos para cualquier cuenta, con una suscripción de pago opcional para desbloquear el resto del contenido."
+    },
+    {
+      "tag": "Interactivo",
+      "title": "Exercism: practica Prolog con ejercicios interactivos y mentoría gratuita",
+      "url": "https://exercism.org/tracks/prolog",
+      "summary": "Este recorrido gratuito de Exercism ofrece más de cien ejercicios del lenguaje Prolog, muy distinto a los habituales porque en vez de dar instrucciones paso a paso se describen hechos y reglas lógicas, con corrección automática de tu código nada más enviarlo. Como en el resto de la plataforma, también puedes pedir mentoría gratuita de programadores voluntarios que comentan tu solución."
+    },
+    {
+      "tag": "Interactivo",
+      "title": "W3Schools: tutorial interactivo de Django con editor en la nube",
+      "url": "https://www.w3schools.com/django/",
+      "summary": "Este tutorial gratuito enseña los fundamentos del framework Django de Python (crear un proyecto, definir vistas, conectar una base de datos) con ejemplos que se pueden ejecutar en un entorno en la nube llamado Spaces, sin instalar nada en tu ordenador. Cada capítulo incluye ejercicios cortos y un cuestionario de autoevaluación para comprobar lo aprendido."
+    },
+    {
+      "tag": "Interactivo",
+      "title": "CodeChef: practica problemas de programación gratuitos para principiantes en más de 50 lenguajes",
+      "url": "https://www.codechef.com/",
+      "summary": "CodeChef ofrece una sección de práctica con problemas ordenados por dificultad, desde ejercicios muy básicos de programación hasta retos matemáticos más avanzados, con un corrector automático que acepta soluciones en más de 50 lenguajes distintos. Resolver problemas en la sección de práctica es gratuito; solo completar cursos guiados y obtener un certificado requiere una suscripción de pago."
+    }
+  ]
+}

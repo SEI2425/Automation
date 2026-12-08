@@ -1,0 +1,87 @@
+{
+  "date": "2026-12-08",
+  "questions": [
+    {
+      "type": "identify",
+      "lang": "Python",
+      "question": "¿Qué contiene la lista resultante?",
+      "code": "nums = [1, 2, 3, 4, 5, 6, 7, 8]\nprint(nums[2:7:2])",
+      "options": ["[3, 5, 7]", "[2, 3, 4, 5, 6]", "[3, 4, 5, 6, 7]", "Error de sintaxis"],
+      "correct": 0,
+      "hint": "El tercer valor del slicing es el paso: toma uno de cada dos elementos.",
+      "explanation": "El slicing [2:7:2] empieza en el índice 2, avanza de dos en dos y se detiene antes del índice 7, dando los valores en las posiciones 2, 4 y 6: 3, 5 y 7."
+    },
+    {
+      "type": "complete",
+      "lang": "JavaScript",
+      "question": "¿Qué método falta para construir un nuevo array con cada número duplicado?",
+      "code": "const arr = [1, 2, 3, 4];\nconst result = arr.____((acc, n) => [...acc, n * 2], []);\nconsole.log(result); // [2, 4, 6, 8]",
+      "options": ["reduce", "map", "filter", "forEach"],
+      "correct": 0,
+      "hint": "Necesitas acumular un nuevo array partiendo de un valor inicial vacío.",
+      "explanation": "reduce() recorre el array acumulando un resultado a partir de un valor inicial ([]), aquí construyendo un nuevo array con cada número duplicado."
+    },
+    {
+      "type": "identify",
+      "lang": "SQL",
+      "question": "¿Qué hace esta instrucción SQL?",
+      "code": "DELETE FROM sessions\nWHERE last_active < NOW() - INTERVAL '30 days';",
+      "options": ["Elimina las sesiones cuya última actividad fue hace más de 30 días", "Elimina todas las sesiones de la tabla", "Selecciona las sesiones inactivas sin borrarlas", "Crea una sesión nueva con fecha de hace 30 días"],
+      "correct": 0,
+      "hint": "INTERVAL '30 days' resta ese periodo a la fecha y hora actual.",
+      "explanation": "NOW() - INTERVAL '30 days' calcula la fecha de hace 30 días, y DELETE FROM ... WHERE borra solo las filas cuya columna last_active quedó antes de ese límite."
+    },
+    {
+      "type": "complete",
+      "lang": "Git",
+      "question": "¿Qué falta para subir también la etiqueta v2.3.1 junto con la rama main?",
+      "code": "git commit -m \"fix: corrige el calculo de IVA\"\ngit tag v2.3.1\ngit push origin main ____",
+      "options": ["--tags", "--force", "--all", "--prune"],
+      "correct": 0,
+      "hint": "Por defecto, git push no sube las etiquetas creadas localmente.",
+      "explanation": "El flag --tags le dice a git push que suba también todas las etiquetas locales, no solo los commits de la rama; sin él, la etiqueta v2.3.1 se quedaría solo en tu propio repositorio."
+    },
+    {
+      "type": "identify",
+      "lang": "HTML/CSS",
+      "question": "¿Qué controla la propiedad 'aspect-ratio' en este fragmento?",
+      "code": "<style>\n  .tarjeta {\n    aspect-ratio: 16 / 9;\n    width: 100%;\n  }\n</style>\n<div class=\"tarjeta\"></div>",
+      "options": ["Fija la proporción entre el ancho y el alto de la tarjeta (16:9), calculando el alto automáticamente a partir del ancho", "Cambia el color de fondo según el tamaño de pantalla", "Limita el ancho máximo de la tarjeta a 16 píxeles", "Hace que la tarjeta se repita 9 veces en la página"],
+      "correct": 0,
+      "hint": "aspect-ratio define una proporción ancho:alto, no un tamaño fijo en píxeles.",
+      "explanation": "aspect-ratio: 16 / 9 le dice al navegador que mantenga esa proporción entre ancho y alto; como el ancho ya está fijado al 100%, el alto se calcula automáticamente para respetar esa relación 16:9."
+    }
+  ],
+  "tips": [
+    {
+      "text": "Usa un 'dev container' o un Dockerfile de desarrollo para que cualquiera levante tu proyecto con un solo comando.",
+      "explanation": "Sin él, cada persona del equipo instala a mano versiones distintas del lenguaje y las librerías, lo que lleva al clásico 'en mi máquina funciona'. Un entorno de desarrollo definido en un archivo deja la configuración exacta guardada en el propio repositorio, lista para reproducirse en cualquier ordenador o en el servidor de integración continua.",
+      "link": "https://containers.dev/",
+      "linkLabel": "containers.dev: la especificación de Dev Containers"
+    },
+    {
+      "text": "Si una API que vas a usar tiene un SDK oficial para tu lenguaje, úsalo en vez de construir las peticiones HTTP a mano.",
+      "explanation": "El SDK ya resuelve por ti la autenticación, los reintentos y la paginación, y suele avisarte con un error claro y tipado en vez de que tengas que interpretar un código HTTP genérico. Construir las peticiones a mano solo tiene sentido si de verdad necesitas un control muy fino sobre la conexión, o si no existe un SDK para tu lenguaje.",
+      "link": "https://www.speakeasy.com/blog/apis-vs-sdks-difference",
+      "linkLabel": "Speakeasy: la diferencia entre una API y un SDK"
+    },
+    {
+      "text": "No dejes una rama de Git abierta durante semanas: fusiónala pronto, antes de que acumule demasiados conflictos con el resto del proyecto.",
+      "explanation": "Cuanto más tiempo vive una rama sin fusionarse, más se aleja del código principal, y los conflictos que hay que resolver al final crecen de forma parecida al interés compuesto. Dividir el trabajo en cambios más pequeños y fusionarlos pronto, una práctica conocida como desarrollo basado en el tronco, reduce mucho ese riesgo.",
+      "link": "https://trunkbaseddevelopment.com/",
+      "linkLabel": "trunkbaseddevelopment.com: guía sobre desarrollo basado en el tronco"
+    },
+    {
+      "text": "Aprende los atajos de edición de la terminal (Ctrl+A, Ctrl+E, Ctrl+W) en lugar de mover el cursor letra a letra con las flechas.",
+      "explanation": "Ctrl+A lleva el cursor al principio de la línea, Ctrl+E al final, y Ctrl+W borra la palabra anterior entera; juntos permiten corregir un comando largo en segundos en vez de pulsar la flecha izquierda decenas de veces. Estos atajos vienen del modo de edición Emacs de Readline, activado por defecto en Bash.",
+      "link": "https://www.gnu.org/software/bash/manual/html_node/Readline-Movement-Commands.html",
+      "linkLabel": "GNU Bash Manual: comandos de movimiento de Readline"
+    },
+    {
+      "text": "Si una página web se comporta raro, pruébala primero en una ventana de incógnito antes de buscar el bug en tu propio código.",
+      "explanation": "Una ventana privada arranca sin las cookies ni la caché de tu navegador normal, así que si el problema desaparece ahí, lo más probable es que venga de tu propia configuración (o de una extensión) y no de la página en sí. Es una forma rápida de descartar una causa entera antes de perder tiempo revisando código que funciona bien.",
+      "link": "https://is.bryant.edu/support/tech-tips/using-private-browser-sessions-troubleshoot",
+      "linkLabel": "Bryant University: cómo usar sesiones privadas del navegador para depurar"
+    }
+  ]
+}

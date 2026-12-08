@@ -824,6 +824,17 @@
       ],
       "correct": 0,
       "explanation": "range(5, 0, -1) genera números empezando en 5 y bajando de uno en uno hasta llegar a 1, sin incluir el 0."
+    },
+    {
+      "q": "¿Qué devuelve `list(enumerate(['a','b','c'], start=1))` en Python?",
+      "opts": [
+        "[(1, 'a'), (2, 'b'), (3, 'c')]",
+        "[(0, 'a'), (1, 'b'), (2, 'c')]",
+        "['a', 'b', 'c']",
+        "Error de sintaxis"
+      ],
+      "correct": 0,
+      "explanation": "El parámetro start de enumerate() fija desde qué número empieza la numeración; con start=1, los índices devueltos son 1, 2 y 3 en lugar de los 0, 1 y 2 por defecto."
     }
   ],
   "javascript": [
@@ -1651,6 +1662,17 @@
       ],
       "correct": 0,
       "explanation": "El operador typeof aplicado a una función devuelve siempre la cadena 'function', aunque las funciones sean también objetos por debajo en JavaScript."
+    },
+    {
+      "q": "¿Qué imprime este código?\nconsole.log(typeof function(){});",
+      "opts": [
+        "function",
+        "object",
+        "undefined",
+        "Error"
+      ],
+      "correct": 0,
+      "explanation": "A diferencia de los objetos normales, typeof aplicado a una función siempre devuelve la cadena 'function', un caso especial dentro del sistema de tipos de JavaScript."
     }
   ],
   "typescript": [
@@ -2478,6 +2500,17 @@
       ],
       "correct": 0,
       "explanation": "'as const' congela el array en una tupla de solo lectura con sus valores literales exactos, en lugar de inferirlo como el tipo más general number[]."
+    },
+    {
+      "q": "¿Qué tipo tiene la variable 'resultado' tras este código?\nfunction combinar(a: string, b: string) {\n  return a + b;\n}\nconst resultado = combinar(\"a\", \"b\");",
+      "opts": [
+        "string",
+        "any",
+        "void",
+        "Error de compilación"
+      ],
+      "correct": 0,
+      "explanation": "Aunque la función no declara explícitamente un tipo de retorno, TypeScript infiere que devuelve string porque el operador + entre dos strings concatena texto, y 'resultado' hereda ese tipo inferido."
     }
   ],
   "java": [
@@ -3305,6 +3338,17 @@
       ],
       "correct": 0,
       "explanation": "Java evalúa de izquierda a derecha: 10+5 da 15 (suma numérica), luego 15+\"a\" da \"15a\" (ya es texto), y después se van concatenando 1 y 2 como caracteres: \"15a12\"."
+    },
+    {
+      "q": "¿Qué imprime este código?\nSystem.out.println(\"5\" + 3 + 2);",
+      "opts": [
+        "532",
+        "10",
+        "55",
+        "Error de compilación"
+      ],
+      "correct": 0,
+      "explanation": "El operador + se evalúa de izquierda a derecha: \"5\" + 3 concatena dando \"53\", y \"53\" + 2 concatena de nuevo dando \"532\", ya que una vez que aparece un String, + deja de sumar números y empieza a concatenar texto."
     }
   ],
   "kotlin": [
@@ -4132,6 +4176,17 @@
       ],
       "correct": 0,
       "explanation": "orEmpty() devuelve una cadena vacía cuando el valor original es null, en lugar de lanzar una excepción o imprimir la palabra null."
+    },
+    {
+      "q": "¿Qué imprime este código?\nval lista = listOf(1, 2, 3)\nprintln(lista.sumOf { it * it })",
+      "opts": [
+        "14",
+        "6",
+        "9",
+        "Error de compilación"
+      ],
+      "correct": 0,
+      "explanation": "sumOf aplica la función lambda (elevar al cuadrado) a cada elemento y suma los resultados: 1+4+9 = 14."
     }
   ],
   "sql": [
@@ -4959,6 +5014,17 @@
       ],
       "correct": 0,
       "explanation": "ROUND(valor, decimales) redondea el número al número de decimales indicado; con 2 decimales, 3.14159 se redondea a 3.14."
+    },
+    {
+      "q": "¿Qué devuelve esta consulta?\nSELECT COUNT(*) FROM orders WHERE customer_id IS NOT NULL;",
+      "opts": [
+        "El número de pedidos que tienen un cliente asignado",
+        "El número total de clientes distintos",
+        "El número de pedidos sin cliente asignado",
+        "El id del último pedido"
+      ],
+      "correct": 0,
+      "explanation": "WHERE customer_id IS NOT NULL filtra solo los pedidos que sí tienen un cliente asociado, y COUNT(*) cuenta cuántas filas cumplen esa condición."
     }
   ],
   "git": [
@@ -5786,6 +5852,17 @@
       ],
       "correct": 0,
       "explanation": "git diff --staged (o --cached) compara el área de staging con el último commit, mostrando exactamente lo que se incluiría si ejecutaras 'git commit' en ese momento."
+    },
+    {
+      "q": "¿Qué hace este comando?\ngit log --since=\"2 weeks ago\"",
+      "opts": [
+        "Muestra los commits realizados en las últimas dos semanas",
+        "Elimina los commits de hace más de dos semanas",
+        "Crea una rama con los cambios de las últimas dos semanas",
+        "Muestra solo el commit de hace exactamente dos semanas"
+      ],
+      "correct": 0,
+      "explanation": "La opción --since filtra el historial de commits mostrando solo los que se hicieron después de la fecha indicada, aquí hace dos semanas."
     }
   ],
   "htmlcss": [
@@ -6613,6 +6690,17 @@
       ],
       "correct": 0,
       "explanation": "aspect-ratio calcula automáticamente la medida que falta (ancho o alto) para mantener esa proporción, muy útil para vídeos o imágenes que deben verse bien en cualquier tamaño."
+    },
+    {
+      "q": "¿Qué hace la propiedad CSS 'object-fit: cover' aplicada a una etiqueta <img>?",
+      "opts": [
+        "Recorta la imagen para llenar todo el contenedor manteniendo su proporción, sin deformarla",
+        "Estira la imagen para que ocupe el contenedor exacto, deformándola si hace falta",
+        "Oculta la imagen por completo",
+        "Repite la imagen como un patrón hasta llenar el contenedor"
+      ],
+      "correct": 0,
+      "explanation": "object-fit: cover escala la imagen para cubrir todo el espacio del contenedor manteniendo su proporción original, recortando el sobrante en lugar de deformar la imagen como haría 'fill'."
     }
   ],
   "bash": [
@@ -7440,6 +7528,17 @@
       ],
       "correct": 0,
       "explanation": "La notación BASE#NUMERO en la aritmética de Bash interpreta el número en esa base; 1010 en base 2 (binario) equivale a 10 en decimal."
+    },
+    {
+      "q": "¿Qué hace este comando?\nhistory | grep \"docker\"",
+      "opts": [
+        "Busca en el historial de comandos de la terminal las líneas que contienen 'docker'",
+        "Instala el programa docker",
+        "Elimina del historial los comandos con la palabra docker",
+        "Muestra solo el último comando ejecutado"
+      ],
+      "correct": 0,
+      "explanation": "history imprime el historial completo de comandos de la sesión, y grep 'docker' filtra esa salida dejando solo las líneas que contienen esa palabra."
     }
   ],
   "ia": [
@@ -8256,6 +8355,17 @@
       ],
       "correct": 0,
       "explanation": "Los modelos de lenguaje dividen el texto en tokens, fragmentos que pueden ser una palabra completa, parte de una palabra o un signo de puntuación, antes de procesarlo."
+    },
+    {
+      "q": "¿Qué significa la sigla 'RAG' en el contexto de los modelos de lenguaje?",
+      "opts": [
+        "Retrieval-Augmented Generation, generación de texto apoyada en documentos recuperados de una fuente externa",
+        "Random Access Generation, generación de texto con datos de acceso aleatorio",
+        "Rule-based AI Generator, un generador basado solo en reglas fijas",
+        "Regression Analysis Gradient, un método de entrenamiento de modelos"
+      ],
+      "correct": 0,
+      "explanation": "RAG combina un paso de búsqueda (recuperar documentos relevantes de una base de datos o la web) con la generación de texto del modelo, lo que le permite responder con información más actualizada o específica de la que tiene memorizada en sus pesos."
     }
   ]
 }
