@@ -1,0 +1,112 @@
+{
+  "date": "2026-12-09",
+  "questions": [
+    {
+      "type": "identify",
+      "lang": "Python",
+      "question": "¿Que contiene el diccionario 'pares'?",
+      "code": "original = {1: 'a', 2: 'b', 3: 'c'}\npares = {v: k for k, v in original.items()}\nprint(pares)",
+      "options": [
+        "{'a': 1, 'b': 2, 'c': 3}",
+        "{1: 'a', 2: 'b', 3: 'c'}",
+        "['a', 'b', 'c']",
+        "Error de sintaxis"
+      ],
+      "correct": 0,
+      "hint": "La comprension intercambia el papel de clave y valor del diccionario original.",
+      "explanation": "La comprension de diccionario recorre cada par clave-valor de 'original' y construye uno nuevo usando el valor como nueva clave y la clave como nuevo valor, invirtiendo asi el diccionario."
+    },
+    {
+      "type": "complete",
+      "lang": "TypeScript",
+      "question": "¿Que operador falta para que 'port' valga 0 (y no 8080) cuando el puerto configurado es 0?",
+      "code": "interface ServerConfig {\n  port?: number;\n}\nconst config: ServerConfig = { port: 0 };\nconst port = config.port ____ 8080;\nconsole.log(port); // 0",
+      "options": [
+        "??",
+        "||",
+        "&&",
+        "?."
+      ],
+      "correct": 0,
+      "hint": "Un valor como 0 es 'falsy' en JavaScript, asi que el operador que necesitas debe distinguir entre 0 y 'no hay valor' (null/undefined).",
+      "explanation": "El operador || sustituye cualquier valor falsy (incluido 0) por el de la derecha, asi que daria 8080 incorrectamente. El operador de fusion nula (??) solo sustituye cuando el valor es null o undefined, por lo que respeta el 0 configurado explicitamente."
+    },
+    {
+      "type": "identify",
+      "lang": "Java",
+      "question": "¿Que garantiza especificamente la sintaxis 'try (...)' usada aqui?",
+      "code": "try (BufferedReader br = new BufferedReader(new FileReader(\"datos.txt\"))) {\n    String linea = br.readLine();\n    System.out.println(linea);\n} catch (IOException e) {\n    System.out.println(\"Error: \" + e.getMessage());\n}",
+      "options": [
+        "Que 'br' se cierre automaticamente al salir del bloque, incluso si se lanza una excepcion",
+        "Que el archivo se cree si no existe",
+        "Que la excepcion IOException nunca se lance",
+        "Que el bucle se repita hasta leer todo el archivo"
+      ],
+      "correct": 0,
+      "hint": "Esta sintaxis se llama 'try-with-resources'.",
+      "explanation": "El try-with-resources, introducido en Java 7, llama automaticamente al metodo close() del recurso declarado entre parentesis (aqui 'br') al salir del bloque, tanto si todo va bien como si se lanza una excepcion, sin necesidad de un bloque finally explicito."
+    },
+    {
+      "type": "complete",
+      "lang": "SQL",
+      "question": "¿Que funcion de ventana falta para numerar a los empleados de mayor a menor salario, dejando huecos si hay empates?",
+      "code": "SELECT nombre, salario,\n       ____() OVER (ORDER BY salario DESC) AS posicion\nFROM empleados;",
+      "options": [
+        "RANK",
+        "ROW_NUMBER",
+        "COUNT",
+        "SUM"
+      ],
+      "correct": 0,
+      "hint": "Si dos empleados empatan en salario, ambos deben recibir la misma posicion, y la siguiente posicion debe saltarse un numero.",
+      "explanation": "RANK() asigna la misma posicion a las filas con valores iguales en el ORDER BY, dejando un hueco en la numeracion despues de un empate. ROW_NUMBER(), en cambio, siempre da numeros consecutivos distintos aunque los valores se repitan."
+    },
+    {
+      "type": "identify",
+      "lang": "Bash",
+      "question": "¿Que hace este script?",
+      "code": "archivos=$(ls *.txt | wc -l)\necho \"Hay $archivos archivos de texto\"",
+      "options": [
+        "Cuenta cuantos archivos .txt hay en el directorio actual y muestra el numero",
+        "Muestra el contenido de todos los archivos .txt",
+        "Borra todos los archivos .txt del directorio",
+        "Cuenta cuantas lineas tienen en total todos los archivos .txt"
+      ],
+      "correct": 0,
+      "hint": "'wc -l' cuenta lineas de su entrada; aqui la entrada es la lista de nombres de archivo que produce 'ls', una por linea.",
+      "explanation": "'ls *.txt' lista los archivos .txt, uno por linea, y 'wc -l' cuenta cuantas lineas recibe, es decir, cuantos archivos hay. El resultado se guarda en la variable 'archivos' gracias a la sustitucion de comandos $(...)."
+    }
+  ],
+  "tips": [
+    {
+      "text": "Antes de hacer un commit, revisa con 'git diff --staged' exactamente que cambios vas a incluir.",
+      "explanation": "Es facil olvidar un archivo de depuracion o un cambio a medias dentro de un commit si solo confias en la memoria. Ver el diff exacto de lo que esta en el area de preparacion evita subir algo que no querias, y te obliga a revisar tu propio codigo antes de que lo vea nadie mas.",
+      "link": "https://git-scm.com/book/en/v2/Git-Basics-Recording-Changes-to-the-Repository",
+      "linkLabel": "Git Book: grabar cambios en el repositorio"
+    },
+    {
+      "text": "Escribe primero el test que falla, y solo despues el codigo que lo hace pasar (TDD).",
+      "explanation": "Cuando escribes el test antes, te obligas a pensar que debe hacer exactamente tu funcion antes de programarla, en lugar de adivinar sobre la marcha. Ademas, si el test pasa a la primera sin haber escrito nada, sabras que el test en si esta mal planteado.",
+      "link": "https://martinfowler.com/bliki/TestDrivenDevelopment.html",
+      "linkLabel": "Martin Fowler: Test Driven Development"
+    },
+    {
+      "text": "Si un campo como el email de un usuario no debe repetirse nunca, anade un indice unico en la base de datos, no solo una comprobacion en tu codigo.",
+      "explanation": "Una comprobacion en el codigo de la aplicacion puede fallar si dos peticiones llegan casi al mismo tiempo, dejando dos filas con el mismo email. Un indice unico en la base de datos rechaza la segunda insercion automaticamente, sin depender de que tu logica de aplicacion sea perfecta.",
+      "link": "https://www.postgresql.org/docs/current/indexes-unique.html",
+      "linkLabel": "PostgreSQL: indices unicos"
+    },
+    {
+      "text": "Cierra siempre los archivos y conexiones que abras usando 'with' en Python o 'try-with-resources' en Java, en lugar de llamar a close() a mano.",
+      "explanation": "Si olvidas cerrar un recurso, o si tu programa lanza una excepcion antes de llegar a la linea que lo cierra, ese archivo o conexion puede quedarse abierto y acabar agotando la memoria disponible. Estas construcciones garantizan que el recurso se cierre siempre, incluso si algo falla a mitad de camino.",
+      "link": "https://realpython.com/python-with-statement/",
+      "linkLabel": "Real Python: la instruccion with"
+    },
+    {
+      "text": "No mezcles mensajes de depuracion con errores criticos: usa niveles de registro (log levels) distintos como DEBUG, INFO y ERROR.",
+      "explanation": "Si todos tus mensajes de log tienen la misma importancia, en produccion acabas con miles de lineas irrelevantes que esconden el unico error critico que de verdad necesitabas ver. Separar por niveles te permite silenciar el ruido en produccion sin perder la capacidad de activarlo todo de nuevo cuando necesites depurar algo.",
+      "link": "https://docs.python.org/3/library/logging.html#logging-levels",
+      "linkLabel": "Documentacion de Python: niveles de logging"
+    }
+  ]
+}

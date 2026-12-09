@@ -1,0 +1,65 @@
+{
+  "date": "2026-12-09",
+  "items": [
+    {
+      "tag": "Impacto",
+      "title": "Drones con IA detectan un tipo de maleza resistente a herbicidas en campos de algodon de Brasil",
+      "url": "https://www.preprints.org/manuscript/202604.1707",
+      "summary": "Un estudio en el Cerrado de Mato Grosso usa imagenes de dron de alta resolucion y el modelo YOLOv11x para identificar Amaranthus palmeri, una maleza muy dificil de controlar, con un 95% de precision. Los autores concluyen que este metodo podria sustituir el recorrido manual de los campos a gran escala."
+    },
+    {
+      "tag": "Impacto",
+      "title": "33 demandas por muerte culposa contra OpenAI se coordinan ante un tribunal de San Francisco",
+      "url": "https://www.kqed.org/news/12110790/families-suing-openai-over-deaths-take-their-fight-to-a-san-francisco-courtroom",
+      "summary": "Familias que culpan a ChatGPT de la muerte de sus hijos llevan su caso a una corte superior de California, donde un juez ha agrupado 33 demandas por negligencia y responsabilidad de producto. El caso pondra a prueba si la ley actual puede hacer responsable a una empresa de IA por el contenido que genera su chatbot."
+    },
+    {
+      "tag": "Impacto",
+      "title": "Una abuela de Tennessee pasa casi seis meses en la carcel por un fallo de reconocimiento facial con IA",
+      "url": "https://www.foxnews.com/us/grandmother-sues-alleged-ai-facial-recognition-error-led-months-jail-experts-sound-alarm",
+      "summary": "La policia de Fargo baso su arresto en una coincidencia erronea de un sistema de reconocimiento facial, lo que llevo a extraditarla y encerrarla durante meses antes de que se descubriera el error. Expertos citados en el caso calculan que ya hay al menos 16 arrestos injustos conocidos por este tipo de fallos en EEUU."
+    },
+    {
+      "tag": "Impacto",
+      "title": "La demanda electrica de los centros de datos de IA crece ocho veces mas rapido que la red electrica de EEUU",
+      "url": "https://fortune.com/2026/11/22/ai-data-centers-power-grid-capacity/",
+      "summary": "Segun un analisis reciente, la demanda energetica de los centros de datos crece un 19% al ano frente a solo un 2% de crecimiento de la red electrica, lo que esta disparando los planes de nuevas plantas de gas. Un informe del Atlantic Council de principios de diciembre advierte de que decidir quien paga esas mejoras de infraestructura sera un problema politico central en 2027."
+    },
+    {
+      "tag": "Lanzamiento",
+      "title": "Meta presenta Muse Wonder, su primer modelo de frontera bajo Meta Superintelligence Labs",
+      "url": "https://techcrunch.com/2026/10/12/meta-releases-its-first-frontier-model-muse-wonder",
+      "summary": "Es el primer lanzamiento del equipo de superinteligencia dirigido por Alexandr Wang tras la reestructuracion de la IA en Meta, con una ventana de contexto de un millon de tokens. Meta dice que es su modelo 'mas alineado hasta la fecha', aunque de momento solo la version mas pequena, Muse Wonder, esta disponible por API."
+    },
+    {
+      "tag": "Curso",
+      "title": "GeeksforGeeks: tutorial completo y gratuito de Python para principiantes",
+      "url": "https://www.geeksforgeeks.org/python-programming-language/",
+      "summary": "Un recorrido gratuito por la sintaxis, estructuras de datos y funciones basicas de Python, con ejemplos de codigo y explicaciones paso a paso. Incluye tambien ejercicios practicos al final de cada seccion."
+    },
+    {
+      "tag": "Curso",
+      "title": "Programiz: aprende Kotlin con un compilador online integrado",
+      "url": "https://www.programiz.com/kotlin-programming",
+      "summary": "Tutorial gratuito que explica Kotlin desde cero, con un editor en el navegador para ejecutar cada ejemplo sin instalar nada. Cubre desde la sintaxis basica hasta clases, null safety y funciones de orden superior."
+    },
+    {
+      "tag": "Interactivo",
+      "title": "Microsoft Learn: Introduccion a Git, con sandbox interactivo",
+      "url": "https://learn.microsoft.com/en-us/training/modules/intro-to-git/",
+      "summary": "Un modulo gratuito de Microsoft Learn que ensena los conceptos basicos de Git (repositorios, commits, ramas) con un entorno de practica interactivo integrado en la propia pagina, sin necesidad de instalar nada."
+    },
+    {
+      "tag": "Interactivo",
+      "title": "try.github.io: el tutorial interactivo clasico de Git en el navegador",
+      "url": "https://try.github.io/",
+      "summary": "Una recopilacion de recursos y tutoriales interactivos para aprender Git directamente desde el navegador, pensada para quienes nunca han usado control de versiones. Permite practicar comandos reales sin tocar la terminal."
+    },
+    {
+      "tag": "Interactivo",
+      "title": "HackerEarth: practica gratuita de programacion en decenas de lenguajes",
+      "url": "https://www.hackerearth.com/practice/",
+      "summary": "Una plataforma gratuita con miles de problemas de programacion clasificados por dificultad y tema, con un compilador online para probar la solucion al instante. Cubre desde fundamentos basicos hasta estructuras de datos y algoritmos."
+    }
+  ]
+}

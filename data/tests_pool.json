@@ -835,6 +835,17 @@
       ],
       "correct": 0,
       "explanation": "El parámetro start de enumerate() fija desde qué número empieza la numeración; con start=1, los índices devueltos son 1, 2 y 3 en lugar de los 0, 1 y 2 por defecto."
+    },
+    {
+      "q": "¿Que devuelve la expresion 'a is b' si 'a' y 'b' son dos cadenas de texto con el mismo contenido?",
+      "opts": [
+        "Depende de la implementacion: puede dar True o False, porque 'is' compara identidad de objeto, no igualdad de valor",
+        "Siempre True, porque 'is' compara el contenido de las cadenas",
+        "Siempre False entre dos cadenas distintas",
+        "Lanza un error de tipo"
+      ],
+      "correct": 0,
+      "explanation": "El operador 'is' compara si dos variables apuntan al mismo objeto en memoria, no si tienen el mismo valor. Python puede reutilizar internamente algunas cadenas (interning) pero no lo garantiza siempre, por lo que 'is' entre cadenas iguales puede dar resultados inconsistentes; para comparar valores hay que usar '=='."
     }
   ],
   "javascript": [
@@ -1673,6 +1684,17 @@
       ],
       "correct": 0,
       "explanation": "A diferencia de los objetos normales, typeof aplicado a una función siempre devuelve la cadena 'function', un caso especial dentro del sistema de tipos de JavaScript."
+    },
+    {
+      "q": "¿Que devuelve [].every(x => x > 0) sobre un array vacio?",
+      "opts": [
+        "true",
+        "false",
+        "undefined",
+        "Lanza un error"
+      ],
+      "correct": 0,
+      "explanation": "every() devuelve true automaticamente cuando se aplica a un array vacio, sin comprobar ningun elemento, de forma similar a como una afirmacion sobre 'todos los elementos' de un conjunto vacio se considera verdadera por vacuidad (vacuous truth)."
     }
   ],
   "typescript": [
@@ -2511,6 +2533,17 @@
       ],
       "correct": 0,
       "explanation": "Aunque la función no declara explícitamente un tipo de retorno, TypeScript infiere que devuelve string porque el operador + entre dos strings concatena texto, y 'resultado' hereda ese tipo inferido."
+    },
+    {
+      "q": "¿Que opcion del compilador, introducida en TypeScript 4.7, permite mezclar modulos CommonJS y ECMAScript (ESM) en el mismo proyecto Node.js?",
+      "opts": [
+        "module: node16",
+        "strict: true",
+        "target: es2022",
+        "isolatedModules: true"
+      ],
+      "correct": 0,
+      "explanation": "La opcion 'module: node16', añadida en TypeScript 4.7 (2022), hace que el compilador siga las mismas reglas que usa Node.js para decidir si cada archivo debe tratarse como CommonJS o como ESM, permitiendo mezclar ambos sistemas de modulos en un mismo proyecto."
     }
   ],
   "java": [
@@ -3349,6 +3382,17 @@
       ],
       "correct": 0,
       "explanation": "El operador + se evalúa de izquierda a derecha: \"5\" + 3 concatena dando \"53\", y \"53\" + 2 concatena de nuevo dando \"532\", ya que una vez que aparece un String, + deja de sumar números y empieza a concatenar texto."
+    },
+    {
+      "q": "¿Que metodo de la API de Streams (Java 8+) reparte el procesamiento de una coleccion entre varios hilos sin que el programador gestione el pool de hilos a mano?",
+      "opts": [
+        "parallelStream()",
+        "stream()",
+        "forEach()",
+        "Collectors.toList()"
+      ],
+      "correct": 0,
+      "explanation": "parallelStream() divide la coleccion y reparte su procesamiento entre varios hilos usando un pool de hilos comun gestionado internamente por la JVM, a diferencia de stream(), que procesa los elementos de forma secuencial en un solo hilo."
     }
   ],
   "kotlin": [
@@ -4187,6 +4231,17 @@
       ],
       "correct": 0,
       "explanation": "sumOf aplica la función lambda (elevar al cuadrado) a cada elemento y suma los resultados: 1+4+9 = 14."
+    },
+    {
+      "q": "¿Que hace marcar una funcion con la palabra clave 'inline' en Kotlin?",
+      "opts": [
+        "El compilador copia el codigo de la funcion directamente en el lugar de la llamada, evitando crear un objeto para la lambda que se le pase",
+        "Hace que la funcion se ejecute en un hilo distinto automaticamente",
+        "Impide que la funcion se pueda sobrescribir en una subclase",
+        "Convierte la funcion en una propiedad de extension"
+      ],
+      "correct": 0,
+      "explanation": "Las funciones 'inline' le indican al compilador que sustituya la llamada por el propio cuerpo de la funcion en el lugar donde se usa, lo que evita la sobrecarga de crear un objeto lambda en memoria, algo especialmente util en funciones de orden superior como las de las colecciones."
     }
   ],
   "sql": [
@@ -5025,6 +5080,17 @@
       ],
       "correct": 0,
       "explanation": "WHERE customer_id IS NOT NULL filtra solo los pedidos que sí tienen un cliente asociado, y COUNT(*) cuenta cuántas filas cumplen esa condición."
+    },
+    {
+      "q": "¿Que hace la funcion de ventana LAG() en una consulta SQL?",
+      "opts": [
+        "Permite leer el valor de una fila anterior dentro del mismo resultado, sin necesidad de un autojoin",
+        "Cuenta cuantas filas cumplen una condicion",
+        "Ordena el resultado de la consulta de forma descendente",
+        "Elimina las filas duplicadas del resultado"
+      ],
+      "correct": 0,
+      "explanation": "LAG() es una funcion de ventana que da acceso al valor de una columna en una fila anterior dentro del mismo conjunto de resultados, sin tener que unir la tabla con una copia de si misma. Su opuesta, LEAD(), hace lo mismo mirando hacia la fila siguiente."
     }
   ],
   "git": [
@@ -5863,6 +5929,17 @@
       ],
       "correct": 0,
       "explanation": "La opción --since filtra el historial de commits mostrando solo los que se hicieron después de la fecha indicada, aquí hace dos semanas."
+    },
+    {
+      "q": "¿Que permiten hacer los submodulos de Git?",
+      "opts": [
+        "Incluir un repositorio dentro de otro como una referencia a un commit concreto, en lugar de copiar sus archivos",
+        "Dividir un repositorio grande en varias ramas automaticamente",
+        "Comprimir el historial de commits para ahorrar espacio",
+        "Sincronizar automaticamente dos repositorios distintos en tiempo real"
+      ],
+      "correct": 0,
+      "explanation": "Un submodulo de Git incluye otro repositorio dentro del principal como una referencia a un commit exacto de ese segundo repositorio, en lugar de copiar sus archivos. Asi, el proyecto principal solo guarda un puntero a esa version concreta, no el historial completo del otro repositorio."
     }
   ],
   "htmlcss": [
@@ -6701,6 +6778,17 @@
       ],
       "correct": 0,
       "explanation": "object-fit: cover escala la imagen para cubrir todo el espacio del contenedor manteniendo su proporción original, recortando el sobrante en lugar de deformar la imagen como haría 'fill'."
+    },
+    {
+      "q": "¿Que hace el atributo 'loading=\"lazy\"' en una etiqueta <img>?",
+      "opts": [
+        "Retrasa la descarga de esa imagen hasta que esta cerca de entrar en la pantalla visible",
+        "Reduce automaticamente la resolucion de la imagen",
+        "Convierte la imagen en un fondo CSS",
+        "Impide que la imagen se muestre en navegadores antiguos"
+      ],
+      "correct": 0,
+      "explanation": "El atributo 'loading=\"lazy\"', soportado de forma nativa por los navegadores modernos desde 2019, retrasa la descarga de la imagen hasta que el usuario esta a punto de hacer scroll hasta ella, ahorrando datos y acelerando la carga inicial de la pagina sin necesitar ninguna libreria de JavaScript."
     }
   ],
   "bash": [
@@ -7539,6 +7627,17 @@
       ],
       "correct": 0,
       "explanation": "history imprime el historial completo de comandos de la sesión, y grep 'docker' filtra esa salida dejando solo las líneas que contienen esa palabra."
+    },
+    {
+      "q": "¿Que hace la opcion 'set -e' al principio de un script de Bash?",
+      "opts": [
+        "Hace que el script se detenga de inmediato en cuanto un comando devuelve un codigo de error",
+        "Activa el modo de depuracion mostrando cada comando antes de ejecutarlo",
+        "Ignora los errores de los comandos y continua siempre",
+        "Ejecuta el script en segundo plano"
+      ],
+      "correct": 0,
+      "explanation": "'set -e' hace que el script termine inmediatamente si cualquier comando devuelve un codigo de salida distinto de cero, en lugar de seguir ejecutando las lineas siguientes como si no hubiera pasado nada, lo que ayuda a detectar fallos antes en scripts largos."
     }
   ],
   "ia": [
@@ -8366,6 +8465,17 @@
       ],
       "correct": 0,
       "explanation": "RAG combina un paso de búsqueda (recuperar documentos relevantes de una base de datos o la web) con la generación de texto del modelo, lo que le permite responder con información más actualizada o específica de la que tiene memorizada en sus pesos."
+    },
+    {
+      "q": "¿Que sistema de IA de IBM venció a los campeones humanos en el concurso de preguntas y respuestas Jeopardy! en 2011?",
+      "opts": [
+        "Watson",
+        "Deep Blue",
+        "AlphaGo",
+        "ELIZA"
+      ],
+      "correct": 0,
+      "explanation": "Watson, el sistema de preguntas y respuestas de IBM, vencio a los campeones humanos Ken Jennings y Brad Rutter en Jeopardy! en 2011, años antes de que existieran los modelos de lenguaje modernos basados en la arquitectura Transformer."
     }
   ]
 }
