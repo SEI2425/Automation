@@ -1,0 +1,87 @@
+{
+  "date": "2026-12-10",
+  "questions": [
+    {
+      "type": "identify",
+      "lang": "Python",
+      "question": "¿Qué imprime este código?",
+      "code": "nums = [1, 2, 3, 4, 5]\ncuadrados = [n**2 for n in nums if n % 2 == 0]\nprint(cuadrados)",
+      "options": ["[4, 16]", "[1, 4, 9, 16, 25]", "[2, 4]", "Error de sintaxis"],
+      "correct": 0,
+      "hint": "La condición del final solo deja pasar los números pares antes de elevarlos al cuadrado.",
+      "explanation": "La comprensión de lista recorre nums, se queda solo con los pares (2 y 4) gracias al filtro 'if', y calcula su cuadrado: 4 y 16."
+    },
+    {
+      "type": "complete",
+      "lang": "JavaScript",
+      "question": "¿Qué operador falta para acceder a 'city' sin que el programa lance un error, aunque 'address' no exista?",
+      "code": "const user = { name: \"Ana\" };\nconst city = user.address____city;\nconsole.log(city); // undefined, sin lanzar error",
+      "options": ["?.", ".", "!.", "&&."],
+      "correct": 0,
+      "hint": "Necesitas un operador que compruebe automáticamente si 'address' existe antes de intentar leer su propiedad.",
+      "explanation": "El encadenamiento opcional (?.) devuelve undefined en lugar de lanzar un error cuando una propiedad intermedia (aquí 'address') no existe, evitando tener que comprobarlo a mano con un if."
+    },
+    {
+      "type": "identify",
+      "lang": "Java",
+      "question": "¿Qué imprime este código?",
+      "code": "List<Integer> nums = List.of(3, 1, 4, 1, 5);\nlong distintos = nums.stream().distinct().count();\nSystem.out.println(distintos);",
+      "options": ["4", "5", "1", "Error de compilación"],
+      "correct": 0,
+      "hint": "distinct() elimina los valores duplicados antes de contar.",
+      "explanation": "La lista tiene los valores 3, 1, 4, 1, 5; distinct() quita el segundo 1 repetido, dejando 3, 1, 4, 5 (cuatro valores distintos), y count() los cuenta."
+    },
+    {
+      "type": "complete",
+      "lang": "SQL",
+      "question": "¿Qué cláusula falta para quedarte solo con los clientes que gastaron más de 1000 en total?",
+      "code": "SELECT customer_id, SUM(amount) AS total_gastado\nFROM orders\nGROUP BY customer_id\n____ SUM(amount) > 1000;",
+      "options": ["HAVING", "WHERE", "ORDER BY", "DISTINCT"],
+      "correct": 0,
+      "hint": "Necesitas filtrar usando el resultado de una función de agregación (SUM), después de que los datos ya estén agrupados.",
+      "explanation": "HAVING permite filtrar sobre el resultado de una función de agregación como SUM(amount) tras el GROUP BY; WHERE no puede usarse porque se evalúa antes de agrupar los datos."
+    },
+    {
+      "type": "identify",
+      "lang": "Git",
+      "question": "¿Qué hace este comando?",
+      "code": "git switch -c feature/login",
+      "options": ["Crea una nueva rama llamada 'feature/login' y se cambia a ella", "Elimina la rama 'feature/login'", "Fusiona la rama 'feature/login' con la rama actual", "Renombra la rama actual a 'feature/login'"],
+      "correct": 0,
+      "hint": "El flag -c de 'git switch' significa 'create' (crear).",
+      "explanation": "'git switch -c' es la forma moderna de crear una rama nueva y moverte a ella en un solo paso, equivalente a 'git checkout -b'."
+    }
+  ],
+  "tips": [
+    {
+      "text": "No hagas SELECT * en SQL: pide solo las columnas que vayas a usar realmente.",
+      "explanation": "Traer columnas innecesarias desperdicia ancho de banda y memoria, y si alguien añade una columna nueva a la tabla tu código puede romperse de formas inesperadas al asumir un orden fijo de columnas. Pedir explícitamente las columnas que necesitas hace tu consulta más rápida y más resistente a cambios futuros en el esquema.",
+      "link": "https://www.postgresql.org/docs/current/queries-select-lists.html",
+      "linkLabel": "Documentación de PostgreSQL: listas de selección"
+    },
+    {
+      "text": "Guarda tus claves y contraseñas en un archivo .env (y añádelo a .gitignore), nunca las escribas directamente en el código.",
+      "explanation": "Si subes una clave de API directamente en el código y luego la subes a un repositorio público, cualquiera puede encontrarla con solo buscar en el historial, incluso si la borras después en un commit posterior. Guardarla en una variable de entorno fuera del control de versiones evita ese riesgo y te permite usar claves distintas en desarrollo y en producción sin tocar el código.",
+      "link": "https://12factor.net/config",
+      "linkLabel": "The Twelve-Factor App: configuración"
+    },
+    {
+      "text": "Antes de optimizar el rendimiento de tu programa, mide primero dónde está realmente el cuello de botella con un profiler, no adivines.",
+      "explanation": "Es muy común intentar optimizar la parte del código que 'parece' lenta sin comprobarlo, y acabar invirtiendo horas en algo que apenas afecta al tiempo total de ejecución. Un profiler te muestra con datos reales en qué línea o función se está gastando de verdad el tiempo, para que optimices donde realmente importa.",
+      "link": "https://docs.python.org/3/library/profile.html",
+      "linkLabel": "Documentación de Python: el módulo profile"
+    },
+    {
+      "text": "Si tu aplicación debe apagarse (por un despliegue o un reinicio), captura la señal SIGTERM y cierra las conexiones abiertas antes de terminar, en lugar de dejar que el proceso muera de golpe.",
+      "explanation": "Si el proceso se mata de golpe mientras hay una petición a medio procesar o una conexión a la base de datos abierta, puedes perder datos o dejar conexiones colgadas que agoten los recursos del servidor. Manejar la señal de apagado te da una última oportunidad de terminar lo que estaba en curso de forma ordenada antes de salir.",
+      "link": "https://man7.org/linux/man-pages/man7/signal.7.html",
+      "linkLabel": "Linux man-pages: signal(7)"
+    },
+    {
+      "text": "Evita los números mágicos sueltos en tu código (como comparar directamente con 86400): dales un nombre con una constante, como SEGUNDOS_POR_DIA.",
+      "explanation": "Un número suelto en medio del código no dice nada por sí mismo, y quien lo lea después (incluido tu yo del futuro) tiene que adivinar qué significa o para qué se usa exactamente. Ponerle un nombre descriptivo a esa constante documenta su propósito directamente en el código y evita tener que cambiar el mismo número en varios sitios si algún día cambia.",
+      "link": "https://refactoring.guru/replace-magic-number-with-symbolic-constant",
+      "linkLabel": "Refactoring Guru: sustituir un número mágico por una constante"
+    }
+  ]
+}

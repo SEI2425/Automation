@@ -1,0 +1,65 @@
+{
+  "date": "2026-12-10",
+  "items": [
+    {
+      "tag": "Impacto",
+      "title": "Reino Unido investiga un ciberataque probablemente impulsado por IA contra el ministerio de pensiones",
+      "url": "https://www.bleepingcomputer.com/news/security/uk-probes-suspected-ai-powered-cyberattack-on-pensions-department/",
+      "summary": "Fuentes del gobierno britanico confirmaron que un ciberataque sufrido por el Departamento de Trabajo y Pensiones (DWP) fue probablemente impulsado con herramientas de IA, lo que dejo sin servicio durante dias la presentacion de nuevas solicitudes de prestaciones. Las autoridades han pedido una revision urgente de expertos y aseguran que los pagos de pensiones y prestaciones ya en curso no se vieron afectados."
+    },
+    {
+      "tag": "Impacto",
+      "title": "La Union Europea prohibe los sistemas de IA que generan contenido sexual sin consentimiento",
+      "url": "https://www.brusselstimes.com/2208963/eu-bans-ai-generated-sexual-deepfakes-as-high-risk-rules-face-delays",
+      "summary": "Desde el 2 de diciembre de 2026 es ilegal en la Union Europea poner en el mercado o usar sistemas de IA que generen imagenes, videos o audios sexuales de una persona identificable sin su consentimiento, incluido material de abuso sexual infantil. La prohibicion forma parte del paquete 'Digital Omnibus' que modifica el Reglamento de IA europeo, sumandose a otras practicas ya vetadas como la manipulacion subliminal o la puntuacion social de ciudadanos."
+    },
+    {
+      "tag": "Impacto",
+      "title": "Estafadores clonan con IA la voz de nietos para robar los ahorros de personas mayores",
+      "url": "https://www.journalofaccountancy.com/news/2026/apr/elder-fraud-rises-as-scammers-use-ai.html",
+      "summary": "El fraude a personas mayores usando voces clonadas con IA ha crecido con fuerza: solo en EEUU, las victimas de mas de 60 anos perdieron unos 4.900 millones de dolares en un ano, un 43% mas que el anterior. En un caso citado, una abuela de Filadelfia de 86 anos perdio 6.000 dolares tras recibir una llamada con la voz clonada de su nieto pidiendo dinero con urgencia."
+    },
+    {
+      "tag": "Impacto",
+      "title": "Un sistema de IA de Google DeepMind resuelve problemas matematicos abiertos durante décadas",
+      "url": "https://the-decoder.com/google-deepminds-alphaproof-nexus-solved-dozens-of-open-math-problems-and-actually-got-peer-reviewed/",
+      "summary": "AlphaProof Nexus, un sistema de Google DeepMind, resolvio de forma autonoma 9 de 353 problemas abiertos de la lista de Erdos que intento, dos de ellos sin solucion desde hacia 56 anos, verificando cada demostracion con el comprobador formal Lean. El trabajo se publico con revision por pares, aunque algunos matematicos señalan que muchos de esos problemas seguian abiertos mas por ser poco conocidos que por ser extremadamente dificiles."
+    },
+    {
+      "tag": "Lanzamiento",
+      "title": "Mistral lanza Large 4, su modelo abierto mas potente, con un billon de parametros",
+      "url": "https://fortune.com/2026/10/29/mistral-releases-new-model-large-4-and-claims-top-open-model-for-agentic-coding-and-cyber-defense/",
+      "summary": "La empresa francesa Mistral presento Large 4, un modelo de un billon de parametros disponible en Hugging Face, al que describe como el mejor modelo abierto hecho en Occidente. La compañia asegura que iguala al modelo chino GLM-5.3 en programacion agentica segun sus propias pruebas, aunque esas cifras no han sido verificadas de forma independiente."
+    },
+    {
+      "tag": "Interactivo",
+      "title": "Kotlin Koans: aprende Kotlin resolviendo ejercicios oficiales en el navegador",
+      "url": "https://play.kotlinlang.org/koans",
+      "summary": "Kotlin Koans es una coleccion oficial de JetBrains de pequeños ejercicios, cada uno un test que falla y que debes hacer pasar completando el codigo que falta. Se puede resolver directamente en el navegador sin instalar nada, o desde IntelliJ IDEA con el plugin de EduTools."
+    },
+    {
+      "tag": "Interactivo",
+      "title": "SQLZoo: practica SQL con tutoriales interactivos gratuitos",
+      "url": "https://sqlzoo.net/",
+      "summary": "SQLZoo ofrece una serie de tutoriales gratuitos que ensenan SQL paso a paso, desde un SELECT basico hasta JOIN y subconsultas, corrigiendo cada consulta al instante en el propio navegador. No requiere registro para empezar a practicar."
+    },
+    {
+      "tag": "Interactivo",
+      "title": "Learn Shell: aprende Bash practicando directamente en el navegador",
+      "url": "https://www.learnshell.org/",
+      "summary": "Learn Shell es un tutorial gratuito e interactivo que ensena los comandos basicos de la terminal y el scripting en Bash, con una consola real integrada en la pagina para probar cada comando sin instalar nada. Cada leccion incluye un ejercicio corto que se valida automaticamente."
+    },
+    {
+      "tag": "Curso",
+      "title": "Elements of AI: el curso gratuito de la Universidad de Helsinki sobre inteligencia artificial",
+      "url": "https://www.elementsofai.com/",
+      "summary": "Creado por la Universidad de Helsinki y MinnaLearn, este curso gratuito explica que es la IA, como funciona el aprendizaje automatico y que implicaciones tiene para la sociedad, sin necesitar conocimientos previos de programacion ni matematicas avanzadas. Ofrece un certificado gratuito al completarlo."
+    },
+    {
+      "tag": "Interactivo",
+      "title": "Codewars: miles de retos de programacion gratuitos en decenas de lenguajes",
+      "url": "https://www.codewars.com/",
+      "summary": "Codewars propone pequenos retos de codigo llamados 'kata', clasificados por dificultad, que se resuelven y se corrigen al instante en un editor dentro del propio navegador. Al resolver un ejercicio puedes ver las soluciones de otros usuarios para aprender formas distintas de llegar al mismo resultado."
+    }
+  ]
+}

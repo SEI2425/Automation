@@ -846,6 +846,17 @@
       ],
       "correct": 0,
       "explanation": "El operador 'is' compara si dos variables apuntan al mismo objeto en memoria, no si tienen el mismo valor. Python puede reutilizar internamente algunas cadenas (interning) pero no lo garantiza siempre, por lo que 'is' entre cadenas iguales puede dar resultados inconsistentes; para comparar valores hay que usar '=='."
+    },
+    {
+      "q": "¿Qué devuelve len({1, 2, 2, 3, 3, 3})?",
+      "opts": [
+        "3",
+        "6",
+        "2",
+        "Error de tipo"
+      ],
+      "correct": 0,
+      "explanation": "Al crear un set, Python elimina automáticamente los valores duplicados, por lo que {1, 2, 2, 3, 3, 3} se queda solo con los elementos 1, 2 y 3, y len() devuelve 3."
     }
   ],
   "javascript": [
@@ -1695,6 +1706,17 @@
       ],
       "correct": 0,
       "explanation": "every() devuelve true automaticamente cuando se aplica a un array vacio, sin comprobar ningun elemento, de forma similar a como una afirmacion sobre 'todos los elementos' de un conjunto vacio se considera verdadera por vacuidad (vacuous truth)."
+    },
+    {
+      "q": "¿Qué muestra console.log(typeof [])?",
+      "opts": [
+        "'object'",
+        "'array'",
+        "'list'",
+        "'undefined'"
+      ],
+      "correct": 0,
+      "explanation": "En JavaScript, los arrays son un tipo especial de objeto, así que typeof siempre devuelve 'object' para ellos; para distinguir un array real hay que usar Array.isArray()."
     }
   ],
   "typescript": [
@@ -2544,6 +2566,17 @@
       ],
       "correct": 0,
       "explanation": "La opcion 'module: node16', añadida en TypeScript 4.7 (2022), hace que el compilador siga las mismas reglas que usa Node.js para decidir si cada archivo debe tratarse como CommonJS o como ESM, permitiendo mezclar ambos sistemas de modulos en un mismo proyecto."
+    },
+    {
+      "q": "¿Qué hace la siguiente declaración? type ID = string | number;",
+      "opts": [
+        "Define un tipo llamado ID que acepta tanto texto como números",
+        "Crea una clase llamada ID",
+        "Convierte automáticamente cualquier valor a string",
+        "Declara una variable global llamada ID"
+      ],
+      "correct": 0,
+      "explanation": "La palabra clave 'type' define un alias de tipo, y el operador de unión (|) indica que ID puede ser cualquier valor que sea string o number, pero ningún otro tipo."
     }
   ],
   "java": [
@@ -3393,6 +3426,17 @@
       ],
       "correct": 0,
       "explanation": "parallelStream() divide la coleccion y reparte su procesamiento entre varios hilos usando un pool de hilos comun gestionado internamente por la JVM, a diferencia de stream(), que procesa los elementos de forma secuencial en un solo hilo."
+    },
+    {
+      "q": "¿Qué palabra clave se usa en Java para evitar que una clase pueda ser heredada por otra?",
+      "opts": [
+        "final",
+        "static",
+        "private",
+        "abstract"
+      ],
+      "correct": 0,
+      "explanation": "Declarar una clase como 'final' impide que cualquier otra clase pueda extenderla; 'abstract', en cambio, hace justo lo contrario, obligando a que se herede para poder usarla."
     }
   ],
   "kotlin": [
@@ -4242,6 +4286,17 @@
       ],
       "correct": 0,
       "explanation": "Las funciones 'inline' le indican al compilador que sustituya la llamada por el propio cuerpo de la funcion en el lugar donde se usa, lo que evita la sobrecarga de crear un objeto lambda en memoria, algo especialmente util en funciones de orden superior como las de las colecciones."
+    },
+    {
+      "q": "¿Qué palabra clave de Kotlin se usa para declarar una referencia cuyo valor no se puede reasignar después de inicializarla?",
+      "opts": [
+        "val",
+        "var",
+        "let",
+        "const"
+      ],
+      "correct": 0,
+      "explanation": "'val' declara una referencia de solo lectura: una vez asignado un valor, no se puede cambiar; 'var' sí permite reasignar el valor más adelante."
     }
   ],
   "sql": [
@@ -5091,6 +5146,17 @@
       ],
       "correct": 0,
       "explanation": "LAG() es una funcion de ventana que da acceso al valor de una columna en una fila anterior dentro del mismo conjunto de resultados, sin tener que unir la tabla con una copia de si misma. Su opuesta, LEAD(), hace lo mismo mirando hacia la fila siguiente."
+    },
+    {
+      "q": "¿Qué hace SELECT DISTINCT ciudad FROM clientes;?",
+      "opts": [
+        "Devuelve cada ciudad una sola vez, sin repetir valores duplicados",
+        "Cuenta cuántos clientes hay por ciudad",
+        "Borra las ciudades duplicadas de la tabla",
+        "Ordena las ciudades alfabéticamente"
+      ],
+      "correct": 0,
+      "explanation": "DISTINCT elimina las filas de resultado que tengan exactamente el mismo valor en las columnas seleccionadas, así que cada ciudad aparece solo una vez aunque haya muchos clientes en la misma ciudad."
     }
   ],
   "git": [
@@ -5940,6 +6006,17 @@
       ],
       "correct": 0,
       "explanation": "Un submodulo de Git incluye otro repositorio dentro del principal como una referencia a un commit exacto de ese segundo repositorio, en lugar de copiar sus archivos. Asi, el proyecto principal solo guarda un puntero a esa version concreta, no el historial completo del otro repositorio."
+    },
+    {
+      "q": "¿Qué diferencia principal hay entre git fetch y git pull?",
+      "opts": [
+        "git fetch solo descarga los cambios remotos sin fusionarlos; git pull los descarga y además los fusiona en tu rama actual",
+        "git fetch sube tus cambios al remoto; git pull los descarga",
+        "No hay ninguna diferencia real entre los dos comandos",
+        "git fetch borra tu historial local; git pull lo conserva"
+      ],
+      "correct": 0,
+      "explanation": "git fetch actualiza las referencias remotas en tu repositorio local sin tocar tu rama de trabajo, mientras que git pull hace ese mismo fetch y después ejecuta automáticamente un merge (o rebase) con tu rama actual."
     }
   ],
   "htmlcss": [
@@ -6789,6 +6866,17 @@
       ],
       "correct": 0,
       "explanation": "El atributo 'loading=\"lazy\"', soportado de forma nativa por los navegadores modernos desde 2019, retrasa la descarga de la imagen hasta que el usuario esta a punto de hacer scroll hasta ella, ahorrando datos y acelerando la carga inicial de la pagina sin necesitar ninguna libreria de JavaScript."
+    },
+    {
+      "q": "¿Qué hace la propiedad CSS position: sticky; en un elemento?",
+      "opts": [
+        "El elemento se comporta como 'relative' hasta que su contenedor se desplaza cierto punto, y entonces se queda fijo dentro de ese contenedor",
+        "El elemento se fija siempre en la misma posición de la pantalla, sin importar el scroll",
+        "El elemento desaparece al hacer scroll",
+        "El elemento se centra automáticamente en la pantalla"
+      ],
+      "correct": 0,
+      "explanation": "'sticky' combina 'relative' y 'fixed': el elemento se desplaza con la página normalmente hasta alcanzar un límite (definido con top, left, etc.), momento en el que se queda fijo mientras su contenedor padre siga visible."
     }
   ],
   "bash": [
@@ -7638,6 +7726,17 @@
       ],
       "correct": 0,
       "explanation": "'set -e' hace que el script termine inmediatamente si cualquier comando devuelve un codigo de salida distinto de cero, en lugar de seguir ejecutando las lineas siguientes como si no hubiera pasado nada, lo que ayuda a detectar fallos antes en scripts largos."
+    },
+    {
+      "q": "¿Qué hace el comando chmod +x script.sh?",
+      "opts": [
+        "Añade permiso de ejecución al archivo script.sh",
+        "Borra el archivo script.sh",
+        "Cambia el propietario del archivo",
+        "Comprime el archivo script.sh"
+      ],
+      "correct": 0,
+      "explanation": "chmod cambia los permisos de un archivo, y '+x' añade específicamente el permiso de ejecución, necesario para poder correr el script directamente con ./script.sh."
     }
   ],
   "ia": [
@@ -8476,6 +8575,17 @@
       ],
       "correct": 0,
       "explanation": "Watson, el sistema de preguntas y respuestas de IBM, vencio a los campeones humanos Ken Jennings y Brad Rutter en Jeopardy! en 2011, años antes de que existieran los modelos de lenguaje modernos basados en la arquitectura Transformer."
+    },
+    {
+      "q": "¿Qué significa que un modelo de lenguaje tenga una 'ventana de contexto' de cierto tamaño?",
+      "opts": [
+        "Es la cantidad máxima de texto (en tokens) que el modelo puede tener en cuenta a la vez en una conversación o documento",
+        "Es el número de parámetros que tiene el modelo",
+        "Es la cantidad de idiomas que el modelo puede entender",
+        "Es el tiempo máximo que el modelo tarda en responder"
+      ],
+      "correct": 0,
+      "explanation": "La ventana de contexto limita cuánto texto previo (preguntas, respuestas, documentos) puede 'ver' el modelo al generar la siguiente respuesta; superar ese límite hace que la información más antigua se pierda o se recorte."
     }
   ]
 }
