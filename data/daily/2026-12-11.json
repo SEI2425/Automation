@@ -1,0 +1,112 @@
+{
+  "date": "2026-12-11",
+  "questions": [
+    {
+      "type": "identify",
+      "lang": "Python",
+      "question": "¿Qué imprime este código?",
+      "code": "nums = [10, 20, 30]\ntotal = 0\nfor i, n in enumerate(nums, start=1):\n    total += i * n\nprint(total)",
+      "options": [
+        "140",
+        "60",
+        "6",
+        "Error de sintaxis"
+      ],
+      "correct": 0,
+      "hint": "enumerate(nums, start=1) da el índice empezando en 1, no en 0.",
+      "explanation": "enumerate con start=1 asigna i=1,2,3 a los elementos 10,20,30; la suma de i*n da 1*10+2*20+3*30=140."
+    },
+    {
+      "type": "complete",
+      "lang": "JavaScript",
+      "question": "¿Qué falta para que combined sea [1, 2, 3, 2, 4, 6]?",
+      "code": "const arr = [1, 2, 3];\nconst doubled = arr.map(n => n * 2);\nconst combined = [...arr, ...____];\nconsole.log(combined);",
+      "options": [
+        "doubled",
+        "arr",
+        "map",
+        "Array"
+      ],
+      "correct": 0,
+      "hint": "Necesitas combinar el array original con el array ya transformado.",
+      "explanation": "El operador spread sobre 'doubled' inserta sus elementos (2,4,6) justo después de los de arr, dando [1,2,3,2,4,6]."
+    },
+    {
+      "type": "identify",
+      "lang": "SQL",
+      "question": "¿Qué devuelve esta consulta?",
+      "code": "SELECT name FROM products\nWHERE price BETWEEN 50 AND 100\nORDER BY name ASC;",
+      "options": [
+        "Los productos con precio entre 50 y 100 (incluidos ambos), ordenados alfabéticamente",
+        "Los productos con precio exactamente 50 o 100",
+        "Todos los productos ordenados por precio",
+        "Los productos con precio menor a 50"
+      ],
+      "correct": 0,
+      "hint": "BETWEEN incluye ambos límites; ORDER BY name ASC ordena por nombre, no por precio.",
+      "explanation": "BETWEEN 50 AND 100 selecciona precios dentro de ese rango inclusive, y ORDER BY name ASC los ordena alfabéticamente por nombre."
+    },
+    {
+      "type": "complete",
+      "lang": "Git",
+      "question": "¿Qué falta para combinar todos los commits de feature-x en uno solo al fusionar?",
+      "code": "git checkout -b feature-x\n# ... cambios y commits ...\ngit checkout main\ngit merge --____ feature-x",
+      "options": [
+        "squash",
+        "no-ff",
+        "ff-only",
+        "abort"
+      ],
+      "correct": 0,
+      "hint": "Necesitas condensar varios commits de la rama en uno solo al fusionar.",
+      "explanation": "git merge --squash aplica todos los cambios de la rama como si fueran uno, listos para un único commit en main, sin conservar el historial detallado de feature-x."
+    },
+    {
+      "type": "identify",
+      "lang": "Kotlin",
+      "question": "¿Qué imprime este código?",
+      "code": "data class Persona(val nombre: String, val edad: Int)\n\nval original = Persona(\"Ana\", 25)\nval copia = original.copy(edad = 26)\nprintln(\"${original.edad} ${copia.edad}\")",
+      "options": [
+        "25 26",
+        "26 26",
+        "25 25",
+        "Error de compilación"
+      ],
+      "correct": 0,
+      "hint": "copy() crea una instancia nueva con los cambios indicados, sin modificar el objeto original.",
+      "explanation": "El método copy() de una data class crea un objeto nuevo cambiando solo los campos que le pases (aquí edad); original no se modifica, así que queda en 25 mientras copia pasa a 26."
+    }
+  ],
+  "tips": [
+    {
+      "text": "No comentes lo que hace tu codigo, comenta el por que.",
+      "explanation": "Un comentario que repite lo que ya dice el propio codigo (como // suma los dos numeros) no aporta nada y se desactualiza en cuanto alguien cambia la logica sin tocar el comentario. Un comentario util explica una decision no obvia, como por que elegiste un algoritmo mas lento a proposito o una restriccion externa que no se ve en el codigo.",
+      "link": "https://github.com/ryanmcdermott/clean-code-javascript#comments",
+      "linkLabel": "Clean Code JavaScript: guia sobre comentarios"
+    },
+    {
+      "text": "Haz commits pequenos y frecuentes, no uno gigante al final del dia.",
+      "explanation": "Un commit enorme mezcla cambios que no tienen relacion entre si, lo que hace casi imposible revertir solo una parte si algo sale mal mas adelante. Dividir el trabajo en commits pequenos y con un proposito claro deja un historial que cualquiera puede leer y deshacer con precision.",
+      "link": "https://www.freecodecamp.org/news/how-to-write-better-git-commit-messages/",
+      "linkLabel": "freeCodeCamp: como escribir mejores commits de Git"
+    },
+    {
+      "text": "No ignores las advertencias del compilador o del linter aunque tu programa compile igual.",
+      "explanation": "Una advertencia suele senalar un patron que funciona hoy por casualidad pero que puede romperse con un cambio pequeno en otra parte del codigo. Acostumbrarte a revisarlas evita que se acumulen cientos de avisos hasta el punto de que ya no se note cuando aparece una advertencia realmente grave.",
+      "link": "https://blog.codinghorror.com/the-broken-window-theory/",
+      "linkLabel": "Coding Horror: la teoria de las ventanas rotas aplicada al codigo"
+    },
+    {
+      "text": "Prueba siempre tu funcion con la entrada mas pequena posible: una lista vacia, una cadena vacia o el numero cero.",
+      "explanation": "Estos casos extremos revelan errores de 'off-by-one', divisiones por cero o bucles que nunca se ejecutan, fallos que una entrada normal y comoda nunca muestra. Programadores con experiencia prueban estos casos por costumbre, precisamente porque suelen ser donde se escapan los bugs.",
+      "link": "https://exercism.org/docs/using/solving-exercises/test-driven-development",
+      "linkLabel": "Exercism: guia de desarrollo guiado por pruebas"
+    },
+    {
+      "text": "Antes de reportar un bug como 'no reproducible', borra la cache de dependencias y reinstalalas desde cero.",
+      "explanation": "Un paquete corrupto o una version mezclada en node_modules o en el entorno virtual de Python puede causar errores aleatorios que no tienen nada que ver con tu propio codigo. Reinstalar desde cero descarta esa causa en minutos, antes de perder horas depurando un fallo que no esta en tu logica.",
+      "link": "https://docs.npmjs.com/cli/v10/commands/npm-cache",
+      "linkLabel": "npm Docs: npm cache clean"
+    }
+  ]
+}

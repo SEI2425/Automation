@@ -77,7 +77,8 @@
     "El módulo 'graphlib' de la biblioteca estándar de Python, incorporado en la versión 3.9 (2020), ofrece una clase TopologicalSorter para ordenar tareas según sus dependencias, útil por ejemplo para resolver el orden de compilación de un proyecto.",
     "La función integrada divmod(a, b) de Python devuelve a la vez el cociente y el resto de una división en una sola llamada, en lugar de tener que calcular a // b y a % b por separado.",
     "El operador 'is' de Python compara identidad de objeto (misma direccion de memoria), no igualdad de valor: comparar dos cadenas de texto iguales con 'is' en lugar de '==' puede dar resultados inconsistentes segun como las haya creado internamente el interprete.",
-    "La función integrada enumerate() permite iterar sobre una lista obteniendo a la vez el índice y el valor de cada elemento, sin necesidad de llevar un contador aparte con una variable separada."
+    "La función integrada enumerate() permite iterar sobre una lista obteniendo a la vez el índice y el valor de cada elemento, sin necesidad de llevar un contador aparte con una variable separada.",
+    "El módulo 'random' de Python usa por defecto el algoritmo Mersenne Twister para generar números pseudoaleatorios, el mismo algoritmo que usan también PHP o Ruby."
   ],
   "javascript": [
     "El metodo Array.prototype.copyWithin(), disponible desde ES2015 pero poco conocido, copia una parte de un array dentro del mismo array sin crear uno nuevo, sobrescribiendo los valores en el destino.",
@@ -157,7 +158,8 @@
     "El método Array.prototype.toReversed(), añadido en 2023 (ES2023) junto a toSorted(), devuelve una copia del array en orden inverso sin modificar el array original, a diferencia de reverse().",
     "El método Array.prototype.join(), presente desde la primera version de JavaScript en 1995, convierte un array en una cadena de texto uniendo sus elementos con el separador que le indiques, por defecto una coma.",
     "El metodo Array.prototype.every() devuelve true automaticamente para un array vacio, sin comprobar ningun elemento, de la misma forma que una afirmacion sobre 'todos los elementos' de un conjunto vacio se considera verdadera por vacuidad.",
-    "El método Array.prototype.reduceRight(), presente desde ES5 (2009), recorre un array de derecha a izquierda aplicando una función acumuladora, justo al contrario que reduce(), que lo hace de izquierda a derecha."
+    "El método Array.prototype.reduceRight(), presente desde ES5 (2009), recorre un array de derecha a izquierda aplicando una función acumuladora, justo al contrario que reduce(), que lo hace de izquierda a derecha.",
+    "El operador de comparación estricta (===) se añadió en la primera versión de ECMAScript en 1997, al mismo tiempo que el operador de igualdad débil (==), para que los programadores pudieran elegir si querían conversión de tipos automática."
   ],
   "typescript": [
     "El modificador 'protected' en TypeScript permite que una propiedad sea accesible desde la propia clase y desde sus subclases, pero no desde fuera de esa jerarquia, a diferencia de 'private', que la restringe solo a la clase donde se declara.",
@@ -237,7 +239,8 @@
     "El tipo utilitario Parameters<T> de TypeScript extrae los tipos de los parámetros de una función como una tupla, útil para reutilizar esos tipos sin tener que escribirlos de nuevo a mano.",
     "TypeScript permite declarar un parámetro de función como 'rest' con tipo, por ejemplo 'function suma(...nums: number[]): number', combinando la sintaxis de JavaScript para argumentos variables con la comprobación de tipos del propio lenguaje.",
     "TypeScript 4.7 (2022) añadio la opcion 'module: node16', que permite que un mismo proyecto mezcle modulos CommonJS (require) y ECMAScript (import) siguiendo las mismas reglas que usa Node.js para decidir cual aplicar a cada archivo.",
-    "Las interfaces de TypeScript pueden declararse varias veces con el mismo nombre y el compilador las combina automáticamente en una sola (declaration merging), algo que no ocurre con los alias declarados con 'type'."
+    "Las interfaces de TypeScript pueden declararse varias veces con el mismo nombre y el compilador las combina automáticamente en una sola (declaration merging), algo que no ocurre con los alias declarados con 'type'.",
+    "TypeScript no tuvo soporte oficial para decoradores como característica estable del lenguaje hasta la versión 5.0, lanzada en 2023, pese a que la comunidad ya los usaba desde años antes con Angular."
   ],
   "java": [
     "El metodo Collectors.groupingBy(), parte de la API de Streams desde Java 8, permite agrupar los elementos de una coleccion segun una funcion clave y devolver directamente un Map con los grupos resultantes, sin necesidad de escribir el bucle manual.",
@@ -317,7 +320,8 @@
     "El método Collections.unmodifiableList() de Java, parte de la biblioteca estándar desde su primera versión, envuelve una lista existente para impedir que se modifique a través de esa referencia, aunque la lista original por debajo pueda seguir cambiando si otra referencia la toca.",
     "El método String.join(delimitador, elementos), incorporado en Java 8 (2014), concatena varios textos con un separador entre cada uno, evitando tener que escribir un bucle manual para construir una lista separada por comas.",
     "La API de Streams de Java, introducida en la version 8 (2014), incluye el metodo parallelStream(), que reparte el procesamiento de una coleccion entre varios hilos usando un pool comun, sin que el programador tenga que crear ni gestionar esos hilos a mano.",
-    "Java introdujo los 'records' en su versión 16 (2021) como una forma concisa de declarar clases inmutables que solo almacenan datos, generando automáticamente el constructor, los getters, equals, hashCode y toString."
+    "Java introdujo los 'records' en su versión 16 (2021) como una forma concisa de declarar clases inmutables que solo almacenan datos, generando automáticamente el constructor, los getters, equals, hashCode y toString.",
+    "La clase String de Java es inmutable desde la primera versión del lenguaje en 1996, una decisión de diseño que permite compartir cadenas de forma segura entre varios hilos sin necesidad de sincronización."
   ],
   "kotlin": [
     "La funcion 'with(objeto) { ... }' de Kotlin permite ejecutar un bloque de codigo usando un objeto como receptor implicito, evitando repetir su nombre antes de cada llamada a sus propiedades o metodos.",
@@ -397,7 +401,8 @@
     "La función de la librería estándar de Kotlin 'repeat(n) { }' ejecuta un bloque de código n veces sin necesidad de escribir un bucle for explícito, recibiendo el índice de la iteración como 'it' dentro del bloque.",
     "La función sumOf de la librería estándar de Kotlin permite sumar directamente el resultado de aplicar una transformación a cada elemento de una colección, sin necesidad de encadenar primero un map() y luego un sum().",
     "Las funciones marcadas como 'inline' en Kotlin hacen que el compilador copie el codigo de la funcion directamente en el lugar donde se llama, evitando crear un objeto para la lambda que se le pase, algo especialmente util en funciones de orden superior como las de las colecciones.",
-    "Kotlin introdujo en su versión 1.5 (2021) las 'sealed interfaces', que permiten restringir que solo un conjunto fijo de clases conocidas pueda implementarlas, útiles para que un bloque 'when' pueda comprobarse de forma exhaustiva."
+    "Kotlin introdujo en su versión 1.5 (2021) las 'sealed interfaces', que permiten restringir que solo un conjunto fijo de clases conocidas pueda implementarlas, útiles para que un bloque 'when' pueda comprobarse de forma exhaustiva.",
+    "Kotlin permite declarar funciones directamente en el nivel superior de un archivo, sin envolverlas en una clase, algo que Java no permitió hasta introducir los métodos estáticos y privados de interfaz."
   ],
   "sql": [
     "La clausula QUALIFY, soportada por motores como Snowflake y BigQuery pero ausente del estandar SQL oficial, permite filtrar directamente el resultado de una funcion de ventana sin tener que envolver la consulta en una subconsulta solo para aplicar ese filtro.",
@@ -477,7 +482,8 @@
     "La cláusula SQL 'WITH RECURSIVE', disponible en motores como PostgreSQL y SQL Server, permite escribir consultas recursivas, como recorrer un árbol de categorías o un organigrama completo, sin necesidad de un lenguaje de programación externo.",
     "La cláusula LIMIT para restringir el número de filas devueltas por una consulta no forma parte del estándar SQL oficial: motores como PostgreSQL y MySQL la soportan, pero SQL Server usa en su lugar TOP y el estándar ISO define FETCH FIRST.",
     "La funcion de ventana LAG() permite leer el valor de una fila anterior dentro del mismo resultado de una consulta, sin necesidad de unir la tabla con una copia de si misma (autojoin), y su opuesta LEAD() hace lo mismo mirando hacia la fila siguiente.",
-    "La cláusula EXCEPT (llamada MINUS en Oracle) devuelve las filas que aparecen en el resultado del primer SELECT pero no en el del segundo, la operación inversa a INTERSECT."
+    "La cláusula EXCEPT (llamada MINUS en Oracle) devuelve las filas que aparecen en el resultado del primer SELECT pero no en el del segundo, la operación inversa a INTERSECT.",
+    "El estándar SQL no distingue mayúsculas de minúsculas en sus palabras clave (SELECT equivale a select), pero la mayoría de guías de estilo recomiendan escribirlas en mayúsculas para distinguirlas de tablas y columnas."
   ],
   "git": [
     "El comando 'git range-diff', incorporado en Git 2.19 (2018), compara dos versiones distintas de la misma serie de commits (por ejemplo antes y despues de un rebase) mostrando que cambio realmente en cada commit equivalente, en lugar de solo comparar el estado final de ambas ramas.",
@@ -557,7 +563,8 @@
     "El comando 'git shortlog -sn' resume el historial de un repositorio mostrando cuántos commits ha hecho cada autor, ordenados de mayor a menor, útil para ver de un vistazo quién ha contribuido más a un proyecto.",
     "El comando 'git log --since=\"2 weeks ago\"' acepta fechas en lenguaje natural como 'yesterday' o '3 days ago' gracias a un pequeño analizador de fechas interno de Git, sin necesidad de escribir el formato exacto AAAA-MM-DD.",
     "Los submodulos de Git permiten incluir un repositorio dentro de otro como una referencia a un commit concreto de ese segundo repositorio, en lugar de copiar sus archivos, de forma que el proyecto principal solo guarda un puntero a esa version exacta.",
-    "El comando 'git reflog' guarda un historial local de hacia dónde ha apuntado HEAD, lo que permite recuperar commits que parecen perdidos tras un reset o un rebase, incluso si ya no aparecen en 'git log'."
+    "El comando 'git reflog' guarda un historial local de hacia dónde ha apuntado HEAD, lo que permite recuperar commits que parecen perdidos tras un reset o un rebase, incluso si ya no aparecen en 'git log'.",
+    "Linus Torvalds escribió Git en poco más de una semana en abril de 2005, después de que BitKeeper, la herramienta propietaria que usaba el kernel de Linux hasta entonces, retirara su licencia gratuita para el proyecto."
   ],
   "htmlcss": [
     "La pseudo-clase CSS ':has()', que permite seleccionar un elemento segun lo que contiene dentro, se conoce como el 'selector padre' que CSS no tuvo durante decadas, y llego a todos los navegadores principales recien en 2023.",
@@ -637,7 +644,8 @@
     "La propiedad CSS 'aspect-ratio', estandarizada e implementada en todos los navegadores principales en 2021, evita el viejo truco de usar 'padding-top' en porcentaje para mantener la proporción de un elemento antes de que su contenido cargue.",
     "La propiedad CSS object-fit, que controla cómo se ajusta una imagen o un vídeo dentro de su contenedor, llegó a los navegadores en torno a 2015 tomando como referencia el comportamiento que ya tenía la propiedad background-size para imágenes de fondo.",
     "El atributo 'loading=\"lazy\"' en una etiqueta <img>, soportado de forma nativa por los navegadores desde 2019, retrasa la descarga de esa imagen hasta que esta cerca de entrar en la pantalla visible, sin necesitar ninguna libreria de JavaScript.",
-    "La pseudoclase CSS ':has()', soportada por todos los navegadores principales desde finales de 2023, permite seleccionar un elemento según lo que contiene dentro, algo que CSS no podía expresar de forma nativa hasta entonces."
+    "La pseudoclase CSS ':has()', soportada por todos los navegadores principales desde finales de 2023, permite seleccionar un elemento según lo que contiene dentro, algo que CSS no podía expresar de forma nativa hasta entonces.",
+    "La etiqueta <marquee>, que desplazaba texto automáticamente por la pantalla, nunca formó parte de un estándar oficial de HTML, pero Internet Explorer y Netscape la soportaron por igual en los noventa y los navegadores modernos aún la reconocen por compatibilidad."
   ],
   "bash": [
     "El operador de redireccion '>>' en Bash anade la salida de un comando al final de un archivo existente sin borrar su contenido previo, a diferencia de un unico '>', que sobrescribe el archivo entero cada vez.",
@@ -717,7 +725,8 @@
     "El comando interno 'type' de Bash indica si una palabra es un alias, una función, un comando interno del shell o un programa externo, algo que 'which' no siempre distingue correctamente.",
     "El comando interno 'history' de Bash guarda por defecto hasta 500 comandos en memoria (controlado por la variable HISTSIZE), y los escribe en el archivo ~/.bash_history al cerrar la sesión según el límite de la variable HISTFILESIZE.",
     "La opcion 'set -e' al principio de un script de Bash hace que el script se detenga de inmediato en cuanto un comando devuelve un codigo de error, en lugar de seguir ejecutando las lineas siguientes como si no hubiera pasado nada.",
-    "El comando interno 'trap' de Bash permite ejecutar una función propia cuando el script recibe una señal del sistema, como SIGINT al pulsar Ctrl+C, en lugar de que el script se interrumpa de golpe sin avisar."
+    "El comando interno 'trap' de Bash permite ejecutar una función propia cuando el script recibe una señal del sistema, como SIGINT al pulsar Ctrl+C, en lugar de que el script se interrumpa de golpe sin avisar.",
+    "Bash significa 'Bourne-Again SHell', un juego de palabras sobre que fue creado como reemplazo libre del Bourne shell original de Unix, escrito por Brian Fox para el proyecto GNU en 1989."
   ],
   "ia": [
     "El termino 'RAG' (Retrieval-Augmented Generation, o generacion aumentada por recuperacion), que combina un modelo de lenguaje con una busqueda en una base de datos externa antes de responder, se formalizo en un articulo de investigadores de Facebook AI Research publicado en 2020.",
@@ -797,6 +806,7 @@
     "El término 'alucinación', usado para describir cuando un modelo de IA genera información falsa con apariencia convincente, ya se usaba en el campo del aprendizaje automático antes de 2020, antes de que chatbots como ChatGPT lo volvieran de uso común en 2022-2023.",
     "El término 'RAG' (Retrieval-Augmented Generation) fue acuñado en un artículo de investigadores de Facebook AI (hoy Meta AI) publicado en 2020, como forma de combinar un modelo de lenguaje con un paso de búsqueda en documentos externos.",
     "El sistema Watson de IBM vencio a los campeones humanos Ken Jennings y Brad Rutter en el concurso de preguntas y respuestas Jeopardy! en 2011, años antes de que existieran los modelos de lenguaje modernos basados en la arquitectura Transformer.",
-    "El término 'transformer', la arquitectura detrás de la mayoría de los modelos de lenguaje actuales, se presentó en el artículo 'Attention Is All You Need', publicado por investigadores de Google en 2017."
+    "El término 'transformer', la arquitectura detrás de la mayoría de los modelos de lenguaje actuales, se presentó en el artículo 'Attention Is All You Need', publicado por investigadores de Google en 2017.",
+    "El término 'red neuronal artificial' se remonta a 1943, cuando Warren McCulloch y Walter Pitts publicaron el primer modelo matemático de una neurona, décadas antes de que existiera potencia de cálculo suficiente para entrenar algo parecido a los modelos actuales."
   ]
 }

@@ -1,0 +1,65 @@
+{
+  "date": "2026-12-11",
+  "items": [
+    {
+      "tag": "Impacto",
+      "title": "El FBI advierte que la IA permite completar ciberataques completos en menos de tres horas",
+      "url": "https://www.bleepingcomputer.com/news/security/fbi-urges-automated-defenses-against-ai-powered-cyberattacks/",
+      "summary": "El FBI publico a principios de diciembre de 2026 un aviso en el que pide a las empresas automatizar sus defensas, tras detectar desde octubre intrusiones que combinan el framework de pruebas ARTEX con modelos de IA y que alcanzan acceso privilegiado en menos de tres horas, frente a las semanas que llevaban antes. La propia agencia aclara que esa cifra describe algunos casos observados, no la velocidad fija de cualquier ataque."
+    },
+    {
+      "tag": "Impacto",
+      "title": "Google amplia sus pronosticos de IA para anticipar inundaciones repentinas en ciudades",
+      "url": "https://research.google/blog/protecting-cities-with-ai-driven-flash-flood-forecasting/",
+      "summary": "Google extendio su sistema global de pronostico de inundaciones con un metodo llamado Groundsource, pensado para anticipar con hasta 24 horas de antelacion las inundaciones repentinas en zonas urbanas, un fenomeno mucho mas rapido de predecir que el desbordamiento de un rio. El sistema trabaja con una resolucion de 20x20 km, limitada por la calidad de los datos globales disponibles, y ya cubre gratuitamente mas de 80 paises."
+    },
+    {
+      "tag": "Impacto",
+      "title": "Un estudio de Mass General Brigham halla que los chatbots de IA fallan el diagnostico diferencial mas del 80% de las veces",
+      "url": "https://www.massgeneralbrigham.org/en/about/newsroom/press-releases/ai-chatbot-lacks-clinical-reasoning",
+      "summary": "Publicado en JAMA Network Open, un estudio evaluo 21 modelos de IA generativa, incluidas versiones de ChatGPT, Claude, Gemini, Grok y DeepSeek, sobre 29 casos clinicos reales usando una nueva herramienta de puntuacion llamada PrIME-LLM. Los modelos suelen acertar el diagnostico final, pero fallan al proponer un diagnostico diferencial adecuado en mas del 80% de los casos, por lo que los autores concluyen que todavia no estan listos para un uso clinico sin supervision."
+    },
+    {
+      "tag": "Impacto",
+      "title": "Plantix, la app de IA que ya diagnostica enfermedades de cultivos a pequenos agricultores en 20 idiomas",
+      "url": "https://www.gsma.com/solutions-and-impact/connectivity-for-good/mobile-for-development/blog/detecting-and-managing-crop-pests-and-diseases-with-ai-insights-from-plantix/",
+      "summary": "Segun un analisis de la GSMA, la aplicacion Plantix usa aprendizaje profundo para identificar unos 800 sintomas distintos en 60 tipos de cultivos a partir de una foto tomada con el movil, y traduce el diagnostico a 20 idiomas locales porque muchos agricultores describen los sintomas con terminos que no aparecen en la literatura cientifica en ingles. El informe reconoce que el acceso a un telefono con camara y conexion sigue siendo la principal barrera para que la herramienta llegue a mas agricultores."
+    },
+    {
+      "tag": "Lanzamiento",
+      "title": "xAI lanza Grok 4.6 centrado en agentes de larga duracion",
+      "url": "https://x.ai/news/grok-4-6",
+      "summary": "Presentado este año, Grok 4.6 esta pensado para agentes que trabajan de forma autonoma durante periodos largos y para tareas visuales e interactivas mas ambiciosas, con un precio de 2 dolares por millon de tokens de entrada. La empresa asegura que iguala a otros modelos de referencia en pruebas de programacion, aunque son cifras propias sin verificacion independiente y un analisis aparte senala que pierde frente a algunos rivales en pruebas de uso de terminal."
+    },
+    {
+      "tag": "Curso",
+      "title": "MDN: JavaScript asincrono, el modulo gratuito para entender promesas y async/await",
+      "url": "https://developer.mozilla.org/en-US/docs/Learn_web_development/Extensions/Async_JS",
+      "summary": "Este modulo gratuito de la documentacion de Mozilla explica por que JavaScript necesita codigo asincrono para tareas como peticiones de red, y como manejarlo con callbacks, promesas y la sintaxis async/await. Incluye ejemplos de codigo y una evaluacion practica al final para comprobar lo aprendido."
+    },
+    {
+      "tag": "Interactivo",
+      "title": "Exercism: practica Rust con ejercicios interactivos y mentoria gratuita",
+      "url": "https://exercism.org/tracks/rust",
+      "summary": "Este recorrido gratuito de Exercism ofrece decenas de ejercicios del lenguaje Rust organizados por dificultad, con correccion automatica de tu codigo nada mas enviarlo. Como en el resto de la plataforma, tambien puedes pedir mentoria gratuita de programadores voluntarios que comentan tu solucion."
+    },
+    {
+      "tag": "Curso",
+      "title": "Khan Academy: AP Computer Science Principles, el curso gratuito de fundamentos de informatica",
+      "url": "https://www.khanacademy.org/computing/ap-computer-science-principles",
+      "summary": "Este curso gratuito cubre los fundamentos de la informatica (algoritmos, internet, impacto social de la tecnologia) mezclando videos cortos con ejercicios interactivos. Esta pensado como preparacion para un examen de EEUU, pero sirve igual como base solida sin coste y sin exigir conocimientos previos de programacion."
+    },
+    {
+      "tag": "Curso",
+      "title": "Codecademy: Learn Git, el curso gratuito para dar tus primeros pasos en el control de versiones",
+      "url": "https://www.codecademy.com/learn/learn-git",
+      "summary": "Este curso gratuito ensena los comandos basicos de Git (init, add, commit, branch) con ejercicios que se corrigen al instante dentro de un editor integrado en el navegador, sin instalar nada. Esta pensado para quien nunca ha usado un sistema de control de versiones."
+    },
+    {
+      "tag": "Interactivo",
+      "title": "OverTheWire: Natas, el wargame gratuito para aprender seguridad de aplicaciones web",
+      "url": "https://overthewire.org/wargames/natas/",
+      "summary": "Natas plantea una serie de niveles gratuitos en los que cada reto es una pagina web real con un fallo de seguridad distinto que hay que encontrar explorando el codigo fuente, las cookies o los formularios. A diferencia de otros wargames de la misma plataforma, no requiere conectarse por SSH: todo se juega directamente desde el navegador."
+    }
+  ]
+}

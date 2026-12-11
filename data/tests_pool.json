@@ -857,6 +857,17 @@
       ],
       "correct": 0,
       "explanation": "Al crear un set, Python elimina automáticamente los valores duplicados, por lo que {1, 2, 2, 3, 3, 3} se queda solo con los elementos 1, 2 y 3, y len() devuelve 3."
+    },
+    {
+      "q": "¿Qué devuelve type(3/2) en Python 3?",
+      "opts": [
+        "<class 'float'>",
+        "<class 'int'>",
+        "<class 'double'>",
+        "Error de tipo"
+      ],
+      "correct": 0,
+      "explanation": "En Python 3, el operador / siempre realiza división real y devuelve un float, incluso si ambos operandos son enteros; para división entera se usa //."
     }
   ],
   "javascript": [
@@ -1717,6 +1728,17 @@
       ],
       "correct": 0,
       "explanation": "En JavaScript, los arrays son un tipo especial de objeto, así que typeof siempre devuelve 'object' para ellos; para distinguir un array real hay que usar Array.isArray()."
+    },
+    {
+      "q": "¿Qué devuelve Boolean('false') en JavaScript?",
+      "opts": [
+        "true",
+        "false",
+        "undefined",
+        "Error"
+      ],
+      "correct": 0,
+      "explanation": "Boolean() convierte cualquier cadena de texto no vacía en true, incluida la cadena literal 'false', que solo sería falsy si estuviera realmente vacía."
     }
   ],
   "typescript": [
@@ -2577,6 +2599,17 @@
       ],
       "correct": 0,
       "explanation": "La palabra clave 'type' define un alias de tipo, y el operador de unión (|) indica que ID puede ser cualquier valor que sea string o number, pero ningún otro tipo."
+    },
+    {
+      "q": "¿Qué hace el modificador 'readonly' en una propiedad de una interfaz de TypeScript?",
+      "opts": [
+        "Impide reasignar esa propiedad, solo en tiempo de compilación",
+        "Impide leer esa propiedad desde fuera de la clase",
+        "Convierte la propiedad en una constante global",
+        "Hace que la propiedad sea opcional"
+      ],
+      "correct": 0,
+      "explanation": "readonly marca una propiedad como de solo lectura para el compilador, impidiendo reasignaciones detectables en tiempo de compilación, pero esa protección desaparece en el JavaScript final."
     }
   ],
   "java": [
@@ -3437,6 +3470,17 @@
       ],
       "correct": 0,
       "explanation": "Declarar una clase como 'final' impide que cualquier otra clase pueda extenderla; 'abstract', en cambio, hace justo lo contrario, obligando a que se herede para poder usarla."
+    },
+    {
+      "q": "¿Qué devuelve 'Hola'.equals(null) en Java?",
+      "opts": [
+        "false",
+        "true",
+        "Lanza NullPointerException",
+        "Error de compilación"
+      ],
+      "correct": 0,
+      "explanation": "El método equals() de String comprueba primero si el objeto recibido es null, y si lo es devuelve false directamente, sin lanzar ninguna excepción."
     }
   ],
   "kotlin": [
@@ -4297,6 +4341,17 @@
       ],
       "correct": 0,
       "explanation": "'val' declara una referencia de solo lectura: una vez asignado un valor, no se puede cambiar; 'var' sí permite reasignar el valor más adelante."
+    },
+    {
+      "q": "¿Qué imprime 'println(1..5 step 2)' en Kotlin?",
+      "opts": [
+        "1..5 step 2",
+        "[1, 3, 5]",
+        "1 2 3 4 5",
+        "Error de compilación"
+      ],
+      "correct": 0,
+      "explanation": "Un IntProgression como '1..5 step 2' no sobrescribe toString() para mostrar sus elementos: println() imprime su representación textual literal, no la lista de valores que recorre."
     }
   ],
   "sql": [
@@ -5157,6 +5212,17 @@
       ],
       "correct": 0,
       "explanation": "DISTINCT elimina las filas de resultado que tengan exactamente el mismo valor en las columnas seleccionadas, así que cada ciudad aparece solo una vez aunque haya muchos clientes en la misma ciudad."
+    },
+    {
+      "q": "¿Qué diferencia hay entre UNION y UNION ALL en SQL?",
+      "opts": [
+        "UNION elimina las filas duplicadas, UNION ALL las conserva",
+        "UNION ALL elimina duplicados y UNION los conserva",
+        "No hay ninguna diferencia práctica entre ambos",
+        "UNION solo funciona con dos columnas, UNION ALL con cualquier número"
+      ],
+      "correct": 0,
+      "explanation": "UNION combina los resultados de dos consultas y quita las filas repetidas, mientras que UNION ALL las mantiene todas, lo que suele ser más rápido porque evita comprobar duplicados."
     }
   ],
   "git": [
@@ -6017,6 +6083,17 @@
       ],
       "correct": 0,
       "explanation": "git fetch actualiza las referencias remotas en tu repositorio local sin tocar tu rama de trabajo, mientras que git pull hace ese mismo fetch y después ejecuta automáticamente un merge (o rebase) con tu rama actual."
+    },
+    {
+      "q": "¿Qué hace 'git cherry-pick <hash>'?",
+      "opts": [
+        "Aplica los cambios de ese commit sobre la rama actual, creando un nuevo commit",
+        "Elimina ese commit del historial de la rama actual",
+        "Combina dos ramas completas en una sola",
+        "Muestra el autor y la fecha de ese commit"
+      ],
+      "correct": 0,
+      "explanation": "git cherry-pick toma los cambios de un commit específico de otra rama y los aplica como un nuevo commit sobre la rama actual, sin traer el resto del historial de esa rama."
     }
   ],
   "htmlcss": [
@@ -6877,6 +6954,17 @@
       ],
       "correct": 0,
       "explanation": "'sticky' combina 'relative' y 'fixed': el elemento se desplaza con la página normalmente hasta alcanzar un límite (definido con top, left, etc.), momento en el que se queda fijo mientras su contenedor padre siga visible."
+    },
+    {
+      "q": "¿Qué hace la propiedad CSS 'object-fit: cover' aplicada a una imagen?",
+      "opts": [
+        "Recorta la imagen para llenar el contenedor manteniendo su proporción, sin deformarla",
+        "Estira la imagen para que ocupe el contenedor exacto, aunque se deforme",
+        "Reduce la imagen a su tamaño original sin importar el contenedor",
+        "Oculta la imagen por completo dentro de ese contenedor"
+      ],
+      "correct": 0,
+      "explanation": "object-fit: cover escala la imagen para cubrir todo el espacio del contenedor sin distorsionar su proporción, recortando el exceso por los bordes que no quepan."
     }
   ],
   "bash": [
@@ -7737,6 +7825,17 @@
       ],
       "correct": 0,
       "explanation": "chmod cambia los permisos de un archivo, y '+x' añade específicamente el permiso de ejecución, necesario para poder correr el script directamente con ./script.sh."
+    },
+    {
+      "q": "¿Qué hace 'command1 && command2' en Bash?",
+      "opts": [
+        "Ejecuta command2 solo si command1 terminó con éxito (código de salida 0)",
+        "Ejecuta ambos comandos siempre, uno después del otro",
+        "Ejecuta command2 solo si command1 falló",
+        "Ejecuta los dos comandos en paralelo"
+      ],
+      "correct": 0,
+      "explanation": "El operador && solo ejecuta el comando de la derecha si el de la izquierda terminó con código de salida 0; el operador || hace lo contrario."
     }
   ],
   "ia": [
@@ -8586,6 +8685,17 @@
       ],
       "correct": 0,
       "explanation": "La ventana de contexto limita cuánto texto previo (preguntas, respuestas, documentos) puede 'ver' el modelo al generar la siguiente respuesta; superar ese límite hace que la información más antigua se pierda o se recorte."
+    },
+    {
+      "q": "¿Qué significa el término 'alucinación' en un modelo de IA generativa?",
+      "opts": [
+        "Que el modelo genera información coherente pero falsa o inventada",
+        "Que el modelo se niega a responder por motivos de seguridad",
+        "Que el modelo tarda más de lo normal en responder",
+        "Que el modelo repite la misma respuesta varias veces"
+      ],
+      "correct": 0,
+      "explanation": "Una alucinación ocurre cuando un modelo de IA genera con total seguridad una afirmación o dato que no es real, porque predice el texto más probable sin tener una noción real de verdad o falsedad."
     }
   ]
 }
