@@ -868,6 +868,17 @@
       ],
       "correct": 0,
       "explanation": "En Python 3, el operador / siempre realiza división real y devuelve un float, incluso si ambos operandos son enteros; para división entera se usa //."
+    },
+    {
+      "q": "¿Qué hace copy.deepcopy() en Python, a diferencia de una asignación simple o de copy.copy()?",
+      "opts": [
+        "Crea una copia completamente independiente del objeto, incluyendo los objetos anidados dentro de él",
+        "Copia solo las claves de un diccionario, sin sus valores",
+        "Hace una copia pero sigue compartiendo los mismos objetos internos que el original",
+        "Convierte el objeto en una cadena de texto JSON"
+      ],
+      "correct": 0,
+      "explanation": "copy.copy() (o una asignación simple) solo copia el primer nivel del objeto, mientras que copy.deepcopy() copia también de forma recursiva cualquier objeto anidado dentro de él, para que modificar la copia no afecte al original."
     }
   ],
   "javascript": [
@@ -1739,6 +1750,17 @@
       ],
       "correct": 0,
       "explanation": "Boolean() convierte cualquier cadena de texto no vacía en true, incluida la cadena literal 'false', que solo sería falsy si estuviera realmente vacía."
+    },
+    {
+      "q": "¿Para qué sirve principalmente un WeakMap en JavaScript?",
+      "opts": [
+        "Para asociar datos a un objeto sin impedir que el recolector de basura lo libere cuando ya no se usa en ningún otro sitio",
+        "Para crear un array de solo lectura",
+        "Para ordenar las claves de un objeto alfabéticamente",
+        "Para convertir un array en una cadena de texto"
+      ],
+      "correct": 0,
+      "explanation": "A diferencia de un Map normal, las claves de un WeakMap deben ser objetos y se mantienen con una referencia débil, por lo que no impiden que el recolector de basura los elimine si ya no se usan en ningún otro sitio del programa."
     }
   ],
   "typescript": [
@@ -2610,6 +2632,17 @@
       ],
       "correct": 0,
       "explanation": "readonly marca una propiedad como de solo lectura para el compilador, impidiendo reasignaciones detectables en tiempo de compilación, pero esa protección desaparece en el JavaScript final."
+    },
+    {
+      "q": "¿Qué es una 'unión discriminada' (discriminated union) en TypeScript?",
+      "opts": [
+        "Un tipo unión donde cada variante comparte una propiedad común con un valor literal distinto, que permite al compilador distinguir cuál es cuál",
+        "Un array que solo admite un único tipo de dato",
+        "Una función que puede devolver varios tipos de forma aleatoria en cada llamada",
+        "Un tipo que siempre vale 'undefined' hasta que se le asigna un valor"
+      ],
+      "correct": 0,
+      "explanation": "Al compartir una propiedad común (como 'tipo' o 'kind') con un valor literal distinto en cada variante, TypeScript puede usar esa propiedad para reducir (narrow) automáticamente el tipo dentro de un 'if' o un 'switch', sin necesitar comprobaciones manuales."
     }
   ],
   "java": [
@@ -3481,6 +3514,17 @@
       ],
       "correct": 0,
       "explanation": "El método equals() de String comprueba primero si el objeto recibido es null, y si lo es devuelve false directamente, sin lanzar ninguna excepción."
+    },
+    {
+      "q": "¿Qué interfaz debe implementar una clase para poder usarse dentro de un bloque 'try-with-resources' en Java?",
+      "opts": [
+        "AutoCloseable (o su subinterfaz Closeable)",
+        "Serializable",
+        "Comparable",
+        "Runnable"
+      ],
+      "correct": 0,
+      "explanation": "El try-with-resources, introducido en Java 7, llama automáticamente al método close() de cualquier recurso que implemente AutoCloseable (o Closeable) al salir del bloque, incluso si se lanza una excepción."
     }
   ],
   "kotlin": [
@@ -4352,6 +4396,17 @@
       ],
       "correct": 0,
       "explanation": "Un IntProgression como '1..5 step 2' no sobrescribe toString() para mostrar sus elementos: println() imprime su representación textual literal, no la lista de valores que recorre."
+    },
+    {
+      "q": "¿Qué palabra clave de Kotlin marca una función que puede pausarse y reanudarse más tarde sin bloquear el hilo, pensada para usarse con coroutines?",
+      "opts": [
+        "suspend",
+        "async",
+        "yield",
+        "defer"
+      ],
+      "correct": 0,
+      "explanation": "Una función marcada con 'suspend' puede detenerse en un punto (por ejemplo, esperando una respuesta de red) y reanudarse después sin bloquear el hilo que la llamó, el mecanismo básico sobre el que se construyen las coroutines de Kotlin."
     }
   ],
   "sql": [
@@ -5223,6 +5278,17 @@
       ],
       "correct": 0,
       "explanation": "UNION combina los resultados de dos consultas y quita las filas repetidas, mientras que UNION ALL las mantiene todas, lo que suele ser más rápido porque evita comprobar duplicados."
+    },
+    {
+      "q": "¿Cuál es la diferencia principal entre un INNER JOIN y un LEFT JOIN?",
+      "opts": [
+        "INNER JOIN solo devuelve filas con coincidencia en ambas tablas, mientras que LEFT JOIN conserva todas las filas de la tabla izquierda aunque no haya coincidencia",
+        "Son exactamente lo mismo con una sintaxis distinta",
+        "LEFT JOIN solo funciona con tablas que tienen una clave primaria definida",
+        "INNER JOIN no permite usar la cláusula WHERE junto a él"
+      ],
+      "correct": 0,
+      "explanation": "Con LEFT JOIN, una fila de la tabla izquierda sin ninguna coincidencia en la tabla derecha aparece igualmente en el resultado, con columnas a NULL; INNER JOIN, en cambio, descarta esa fila por completo si no hay coincidencia."
     }
   ],
   "git": [
@@ -6094,6 +6160,17 @@
       ],
       "correct": 0,
       "explanation": "git cherry-pick toma los cambios de un commit específico de otra rama y los aplica como un nuevo commit sobre la rama actual, sin traer el resto del historial de esa rama."
+    },
+    {
+      "q": "¿Qué hace el comando 'git switch -c nueva-rama'?",
+      "opts": [
+        "Crea una rama llamada 'nueva-rama' y cambia a ella inmediatamente, de forma equivalente a 'git checkout -b'",
+        "Cambia el nombre de la rama actual a 'nueva-rama'",
+        "Elimina la rama 'nueva-rama' si ya existe",
+        "Fusiona la rama actual con 'nueva-rama'"
+      ],
+      "correct": 0,
+      "explanation": "'git switch' es el comando más moderno pensado específicamente para cambiar de rama, y su flag '-c' crea la rama nueva y se mueve a ella en un solo paso, el mismo resultado que daba antes 'git checkout -b'."
     }
   ],
   "htmlcss": [
@@ -6965,6 +7042,17 @@
       ],
       "correct": 0,
       "explanation": "object-fit: cover escala la imagen para cubrir todo el espacio del contenedor sin distorsionar su proporción, recortando el exceso por los bordes que no quepan."
+    },
+    {
+      "q": "¿Qué son los atributos de datos personalizados ('data-*') en HTML, como en '<div data-usuario-id=\"42\">'?",
+      "opts": [
+        "Atributos con el prefijo 'data-' que permiten guardar información extra en un elemento, accesible después desde CSS o JavaScript",
+        "Atributos reservados que solo funcionan dentro de un formulario",
+        "Una forma de escribir comentarios dentro de una etiqueta HTML",
+        "Atributos obsoletos que los navegadores modernos ignoran"
+      ],
+      "correct": 0,
+      "explanation": "Cualquier atributo que empiece por 'data-' es válido en HTML y queda disponible en JavaScript a través de la propiedad 'dataset' del elemento, o en CSS mediante el selector de atributo, sin necesidad de inventar atributos no estándar."
     }
   ],
   "bash": [
@@ -7836,6 +7924,17 @@
       ],
       "correct": 0,
       "explanation": "El operador && solo ejecuta el comando de la derecha si el de la izquierda terminó con código de salida 0; el operador || hace lo contrario."
+    },
+    {
+      "q": "¿Qué diferencia hay entre una variable exportada con 'export NOMBRE=valor' y una variable normal del shell en Bash?",
+      "opts": [
+        "La variable exportada está disponible también en los procesos hijos que lance el script, mientras que una variable normal solo existe en el shell actual",
+        "No hay ninguna diferencia real entre ambas",
+        "Solo las variables exportadas pueden contener números",
+        "'export' convierte la variable en una constante que ya no se puede cambiar después"
+      ],
+      "correct": 0,
+      "explanation": "Una variable de shell normal vive solo en la sesión actual; al exportarla con 'export', Bash la copia también al entorno de cualquier programa o script que ese shell ejecute a partir de ese momento."
     }
   ],
   "ia": [
@@ -8696,6 +8795,17 @@
       ],
       "correct": 0,
       "explanation": "Una alucinación ocurre cuando un modelo de IA genera con total seguridad una afirmación o dato que no es real, porque predice el texto más probable sin tener una noción real de verdad o falsedad."
+    },
+    {
+      "q": "¿Qué técnica usan modelos de generación de imágenes como Stable Diffusion para crear una imagen a partir de ruido aleatorio?",
+      "opts": [
+        "Los modelos de difusión, que aprenden a eliminar progresivamente el ruido de una imagen hasta obtener el resultado final",
+        "Una búsqueda exhaustiva entre millones de imágenes ya existentes en su base de datos",
+        "La misma arquitectura Transformer de ChatGPT, sin ninguna diferencia en su funcionamiento",
+        "Un algoritmo de compresión JPEG aplicado varias veces seguidas"
+      ],
+      "correct": 0,
+      "explanation": "Un modelo de difusión se entrena primero añadiendo ruido progresivamente a imágenes reales, y después aprende el proceso inverso: partiendo de ruido puro, elimina ese ruido paso a paso hasta que emerge una imagen coherente."
     }
   ]
 }

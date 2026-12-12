@@ -1,1 +1,1 @@
-La edicion de hoy de PilaPila News ya esta lista, con la imagen del dia adjunta. Dentro tienes las 10 noticias completas, los tips explicados y las preguntas de hoy. [Abrir PilaPila News](<https://sei2425.github.io/Automation/>)
+Hoy llegan noticias de IA sobre medicina, accesibilidad y seguridad, y cinco recursos nuevos para seguir programando gratis. La imagen de arriba resume lo esencial del día. Todo completo, con tests y preguntas interactivas, en: [Abrir PilaPila News](<https://sei2425.github.io/Automation/>)

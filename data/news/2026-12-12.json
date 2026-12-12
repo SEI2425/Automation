@@ -1,0 +1,65 @@
+{
+  "date": "2026-12-12",
+  "items": [
+    {
+      "tag": "Impacto",
+      "title": "Un estudio con casi 4.000 personas halla que una IA detecta todos los cánceres de riñón de la muestra, aunque con cientos de falsos positivos",
+      "url": "https://ascopost.com/articles/2026/12-december/study-shows-feasibility-accuracy-of-ai-assisted-kidney-cancer-screening/",
+      "summary": "Un estudio publicado en Nature Health probó un modelo de IA en un cribado de cáncer renal con casi 4.000 personas con alto riesgo, y el sistema detectó los 13 casos de cáncer confirmados en la muestra. A cambio, generó varios cientos de falsos positivos, una limitación real que los propios autores reconocen antes de pensar en un uso clínico más amplio."
+    },
+    {
+      "tag": "Impacto",
+      "title": "Un ensayo en hospitales de Ohio halla que la IA detecta nódulos pulmonares, incluido un cáncer en fase temprana, que los radiólogos habían pasado por alto",
+      "url": "https://letsdatascience.com/news/ai-second-reader-flags-missed-lung-nodules-including-stage-i-e5172108",
+      "summary": "Presentado el 1 de diciembre en el congreso de radiología RSNA, un ensayo en varios hospitales de Ohio probó un sistema de IA como 'segunda lectura' sobre radiografías de tórax ya revisadas por un radiólogo. El sistema señaló varios nódulos pulmonares no detectados antes, incluido un caso de cáncer en estadio inicial, aunque los propios autores piden más validación antes de un uso clínico generalizado."
+    },
+    {
+      "tag": "Impacto",
+      "title": "Un estudio de la Fundación Randstad halla que la IA ayuda a la accesibilidad digital de las personas con discapacidad, pero pocas creen que mejore su empleo",
+      "url": "https://www.corresponsables.com/actualidad/fundacion-randstad-ia-inclusion-laboral-discapacidad/",
+      "summary": "Publicado a comienzos de diciembre con 238 personas con discapacidad, el estudio encuentra que casi el 90% ya conoce las herramientas de IA y que su efecto más claro es mejorar la accesibilidad digital. Sin embargo, solo una de cada diez personas encuestadas considera que la IA ha facilitado de verdad su integración laboral."
+    },
+    {
+      "tag": "Impacto",
+      "title": "OpenRouter retira a tres proveedores de IA tras descubrir que filtraban los prompts de sus usuarios pese a prometer no guardarlos",
+      "url": "https://www.bleepingcomputer.com/news/security/openrouter-drops-ai-providers-over-leaked-prompts-and-secrets/",
+      "summary": "La plataforma OpenRouter anunció el 22 de noviembre que retiraba a tres proveedores de inferencia de IA y quitaba a 125 endpoints su sello de 'retención cero de datos', después de que la firma de seguridad Dragos sembrara casi dos millones de prompts con claves señuelo y detectara que esos proveedores los filtraban igualmente. OpenRouter aclara que no hubo ninguna brecha en su propia plataforma, sino un fallo en la promesa de privacidad de terceros."
+    },
+    {
+      "tag": "Lanzamiento",
+      "title": "Google lanza Nano Banana 3, su nuevo modelo de edición de imágenes con capas y hasta 8K de resolución",
+      "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/nano-banana-3/",
+      "summary": "Presentado el 8 de diciembre, Nano Banana 3 permite editar un objeto concreto de una imagen sin tocar el resto gracias a capas editables, fondos transparentes y una resolución de hasta 8K. El modelo ya está disponible gratis en la app de Gemini, y de pago a través de la API y Google AI Studio, con cada imagen marcada con la firma invisible SynthID."
+    },
+    {
+      "tag": "Interactivo",
+      "title": "Go by Example: aprende Go con ejemplos de código ejecutables en el navegador",
+      "url": "https://gobyexample.com/",
+      "summary": "Go by Example explica el lenguaje de programación Go mediante decenas de programas cortos y comentados línea por línea, cada uno con un botón para ejecutarlo al instante gracias al Go Playground integrado. Es una referencia totalmente gratuita pensada para aprender viendo código real en funcionamiento, sin necesidad de instalar nada."
+    },
+    {
+      "tag": "Curso",
+      "title": "The Rust Programming Language: el libro oficial y gratuito para aprender Rust",
+      "url": "https://doc.rust-lang.org/book/",
+      "summary": "Publicado por el propio equipo del lenguaje, este libro gratuito enseña Rust desde los conceptos más básicos hasta su sistema de propiedad (ownership), la característica que más distingue a Rust de otros lenguajes. Se puede leer íntegramente en el navegador, con ejemplos de código en cada capítulo."
+    },
+    {
+      "tag": "Curso",
+      "title": "Real Python: cientos de tutoriales gratuitos para aprender Python a fondo",
+      "url": "https://realpython.com/",
+      "summary": "Real Python reúne cientos de artículos y tutoriales sobre el lenguaje, una buena parte de ellos de acceso gratuito, que explican desde la sintaxis básica hasta temas más avanzados como la concurrencia o los decoradores. Cada tutorial incluye ejemplos de código reales y explica no solo cómo funciona algo, sino por qué se hace así."
+    },
+    {
+      "tag": "Curso",
+      "title": "Pro Git: el libro oficial y gratuito para dominar Git a fondo",
+      "url": "https://git-scm.com/book/en/v2",
+      "summary": "Escrito por Scott Chacon y Ben Straub y distribuido gratis por el propio proyecto Git, este libro cubre desde los primeros comandos hasta ramas, flujos de trabajo en equipo y los mecanismos internos del propio sistema de control de versiones. Está disponible para leer online en varios idiomas, sin coste alguno."
+    },
+    {
+      "tag": "Interactivo",
+      "title": "RegexOne: aprende expresiones regulares con ejercicios interactivos gratuitos",
+      "url": "https://regexone.com/",
+      "summary": "RegexOne enseña a escribir expresiones regulares mediante una serie de lecciones cortas, cada una con un ejercicio práctico que se corrige al instante resaltando en color qué parte del texto coincide con el patrón escrito. No pide registro ni instalar nada, y cubre desde los conceptos más básicos hasta grupos de captura y cuantificadores."
+    }
+  ]
+}

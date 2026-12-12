@@ -1,0 +1,87 @@
+{
+  "date": "2026-12-12",
+  "questions": [
+    {
+      "type": "identify",
+      "lang": "Python",
+      "question": "¿Qué imprime este código?",
+      "code": "from collections import defaultdict\nd = defaultdict(int)\nfor c in \"banana\":\n    d[c] += 1\nprint(dict(d))",
+      "options": ["{'b': 1, 'a': 3, 'n': 2}", "{'b': 1, 'a': 1, 'n': 1}", "defaultdict(<class 'int'>, {})", "Error porque defaultdict no admite el operador +="],
+      "correct": 0,
+      "hint": "defaultdict(int) crea automáticamente cada clave nueva con el valor inicial 0 antes de sumarle 1.",
+      "explanation": "defaultdict(int) evita un KeyError al acceder a una clave nueva, creándola con el valor por defecto de int (0); así cada d[c] += 1 cuenta cuántas veces aparece cada letra: b aparece 1 vez, a 3 veces y n 2 veces."
+    },
+    {
+      "type": "identify",
+      "lang": "JavaScript",
+      "question": "¿Qué imprime este código?",
+      "code": "const arr = Array.from({length: 4}, (_, i) => i * i);\nconsole.log(arr);",
+      "options": ["[0, 1, 4, 9]", "[1, 4, 9, 16]", "[0, 1, 2, 3]", "Error porque {length: 4} no es un array"],
+      "correct": 0,
+      "hint": "Array.from puede crear un array a partir de cualquier objeto con una propiedad 'length', aplicando la función de mapeo a cada índice.",
+      "explanation": "Array.from({length: 4}, fn) genera un array de 4 posiciones (índices 0 a 3) y aplica fn(valor, índice) a cada una; como el objeto no tiene elementos reales, solo se usa el índice i, dando los cuadrados 0, 1, 4 y 9."
+    },
+    {
+      "type": "identify",
+      "lang": "Kotlin",
+      "question": "¿Qué imprime este código?",
+      "code": "data class Punto(val x: Int, val y: Int)\nval p1 = Punto(1, 2)\nval p2 = p1.copy(y = 5)\nprintln(p2)",
+      "options": ["Punto(x=1, y=5)", "Punto(x=1, y=2)", "Punto(x=5, y=5)", "Error de compilación porque copy() no existe"],
+      "correct": 0,
+      "hint": "El método copy(), generado automáticamente para una data class, crea una nueva instancia cambiando solo los parámetros que le indiques.",
+      "explanation": "Toda 'data class' de Kotlin genera automáticamente un método copy() que crea una nueva instancia con los mismos valores que la original, excepto los parámetros que se pasen explícitamente; aquí solo se cambia 'y' a 5, por lo que 'x' se mantiene en 1."
+    },
+    {
+      "type": "identify",
+      "lang": "SQL",
+      "question": "¿Qué devuelve esta consulta?",
+      "code": "SELECT department, STRING_AGG(name, ', ') AS empleados\nFROM employees\nGROUP BY department;",
+      "options": ["Para cada departamento, los nombres de sus empleados unidos en un solo texto separados por comas", "El número de empleados de cada departamento", "El nombre del empleado más antiguo de cada departamento", "Elimina los empleados sin departamento asignado"],
+      "correct": 0,
+      "hint": "STRING_AGG combina en un solo texto los valores de una columna dentro de cada grupo formado por GROUP BY.",
+      "explanation": "STRING_AGG(name, ', ') es una función de agregación que concatena los valores de 'name' de todas las filas de cada grupo (aquí, cada departamento) en un único texto, separándolos con el delimitador indicado."
+    },
+    {
+      "type": "complete",
+      "lang": "Git",
+      "question": "¿Qué falta para aplicar en main los cambios de un commit concreto de otra rama, sin fusionar toda la rama?",
+      "code": "git checkout main\ngit ____ a1b2c3d\n# aplica en main los cambios de un commit concreto de otra rama, sin fusionar toda la rama",
+      "options": ["cherry-pick", "merge", "rebase", "reset"],
+      "correct": 0,
+      "hint": "Necesitas aplicar un único commit concreto, no toda una rama.",
+      "explanation": "'git cherry-pick <hash>' toma los cambios de un commit específico de cualquier rama y los aplica como un nuevo commit sobre la rama actual, sin necesidad de fusionar el resto de esa rama."
+    }
+  ],
+  "tips": [
+    {
+      "text": "Añade un archivo .gitignore desde el primer commit de tu proyecto, con carpetas como node_modules, entornos virtuales o archivos compilados.",
+      "explanation": "Si subes primero esas carpetas y las añades a .gitignore después, Git ya las está siguiendo y seguirán apareciendo en cada commit salvo que las quites explícitamente del índice. Empezar con un buen .gitignore evita ensuciar el historial con miles de archivos que nadie necesita versionar.",
+      "link": "https://git-scm.com/docs/gitignore",
+      "linkLabel": "Git SCM: documentación de .gitignore"
+    },
+    {
+      "text": "Antes de modificar una línea de código que no entiendes del todo, usa 'git blame' para ver quién la escribió y en qué commit.",
+      "explanation": "git blame muestra, línea por línea, el último commit que tocó cada una, lo que te lleva directo al mensaje de ese commit y a menudo explica por qué el código está escrito así. Es mucho más rápido que preguntar a ciegas o adivinar la intención original.",
+      "link": "https://git-scm.com/docs/git-blame",
+      "linkLabel": "Git SCM: documentación de git blame"
+    },
+    {
+      "text": "Aprende la diferencia entre 'git merge' y 'git rebase' antes de usar rebase sobre una rama que ya comparten otras personas.",
+      "explanation": "merge combina dos historias con un commit de fusión sin tocar los commits existentes, mientras que rebase reescribe el historial aplicando tus commits sobre una nueva base; hacer rebase de una rama que otros ya tienen descargada puede duplicar o confundir su historial. Conocer esta diferencia evita sustos al trabajar en equipo.",
+      "link": "https://www.atlassian.com/git/tutorials/merging-vs-rebasing",
+      "linkLabel": "Atlassian: merge vs rebase"
+    },
+    {
+      "text": "Antes de añadir una librería pequeña a tu proyecto, revisa cuándo fue su último commit y cuántos problemas (issues) tiene abiertos sin resolver.",
+      "explanation": "Una dependencia abandonada puede dejar de recibir parches de seguridad sin que te enteres, y heredas sus problemas sin ningún aviso. Herramientas como OpenSSF Scorecard puntúan automáticamente la salud de un proyecto open source para ayudarte a decidir si merece la pena confiar en él.",
+      "link": "https://github.com/ossf/scorecard",
+      "linkLabel": "GitHub: OpenSSF Scorecard"
+    },
+    {
+      "text": "Cuando repitas el mismo fragmento de código en varios sitios, usa la función 'extraer variable' o 'extraer función' de tu editor en lugar de copiar y pegar a mano.",
+      "explanation": "Copiar y pegar a mano es fácil de hacer mal, como olvidar actualizar una de las copias cuando cambias la lógica más adelante. La mayoría de editores modernos incluyen un refactor automático que extrae ese fragmento de forma segura, actualizando todas las referencias a la vez.",
+      "link": "https://refactoring.com/catalog/extractFunction.html",
+      "linkLabel": "Refactoring.com: catálogo de refactorizaciones (extract function)"
+    }
+  ]
+}
