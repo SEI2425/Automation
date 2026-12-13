@@ -1,0 +1,87 @@
+{
+  "date": "2026-12-13",
+  "questions": [
+    {
+      "type": "identify",
+      "lang": "Python",
+      "question": "¿Qué imprime este código?",
+      "code": "nums = [1, 2, 3, 4, 5]\nresult = list(filter(lambda x: x > 3, nums))\nprint(result)",
+      "options": ["[4, 5]", "[1, 2, 3]", "[1, 2, 3, 4, 5]", "Error de sintaxis"],
+      "correct": 0,
+      "hint": "filter() conserva solo los elementos para los que la lambda devuelve True.",
+      "explanation": "filter(lambda x: x > 3, nums) conserva únicamente 4 y 5, los dos valores mayores que 3, y list() convierte ese resultado en una lista: [4, 5]."
+    },
+    {
+      "type": "complete",
+      "lang": "TypeScript",
+      "question": "¿Qué falta para que la función devuelva el primer elemento del array, o undefined si está vacío?",
+      "code": "function primero<T>(arr: T[]): T | undefined {\n  return arr____;\n}",
+      "options": ["[0]", "[arr.length]", ".at(-1)", ".pop()"],
+      "correct": 0,
+      "hint": "Necesitas acceder al índice 0, no al último elemento ni modificar el array.",
+      "explanation": "arr[0] devuelve el primer elemento del array, o undefined si está vacío, que es justo lo que indica el tipo de retorno T | undefined; arr.length daría un índice fuera de rango, .at(-1) daría el último elemento, y .pop() además modificaría el array original."
+    },
+    {
+      "type": "identify",
+      "lang": "SQL",
+      "question": "¿Qué devuelve esta consulta?",
+      "code": "SELECT category, AVG(price) AS avg_price\nFROM products\nGROUP BY category\nORDER BY avg_price ASC\nLIMIT 1;",
+      "options": ["La categoría con el precio promedio más bajo", "La categoría con el precio promedio más alto", "El producto más barato de toda la tabla", "El número de productos por categoría"],
+      "correct": 0,
+      "hint": "ORDER BY ... ASC ordena de menor a mayor, y LIMIT 1 se queda con la primera fila.",
+      "explanation": "GROUP BY agrupa los productos por categoría y AVG(price) calcula el precio promedio de cada grupo; ORDER BY avg_price ASC los ordena de menor a mayor, y LIMIT 1 deja solo la categoría con el promedio más bajo."
+    },
+    {
+      "type": "identify",
+      "lang": "Git",
+      "question": "¿Qué muestra este comando tras hacer 'git fetch origin'?",
+      "code": "git log HEAD..origin/main --oneline",
+      "options": ["Los commits que existen en origin/main pero todavía no están en tu rama local HEAD", "Los commits de HEAD que todavía no se subieron a origin/main", "Todos los commits de ambas ramas combinados sin distinción", "Los archivos que difieren entre HEAD y origin/main"],
+      "correct": 0,
+      "hint": "La notación A..B muestra los commits alcanzables desde B pero no desde A.",
+      "explanation": "git log HEAD..origin/main muestra los commits que están en origin/main pero no en tu rama local HEAD, es decir, exactamente lo que te falta fusionar después del fetch."
+    },
+    {
+      "type": "complete",
+      "lang": "Bash",
+      "question": "¿Qué falta para que count termine contando el número de líneas del archivo?",
+      "code": "count=0\nwhile read -r line; do\n  count=$((count ____ 1))\ndone < archivo.txt\necho \"Lineas: $count\"",
+      "options": ["+", "=", "-", "*"],
+      "correct": 0,
+      "hint": "Necesitas sumar uno al contador en cada vuelta, no sobrescribirlo ni restarlo.",
+      "explanation": "count + 1 suma uno al valor que count ya tenía en cada iteración del bucle while read, acumulando así el número total de líneas leídas del archivo."
+    }
+  ],
+  "tips": [
+    {
+      "text": "No guardes contraseñas ni tokens de sesión en localStorage o sessionStorage del navegador.",
+      "explanation": "Cualquier script que se ejecute en tu página, incluido uno inyectado por un ataque XSS, puede leer sin esfuerzo lo que guardes en localStorage o sessionStorage. Un token robado así puede dar acceso completo a la cuenta de un usuario, por lo que esos valores sensibles deben vivir en una cookie protegida (HttpOnly) que el propio JavaScript no pueda leer.",
+      "link": "https://cheatsheetseries.owasp.org/cheatsheets/Session_Management_Cheat_Sheet.html",
+      "linkLabel": "OWASP: guía de gestión de sesiones"
+    },
+    {
+      "text": "No uses 'sudo' para arreglar un error de permisos sin entender primero qué archivo o carpeta está implicado.",
+      "explanation": "Ejecutar un comando con privilegios de administrador porque 'así ya funciona' puede cambiar el propietario o los permisos de archivos del sistema de forma permanente, rompiendo otras herramientas sin que lo notes hasta mucho después. Es mejor averiguar primero por qué falta ese permiso (una carpeta de otro usuario, un directorio del sistema) antes de forzarlo.",
+      "link": "https://wiki.archlinux.org/title/Sudo",
+      "linkLabel": "Arch Wiki: guía sobre sudo"
+    },
+    {
+      "text": "Aprende cuándo usar una estructura inmutable (una tupla, un frozenset, una constante) en lugar de una mutable.",
+      "explanation": "Un valor que no se puede cambiar después de crearlo no puede ser modificado por error desde otra parte del programa, lo que elimina de raíz una categoría entera de bugs difíciles de rastrear. Además, muchos lenguajes solo permiten usar valores inmutables como clave de un diccionario o elemento de un set.",
+      "link": "https://docs.python.org/3/tutorial/datastructures.html#tuples-and-sequences",
+      "linkLabel": "Documentación oficial de Python: tuplas y secuencias"
+    },
+    {
+      "text": "Añade un escáner de secretos como pre-commit hook para no subir claves de API por accidente a tu repositorio.",
+      "explanation": "Herramientas como gitleaks revisan automáticamente cada commit buscando patrones que parecen contraseñas, tokens o claves antes de que lleguen a confirmarse, deteniendo el problema en el momento exacto en que ocurriría, no después de que ya esté público. Es mucho más fiable que confiar en que alguien se acuerde de revisarlo a mano.",
+      "link": "https://github.com/gitleaks/gitleaks",
+      "linkLabel": "GitHub: gitleaks, escáner de secretos para Git"
+    },
+    {
+      "text": "Organiza tu proyecto en carpetas separadas para código, pruebas y datos desde el primer día.",
+      "explanation": "Un proyecto que mezcla todo en una sola carpeta se vuelve difícil de navegar en cuanto crece, y migrar esa estructura más adelante, con archivos ya enlazados entre sí, cuesta mucho más que planearla desde el principio. Una separación clara también facilita que una herramienta de pruebas o de despliegue sepa automáticamente dónde buscar cada cosa.",
+      "link": "https://docs.python-guide.org/writing/structure/",
+      "linkLabel": "The Hitchhiker's Guide to Python: estructura de un proyecto"
+    }
+  ]
+}

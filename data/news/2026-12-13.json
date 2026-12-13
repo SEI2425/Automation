@@ -1,0 +1,65 @@
+{
+  "date": "2026-12-13",
+  "items": [
+    {
+      "tag": "Impacto",
+      "title": "Un análisis de Stanford halla que la radiología y la patología son las especialidades médicas más expuestas a la sustitución por IA",
+      "url": "https://fsi.stanford.edu/news/investigating-how-physical-work-limits-ai-substitution-across-medical-specialties",
+      "summary": "El estudio, publicado en NEJM AI, analizó cerca de 45.000 millones de dólares en pagos de Medicare a 590.000 médicos de 56 especialidades, clasificando cada tarea según si una IA podría sustituirla. La radiología diagnóstica y la patología resultaron las más expuestas (96% y 99%), frente a la dermatología y la cirugía ortopédica, donde el trabajo físico limita mucho más esa sustitución. Los propios autores aclaran que el estudio mide exposición potencial, no si la IA actual ya puede hacer ese trabajo ni si los médicos perderán su empleo."
+    },
+    {
+      "tag": "Impacto",
+      "title": "El NICB documenta cómo la IA generativa está impulsando una ola de fraude en seguros de coche en EEUU",
+      "url": "https://nicb.org/node/114869",
+      "summary": "El National Insurance Crime Bureau describe cómo la inteligencia artificial generativa facilita crear fotos, vídeos y documentos falsos para inflar o inventar siniestros de automóviles, un problema que las propias aseguradoras reconocen que está creciendo más rápido que su capacidad de detectarlo. El informe destaca que las mismas herramientas de IA que facilitan el fraude también se están usando para intentar detectarlo, analizando patrones e inconsistencias en los siniestros."
+    },
+    {
+      "tag": "Impacto",
+      "title": "Un sistema de IA de Google y Molecule.one planifica y ejecuta en un mes un descubrimiento real de química",
+      "url": "https://techcrunch.com/2026/11/30/ai-is-close-to-making-real-world-scientific-discoveries-on-its-own/",
+      "summary": "Un sistema de IA combinado con un laboratorio autónomo identificó un problema de química que explorar, diseñó los experimentos y los ejecutó, encontrando una nueva forma de editar moléculas eliminando un átomo de nitrógeno. El cofundador de Molecule.one llama a esto dar los primeros pasos hacia la 'ciencia alienígena', es decir, direcciones de investigación que un humano no habría elegido, aunque el propio término es una aspiración y no una afirmación de que ya se haya logrado."
+    },
+    {
+      "tag": "Impacto",
+      "title": "Un informe sobre IA y accesibilidad documenta casos reales de personas con discapacidad que ya usan estas herramientas a diario",
+      "url": "https://www.cta.tech/media/xxehotg4/ctawhitepaperaiandaccessibility630.pdf",
+      "summary": "Elaborado con tres organizaciones de defensa de personas con discapacidad (Access Living, Disability Belongs y CommunicationFIRST), el informe recoge casos de uso reales de IA para comunicación, descripción de imágenes y movilidad. Los propios autores insisten en que estas herramientas ayudan de verdad solo cuando se diseñan desde el principio pensando en la comunidad con discapacidad, no como una idea añadida después."
+    },
+    {
+      "tag": "Lanzamiento",
+      "title": "MiniMax lanza M4, un modelo abierto de 2,74 billones de parámetros pensado para hardware chino",
+      "url": "https://www.minimax.io/blog/m4",
+      "summary": "Presentado el 3 de diciembre y disponible ya por API y en los planes de pago de la empresa, M4 es un modelo de mezcla de expertos con 66.000 millones de parámetros activos y un millón de tokens de contexto. MiniMax todavía no ha publicado los pesos abiertos del modelo mientras termina sus revisiones de seguridad, y sus comparativas de rendimiento frente a otros modelos son mediciones propias sin verificación independiente."
+    },
+    {
+      "tag": "Curso",
+      "title": "freeCodeCamp: certificación gratuita de análisis de datos con Python",
+      "url": "https://www.freecodecamp.org/learn/data-analysis-with-python/",
+      "summary": "Esta certificación gratuita enseña a limpiar, analizar y visualizar datos con NumPy, pandas y Matplotlib a través de varios proyectos prácticos, como un predictor del nivel del mar. Al completar los proyectos obligatorios y el examen final se obtiene una certificación gratuita y verificable."
+    },
+    {
+      "tag": "Interactivo",
+      "title": "Exercism: practica Go con ejercicios interactivos y mentoría gratuita",
+      "url": "https://exercism.org/tracks/go",
+      "summary": "Este recorrido gratuito de Exercism ofrece decenas de ejercicios del lenguaje Go, creado por Google y muy usado en herramientas de infraestructura, con corrección automática de tu código nada más enviarlo. Como en el resto de la plataforma, también puedes pedir mentoría gratuita de programadores voluntarios que comentan tu solución."
+    },
+    {
+      "tag": "Curso",
+      "title": "MDN: JavaScript arrays, el módulo gratuito para entender las listas del lenguaje",
+      "url": "https://developer.mozilla.org/en-US/docs/Learn_web_development/Core/Scripting/Arrays",
+      "summary": "Este módulo gratuito de la documentación de Mozilla explica qué es un array, cómo crear uno, mezclar tipos de datos dentro de él y recorrerlo, con ejemplos de código en cada sección. Incluye una evaluación práctica al final para comprobar lo aprendido."
+    },
+    {
+      "tag": "Curso",
+      "title": "Codecademy: Learn C++, el curso gratuito para dar tus primeros pasos en el lenguaje",
+      "url": "https://www.codecademy.com/learn/learn-c-plus-plus",
+      "summary": "Este curso gratuito de Codecademy enseña los fundamentos de C++ (variables, tipos de datos, estructuras de control, punteros básicos) con lecciones cortas y ejercicios de código que se corrigen al instante en el navegador. Está pensado como primer contacto con un lenguaje de bajo nivel muy usado en sistemas y videojuegos."
+    },
+    {
+      "tag": "Interactivo",
+      "title": "W3Schools: tutorial interactivo de Go con editor en el navegador",
+      "url": "https://www.w3schools.com/go/",
+      "summary": "Este tutorial gratuito cubre los fundamentos del lenguaje Go (variables, slices, funciones, goroutines básicas) con un editor 'Try it Yourself' en cada página para escribir y ejecutar código sin instalar nada. Cada capítulo incluye ejercicios cortos y un cuestionario de autoevaluación."
+    }
+  ]
+}

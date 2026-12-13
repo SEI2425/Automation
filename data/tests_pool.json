@@ -879,6 +879,17 @@
       ],
       "correct": 0,
       "explanation": "copy.copy() (o una asignación simple) solo copia el primer nivel del objeto, mientras que copy.deepcopy() copia también de forma recursiva cualquier objeto anidado dentro de él, para que modificar la copia no afecte al original."
+    },
+    {
+      "q": "¿Qué devuelve `list(range(10, 0, -2))` en Python?",
+      "opts": [
+        "[10, 8, 6, 4, 2]",
+        "[10, 8, 6, 4, 2, 0]",
+        "[0, 2, 4, 6, 8, 10]",
+        "[2, 4, 6, 8, 10]"
+      ],
+      "correct": 0,
+      "explanation": "range(10, 0, -2) empieza en 10 y decrece de 2 en 2, deteniéndose antes de llegar a 0 porque el límite inferior no se incluye, dando como resultado [10, 8, 6, 4, 2]."
     }
   ],
   "javascript": [
@@ -1761,6 +1772,17 @@
       ],
       "correct": 0,
       "explanation": "A diferencia de un Map normal, las claves de un WeakMap deben ser objetos y se mantienen con una referencia débil, por lo que no impiden que el recolector de basura los elimine si ya no se usan en ningún otro sitio del programa."
+    },
+    {
+      "q": "¿Qué imprime `console.log(typeof function(){})` en JavaScript?",
+      "opts": [
+        "'function'",
+        "'object'",
+        "'undefined'",
+        "'callable'"
+      ],
+      "correct": 0,
+      "explanation": "El operador typeof devuelve la cadena 'function' para cualquier función, aunque internamente las funciones también sean un tipo especial de objeto en JavaScript."
     }
   ],
   "typescript": [
@@ -2643,6 +2665,17 @@
       ],
       "correct": 0,
       "explanation": "Al compartir una propiedad común (como 'tipo' o 'kind') con un valor literal distinto en cada variante, TypeScript puede usar esa propiedad para reducir (narrow) automáticamente el tipo dentro de un 'if' o un 'switch', sin necesitar comprobaciones manuales."
+    },
+    {
+      "q": "¿Qué tipo infiere TypeScript para `x` en `let x = [1, 'dos', 3];`?",
+      "opts": [
+        "(number | string)[]",
+        "number[]",
+        "string[]",
+        "any[]"
+      ],
+      "correct": 0,
+      "explanation": "Como el array mezcla números y una cadena de texto, TypeScript infiere la unión de ambos tipos como el tipo de los elementos: (number | string)[]."
     }
   ],
   "java": [
@@ -3525,6 +3558,17 @@
       ],
       "correct": 0,
       "explanation": "El try-with-resources, introducido en Java 7, llama automáticamente al método close() de cualquier recurso que implemente AutoCloseable (o Closeable) al salir del bloque, incluso si se lanza una excepción."
+    },
+    {
+      "q": "¿Qué imprime este código? `System.out.println(10 == 10.0);`",
+      "opts": [
+        "true",
+        "false",
+        "Error de compilación",
+        "1.0"
+      ],
+      "correct": 0,
+      "explanation": "Java convierte automáticamente el int 10 a double antes de comparar con ==, y como ambos representan el mismo valor numérico, el resultado es true."
     }
   ],
   "kotlin": [
@@ -4407,6 +4451,17 @@
       ],
       "correct": 0,
       "explanation": "Una función marcada con 'suspend' puede detenerse en un punto (por ejemplo, esperando una respuesta de red) y reanudarse después sin bloquear el hilo que la llamó, el mecanismo básico sobre el que se construyen las coroutines de Kotlin."
+    },
+    {
+      "q": "¿Qué imprime este código? `val x: Int? = null; println(x ?: \"sin valor\")`",
+      "opts": [
+        "sin valor",
+        "null",
+        "0",
+        "Error de compilación"
+      ],
+      "correct": 0,
+      "explanation": "El operador elvis (?:) devuelve el valor de la izquierda si no es null, y como x es null, devuelve el de la derecha, imprimiendo 'sin valor'."
     }
   ],
   "sql": [
@@ -5289,6 +5344,17 @@
       ],
       "correct": 0,
       "explanation": "Con LEFT JOIN, una fila de la tabla izquierda sin ninguna coincidencia en la tabla derecha aparece igualmente en el resultado, con columnas a NULL; INNER JOIN, en cambio, descarta esa fila por completo si no hay coincidencia."
+    },
+    {
+      "q": "¿Qué hace la restricción UNIQUE al definir una columna en SQL?",
+      "opts": [
+        "Impide que dos filas tengan el mismo valor en esa columna",
+        "Obliga a que la columna nunca esté vacía (NULL)",
+        "Genera automáticamente un valor incremental para cada fila",
+        "Ordena la tabla por esa columna"
+      ],
+      "correct": 0,
+      "explanation": "La restricción UNIQUE garantiza que ningún valor repetido pueda insertarse en esa columna, a diferencia de NOT NULL (que exige que haya un valor) o un campo autoincremental (que genera el valor automáticamente)."
     }
   ],
   "git": [
@@ -6171,6 +6237,17 @@
       ],
       "correct": 0,
       "explanation": "'git switch' es el comando más moderno pensado específicamente para cambiar de rama, y su flag '-c' crea la rama nueva y se mueve a ella en un solo paso, el mismo resultado que daba antes 'git checkout -b'."
+    },
+    {
+      "q": "¿Qué diferencia principal hay entre 'git merge' y 'git rebase' al combinar una rama con otra?",
+      "opts": [
+        "merge crea un commit de fusión que conserva ambas historias; rebase reescribe los commits de una rama sobre la otra",
+        "merge siempre borra la rama original; rebase nunca la borra",
+        "rebase nunca reescribe el historial, a diferencia de merge",
+        "No hay ninguna diferencia real entre ambos comandos"
+      ],
+      "correct": 0,
+      "explanation": "git merge integra los cambios con un commit de fusión que conserva el historial real de ambas ramas, mientras que git rebase reescribe los commits de una rama para que parezcan creados a partir del nuevo punto de partida, dando un historial más lineal."
     }
   ],
   "htmlcss": [
@@ -7053,6 +7130,17 @@
       ],
       "correct": 0,
       "explanation": "Cualquier atributo que empiece por 'data-' es válido en HTML y queda disponible en JavaScript a través de la propiedad 'dataset' del elemento, o en CSS mediante el selector de atributo, sin necesidad de inventar atributos no estándar."
+    },
+    {
+      "q": "¿Qué hace la propiedad CSS `overflow: hidden` en un contenedor?",
+      "opts": [
+        "Oculta cualquier contenido que se desborde fuera de los límites del contenedor",
+        "Hace invisible todo el contenedor, incluido su fondo",
+        "Añade automáticamente una barra de desplazamiento",
+        "Impide que el contenedor cambie de tamaño"
+      ],
+      "correct": 0,
+      "explanation": "overflow: hidden recorta y oculta cualquier contenido que sobresalga del área del contenedor, sin añadir barras de desplazamiento como haría overflow: scroll o auto."
     }
   ],
   "bash": [
@@ -7935,6 +8023,17 @@
       ],
       "correct": 0,
       "explanation": "Una variable de shell normal vive solo en la sesión actual; al exportarla con 'export', Bash la copia también al entorno de cualquier programa o script que ese shell ejecute a partir de ese momento."
+    },
+    {
+      "q": "¿Qué hace el comando `chmod +x script.sh`?",
+      "opts": [
+        "Da permiso de ejecución al archivo script.sh",
+        "Borra el archivo script.sh",
+        "Cambia el propietario del archivo script.sh",
+        "Comprime el archivo script.sh"
+      ],
+      "correct": 0,
+      "explanation": "chmod +x añade el permiso de ejecución al archivo indicado, necesario para poder ejecutarlo directamente como un programa con ./script.sh."
     }
   ],
   "ia": [
@@ -8806,6 +8905,17 @@
       ],
       "correct": 0,
       "explanation": "Un modelo de difusión se entrena primero añadiendo ruido progresivamente a imágenes reales, y después aprende el proceso inverso: partiendo de ruido puro, elimina ese ruido paso a paso hasta que emerge una imagen coherente."
+    },
+    {
+      "q": "¿Qué significa que un modelo de lenguaje tenga una 'ventana de contexto' de 100.000 tokens?",
+      "opts": [
+        "Que puede tener en cuenta como máximo esa cantidad de tokens de texto en una misma conversación o petición",
+        "Que necesita 100.000 ejemplos para aprender una tarea nueva",
+        "Que genera 100.000 palabras por segundo",
+        "Que solo funciona con textos de exactamente ese tamaño"
+      ],
+      "correct": 0,
+      "explanation": "La ventana de contexto es la cantidad máxima de tokens, entre el texto de entrada y la respuesta, que el modelo puede procesar y tener en cuenta dentro de una misma conversación o petición."
     }
   ]
 }
