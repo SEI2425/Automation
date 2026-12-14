@@ -890,6 +890,17 @@
       ],
       "correct": 0,
       "explanation": "range(10, 0, -2) empieza en 10 y decrece de 2 en 2, deteniéndose antes de llegar a 0 porque el límite inferior no se incluye, dando como resultado [10, 8, 6, 4, 2]."
+    },
+    {
+      "q": "¿Qué hace el método list.pop() sin argumentos sobre una lista en Python?",
+      "opts": [
+        "Elimina y devuelve el último elemento de la lista",
+        "Elimina el primer elemento sin devolverlo",
+        "Vacía la lista por completo",
+        "Ordena la lista de mayor a menor"
+      ],
+      "correct": 0,
+      "explanation": "pop() sin índice elimina y devuelve el último elemento de la lista; se le puede pasar un índice explícito para quitar un elemento en otra posición."
     }
   ],
   "javascript": [
@@ -1783,6 +1794,17 @@
       ],
       "correct": 0,
       "explanation": "El operador typeof devuelve la cadena 'function' para cualquier función, aunque internamente las funciones también sean un tipo especial de objeto en JavaScript."
+    },
+    {
+      "q": "¿Qué devuelve [1, 2, 3].indexOf(5) en JavaScript?",
+      "opts": [
+        "-1",
+        "undefined",
+        "null",
+        "Error"
+      ],
+      "correct": 0,
+      "explanation": "indexOf() devuelve la posición del primer elemento que coincide con el valor buscado, o -1 si ese valor no aparece en ningún índice del array."
     }
   ],
   "typescript": [
@@ -2676,6 +2698,17 @@
       ],
       "correct": 0,
       "explanation": "Como el array mezcla números y una cadena de texto, TypeScript infiere la unión de ambos tipos como el tipo de los elementos: (number | string)[]."
+    },
+    {
+      "q": "¿Qué hace el operador de aserción de tipo 'as' en TypeScript, como en (valor as string).length?",
+      "opts": [
+        "Le dice al compilador que trate 'valor' como string, sin ninguna comprobación real en tiempo de ejecución",
+        "Convierte de verdad 'valor' a texto en tiempo de ejecución",
+        "Lanza un error si 'valor' no es ya un string",
+        "Solo funciona dentro de un bloque try/catch"
+      ],
+      "correct": 0,
+      "explanation": "'as' solo afecta al análisis del compilador: le indica que confíe en que el valor tiene ese tipo, pero no realiza ninguna conversión ni comprobación real cuando el programa se ejecuta."
     }
   ],
   "java": [
@@ -3569,6 +3602,17 @@
       ],
       "correct": 0,
       "explanation": "Java convierte automáticamente el int 10 a double antes de comparar con ==, y como ambos representan el mismo valor numérico, el resultado es true."
+    },
+    {
+      "q": "¿Qué excepción lanza Java al intentar acceder a una posición fuera de rango de un array?",
+      "opts": [
+        "ArrayIndexOutOfBoundsException",
+        "NullPointerException",
+        "ClassCastException",
+        "IllegalArgumentException"
+      ],
+      "correct": 0,
+      "explanation": "ArrayIndexOutOfBoundsException se lanza en tiempo de ejecución cuando el índice usado es negativo o igual o mayor que la longitud del array."
     }
   ],
   "kotlin": [
@@ -4462,6 +4506,17 @@
       ],
       "correct": 0,
       "explanation": "El operador elvis (?:) devuelve el valor de la izquierda si no es null, y como x es null, devuelve el de la derecha, imprimiendo 'sin valor'."
+    },
+    {
+      "q": "¿Qué diferencia hay entre declarar una variable con val y con var en Kotlin?",
+      "opts": [
+        "'val' crea una referencia de solo lectura que no se puede reasignar; 'var' sí permite reasignarla",
+        "'val' es para números y 'var' para texto",
+        "'var' solo existe dentro de funciones, 'val' en cualquier parte",
+        "No hay ninguna diferencia real entre ambas"
+      ],
+      "correct": 0,
+      "explanation": "Una variable declarada con 'val' no se puede volver a asignar después de su primer valor (aunque si es un objeto mutable, su contenido sí puede cambiar); 'var' permite reasignar la variable tantas veces como se quiera."
     }
   ],
   "sql": [
@@ -5355,6 +5410,17 @@
       ],
       "correct": 0,
       "explanation": "La restricción UNIQUE garantiza que ningún valor repetido pueda insertarse en esa columna, a diferencia de NOT NULL (que exige que haya un valor) o un campo autoincremental (que genera el valor automáticamente)."
+    },
+    {
+      "q": "¿Qué hace la cláusula ORDER BY precio DESC al final de una consulta SQL?",
+      "opts": [
+        "Ordena los resultados de mayor a menor según la columna precio",
+        "Ordena los resultados de menor a mayor según la columna precio",
+        "Elimina las filas con el precio más bajo",
+        "Agrupa los resultados por precio"
+      ],
+      "correct": 0,
+      "explanation": "ORDER BY ordena las filas del resultado según la columna indicada; DESC invierte el orden habitual (ascendente) para mostrar primero los valores más altos."
     }
   ],
   "git": [
@@ -6248,6 +6314,17 @@
       ],
       "correct": 0,
       "explanation": "git merge integra los cambios con un commit de fusión que conserva el historial real de ambas ramas, mientras que git rebase reescribe los commits de una rama para que parezcan creados a partir del nuevo punto de partida, dando un historial más lineal."
+    },
+    {
+      "q": "¿Qué hace el comando git init dentro de una carpeta?",
+      "opts": [
+        "Crea un repositorio Git nuevo y vacío en esa carpeta",
+        "Descarga una copia de un repositorio remoto",
+        "Sube los cambios de la carpeta a GitHub",
+        "Borra el historial de Git de esa carpeta"
+      ],
+      "correct": 0,
+      "explanation": "git init crea la subcarpeta oculta .git con la estructura necesaria para empezar a versionar los archivos de esa carpeta desde cero, sin ningún commit todavía."
     }
   ],
   "htmlcss": [
@@ -7141,6 +7218,17 @@
       ],
       "correct": 0,
       "explanation": "overflow: hidden recorta y oculta cualquier contenido que sobresalga del área del contenedor, sin añadir barras de desplazamiento como haría overflow: scroll o auto."
+    },
+    {
+      "q": "¿Para qué sirve el atributo alt en una etiqueta <img>?",
+      "opts": [
+        "Da un texto alternativo que describe la imagen para lectores de pantalla o si la imagen no carga",
+        "Cambia el tamaño de la imagen",
+        "Define el enlace al que lleva la imagen al hacer clic",
+        "Indica el formato de archivo de la imagen"
+      ],
+      "correct": 0,
+      "explanation": "El atributo alt describe el contenido de la imagen en texto, lo que permite a los lectores de pantalla transmitir esa información a personas con discapacidad visual, y es lo que el navegador muestra si la imagen no llega a cargar."
     }
   ],
   "bash": [
@@ -8034,6 +8122,17 @@
       ],
       "correct": 0,
       "explanation": "chmod +x añade el permiso de ejecución al archivo indicado, necesario para poder ejecutarlo directamente como un programa con ./script.sh."
+    },
+    {
+      "q": "¿Qué hace el comando pwd en una terminal?",
+      "opts": [
+        "Muestra la ruta completa del directorio en el que te encuentras",
+        "Cambia al directorio personal del usuario",
+        "Lista los archivos del directorio actual",
+        "Borra el contenido de la terminal"
+      ],
+      "correct": 0,
+      "explanation": "pwd (print working directory) imprime la ruta absoluta de la carpeta en la que está situada la terminal en ese momento, útil para saber dónde estás antes de ejecutar un comando con rutas relativas."
     }
   ],
   "ia": [
@@ -8916,6 +9015,17 @@
       ],
       "correct": 0,
       "explanation": "La ventana de contexto es la cantidad máxima de tokens, entre el texto de entrada y la respuesta, que el modelo puede procesar y tener en cuenta dentro de una misma conversación o petición."
+    },
+    {
+      "q": "¿Qué es el 'prompt engineering'?",
+      "opts": [
+        "La práctica de diseñar y ajustar las instrucciones que se le dan a un modelo de IA para obtener mejores respuestas",
+        "Un tipo de entrenamiento que modifica los parámetros internos del modelo",
+        "El proceso de programar la interfaz web de un chatbot",
+        "Una técnica exclusiva para generar imágenes con IA"
+      ],
+      "correct": 0,
+      "explanation": "El prompt engineering consiste en redactar con cuidado el texto de entrada (el prompt) -su estructura, ejemplos, contexto- para guiar al modelo hacia la respuesta deseada, sin necesidad de reentrenarlo ni cambiar sus parámetros."
     }
   ]
 }

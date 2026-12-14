@@ -1,0 +1,87 @@
+{
+  "date": "2026-12-14",
+  "questions": [
+    {
+      "type": "identify",
+      "lang": "Python",
+      "question": "¿Qué imprime este código?",
+      "code": "total = 0\nfor n in [2, 4, 6]:\n    if n == 5:\n        break\n    total += n\nelse:\n    total += 100\nprint(total)",
+      "options": ["112", "12", "100", "0"],
+      "correct": 0,
+      "hint": "El bloque else de un for se ejecuta solo si el bucle termina sin un break.",
+      "explanation": "El bloque 'else' de un bucle for en Python se ejecuta solo si el bucle termina normalmente, sin usar 'break'; como ningún elemento es igual a 5, el bucle completa su recorrido y se ejecuta el else, sumando 2+4+6+100 = 112."
+    },
+    {
+      "type": "complete",
+      "lang": "JavaScript",
+      "question": "¿Qué método falta para que 'letras' contenga el total de letras de todas las palabras?",
+      "code": "const words = ['hola', 'mundo'];\nconst letras = words.____(w => w.split(''));\nconsole.log(letras.length); // 9",
+      "options": ["flatMap", "map", "filter", "flat"],
+      "correct": 0,
+      "hint": "Necesitas transformar cada palabra en varias letras y aplanar el resultado en un solo paso.",
+      "explanation": "flatMap() aplica la función a cada elemento (aquí separando cada palabra en un array de letras) y luego aplana un nivel el resultado en un único array; 'hola' aporta 4 letras y 'mundo' 5, dando un total de 9."
+    },
+    {
+      "type": "identify",
+      "lang": "TypeScript",
+      "question": "¿Qué ocurre al intentar compilar este código?",
+      "code": "interface Settings { volume: number; brightness: number; }\nfunction freeze(s: Settings): Readonly<Settings> {\n  return Object.freeze(s);\n}\nconst s = freeze({ volume: 5, brightness: 10 });\ns.volume = 1;",
+      "options": ["Error de compilación porque 'volume' es de solo lectura en el tipo Readonly<Settings>", "Compila y cambia el volumen a 1", "Solo falla en tiempo de ejecución, no al compilar", "Compila pero ignora la asignación silenciosamente"],
+      "correct": 0,
+      "hint": "Readonly<T> convierte todas las propiedades del tipo en propiedades de solo lectura.",
+      "explanation": "Readonly<Settings> convierte todas las propiedades del tipo en propiedades de solo lectura; TypeScript detecta en tiempo de compilación cualquier intento de reasignar 'volume' después de aplicar ese tipo, aunque Object.freeze() en tiempo de ejecución ya impediría el cambio real."
+    },
+    {
+      "type": "complete",
+      "lang": "Java",
+      "question": "¿Qué método falta para insertar una coma en la posición 4 de la cadena?",
+      "code": "StringBuilder sb = new StringBuilder(\"Hola Mundo\");\nsb.____(4, \",\");\nSystem.out.println(sb);\n// imprime \"Hola, Mundo\"",
+      "options": ["insert", "replace", "append", "delete"],
+      "correct": 0,
+      "hint": "Necesitas introducir texto en una posición concreta sin borrar lo que ya había.",
+      "explanation": "insert(índice, texto) inserta el texto justo en la posición indicada del StringBuilder, desplazando el resto del contenido; insertar una coma en el índice 4 de 'Hola Mundo' da 'Hola, Mundo'."
+    },
+    {
+      "type": "complete",
+      "lang": "Git",
+      "question": "¿Qué comando falta para aplicar sobre otra rama solo el commit \"b\"?",
+      "code": "git commit -m \"a\"\ngit commit -m \"b\"\ngit commit -m \"c\"\n# quieres aplicar solo el commit \"b\" sobre otra rama distinta\ngit checkout otra-rama\ngit ____ <hash-de-b>",
+      "options": ["cherry-pick", "rebase", "merge", "revert"],
+      "correct": 0,
+      "hint": "Necesitas traer un único commit concreto, no toda la rama.",
+      "explanation": "cherry-pick aplica sobre la rama actual los cambios de un commit concreto de otra rama, identificado por su hash, sin traer el resto de commits de esa rama."
+    }
+  ],
+  "tips": [
+    {
+      "text": "Antes de subir tu código, borra los print() o console.log() de depuración que hayas ido dejando por el camino.",
+      "explanation": "Olvidar uno puede exponer datos internos o contraseñas en los registros, ralentizar el programa y ensuciar la salida para quien lo use después. Revisar el diff antes de confirmar el cambio es la forma más rápida de detectarlos.",
+      "link": "https://dev.to/danyson/why-you-should-not-use-console-log-for-debugging-4pgg",
+      "linkLabel": "DEV Community: por qué no depender de console.log"
+    },
+    {
+      "text": "Prueba tu página en más de un navegador antes de darla por terminada, no solo en el que usas tú cada día.",
+      "explanation": "Cada navegador implementa el CSS y el JavaScript con pequeñas diferencias, y un diseño que se ve perfecto en Chrome puede romperse en Firefox o Safari sin que lo sepas. Comprobarlo con un par de navegadores distintos, aunque sea solo visualmente, detecta esos fallos antes de que los vea un usuario real.",
+      "link": "https://developer.mozilla.org/en-US/docs/Learn_web_development/Extensions/Testing/Introduction",
+      "linkLabel": "MDN: introducción a las pruebas entre navegadores"
+    },
+    {
+      "text": "Crea tus propios snippets (plantillas de código) en tu editor para el código repetitivo, en lugar de escribirlo de memoria cada vez.",
+      "explanation": "Escribir a mano la misma estructura HTML, el mismo bloque de prueba o el mismo encabezado de función invita a cometer pequeños errores de copiado; un snippet lo inserta completo y correcto con solo escribir un atajo. La mayoría de editores modernos permiten crear snippets propios en minutos.",
+      "link": "https://code.visualstudio.com/docs/editing/userdefinedsnippets",
+      "linkLabel": "VS Code: snippets definidos por el usuario"
+    },
+    {
+      "text": "Si tu código da un error de 'variable no definida' que no entiendes, revisa primero si escribiste el nombre con una mayúscula o minúscula distinta.",
+      "explanation": "La mayoría de lenguajes de programación (Python, JavaScript, Java...) distinguen mayúsculas de minúsculas, así que 'miLista' y 'milista' son dos nombres completamente distintos para el intérprete, aunque a simple vista parezcan el mismo. Es uno de los errores más comunes y más rápidos de arreglar una vez que sabes que existe.",
+      "link": "https://www.educative.io/courses/python-3-an-interactive-deep-dive/everything-is-case-sensitive",
+      "linkLabel": "Educative: todo es sensible a mayúsculas y minúsculas"
+    },
+    {
+      "text": "Si haces un cambio en tu código y no ves ningún efecto, antes de pensar que el código está mal comprueba que guardaste el archivo y que el navegador no está usando una copia en caché.",
+      "explanation": "El navegador guarda copias locales de una página para cargarla más rápido, así que puede seguir mostrando una versión vieja aunque ya hayas subido el cambio; una recarga forzada (Ctrl+F5) o el modo incógnito descartan ese problema en segundos. Es una causa de confusión muy habitual entre quien empieza a programar páginas web.",
+      "link": "https://carleton.ca/webservices/2022/clear-caches-ahead-or-why-arent-my-changes-showing-up",
+      "linkLabel": "Carleton University: por qué no se ven mis cambios (cachés)"
+    }
+  ]
+}

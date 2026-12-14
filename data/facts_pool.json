@@ -80,7 +80,8 @@
     "La función integrada enumerate() permite iterar sobre una lista obteniendo a la vez el índice y el valor de cada elemento, sin necesidad de llevar un contador aparte con una variable separada.",
     "El módulo 'random' de Python usa por defecto el algoritmo Mersenne Twister para generar números pseudoaleatorios, el mismo algoritmo que usan también PHP o Ruby.",
     "La función integrada id() de Python devuelve un número entero que identifica de forma única a un objeto durante toda su vida; en la implementación CPython, ese número coincide con la dirección de memoria del objeto.",
-    "El método str.zfill() rellena una cadena con ceros a la izquierda hasta alcanzar la longitud indicada, pensado originalmente para representar números con signo de forma consistente."
+    "El método str.zfill() rellena una cadena con ceros a la izquierda hasta alcanzar la longitud indicada, pensado originalmente para representar números con signo de forma consistente.",
+    "El archivo pyproject.toml, estandarizado en 2016, permite declarar las dependencias de compilación de un proyecto Python sin depender exclusivamente de un setup.py ejecutable."
   ],
   "javascript": [
     "El metodo Array.prototype.copyWithin(), disponible desde ES2015 pero poco conocido, copia una parte de un array dentro del mismo array sin crear uno nuevo, sobrescribiendo los valores en el destino.",
@@ -163,7 +164,8 @@
     "El método Array.prototype.reduceRight(), presente desde ES5 (2009), recorre un array de derecha a izquierda aplicando una función acumuladora, justo al contrario que reduce(), que lo hace de izquierda a derecha.",
     "El operador de comparación estricta (===) se añadió en la primera versión de ECMAScript en 1997, al mismo tiempo que el operador de igualdad débil (==), para que los programadores pudieran elegir si querían conversión de tipos automática.",
     "La API Intl.Segmenter, incorporada a los navegadores en 2022, permite dividir correctamente un texto en palabras, oraciones o grafemas incluso en idiomas como el japonés, que no usa espacios entre palabras.",
-    "Las funciones flecha (=>) no tienen su propio 'this': lo heredan del contexto donde se definieron, a diferencia de las funciones tradicionales, cuyo 'this' depende de cómo se las llama."
+    "Las funciones flecha (=>) no tienen su propio 'this': lo heredan del contexto donde se definieron, a diferencia de las funciones tradicionales, cuyo 'this' depende de cómo se las llama.",
+    "Las plantillas literales de JavaScript, delimitadas con comillas invertidas (`), permiten escribir cadenas de texto en varias líneas sin necesidad del carácter de escape \\n."
   ],
   "typescript": [
     "El modificador 'protected' en TypeScript permite que una propiedad sea accesible desde la propia clase y desde sus subclases, pero no desde fuera de esa jerarquia, a diferencia de 'private', que la restringe solo a la clase donde se declara.",
@@ -246,7 +248,8 @@
     "Las interfaces de TypeScript pueden declararse varias veces con el mismo nombre y el compilador las combina automáticamente en una sola (declaration merging), algo que no ocurre con los alias declarados con 'type'.",
     "TypeScript no tuvo soporte oficial para decoradores como característica estable del lenguaje hasta la versión 5.0, lanzada en 2023, pese a que la comunidad ya los usaba desde años antes con Angular.",
     "El modificador 'override', incorporado en TypeScript 4.3 (2021), obliga a que el método marcado exista de verdad en la clase base, evitando que un error al escribir su nombre cree sin querer un método nuevo en lugar de sobrescribir el original.",
-    "El modificador 'abstract' en una clase de TypeScript impide crear instancias directas de esa clase con 'new', obligando a definirla solo como base para que otras clases la extiendan."
+    "El modificador 'abstract' en una clase de TypeScript impide crear instancias directas de esa clase con 'new', obligando a definirla solo como base para que otras clases la extiendan.",
+    "TypeScript permite declarar 'index signatures', como { [clave: string]: number }, para describir objetos cuyas claves exactas no se conocen de antemano pero cuyo tipo de valor sí."
   ],
   "java": [
     "El metodo Collectors.groupingBy(), parte de la API de Streams desde Java 8, permite agrupar los elementos de una coleccion segun una funcion clave y devolver directamente un Map con los grupos resultantes, sin necesidad de escribir el bucle manual.",
@@ -329,7 +332,8 @@
     "Java introdujo los 'records' en su versión 16 (2021) como una forma concisa de declarar clases inmutables que solo almacenan datos, generando automáticamente el constructor, los getters, equals, hashCode y toString.",
     "La clase String de Java es inmutable desde la primera versión del lenguaje en 1996, una decisión de diseño que permite compartir cadenas de forma segura entre varios hilos sin necesidad de sincronización.",
     "El método Collectors.teeing(), incorporado en Java 12, permite combinar los resultados de dos collectors distintos aplicados al mismo stream en una sola pasada, sin tener que recorrer la colección dos veces.",
-    "La anotación @Override no es obligatoria para sobrescribir un método, pero si se usa y el método no coincide exactamente con uno de la clase padre, el compilador lanza un error que ayuda a detectar errores de tecleo en el nombre."
+    "La anotación @Override no es obligatoria para sobrescribir un método, pero si se usa y el método no coincide exactamente con uno de la clase padre, el compilador lanza un error que ayuda a detectar errores de tecleo en el nombre.",
+    "Java no permite el paso de parámetros por referencia como C++: todos los argumentos se pasan por valor, incluidas las referencias a objetos, lo que a veces genera confusión porque modificar el objeto sí afecta al original, pero reasignar la variable dentro del método no."
   ],
   "kotlin": [
     "La funcion 'with(objeto) { ... }' de Kotlin permite ejecutar un bloque de codigo usando un objeto como receptor implicito, evitando repetir su nombre antes de cada llamada a sus propiedades o metodos.",
@@ -412,7 +416,8 @@
     "Kotlin introdujo en su versión 1.5 (2021) las 'sealed interfaces', que permiten restringir que solo un conjunto fijo de clases conocidas pueda implementarlas, útiles para que un bloque 'when' pueda comprobarse de forma exhaustiva.",
     "Kotlin permite declarar funciones directamente en el nivel superior de un archivo, sin envolverlas en una clase, algo que Java no permitió hasta introducir los métodos estáticos y privados de interfaz.",
     "La anotación @JvmStatic, pensada para interoperar con Java, permite exponer una función definida dentro de un 'companion object' de Kotlin como si fuera un método estático real de Java, para que código Java pueda llamarla sin pasar por la instancia del companion object.",
-    "La palabra clave 'object' permite declarar un singleton directamente en el lenguaje, sin necesidad de escribir manualmente el patrón de diseño Singleton como en Java."
+    "La palabra clave 'object' permite declarar un singleton directamente en el lenguaje, sin necesidad de escribir manualmente el patrón de diseño Singleton como en Java.",
+    "Kotlin, a diferencia de Java, no distingue entre tipos primitivos y de referencia en el código fuente: Int, Boolean o Double se escriben siempre con mayúscula inicial, aunque el compilador los optimiza a tipos primitivos de la JVM cuando puede."
   ],
   "sql": [
     "La clausula QUALIFY, soportada por motores como Snowflake y BigQuery pero ausente del estandar SQL oficial, permite filtrar directamente el resultado de una funcion de ventana sin tener que envolver la consulta en una subconsulta solo para aplicar ese filtro.",
@@ -495,7 +500,8 @@
     "La cláusula EXCEPT (llamada MINUS en Oracle) devuelve las filas que aparecen en el resultado del primer SELECT pero no en el del segundo, la operación inversa a INTERSECT.",
     "El estándar SQL no distingue mayúsculas de minúsculas en sus palabras clave (SELECT equivale a select), pero la mayoría de guías de estilo recomiendan escribirlas en mayúsculas para distinguirlas de tablas y columnas.",
     "El operador SQL 'IS DISTINCT FROM' compara dos valores tratando a NULL como un valor comparable más, de modo que 'NULL IS DISTINCT FROM NULL' da false, a diferencia del operador = normal, que con NULL siempre devuelve un resultado desconocido.",
-    "La cláusula WITH RECURSIVE, soportada por PostgreSQL y otros motores, permite escribir una consulta que se refiere a sí misma, útil para recorrer estructuras jerárquicas como un árbol de categorías o un organigrama."
+    "La cláusula WITH RECURSIVE, soportada por PostgreSQL y otros motores, permite escribir una consulta que se refiere a sí misma, útil para recorrer estructuras jerárquicas como un árbol de categorías o un organigrama.",
+    "El operador UNION de SQL elimina automáticamente las filas duplicadas del resultado combinado, a diferencia de UNION ALL, que las conserva y por eso suele ejecutarse más rápido."
   ],
   "git": [
     "El comando 'git range-diff', incorporado en Git 2.19 (2018), compara dos versiones distintas de la misma serie de commits (por ejemplo antes y despues de un rebase) mostrando que cambio realmente en cada commit equivalente, en lugar de solo comparar el estado final de ambas ramas.",
@@ -578,7 +584,8 @@
     "El comando 'git reflog' guarda un historial local de hacia dónde ha apuntado HEAD, lo que permite recuperar commits que parecen perdidos tras un reset o un rebase, incluso si ya no aparecen en 'git log'.",
     "Linus Torvalds escribió Git en poco más de una semana en abril de 2005, después de que BitKeeper, la herramienta propietaria que usaba el kernel de Linux hasta entonces, retirara su licencia gratuita para el proyecto.",
     "El comando 'git am' aplica directamente como commits una serie de parches guardados en formato de correo electrónico (mbox), el mismo mecanismo que usa el proyecto del kernel Linux para aceptar contribuciones enviadas por correo en lugar de mediante pull requests.",
-    "El comando 'git shortlog -sn' resume cuántos commits ha hecho cada persona en el historial de un repositorio, ordenados de mayor a menor."
+    "El comando 'git shortlog -sn' resume cuántos commits ha hecho cada persona en el historial de un repositorio, ordenados de mayor a menor.",
+    "El comando 'git add' no sube ni confirma ningún cambio: solo marca los archivos modificados para que el siguiente 'git commit' los incluya, por lo que se puede ejecutar varias veces antes de confirmar nada."
   ],
   "htmlcss": [
     "La pseudo-clase CSS ':has()', que permite seleccionar un elemento segun lo que contiene dentro, se conoce como el 'selector padre' que CSS no tuvo durante decadas, y llego a todos los navegadores principales recien en 2023.",
@@ -661,7 +668,8 @@
     "La pseudoclase CSS ':has()', soportada por todos los navegadores principales desde finales de 2023, permite seleccionar un elemento según lo que contiene dentro, algo que CSS no podía expresar de forma nativa hasta entonces.",
     "La etiqueta <marquee>, que desplazaba texto automáticamente por la pantalla, nunca formó parte de un estándar oficial de HTML, pero Internet Explorer y Netscape la soportaron por igual en los noventa y los navegadores modernos aún la reconocen por compatibilidad.",
     "La unidad CSS 'dvh' (dynamic viewport height), añadida a los navegadores en 2023, se ajusta automáticamente cuando la barra de direcciones del móvil aparece o desaparece, a diferencia de la unidad 'vh' clásica, que no reacciona a ese cambio.",
-    "La etiqueta <picture> permite que el navegador elija automáticamente qué imagen cargar según el tamaño de pantalla o el formato soportado, sin necesidad de JavaScript."
+    "La etiqueta <picture> permite que el navegador elija automáticamente qué imagen cargar según el tamaño de pantalla o el formato soportado, sin necesidad de JavaScript.",
+    "El selector CSS :is() permite agrupar varios selectores distintos en una sola regla sin repetir el resto de la declaración, como en :is(h1, h2, h3) { margin: 0; }."
   ],
   "bash": [
     "El operador de redireccion '>>' en Bash anade la salida de un comando al final de un archivo existente sin borrar su contenido previo, a diferencia de un unico '>', que sobrescribe el archivo entero cada vez.",
@@ -744,7 +752,8 @@
     "El comando interno 'trap' de Bash permite ejecutar una función propia cuando el script recibe una señal del sistema, como SIGINT al pulsar Ctrl+C, en lugar de que el script se interrumpa de golpe sin avisar.",
     "Bash significa 'Bourne-Again SHell', un juego de palabras sobre que fue creado como reemplazo libre del Bourne shell original de Unix, escrito por Brian Fox para el proyecto GNU en 1989.",
     "El operador de comprobación extendido '[[ ]]' de Bash, a diferencia del comando clásico de una sola llave '[ ]', permite usar '&&' y '||' directamente dentro de la condición y hacer coincidencias de patrones con '==', no solo comparaciones exactas de texto.",
-    "El atajo '!!' en Bash repite el último comando ejecutado, y '!n' repite el comando número n del historial, ambos accesibles sin necesidad de volver a escribirlos."
+    "El atajo '!!' en Bash repite el último comando ejecutado, y '!n' repite el comando número n del historial, ambos accesibles sin necesidad de volver a escribirlos.",
+    "El comando mktemp de Bash crea un archivo o directorio temporal con un nombre garantizado como único, evitando las condiciones de carrera que pueden darse al inventar manualmente un nombre de archivo temporal."
   ],
   "ia": [
     "El termino 'RAG' (Retrieval-Augmented Generation, o generacion aumentada por recuperacion), que combina un modelo de lenguaje con una busqueda en una base de datos externa antes de responder, se formalizo en un articulo de investigadores de Facebook AI Research publicado en 2020.",
@@ -827,6 +836,7 @@
     "El término 'transformer', la arquitectura detrás de la mayoría de los modelos de lenguaje actuales, se presentó en el artículo 'Attention Is All You Need', publicado por investigadores de Google en 2017.",
     "El término 'red neuronal artificial' se remonta a 1943, cuando Warren McCulloch y Walter Pitts publicaron el primer modelo matemático de una neurona, décadas antes de que existiera potencia de cálculo suficiente para entrenar algo parecido a los modelos actuales.",
     "El algoritmo de retropropagación (backpropagation), clave para entrenar redes neuronales, se popularizó en 1986 gracias a un artículo de David Rumelhart, Geoffrey Hinton y Ronald Williams, aunque la técnica matemática subyacente ya se conocía antes en otros campos.",
-    "El término 'alucinación' en inteligencia artificial generativa describe cuando un modelo genera información que suena coherente pero es falsa o inventada, sin que el propio modelo pueda distinguirlo de un hecho real."
+    "El término 'alucinación' en inteligencia artificial generativa describe cuando un modelo genera información que suena coherente pero es falsa o inventada, sin que el propio modelo pueda distinguirlo de un hecho real.",
+    "El 'sesgo algorítmico' se refiere a cuando un sistema de IA reproduce o amplifica desigualdades presentes en los datos con los que fue entrenado, incluso sin que nadie lo haya programado así de forma intencionada."
   ]
 }

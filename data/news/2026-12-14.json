@@ -1,0 +1,65 @@
+{
+  "date": "2026-12-14",
+  "items": [
+    {
+      "tag": "Impacto",
+      "title": "Google documenta una ola de estafas románticas con IA que usa videollamadas con voz e imagen clonadas en tiempo real",
+      "url": "https://blog.google/innovation-and-ai/technology/safety-security/fraud-scams-advisory-december-2026/",
+      "summary": "El aviso de fraude de diciembre de Google, publicado el 10 de diciembre, describe cómo redes de estafa del sudeste asiático y África occidental ya usan IA para automatizar mensajes personalizados de estafas románticas y de inversión, y después completan el engaño con videollamadas en directo con la cara y la voz clonadas de un interlocutor falso. La propia empresa no ofrece una cifra de referencia para medir cuánto ha crecido este tipo de fraude con IA frente a años anteriores."
+    },
+    {
+      "tag": "Impacto",
+      "title": "Los despidos achacados a la IA en EEUU se disparan a casi 21.000 en noviembre, un 28% del total",
+      "url": "https://letsdatascience.com/news/us-employers-attribute-20992-november-job-cuts-to-ai-6139bc92",
+      "summary": "Según el informe de la consultora Challenger, Gray & Christmas publicado el 3 de diciembre, las empresas estadounidenses citaron a la inteligencia artificial como motivo de 20.992 despidos en noviembre, el 28% de los 75.321 recortes anunciados ese mes y muy por encima de los 1.265 de octubre. El propio informe aclara que esa cifra recoge solo el motivo que dan las empresas al anunciar el despido, no una medición independiente de cuántos puestos sustituyó realmente la tecnología."
+    },
+    {
+      "tag": "Impacto",
+      "title": "Un sistema de IA que avisaba de tigres en Nepal escuchando alarmas de ciervos y monos se queda sin financiación tras su prueba piloto",
+      "url": "https://news.mongabay.com/2026/10/in-nepal-ai-builds-on-local-knowledge-to-help-prevent-tiger-attacks/",
+      "summary": "El proyecto combinaba sensores de sonido con el conocimiento tradicional de que las llamadas de alarma de ciervos y monos anuncian la presencia de un tigre o un leopardo cercano, enviando avisos automáticos a los vecinos durante una prueba realizada entre diciembre de 2024 y marzo de 2025. Los propios responsables reconocen que, pese a que podría haber salvado vidas, la falta de financiación e instituciones que lo respaldaran impidió llevarlo más allá de esa fase piloto."
+    },
+    {
+      "tag": "Impacto",
+      "title": "Un tribunal de apelaciones de EEUU revive la demanda de Raw Story y AlterNet contra OpenAI por eliminar las firmas de sus artículos",
+      "url": "https://letsdatascience.com/news/second-circuit-revives-raw-story-and-alternet-dmca-suit-agai-a5866e21",
+      "summary": "El Segundo Circuito de apelaciones falló el 4 de diciembre, por 2 votos contra 1, que los medios Raw Story y AlterNet sí tienen legitimación para demandar a OpenAI por retirar la información de derechos de autor de sus artículos antes de usarlos para entrenar ChatGPT, revocando así el archivo del caso en primera instancia. El tribunal solo se pronuncia sobre si la demanda puede seguir adelante, no sobre si OpenAI infringió realmente la ley, así que el caso vuelve ahora al juzgado de Nueva York para que los medios presenten una demanda ampliada."
+    },
+    {
+      "tag": "Lanzamiento",
+      "title": "Mistral AI presenta Crashtral, su primer modelo de física para simular choques de coches en segundos",
+      "url": "https://mistral.ai/news/mistral-crash-dynamics/",
+      "summary": "Presentado el 3 de diciembre, Crashtral predice cómo se deforma la estructura de un vehículo en un choque frontal en cuestión de segundos, tras entrenarse con unas 40.000 simulaciones completas de ocho diseños distintos de coche; Stellantis ya prueba el modelo contra sus propios datos de choques reales. La propia Mistral aclara que el modelo cubre solo impactos frontales y no sustituye a la certificación oficial de seguridad, que sigue dependiendo de la simulación tradicional y las pruebas físicas."
+    },
+    {
+      "tag": "Curso",
+      "title": "freeCodeCamp: certificación gratuita de Front-End Development Libraries",
+      "url": "https://www.freecodecamp.org/learn/front-end-development-libraries/",
+      "summary": "Esta certificación gratuita enseña Bootstrap, jQuery, Sass, React y Redux a través de varios proyectos prácticos evaluados automáticamente, como una calculadora o un reproductor de ritmos. Al completar los proyectos obligatorios y el examen final se obtiene una certificación gratuita y verificable, sin necesidad de pagar nada."
+    },
+    {
+      "tag": "Curso",
+      "title": "freeCodeCamp: certificación gratuita de seguridad informática",
+      "url": "https://www.freecodecamp.org/learn/information-security/",
+      "summary": "Esta certificación gratuita enseña nociones básicas de seguridad informática construyendo una aplicación web protegida con HelmetJS y practicando pruebas de penetración sencillas en Python, como un rastreador de puertos. Al completar los proyectos obligatorios y el examen final se obtiene una certificación gratuita y verificable."
+    },
+    {
+      "tag": "Interactivo",
+      "title": "Exercism: practica Ruby con ejercicios interactivos y mentoría gratuita",
+      "url": "https://exercism.org/tracks/ruby",
+      "summary": "Este recorrido gratuito de Exercism ofrece decenas de ejercicios del lenguaje Ruby organizados por dificultad, con corrección automática de tu código nada más enviarlo. Como en el resto de la plataforma, también puedes pedir mentoría gratuita de programadores voluntarios que comentan tu solución."
+    },
+    {
+      "tag": "Interactivo",
+      "title": "Try Ruby: aprende los fundamentos de Ruby directamente en el navegador",
+      "url": "https://try.ruby-lang.org/",
+      "summary": "Este sitio gratuito y oficial del lenguaje Ruby permite escribir y ejecutar código real en un intérprete integrado en la propia página, sin instalar nada, con la documentación oficial a mano dentro del mismo 'playground'. Es una forma rápida de probar la sintaxis básica de Ruby en media hora, antes de instalarlo en tu propio ordenador."
+    },
+    {
+      "tag": "Curso",
+      "title": "MDN: técnicas generales de incrustación de contenido multimedia en HTML",
+      "url": "https://developer.mozilla.org/en-US/docs/Learn_web_development/Core/Structuring_content/General_embedding_technologies",
+      "summary": "Este módulo gratuito de la documentación de Mozilla explica las distintas formas de incrustar contenido externo en una página web, desde imágenes y vídeos hasta iframes que muestran otra página entera, con ejemplos de código en cada sección. Está pensado para quien ya conoce los fundamentos de HTML y quiere ir más allá del texto y los enlaces básicos."
+    }
+  ]
+}
