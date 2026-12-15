@@ -1,0 +1,87 @@
+{
+  "date": "2026-12-15",
+  "questions": [
+    {
+      "type": "complete",
+      "lang": "Python",
+      "question": "¿Qué método falta para que el nombre aparezca con la primera letra en mayúscula?",
+      "code": "def greet(name):\n    return f\"Hola, {name.____()}\"\n\nprint(greet(\"ana\"))\n# imprime \"Hola, Ana\"",
+      "options": ["capitalize", "upper", "lower", "strip"],
+      "correct": 0,
+      "hint": "Necesitas un método que ponga en mayúscula solo la primera letra, dejando el resto en minúscula.",
+      "explanation": "El método capitalize() convierte el primer carácter de la cadena a mayúscula y el resto a minúscula, por lo que 'ana'.capitalize() da 'Ana'."
+    },
+    {
+      "type": "identify",
+      "lang": "JavaScript",
+      "question": "¿Qué imprime este código?",
+      "code": "const obj = { x: 1, y: 2 };\nconsole.log('x' in obj, 'z' in obj);",
+      "options": ["true false", "false true", "1 undefined", "Error"],
+      "correct": 0,
+      "hint": "El operador 'in' comprueba si una clave existe en el objeto, no su valor.",
+      "explanation": "El operador 'in' devuelve true si la clave indicada existe en el objeto; 'x' existe en obj pero 'z' no, por lo que el resultado es 'true false'."
+    },
+    {
+      "type": "complete",
+      "lang": "TypeScript",
+      "question": "¿Qué tipo falta para reflejar que la función puede no devolver ningún valor cuando el array está vacío?",
+      "code": "function primero<T>(arr: T[]): T | ____ {\n  return arr[0];\n}\nconsole.log(primero([]));",
+      "options": ["undefined", "null", "void", "never"],
+      "correct": 0,
+      "hint": "Un array vacío no tiene primer elemento: en tiempo de ejecución arr[0] da undefined.",
+      "explanation": "Cuando el array está vacío, arr[0] devuelve undefined en tiempo de ejecución; anotar el tipo de retorno como T | undefined refleja ese caso explícitamente."
+    },
+    {
+      "type": "identify",
+      "lang": "SQL",
+      "question": "¿Qué devuelve esta consulta?",
+      "code": "SELECT product, price\nFROM products\nWHERE price = (SELECT MIN(price) FROM products);",
+      "options": ["El producto o productos con el precio más bajo", "El producto más caro", "El precio promedio de todos los productos", "Todos los productos ordenados por precio"],
+      "correct": 0,
+      "hint": "La subconsulta calcula el precio mínimo de toda la tabla.",
+      "explanation": "La subconsulta SELECT MIN(price) calcula el precio más bajo de toda la tabla, y la consulta externa selecciona el producto (o productos, en caso de empate) que tiene exactamente ese precio."
+    },
+    {
+      "type": "complete",
+      "lang": "Git",
+      "question": "¿Qué comando falta para aplicar solo ese commit concreto en la rama actual, sin traer el resto del historial?",
+      "code": "git commit -m \"feature A\"\ngit commit -m \"feature B\"\n# quieres aplicar solo \"feature B\" en otra rama, sin el resto del historial\ngit checkout otra-rama\ngit ____ <hash-de-feature-B>",
+      "options": ["cherry-pick", "merge", "rebase", "stash"],
+      "correct": 0,
+      "hint": "Necesitas aplicar un único commit concreto sobre la rama actual, no fusionar toda la rama.",
+      "explanation": "git cherry-pick aplica los cambios de un commit concreto de otra rama sobre la rama actual, sin traer el resto de su historial."
+    }
+  ],
+  "tips": [
+    {
+      "text": "Usa la selección múltiple (multi-cursor) de tu editor para cambios repetitivos, en lugar de editar línea por línea.",
+      "explanation": "Cuando necesitas renombrar o modificar el mismo patrón en varias líneas a la vez, editar una por una es lento y fácil de hacer mal en alguna de ellas. La mayoría de editores modernos permiten colocar varios cursores a la vez con un atajo de teclado, aplicando el mismo cambio en todos los sitios de forma simultánea.",
+      "link": "https://code.visualstudio.com/docs/editor/codebasics#_multiple-selections-multicursor",
+      "linkLabel": "VS Code: selecciones múltiples (multi-cursor)"
+    },
+    {
+      "text": "Si una función tiene tres o más niveles de bucles o condicionales anidados, extrae la lógica interna a una función aparte con un nombre claro.",
+      "explanation": "Cada nivel de anidación obliga a quien lee el código a mantener en la cabeza todas las condiciones de los niveles anteriores antes de entender qué hace el bloque más interno. Sacar ese bloque a una función con un nombre descriptivo documenta su propósito y permite probarlo por separado del resto.",
+      "link": "https://refactoring.guru/extract-method",
+      "linkLabel": "Refactoring Guru: extraer método"
+    },
+    {
+      "text": "Antes de asumir que tu programa 'va lento' por culpa de tu código, revisa el uso de CPU y memoria del sistema con una herramienta como top o htop.",
+      "explanation": "A veces la lentitud no viene de tu lógica sino de otro proceso saturando el disco o la red, o de que el propio ordenador se está quedando sin memoria disponible. Comprobarlo primero evita perder tiempo optimizando una parte del código que en realidad no es el problema.",
+      "link": "https://man7.org/linux/man-pages/man1/top.1.html",
+      "linkLabel": "man7.org: documentación del comando top"
+    },
+    {
+      "text": "Si una IA te genera código, pídele también que explique en una frase por qué eligió ese algoritmo, no solo que te dé la solución.",
+      "explanation": "Aceptar una respuesta sin entender la razón detrás de la elección te impide notar si existe una forma más simple o más eficiente de resolver el mismo problema. Pedir una explicación corta, del tipo 'por qué' en lugar de solo 'qué', convierte la respuesta en algo que puedes verificar y aprender, no solo copiar.",
+      "link": "https://www.promptingguide.ai/techniques/cot",
+      "linkLabel": "Prompting Guide: razonamiento paso a paso (chain-of-thought)"
+    },
+    {
+      "text": "Si creas tu propia herramienta de línea de comandos, dale una opción --help clara desde el principio, igual que las herramientas estándar de Unix.",
+      "explanation": "Una herramienta sin --help obliga a quien la usa (incluido tu yo futuro) a abrir el código fuente solo para recordar qué argumentos acepta. Seguir esa convención tan extendida hace que cualquiera pueda descubrir cómo usarla sin leer ni una línea de tu programa.",
+      "link": "https://clig.dev/",
+      "linkLabel": "Command Line Interface Guidelines"
+    }
+  ]
+}

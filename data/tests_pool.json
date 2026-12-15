@@ -901,6 +901,17 @@
       ],
       "correct": 0,
       "explanation": "pop() sin índice elimina y devuelve el último elemento de la lista; se le puede pasar un índice explícito para quitar un elemento en otra posición."
+    },
+    {
+      "q": "¿Qué devuelve la expresión `bool([])` en Python?",
+      "opts": [
+        "False",
+        "True",
+        "[]",
+        "Error"
+      ],
+      "correct": 0,
+      "explanation": "Una lista vacía se considera 'falsy' en Python: bool([]) devuelve False, igual que ocurre con otras colecciones vacías como () o {}."
     }
   ],
   "javascript": [
@@ -1805,6 +1816,17 @@
       ],
       "correct": 0,
       "explanation": "indexOf() devuelve la posición del primer elemento que coincide con el valor buscado, o -1 si ese valor no aparece en ningún índice del array."
+    },
+    {
+      "q": "¿Qué devuelve `typeof function(){}` en JavaScript?",
+      "opts": [
+        "\"function\"",
+        "\"object\"",
+        "\"undefined\"",
+        "\"symbol\""
+      ],
+      "correct": 0,
+      "explanation": "A diferencia de la mayoría de valores, que dan 'object', typeof de una función siempre devuelve la cadena 'function' en JavaScript."
     }
   ],
   "typescript": [
@@ -2709,6 +2731,17 @@
       ],
       "correct": 0,
       "explanation": "'as' solo afecta al análisis del compilador: le indica que confíe en que el valor tiene ese tipo, pero no realiza ninguna conversión ni comprobación real cuando el programa se ejecuta."
+    },
+    {
+      "q": "¿Qué hace el tipo utilitario `Readonly<T>` en TypeScript?",
+      "opts": [
+        "Convierte todas las propiedades de T en de solo lectura",
+        "Elimina todas las propiedades opcionales de T",
+        "Convierte T en un tipo any",
+        "Combina T con otro tipo mediante intersección"
+      ],
+      "correct": 0,
+      "explanation": "Readonly<T> es un tipo utilitario que marca cada propiedad de T como readonly, impidiendo reasignarla después de crear el objeto, en tiempo de compilación."
     }
   ],
   "java": [
@@ -3613,6 +3646,17 @@
       ],
       "correct": 0,
       "explanation": "ArrayIndexOutOfBoundsException se lanza en tiempo de ejecución cuando el índice usado es negativo o igual o mayor que la longitud del array."
+    },
+    {
+      "q": "¿Qué palabra clave se usa en Java para evitar que una clase pueda ser heredada?",
+      "opts": [
+        "final",
+        "static",
+        "abstract",
+        "private"
+      ],
+      "correct": 0,
+      "explanation": "Declarar una clase como 'final' impide que cualquier otra clase la extienda, justo lo contrario de lo que permite una clase marcada como 'abstract'."
     }
   ],
   "kotlin": [
@@ -4517,6 +4561,17 @@
       ],
       "correct": 0,
       "explanation": "Una variable declarada con 'val' no se puede volver a asignar después de su primer valor (aunque si es un objeto mutable, su contenido sí puede cambiar); 'var' permite reasignar la variable tantas veces como se quiera."
+    },
+    {
+      "q": "¿Qué palabra clave de Kotlin declara una clase que no puede instanciarse directamente y solo sirve como base para otras?",
+      "opts": [
+        "abstract",
+        "sealed",
+        "open",
+        "data"
+      ],
+      "correct": 0,
+      "explanation": "Una clase 'abstract' en Kotlin no puede instanciarse directamente: solo sirve como base para que otras clases la extiendan e implementen lo que falta."
     }
   ],
   "sql": [
@@ -5421,6 +5476,17 @@
       ],
       "correct": 0,
       "explanation": "ORDER BY ordena las filas del resultado según la columna indicada; DESC invierte el orden habitual (ascendente) para mostrar primero los valores más altos."
+    },
+    {
+      "q": "¿Qué hace `COUNT(DISTINCT columna)` en una consulta SQL?",
+      "opts": [
+        "Cuenta solo los valores únicos de esa columna, sin contar duplicados",
+        "Elimina la columna del resultado",
+        "Ordena los valores de la columna",
+        "Cuenta todas las filas, incluidos los NULL"
+      ],
+      "correct": 0,
+      "explanation": "COUNT(DISTINCT columna) cuenta cuántos valores diferentes aparecen en esa columna, ignorando las repeticiones y los valores NULL."
     }
   ],
   "git": [
@@ -6325,6 +6391,17 @@
       ],
       "correct": 0,
       "explanation": "git init crea la subcarpeta oculta .git con la estructura necesaria para empezar a versionar los archivos de esa carpeta desde cero, sin ningún commit todavía."
+    },
+    {
+      "q": "¿Qué comando de Git muestra las diferencias entre el área de staging y el último commit?",
+      "opts": [
+        "git diff --staged",
+        "git log",
+        "git status",
+        "git show"
+      ],
+      "correct": 0,
+      "explanation": "git diff --staged (o --cached) muestra los cambios que ya están en el área de preparación comparados con el último commit, a diferencia de 'git diff' sin opciones, que compara el directorio de trabajo con el staging."
     }
   ],
   "htmlcss": [
@@ -7229,6 +7306,17 @@
       ],
       "correct": 0,
       "explanation": "El atributo alt describe el contenido de la imagen en texto, lo que permite a los lectores de pantalla transmitir esa información a personas con discapacidad visual, y es lo que el navegador muestra si la imagen no llega a cargar."
+    },
+    {
+      "q": "¿Qué hace la propiedad CSS `visibility: hidden` que `display: none` no hace?",
+      "opts": [
+        "Sigue reservando el espacio del elemento en el diseño de la página",
+        "Elimina el elemento del DOM por completo",
+        "Hace que el elemento sea interactivo igualmente",
+        "Cambia el color del elemento a transparente"
+      ],
+      "correct": 0,
+      "explanation": "A diferencia de display: none, que elimina el elemento del flujo del documento, visibility: hidden lo oculta visualmente pero sigue ocupando su espacio en el diseño."
     }
   ],
   "bash": [
@@ -8133,6 +8221,17 @@
       ],
       "correct": 0,
       "explanation": "pwd (print working directory) imprime la ruta absoluta de la carpeta en la que está situada la terminal en ese momento, útil para saber dónde estás antes de ejecutar un comando con rutas relativas."
+    },
+    {
+      "q": "¿Qué hace el comando `chmod +x script.sh`?",
+      "opts": [
+        "Da permiso de ejecución al archivo script.sh",
+        "Borra el archivo script.sh",
+        "Cambia el propietario del archivo",
+        "Comprime el archivo en formato .sh"
+      ],
+      "correct": 0,
+      "explanation": "chmod +x añade el permiso de ejecución a un archivo, necesario para poder ejecutarlo directamente como un programa o script en lugar de solo leerlo."
     }
   ],
   "ia": [
@@ -9026,6 +9125,17 @@
       ],
       "correct": 0,
       "explanation": "El prompt engineering consiste en redactar con cuidado el texto de entrada (el prompt) -su estructura, ejemplos, contexto- para guiar al modelo hacia la respuesta deseada, sin necesidad de reentrenarlo ni cambiar sus parámetros."
+    },
+    {
+      "q": "¿Qué significa que un modelo de IA sea 'open weight' (de pesos abiertos)?",
+      "opts": [
+        "Que sus parámetros ya entrenados se publican para que cualquiera los descargue y ejecute",
+        "Que su código fuente de entrenamiento es público",
+        "Que es gratuito de usar únicamente por API",
+        "Que fue entrenado sin ningún dato con derechos de autor"
+      ],
+      "correct": 0,
+      "explanation": "Un modelo 'open weight' publica los parámetros ya entrenados (los pesos) para que cualquiera pueda descargarlos y ejecutar el modelo en su propia infraestructura, aunque eso no implica necesariamente que el código de entrenamiento o los datos usados también sean públicos."
     }
   ]
 }

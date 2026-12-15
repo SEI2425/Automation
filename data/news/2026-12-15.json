@@ -1,0 +1,65 @@
+{
+  "date": "2026-12-15",
+  "items": [
+    {
+      "tag": "Impacto",
+      "title": "Ciberataques impulsados por IA dejan sin servicio los sistemas de prestaciones por desempleo de al menos 17 estados de EEUU",
+      "url": "https://idtechwire.com/ai-update-ai-attacks-reported-on-jobless-benefit-systems-in-at-least-17-states/",
+      "summary": "Un aviso del 11 de diciembre describe ataques automatizados con herramientas de IA contra los portales de prestaciones por desempleo de varios estados, que obligaron a al menos siete de ellos a desconectar temporalmente sus sistemas. El aviso llega pocos días después de que el Reino Unido confirmara un incidente similar contra su ministerio de pensiones."
+    },
+    {
+      "tag": "Impacto",
+      "title": "La policía federal de la India detiene a tres personas por un fraude cibernético de 26 millones de rupias automatizado con IA",
+      "url": "https://the420.in/cbi-arrests-three-in-%e2%82%b926-crore-ai-enabled-cyber-fraud-raids-nine-states/",
+      "summary": "El CBI indio anunció el 12 de diciembre tres detenciones tras registros coordinados en nueve estados, dentro de una investigación sobre una red que usó herramientas de IA para automatizar el fraude. Los detenidos cumplían funciones distintas dentro de la red: captar cuentas mula, gestionarlas y beneficiarse del dinero robado."
+    },
+    {
+      "tag": "Impacto",
+      "title": "El Reino Unido avanza hacia regular los chatbots de IA bajo las normas de contenido ilegal de su ley de seguridad online",
+      "url": "https://www.gov.uk/government/publications/progress-report-illegal-ai-generated-harms",
+      "summary": "Un informe de progreso presentado ante el Parlamento detalla cómo el gobierno británico usará los poderes de la Crime and Policing Act 2026 para someter a los chatbots de IA generativa a los deberes de contenido ilegal de la Online Safety Act. La consulta pública abierta en paralelo busca opiniones sobre cómo adaptar esas obligaciones a este tipo de servicios, tras una investigación de Ofcom sobre un chatbot usado para generar imágenes sexualizadas."
+    },
+    {
+      "tag": "Impacto",
+      "title": "Una evaluación independiente halla que el 42% de los experimentos automatizados del AI Scientist fallaron por errores de código",
+      "url": "https://ioplus.nl/en/posts/three-major-breakthroughs-that-ai-helped-make-possible",
+      "summary": "El análisis revisa el rendimiento real de sistemas de IA que diseñan y ejecutan experimentos científicos por su cuenta, y encuentra que casi la mitad de los intentos del sistema Sakana AI Scientist fracasaron por fallos de programación, no por hipótesis equivocadas. El hallazgo se suma a advertencias de otros científicos sobre el riesgo de que estos sistemas produzcan lo que llaman 'ciencia basura' si se usan sin suficiente supervisión humana."
+    },
+    {
+      "tag": "Lanzamiento",
+      "title": "Cohere publica en abierto Transcribe 2 y una versión Nano para reconocimiento de voz",
+      "url": "https://techcrunch.com/2026/12/07/cohere-updates-its-open-source-transcription-model-launches-a-nano-version/",
+      "summary": "Presentado el 7 de diciembre, Transcribe 2 es un modelo de 2.000 millones de parámetros con pesos abiertos bajo licencia Apache 2.0, acompañado de una versión Nano de 450 millones pensada para ejecutarse en un portátil normal. Cohere asegura que comete un 30% menos de errores en inglés que su versión anterior de marzo, aunque la cifra exacta de su tasa de error varía según la fuente consultada."
+    },
+    {
+      "tag": "Curso",
+      "title": "freeCodeCamp: certificación gratuita de C# en colaboración con Microsoft",
+      "url": "https://www.freecodecamp.org/news/free-microsoft-c-sharp-certification/",
+      "summary": "Esta certificación gratuita, creada junto a Microsoft, enseña los fundamentos de C# (variables, métodos, depuración) a través de unas 35 horas de formación alojadas en Microsoft Learn. Al terminar el temario se puede presentar un examen online de 80 preguntas en freeCodeCamp para obtener la certificación, sin coste alguno."
+    },
+    {
+      "tag": "Interactivo",
+      "title": "Exercism: practica Elixir con ejercicios interactivos y mentoría gratuita",
+      "url": "https://exercism.org/tracks/elixir",
+      "summary": "Este recorrido gratuito de Exercism ofrece decenas de ejercicios del lenguaje funcional Elixir, pensado para sistemas distribuidos y tolerantes a fallos, con corrección automática de tu código nada más enviarlo. Como en el resto de la plataforma, también puedes pedir mentoría gratuita de programadores voluntarios que comentan tu solución."
+    },
+    {
+      "tag": "Interactivo",
+      "title": "W3Schools: tutorial interactivo de PHP con editor en el navegador",
+      "url": "https://www.w3schools.com/php/",
+      "summary": "Este tutorial gratuito cubre los fundamentos de PHP (variables, formularios, conexión a bases de datos) con un editor 'Try it Yourself' en cada página para escribir y ejecutar código sin instalar nada. Cada capítulo incluye ejercicios cortos y un cuestionario de autoevaluación, con un examen de certificación opcional de pago al terminar."
+    },
+    {
+      "tag": "Curso",
+      "title": "Codecademy: Learn Python 3, el curso gratuito para dar tus primeros pasos en el lenguaje",
+      "url": "https://www.codecademy.com/learn/learn-python-3",
+      "summary": "Este curso gratuito de Codecademy enseña los fundamentos de Python 3 (variables, listas, bucles, funciones) con lecciones cortas y ejercicios de código que se corrigen al instante en el navegador. Está pensado como primer contacto con uno de los lenguajes más usados en ciencia de datos e inteligencia artificial, sin necesidad de instalar nada."
+    },
+    {
+      "tag": "Interactivo",
+      "title": "Visualizing Git: observa en tiempo real cómo cambia el grafo de commits al usar comandos reales",
+      "url": "https://git-school.github.io/visualizing-git/",
+      "summary": "Esta herramienta gratuita y de código abierto dibuja en tiempo real cómo cambia el grafo de commits de un repositorio al escribir comandos reales de Git, como branch, merge, rebase o cherry-pick. Funciona directamente en el navegador, sin necesidad de instalar nada ni crear una cuenta."
+    }
+  ]
+}
