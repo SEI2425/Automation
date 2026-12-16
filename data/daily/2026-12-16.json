@@ -1,0 +1,87 @@
+{
+  "date": "2026-12-16",
+  "questions": [
+    {
+      "type": "identify",
+      "lang": "Python",
+      "question": "¿Qué imprime este código?",
+      "code": "from collections import Counter\nwords = [\"a\", \"b\", \"a\", \"c\", \"b\", \"a\"]\ncounts = Counter(words)\nprint(counts.most_common(1))",
+      "options": ["[('a', 3)]", "[('b', 2)]", "{'a': 3}", "Error de sintaxis"],
+      "correct": 0,
+      "hint": "Counter cuenta cuántas veces aparece cada elemento; most_common(n) devuelve los n más frecuentes.",
+      "explanation": "Counter(words) cuenta las apariciones de cada palabra: 'a' aparece 3 veces, 'b' 2 veces y 'c' 1 vez. most_common(1) devuelve una lista con el par (elemento, cantidad) más frecuente, es decir [('a', 3)]."
+    },
+    {
+      "type": "complete",
+      "lang": "JavaScript",
+      "question": "¿Qué método falta para que esto imprima \"exito\"?",
+      "code": "const p1 = Promise.reject(\"fallo1\");\nconst p2 = new Promise(r => setTimeout(() => r(\"exito\"), 10));\nPromise.____([p1, p2]).then(v => console.log(v));",
+      "options": ["any", "all", "race", "allSettled"],
+      "correct": 0,
+      "hint": "Necesitas el método que se resuelve en cuanto UNA promesa se cumple, ignorando los rechazos salvo que todas fallen.",
+      "explanation": "Promise.any() devuelve la primera promesa que se cumple con éxito, ignorando los rechazos de las demás salvo que todas fallen (en cuyo caso lanza un AggregateError). Como p1 se rechaza pero p2 se cumple con 'exito', ese es el valor que recibe el then."
+    },
+    {
+      "type": "identify",
+      "lang": "TypeScript",
+      "question": "¿Qué imprime este código?",
+      "code": "type Admin = { role: \"admin\"; permissions: string[] };\ntype Guest = { role: \"guest\" };\nfunction describe(u: Admin | Guest) {\n  if (\"permissions\" in u) {\n    return u.permissions.length;\n  }\n  return 0;\n}\nconsole.log(describe({ role: \"guest\" }));",
+      "options": ["0", "undefined", "Error de compilación", "NaN"],
+      "correct": 0,
+      "hint": "El operador 'in' comprueba si esa propiedad existe en el objeto recibido, no en el tipo declarado.",
+      "explanation": "El objeto pasado es { role: 'guest' }, que no tiene la propiedad 'permissions', así que la comprobación 'permissions in u' es falsa y la función devuelve directamente 0 sin intentar leer esa propiedad."
+    },
+    {
+      "type": "identify",
+      "lang": "Java",
+      "question": "¿Qué imprime este código?",
+      "code": "char c = 'a';\nc += 2;\nSystem.out.println(c);",
+      "options": ["c", "99", "Error de compilación", "a2"],
+      "correct": 0,
+      "hint": "El operador += sobre un char en Java suma al valor numérico (código Unicode) y lo convierte de vuelta a char automáticamente.",
+      "explanation": "'a' tiene el código Unicode 97; sumarle 2 da 99, que corresponde al carácter 'c'. El operador += aplica esa conversión implícita de vuelta a char, algo que una simple asignación 'c = c + 2' no haría sin un cast explícito."
+    },
+    {
+      "type": "complete",
+      "lang": "SQL",
+      "question": "¿Qué falta para que total_pagado sea 0 en las facturas que no están pagadas, en lugar de NULL?",
+      "code": "SELECT\n  SUM(CASE WHEN status = 'paid' THEN amount ____ 0 END) AS total_pagado\nFROM invoices;",
+      "options": ["ELSE", "WHEN", "THEN", "AND"],
+      "correct": 0,
+      "hint": "Necesitas la cláusula que da un valor por defecto cuando ninguna condición WHEN se cumple dentro de CASE.",
+      "explanation": "ELSE 0 hace que, para las filas donde status no es 'paid', el CASE devuelva 0 en lugar de NULL; así SUM() suma solo los importes de las facturas pagadas, ignorando el resto."
+    }
+  ],
+  "tips": [
+    {
+      "text": "Protege cualquier formulario o acción que cambie datos con un token CSRF, no confíes solo en que el usuario tenga una sesión iniciada.",
+      "explanation": "A diferencia de un XSS, en un ataque CSRF es el propio navegador de la víctima el que envía una petición con sus cookies válidas sin que ella se entere, por ejemplo al visitar una página maliciosa que dispara un envío automático hacia tu formulario. Un token CSRF único por sesión, que esa página externa no puede conocer de antemano, es lo que distingue una petición legítima de una forzada.",
+      "link": "https://cheatsheetseries.owasp.org/cheatsheets/Cross-Site_Request_Forgery_Prevention_Cheat_Sheet.html",
+      "linkLabel": "OWASP: guía de prevención de CSRF"
+    },
+    {
+      "text": "Nunca construyas una ruta de archivo concatenando directamente la entrada de un usuario: algo como '../../etc/passwd' podría escapar de la carpeta donde esperabas que leyera o escribiera.",
+      "explanation": "Este fallo se llama path traversal, y permite a un atacante leer o sobrescribir archivos fuera de la carpeta prevista simplemente incluyendo secuencias '../' en un nombre de archivo que tu código nunca valida. La defensa real pasa por resolver la ruta final (canonicalizarla) y comprobar que sigue dentro de la carpeta esperada, no por buscar y bloquear el texto '../' a mano.",
+      "link": "https://owasp.org/www-community/attacks/Path_Traversal",
+      "linkLabel": "OWASP: ataques de path traversal"
+    },
+    {
+      "text": "En Node.js, no dejes nunca una Promise sin un .catch() o sin un try/catch alrededor de un await: un rechazo sin manejar puede terminar todo el proceso.",
+      "explanation": "Desde la versión 15, Node.js trata por defecto una Promise rechazada sin ningún manejador como un error fatal que detiene el programa entero, en lugar de solo avisar por consola como hacía antes. Añadir siempre un .catch() o envolver el await en un try/catch evita que un fallo en una sola petición tire abajo toda la aplicación.",
+      "link": "https://nodejs.org/api/process.html#event-unhandledrejection",
+      "linkLabel": "Node.js: documentación del evento unhandledRejection"
+    },
+    {
+      "text": "Declara siempre la codificación UTF-8 al principio del head de tu HTML con meta charset=\"utf-8\", antes que cualquier otra etiqueta.",
+      "explanation": "Si el navegador no sabe qué codificación usa tu página, puede interpretar mal los caracteres acentuados o las eñes, mostrando símbolos extraños en lugar del texto correcto. La especificación exige que esa declaración esté dentro de los primeros 1024 bytes del documento, por eso debe ir en las primerísimas líneas del head.",
+      "link": "https://developer.mozilla.org/en-US/docs/Glossary/Character_encoding",
+      "linkLabel": "MDN: qué es la codificación de caracteres"
+    },
+    {
+      "text": "Si tu aplicación está dividida en varios servicios, genera un identificador único de petición (correlation ID) al principio y pásalo a cada servicio para poder rastrear toda la cadena en los logs.",
+      "explanation": "Sin un identificador común, un fallo que atraviesa varios servicios deja sus rastros en logs separados y sin relación aparente entre sí, lo que obliga a adivinar qué petición originó cada línea. Propagar el mismo ID en una cabecera como X-Correlation-ID permite reunir después, en un único lugar, todos los pasos exactos que siguió esa petición concreta.",
+      "link": "https://betterstack.com/community/guides/logging/logging-microservices/",
+      "linkLabel": "Better Stack: guía de logging en microservicios"
+    }
+  ]
+}

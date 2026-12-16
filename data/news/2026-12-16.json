@@ -1,0 +1,65 @@
+{
+  "date": "2026-12-16",
+  "items": [
+    {
+      "tag": "Impacto",
+      "title": "Hackers vinculados a China usan la herramienta de IA ARTEX para vulnerar más de 80 webs del gobierno de EEUU",
+      "url": "https://www.ibtimes.sg/ai-hacking-tool-artex-suspected-cia-fbi-usda-breaches-china-linked-hackers-under-scrutiny-97090",
+      "summary": "Investigadores sospechan que un grupo vinculado a China usó ARTEX, una herramienta de pruebas de penetración basada en IA, para automatizar ataques contra más de 80 webs del gobierno de EEUU en apenas unas horas, instalando shells web en los servidores comprometidos. La actividad habría tocado sistemas relacionados con la CIA, el FBI y el Departamento de Agricultura, aunque la atribución sigue basándose en sospechas de funcionarios y no en una confirmación oficial."
+    },
+    {
+      "tag": "Impacto",
+      "title": "Una vulnerabilidad crítica en el servidor de desarrollo Vite se explota activamente para robar credenciales en la nube",
+      "url": "https://labs.cloudsecurityalliance.org/research/csa-research-note-vite-cve-2026-140097-dev-server-exploitati/",
+      "summary": "Desde el 10 de diciembre, atacantes explotan de forma activa CVE-2026-140097, un fallo crítico en los servidores de desarrollo de Vite expuestos a internet, para instalar un implante que roba claves de la nube y claves SSH de las máquinas de desarrolladores. La agencia de ciberseguridad CISA añadió la vulnerabilidad a su lista de fallos explotados activamente con un plazo del 14 de diciembre para las agencias federales de EEUU, y los expertos avisan de que actualizar Vite no elimina un implante ya instalado."
+    },
+    {
+      "tag": "Impacto",
+      "title": "Corea del Sur estrena 'AI for All', agentes de IA gratuitos para toda la población a través de mensajería y llamadas",
+      "url": "https://www.mt.co.kr/en/tech/2026/12/02/2026120215321469418",
+      "summary": "El gobierno surcoreano ha puesto en marcha su proyecto AI for All, con tres consorcios liderados por SK Telecom, KT y Kakao ofreciendo asistentes de IA gratuitos construidos sobre modelos locales, accesibles por mensajería, llamada telefónica y SMS. La iniciativa busca ampliar el acceso a la IA entre la población general y reducir la dependencia de plataformas extranjeras, con un objetivo de varios millones de usuarios activos este mismo año."
+    },
+    {
+      "tag": "Impacto",
+      "title": "The New York Times amplía su acuerdo con Google para licenciar sus contenidos en productos de inteligencia artificial",
+      "url": "https://www.infobae.com/estados-unidos/2026/12/15/the-new-york-times-amplia-su-acuerdo-con-google-para-licenciar-contenidos-en-productos-de-inteligencia-artificial/",
+      "summary": "El diario estadounidense anunció una ampliación de su acuerdo comercial con Google para que sus artículos y contenidos periodísticos se incorporen a los productos y servicios de inteligencia artificial de la empresa. El movimiento se suma a una serie de acuerdos de licencia entre grandes medios y empresas de IA, en un contexto donde otros editores siguen litigando por el uso de su contenido sin permiso para entrenar modelos."
+    },
+    {
+      "tag": "Lanzamiento",
+      "title": "DeepSeek libera el código de inferencia que usa en producción para ejecutar su modelo V4.1-Flash en los chips Ascend de Huawei",
+      "url": "https://technode.com/2026/12/02/deepseek-opens-production-inference-code-for-huawei-ascend-chips/",
+      "summary": "DeepSeek ha publicado en abierto, bajo licencia Apache 2.0, el repositorio DeepInfer con el código de inferencia que usa realmente en producción para ejecutar su modelo V4.1-Flash tanto en los chips Ascend de Huawei como en la arquitectura Blackwell de Nvidia. La propia empresa reconoce que el rendimiento por chip en Ascend sigue siendo menor que en el hardware de Nvidia que usó para las pruebas, con cifras que son mediciones propias de su propio despliegue."
+    },
+    {
+      "tag": "Interactivo",
+      "title": "Boot.dev: aprende desarrollo backend con Python, Go y SQL practicando directamente en el navegador",
+      "url": "https://www.boot.dev/tracks/backend",
+      "summary": "Esta plataforma ofrece un itinerario de desarrollo backend que combina teoría breve con ejercicios de código real en Python, Go y SQL, corregidos al instante en un editor integrado en el navegador. Los primeros capítulos de cada curso son gratuitos e interactivos; superado ese tramo inicial, el resto del contenido pasa a modo de solo lectura sin una suscripción de pago."
+    },
+    {
+      "tag": "Curso",
+      "title": "Codecademy: Learn Go - Fundamentals, el curso gratuito para dar tus primeros pasos en el lenguaje de Google",
+      "url": "https://www.codecademy.com/learn/learn-go",
+      "summary": "Este curso gratuito de Codecademy enseña los fundamentos de Go (variables, tipos de datos, estructuras de control básicas), el lenguaje de programación creado por Google, con lecciones cortas que se corrigen al instante en el navegador. Está pensado como primer contacto con el lenguaje, sin necesidad de instalar nada en tu ordenador."
+    },
+    {
+      "tag": "Curso",
+      "title": "web.dev: Learn Testing, el curso gratuito de Google sobre los fundamentos de las pruebas de software",
+      "url": "https://web.dev/learn/testing/welcome",
+      "summary": "Este curso gratuito de Google explica los conceptos básicos de las pruebas de software, como la diferencia entre pruebas automáticas y manuales, con un cuestionario final para comprobar lo aprendido y obtener una insignia. Está pensado como introducción teórica a por qué y cómo probar el código, más que como un entorno de ejercicios prácticos."
+    },
+    {
+      "tag": "Interactivo",
+      "title": "TopCoder Arena: practica problemas de algoritmos gratuitos usados en concursos reales de programación",
+      "url": "https://www.topcoder.com/community/arena",
+      "summary": "Tras crear una cuenta gratuita, la Arena de TopCoder permite reintentar sin límite los problemas de algoritmos que se usaron en concursos anteriores de la plataforma, uno de los circuitos de programación competitiva más antiguos todavía activos. Es una forma de practicar problemas reales de dificultad creciente, aunque la plataforma es más exigente que otras pensadas para principiantes absolutos."
+    },
+    {
+      "tag": "Interactivo",
+      "title": "Exercism: practica Raku con ejercicios interactivos y mentoría gratuita",
+      "url": "https://exercism.org/tracks/raku",
+      "summary": "Este recorrido gratuito de Exercism ofrece 74 ejercicios del lenguaje Raku, un pariente moderno de Perl pensado para expresar ideas de forma muy concisa, con corrección automática de tu código nada más enviarlo. Como en el resto de la plataforma, también puedes pedir mentoría gratuita de programadores voluntarios que comentan tu solución."
+    }
+  ]
+}

@@ -912,6 +912,17 @@
       ],
       "correct": 0,
       "explanation": "Una lista vacía se considera 'falsy' en Python: bool([]) devuelve False, igual que ocurre con otras colecciones vacías como () o {}."
+    },
+    {
+      "q": "¿Qué devuelve la expresión bool([]) en Python?",
+      "opts": [
+        "False",
+        "True",
+        "None",
+        "Error"
+      ],
+      "correct": 0,
+      "explanation": "Una lista vacía se considera 'falsy' en Python: bool() sobre cualquier secuencia vacía (lista, tupla, cadena) devuelve False."
     }
   ],
   "javascript": [
@@ -1827,6 +1838,17 @@
       ],
       "correct": 0,
       "explanation": "A diferencia de la mayoría de valores, que dan 'object', typeof de una función siempre devuelve la cadena 'function' en JavaScript."
+    },
+    {
+      "q": "¿Qué devuelve typeof function(){} en JavaScript?",
+      "opts": [
+        "\"function\"",
+        "\"object\"",
+        "\"undefined\"",
+        "\"callable\""
+      ],
+      "correct": 0,
+      "explanation": "A diferencia de otros objetos, que dan 'object', el operador typeof reconoce las funciones como un tipo propio y devuelve la cadena 'function'."
     }
   ],
   "typescript": [
@@ -2742,6 +2764,17 @@
       ],
       "correct": 0,
       "explanation": "Readonly<T> es un tipo utilitario que marca cada propiedad de T como readonly, impidiendo reasignarla después de crear el objeto, en tiempo de compilación."
+    },
+    {
+      "q": "¿Qué tipo tiene la variable x tras 'let x = [1, 2, 3] as const'?",
+      "opts": [
+        "readonly [1, 2, 3]",
+        "number[]",
+        "Array<number>",
+        "any"
+      ],
+      "correct": 0,
+      "explanation": "'as const' convierte el array en una tupla de solo lectura con los valores literales exactos 1, 2 y 3, en lugar de inferirlo como el tipo genérico number[]."
     }
   ],
   "java": [
@@ -3657,6 +3690,17 @@
       ],
       "correct": 0,
       "explanation": "Declarar una clase como 'final' impide que cualquier otra clase la extienda, justo lo contrario de lo que permite una clase marcada como 'abstract'."
+    },
+    {
+      "q": "¿Qué ocurre si una clase Java implementa una interfaz pero no sobrescribe uno de sus métodos abstractos?",
+      "opts": [
+        "No compila, a menos que la clase se declare como abstract",
+        "Compila y el método se hereda vacío",
+        "Lanza una excepción en tiempo de ejecución",
+        "Se usa automáticamente una implementación por defecto"
+      ],
+      "correct": 0,
+      "explanation": "Java exige que toda clase concreta implemente todos los métodos abstractos de las interfaces que declara implementar; si no lo hace, debe marcarse ella misma como abstract, o el compilador da error."
     }
   ],
   "kotlin": [
@@ -4572,6 +4616,17 @@
       ],
       "correct": 0,
       "explanation": "Una clase 'abstract' en Kotlin no puede instanciarse directamente: solo sirve como base para que otras clases la extiendan e implementen lo que falta."
+    },
+    {
+      "q": "¿Qué hace la palabra clave vararg en un parámetro de función de Kotlin?",
+      "opts": [
+        "Permite pasar un número variable de argumentos de ese tipo",
+        "Marca el parámetro como opcional",
+        "Hace el parámetro de solo lectura",
+        "Convierte el parámetro en nulo por defecto"
+      ],
+      "correct": 0,
+      "explanation": "vararg permite llamar a la función con cualquier cantidad de argumentos de ese tipo, que dentro de la función se tratan como un array, de forma similar a *args en Python."
     }
   ],
   "sql": [
@@ -5487,6 +5542,17 @@
       ],
       "correct": 0,
       "explanation": "COUNT(DISTINCT columna) cuenta cuántos valores diferentes aparecen en esa columna, ignorando las repeticiones y los valores NULL."
+    },
+    {
+      "q": "¿Qué diferencia hay entre UNION y UNION ALL?",
+      "opts": [
+        "UNION elimina filas duplicadas, UNION ALL las conserva",
+        "UNION ALL es más lento y elimina duplicados",
+        "No hay ninguna diferencia",
+        "UNION solo funciona con columnas numéricas"
+      ],
+      "correct": 0,
+      "explanation": "UNION combina los resultados de dos consultas eliminando automáticamente las filas duplicadas, mientras que UNION ALL las conserva todas, lo que normalmente lo hace más rápido al no tener que comparar filas."
     }
   ],
   "git": [
@@ -6402,6 +6468,17 @@
       ],
       "correct": 0,
       "explanation": "git diff --staged (o --cached) muestra los cambios que ya están en el área de preparación comparados con el último commit, a diferencia de 'git diff' sin opciones, que compara el directorio de trabajo con el staging."
+    },
+    {
+      "q": "¿Qué hace git fetch que git pull no hace?",
+      "opts": [
+        "Descarga los cambios remotos sin fusionarlos en tu rama actual",
+        "Sube tus cambios locales al remoto",
+        "Borra las ramas remotas obsoletas",
+        "Crea automáticamente una nueva rama"
+      ],
+      "correct": 0,
+      "explanation": "git fetch descarga las referencias y commits nuevos del remoto dejándolos disponibles, pero sin tocar tu rama de trabajo actual; git pull hace ese fetch y además fusiona los cambios automáticamente."
     }
   ],
   "htmlcss": [
@@ -7317,6 +7394,17 @@
       ],
       "correct": 0,
       "explanation": "A diferencia de display: none, que elimina el elemento del flujo del documento, visibility: hidden lo oculta visualmente pero sigue ocupando su espacio en el diseño."
+    },
+    {
+      "q": "¿Qué hace la propiedad CSS object-fit: cover aplicada a una imagen dentro de un contenedor de tamaño fijo?",
+      "opts": [
+        "Escala la imagen para cubrir todo el contenedor, recortando lo que sobre",
+        "Estira la imagen para encajar exactamente sin recortar ni mantener proporción",
+        "Muestra la imagen a su tamaño original sin escalar",
+        "Oculta la imagen si no encaja en el contenedor"
+      ],
+      "correct": 0,
+      "explanation": "object-fit: cover escala la imagen manteniendo su proporción para cubrir todo el contenedor, recortando el exceso por los bordes si hace falta, a diferencia de 'contain', que la encoge entera dentro del espacio disponible."
     }
   ],
   "bash": [
@@ -8232,6 +8320,17 @@
       ],
       "correct": 0,
       "explanation": "chmod +x añade el permiso de ejecución a un archivo, necesario para poder ejecutarlo directamente como un programa o script en lugar de solo leerlo."
+    },
+    {
+      "q": "¿Qué diferencia hay entre usar comillas dobles y comillas simples alrededor de una variable en Bash, como \"$var\" frente a '$var'?",
+      "opts": [
+        "Las comillas dobles expanden la variable, las simples la tratan como texto literal",
+        "Las comillas simples expanden la variable, las dobles no",
+        "Ambas hacen exactamente lo mismo",
+        "Las comillas simples solo funcionan con números"
+      ],
+      "correct": 0,
+      "explanation": "Dentro de comillas dobles, Bash sí sustituye $var por su valor; dentro de comillas simples, el símbolo $ pierde su significado especial y el texto se trata tal cual, sin expandir nada."
     }
   ],
   "ia": [
@@ -9136,6 +9235,17 @@
       ],
       "correct": 0,
       "explanation": "Un modelo 'open weight' publica los parámetros ya entrenados (los pesos) para que cualquiera pueda descargarlos y ejecutar el modelo en su propia infraestructura, aunque eso no implica necesariamente que el código de entrenamiento o los datos usados también sean públicos."
+    },
+    {
+      "q": "¿Qué significa que un modelo de lenguaje tenga una ventana de contexto de 1 millón de tokens?",
+      "opts": [
+        "Puede tener en cuenta hasta esa cantidad de texto de entrada y salida en una misma conversación",
+        "Solo puede responder una vez cada millón de peticiones",
+        "Tarda un millón de pasos en entrenarse",
+        "Solo funciona con textos en un idioma concreto"
+      ],
+      "correct": 0,
+      "explanation": "La ventana de contexto es la cantidad máxima de texto (medida en tokens, fragmentos de palabras) que el modelo puede procesar a la vez entre el historial de la conversación, el texto de entrada y su propia respuesta; cuanto mayor es, más información puede 'recordar' dentro de una misma sesión."
     }
   ]
 }
