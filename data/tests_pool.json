@@ -923,6 +923,17 @@
       ],
       "correct": 0,
       "explanation": "Una lista vacía se considera 'falsy' en Python: bool() sobre cualquier secuencia vacía (lista, tupla, cadena) devuelve False."
+    },
+    {
+      "q": "¿Qué hace el método de cadena `\"2026-12-17\".rpartition(\"-\")`?",
+      "opts": [
+        "Divide la cadena en tres partes a partir de la ÚLTIMA aparición del separador: ('2026-12', '-', '17')",
+        "Divide la cadena por todas las apariciones del separador en una lista",
+        "Elimina todos los guiones de la cadena",
+        "Cuenta cuántas veces aparece el separador"
+      ],
+      "correct": 0,
+      "explanation": "rpartition(sep) busca la última aparición de 'sep' y devuelve una tupla de tres elementos: la parte antes de esa aparición, el propio separador, y la parte después; partition() hace lo mismo pero buscando la primera aparición."
     }
   ],
   "javascript": [
@@ -1849,6 +1860,17 @@
       ],
       "correct": 0,
       "explanation": "A diferencia de otros objetos, que dan 'object', el operador typeof reconoce las funciones como un tipo propio y devuelve la cadena 'function'."
+    },
+    {
+      "q": "¿Qué hace el método `Array.prototype.some()`?",
+      "opts": [
+        "Devuelve true en cuanto algún elemento del array cumple la condición indicada",
+        "Devuelve true solo si todos los elementos cumplen la condición",
+        "Devuelve un nuevo array con los elementos que cumplen la condición",
+        "Modifica el array original eliminando los elementos que no cumplen la condición"
+      ],
+      "correct": 0,
+      "explanation": "some() recorre el array y devuelve true en cuanto encuentra un elemento que cumple la condición, sin revisar el resto; every() exige en cambio que la cumplan todos los elementos."
     }
   ],
   "typescript": [
@@ -2775,6 +2797,17 @@
       ],
       "correct": 0,
       "explanation": "'as const' convierte el array en una tupla de solo lectura con los valores literales exactos 1, 2 y 3, en lugar de inferirlo como el tipo genérico number[]."
+    },
+    {
+      "q": "¿Qué imprime este código?\ninterface Caja<T> { valor: T; }\nfunction desenvolver<T>(c: Caja<T>): T {\n  return c.valor;\n}\nconsole.log(desenvolver({ valor: \"hola\" }).length);",
+      "opts": [
+        "4",
+        "hola",
+        "Error de compilación",
+        "undefined"
+      ],
+      "correct": 0,
+      "explanation": "La función genérica desenvolver recibe un objeto Caja<string> y devuelve su propiedad valor, 'hola'; al acceder a .length de esa cadena se obtiene su longitud, 4."
     }
   ],
   "java": [
@@ -3701,6 +3734,17 @@
       ],
       "correct": 0,
       "explanation": "Java exige que toda clase concreta implemente todos los métodos abstractos de las interfaces que declara implementar; si no lo hace, debe marcarse ella misma como abstract, o el compilador da error."
+    },
+    {
+      "q": "¿Qué devuelve `\"Hola\".equals(\"hola\")` en Java?",
+      "opts": [
+        "false, porque equals() distingue mayúsculas de minúsculas",
+        "true, porque equals() ignora mayúsculas y minúsculas",
+        "Un error de compilación",
+        "null"
+      ],
+      "correct": 0,
+      "explanation": "equals() compara el contenido carácter por carácter; como 'H' y 'h' son distintos, el resultado es false. Para ignorar mayúsculas existe equalsIgnoreCase()."
     }
   ],
   "kotlin": [
@@ -4627,6 +4671,17 @@
       ],
       "correct": 0,
       "explanation": "vararg permite llamar a la función con cualquier cantidad de argumentos de ese tipo, que dentro de la función se tratan como un array, de forma similar a *args en Python."
+    },
+    {
+      "q": "¿Qué imprime este código?\nval numeros = listOf(5, 3, 9, 1)\nprintln(numeros.sorted())",
+      "opts": [
+        "[1, 3, 5, 9]",
+        "[5, 3, 9, 1]",
+        "[9, 5, 3, 1]",
+        "Error de compilación"
+      ],
+      "correct": 0,
+      "explanation": "sorted() devuelve una nueva lista ordenada de menor a mayor sin modificar la lista original, que además ya es de solo lectura al crearse con listOf()."
     }
   ],
   "sql": [
@@ -5553,6 +5608,17 @@
       ],
       "correct": 0,
       "explanation": "UNION combina los resultados de dos consultas eliminando automáticamente las filas duplicadas, mientras que UNION ALL las conserva todas, lo que normalmente lo hace más rápido al no tener que comparar filas."
+    },
+    {
+      "q": "¿Qué devuelve esta consulta?\nSELECT COUNT(*) FROM orders WHERE customer_id IS NULL;",
+      "opts": [
+        "El número de pedidos que no tienen ningún cliente asignado",
+        "El número total de pedidos de la tabla",
+        "El número de clientes sin pedidos",
+        "El cliente con más pedidos"
+      ],
+      "correct": 0,
+      "explanation": "WHERE customer_id IS NULL filtra solo los pedidos donde esa columna no tiene ningún valor asignado, y COUNT(*) cuenta cuántas filas cumplen esa condición."
     }
   ],
   "git": [
@@ -6479,6 +6545,17 @@
       ],
       "correct": 0,
       "explanation": "git fetch descarga las referencias y commits nuevos del remoto dejándolos disponibles, pero sin tocar tu rama de trabajo actual; git pull hace ese fetch y además fusiona los cambios automáticamente."
+    },
+    {
+      "q": "¿Qué pasa si ejecutas `git checkout HEAD~2 -- archivo.txt`?",
+      "opts": [
+        "Reemplaza archivo.txt en tu directorio de trabajo con la versión que tenía dos commits atrás, sin cambiar de rama ni tocar el resto de archivos",
+        "Vuelve todo el repositorio al estado de hace dos commits",
+        "Borra archivo.txt del historial completo del proyecto",
+        "Crea una nueva rama a partir de HEAD~2"
+      ],
+      "correct": 0,
+      "explanation": "Al indicar una ruta de archivo después de '--', git checkout solo actualiza ese archivo concreto con el contenido que tenía en el commit indicado (HEAD~2), dejando el resto del proyecto y la rama actual intactos."
     }
   ],
   "htmlcss": [
@@ -7405,6 +7482,17 @@
       ],
       "correct": 0,
       "explanation": "object-fit: cover escala la imagen manteniendo su proporción para cubrir todo el contenedor, recortando el exceso por los bordes si hace falta, a diferencia de 'contain', que la encoge entera dentro del espacio disponible."
+    },
+    {
+      "q": "¿Qué hace esta regla CSS?\n.lista li {\n  counter-increment: item;\n}\n.lista li::before {\n  content: counter(item) \". \";\n}",
+      "opts": [
+        "Numera manualmente cada elemento <li> con un contador CSS, mostrando '1. ', '2. ', etc. antes de cada uno",
+        "Oculta los números de la lista",
+        "Convierte la lista en una tabla",
+        "Cambia el color de cada elemento según su posición"
+      ],
+      "correct": 0,
+      "explanation": "counter-increment aumenta un contador CSS llamado 'item' en cada <li>, y ::before con content: counter(item) inserta ese número delante del contenido de cada elemento, creando una numeración personalizada sin usar <ol>."
     }
   ],
   "bash": [
@@ -8331,6 +8419,17 @@
       ],
       "correct": 0,
       "explanation": "Dentro de comillas dobles, Bash sí sustituye $var por su valor; dentro de comillas simples, el símbolo $ pierde su significado especial y el texto se trata tal cual, sin expandir nada."
+    },
+    {
+      "q": "¿Qué hace este script?\n#!/bin/bash\nfor f in *.log; do\n  [ -s \"$f\" ] || rm \"$f\"\ndone",
+      "opts": [
+        "Borra los archivos .log que están vacíos, dejando intactos los que tienen contenido",
+        "Borra todos los archivos .log sin excepción",
+        "Crea un archivo .log nuevo por cada archivo vacío",
+        "Muestra el contenido de cada archivo .log"
+      ],
+      "correct": 0,
+      "explanation": "[ -s \"$f\" ] comprueba si el archivo tiene un tamaño mayor que cero; el operador || solo ejecuta rm cuando esa comprobación falla, es decir, cuando el archivo está vacío."
     }
   ],
   "ia": [
@@ -9246,6 +9345,17 @@
       ],
       "correct": 0,
       "explanation": "La ventana de contexto es la cantidad máxima de texto (medida en tokens, fragmentos de palabras) que el modelo puede procesar a la vez entre el historial de la conversación, el texto de entrada y su propia respuesta; cuanto mayor es, más información puede 'recordar' dentro de una misma sesión."
+    },
+    {
+      "q": "¿Qué es un 'prompt' en el contexto de un modelo de lenguaje como ChatGPT o Claude?",
+      "opts": [
+        "El texto de entrada que el usuario le da al modelo para obtener una respuesta",
+        "El nombre técnico del modelo ya entrenado",
+        "Un tipo de error que comete el modelo al responder",
+        "La cantidad de memoria RAM que usa el modelo"
+      ],
+      "correct": 0,
+      "explanation": "El prompt es la instrucción o pregunta que se escribe para que el modelo genere una respuesta; su redacción influye mucho en la calidad y precisión del resultado obtenido."
     }
   ]
 }

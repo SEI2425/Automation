@@ -1,0 +1,92 @@
+{
+  "date": "2026-12-17",
+  "questions": [
+    {
+      "type": "identify",
+      "lang": "Python",
+      "question": "¿Qué imprime este código?",
+      "code": "data = {\"a\": [1, 2], \"b\": [3, 4, 5]}\ntotal = sum(len(v) for v in data.values())\nprint(total)",
+      "options": ["5", "2", "['a', 'b']", "Error de sintaxis"],
+      "correct": 0,
+      "hint": "data.values() devuelve las dos listas; suma la longitud de cada una.",
+      "explanation": "data.values() devuelve las listas [1, 2] y [3, 4, 5]; len() da 2 y 3 respectivamente, y sum() los suma dando 5."
+    },
+    {
+      "type": "complete",
+      "lang": "JavaScript",
+      "question": "¿Qué operador falta para que avg sea el promedio de los elementos del array?",
+      "code": "const nums = [10, 20, 30];\nconst avg = nums.reduce((a, b) => a + b, 0) ____ nums.length;\nconsole.log(avg); // 20",
+      "options": ["/", "%", "*", "-"],
+      "correct": 0,
+      "hint": "Necesitas dividir la suma total entre el número de elementos.",
+      "explanation": "reduce() suma todos los elementos (10+20+30=60), y dividir ese resultado entre nums.length (3) da el promedio, 20."
+    },
+    {
+      "type": "identify",
+      "lang": "Kotlin",
+      "question": "¿Qué imprime este código?",
+      "code": "val pares = mapOf(1 to \"uno\", 2 to \"dos\")\nprintln(pares.getOrDefault(3, \"desconocido\"))",
+      "options": ["desconocido", "uno", "dos", "null"],
+      "correct": 0,
+      "hint": "getOrDefault busca la clave 3, que no existe en el mapa.",
+      "explanation": "getOrDefault busca la clave 3 en el mapa; como no existe, devuelve directamente el valor por defecto indicado, 'desconocido', sin lanzar ningún error."
+    },
+    {
+      "type": "complete",
+      "lang": "SQL",
+      "question": "¿Qué falta para quedarte con la ciudad que tiene más clientes?",
+      "code": "SELECT city, COUNT(*) AS total\nFROM customers\nGROUP BY city\nORDER BY total ____\nLIMIT 1;",
+      "options": ["DESC", "ASC", "ALL", "DISTINCT"],
+      "correct": 0,
+      "hint": "Necesitas ordenar de mayor a menor para que la primera fila sea la más numerosa.",
+      "explanation": "ORDER BY total DESC ordena las ciudades de mayor a menor número de clientes, y LIMIT 1 deja solo la primera, es decir, la ciudad con más clientes."
+    },
+    {
+      "type": "identify",
+      "lang": "HTML/CSS",
+      "question": "¿Qué hace el selector ':not(:last-child)' en este fragmento?",
+      "code": "<style>\n  .box { background: coral; }\n  .box:not(:last-child) {\n    margin-right: 10px;\n  }\n</style>\n<div class=\"box\"></div>\n<div class=\"box\"></div>\n<div class=\"box\"></div>",
+      "options": [
+        "Aplica el margen derecho a todas las cajas excepto la última",
+        "Aplica el margen derecho solo a la última caja",
+        "Oculta la última caja",
+        "Aplica el margen a todas las cajas sin excepción"
+      ],
+      "correct": 0,
+      "hint": ":not() excluye del selector interno al elemento indicado.",
+      "explanation": ":not(:last-child) selecciona todos los elementos .box excepto el que es el último hijo de su contenedor, por lo que todas las cajas menos la última reciben el margen derecho."
+    }
+  ],
+  "tips": [
+    {
+      "text": "No guardes cantidades de dinero como números de coma flotante: usa enteros (como centavos) o un tipo decimal exacto.",
+      "explanation": "Los decimales en coma flotante no pueden representar con exactitud la mayoría de fracciones decimales, así que sumar precios una y otra vez acumula pequeños errores de redondeo que acaban afectando al total. Guardar el valor como un entero en la unidad más pequeña (centavos) o usar un tipo decimal exacto evita ese problema desde el principio.",
+      "link": "https://moderntreasury.com/journal/floats-dont-work-for-storing-cents",
+      "linkLabel": "Modern Treasury: por qué los floats no sirven para guardar centavos"
+    },
+    {
+      "text": "Aprende qué valores son 'truthy' y 'falsy' en tu lenguaje antes de escribir un 'if' con una condición que no es un booleano explícito.",
+      "explanation": "Muchos lenguajes convierten automáticamente valores como 0, una cadena vacía o null a falso dentro de un condicional, lo que puede hacer que un 'if' se comporte de forma inesperada si no conoces esa lista de excepciones. Saber de memoria qué cuenta como falso evita bugs sutiles, como tratar el número 0 como si no existiera ningún valor.",
+      "link": "https://developer.mozilla.org/en-US/docs/Glossary/Truthy",
+      "linkLabel": "MDN: qué significa 'truthy'"
+    },
+    {
+      "text": "Al abrir un archivo de texto en Python, indica siempre la codificación con encoding='utf-8' en lugar de dejar el valor por defecto.",
+      "explanation": "Si no se especifica, Python elige la codificación según la configuración regional del sistema operativo, que puede ser distinta en Windows, Linux o macOS; esto hace que un script que funciona en tu ordenador falle o lea caracteres incorrectos en otra máquina. Fijar explícitamente 'utf-8' hace que el comportamiento sea el mismo en cualquier ordenador.",
+      "link": "https://docs.python.org/3/library/functions.html#open",
+      "linkLabel": "Documentación oficial de Python: la función open()"
+    },
+    {
+      "text": "Aprende a leer la salida de 'npm ls' o 'pip show' para ver qué versión exacta de una dependencia usa realmente tu proyecto, no solo lo que escribiste en el archivo de configuración.",
+      "explanation": "Un archivo de configuración puede pedir una versión aproximada (como '^2.0.0'), pero la versión que de verdad se instaló depende de qué había disponible en ese momento y de qué otras dependencias la exigen. Revisar la versión real instalada ayuda a diagnosticar bugs que solo aparecen con una versión concreta, antes de sospechar de tu propio código.",
+      "link": "https://docs.npmjs.com/cli/v10/commands/npm-ls",
+      "linkLabel": "npm Docs: npm ls"
+    },
+    {
+      "text": "Usa paréntesis para dejar explícito el orden de una expresión con varios operadores distintos, en vez de confiar de memoria en la precedencia.",
+      "explanation": "Cada lenguaje tiene sus propias reglas sobre qué operador se evalúa antes (por ejemplo, si && se evalúa antes que ||), y confundirlas produce un resultado distinto al que esperabas sin ningún error que lo avise. Unos paréntesis de más no cuestan nada y dejan claro, para ti y para quien lea el código después, exactamente qué se calcula primero.",
+      "link": "https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Operators/Operator_precedence",
+      "linkLabel": "MDN: precedencia de operadores"
+    }
+  ]
+}

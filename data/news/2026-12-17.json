@@ -1,0 +1,65 @@
+{
+  "date": "2026-12-17",
+  "items": [
+    {
+      "tag": "Impacto",
+      "title": "El sindicato de docentes de Massachusetts pide una moratoria de un año a la IA en las escuelas públicas",
+      "url": "https://boston.com/news/local-news/2026/12/08/mass-teachers-association-calls-for-ai-moratorium-in-schools",
+      "summary": "La Asociación de Docentes de Massachusetts pidió el 8 de diciembre a la legislatura estatal una moratoria de un año sobre los sistemas de IA dirigidos a estudiantes en las aulas, citando el impacto en la salud mental y el desarrollo cognitivo. El sindicato señala que las empresas de IA y edtech han encontrado poca resistencia para integrarse en las escuelas públicas, y se apoya en una encuesta donde la mayoría de los residentes del estado respalda restricciones amplias. No es una ley aprobada, sino una petición a los legisladores antes de que acabe la sesión."
+    },
+    {
+      "tag": "Impacto",
+      "title": "Un modelo de IA mejora el diagnóstico de enfermedades raras en un ensayo con médicos reales",
+      "url": "https://scienceblog.com/in-a-randomized-trial-in-nature-medicine-physicians-using-a-new-reasoning-language-model-for-rare-disease-diagnosis-were-markedly-more-accurate-than-physicians-using-internet-search-alone/",
+      "summary": "Un ensayo aleatorizado publicado el 9 de diciembre en Nature Medicine probó RaDaR, un modelo de razonamiento de 32.000 millones de parámetros entrenado con casos reales y sintéticos de enfermedades raras, con 84 médicos de 28 hospitales. Los médicos que usaron RaDaR junto a la búsqueda en internet acertaron el diagnóstico en el 49,4% de los casos, frente al 28% de quienes solo usaron la búsqueda, una mejora de 21,4 puntos porcentuales. Los autores advierten que el estudio mide diagnósticos sobre casos ya cerrados, no el impacto real en pacientes vivos, y que los médicos con IA también se mostraron más seguros en algunas respuestas incorrectas."
+    },
+    {
+      "tag": "Impacto",
+      "title": "AbbVie y Latent Labs se alían para diseñar proteínas terapéuticas con IA",
+      "url": "https://news.abbvie.com/2026-12-10-AbbVie-and-Latent-Labs-Announce-AI-Partnership-to-Advance-Design-of-Novel-Therapeutics",
+      "summary": "AbbVie anunció el 10 de diciembre una alianza con la startup Latent Labs para aplicar diseño de novo asistido por IA a biológicos en inmunología, neurociencia y oncología. Los científicos de AbbVie tendrán acceso a los modelos y agentes de IA de Latent Labs, y ambas empresas desarrollarán además versiones de esa tecnología de diseño molecular exclusivas para AbbVie. El acuerdo no incluye cifras económicas ni un calendario clínico concreto."
+    },
+    {
+      "tag": "Impacto",
+      "title": "Google permite no usar el historial de búsqueda para entrenar su IA sin tener que desactivarlo por completo",
+      "url": "https://www.bleepingcomputer.com/news/google/google-lets-users-opt-out-of-ai-training-on-search-activity-without-disabling-search-history",
+      "summary": "Google anunció el 30 de noviembre una nueva opción en la configuración de Search Services History que permite dejar de usar la actividad de búsqueda para entrenar sus modelos de IA sin tener que desactivar por completo el propio historial, algo que antes era obligatorio para optar por no participar. El cambio se está desplegando progresivamente en todo el mundo durante las próximas semanas, y no es retroactivo: no borra ni excluye los datos que Google ya usó para entrenar antes de activar la opción. Las cuentas de empresas y centros educativos pueden tener reglas distintas, gestionadas por sus administradores."
+    },
+    {
+      "tag": "Lanzamiento",
+      "title": "OpenAI lanza GPT-6.3 Astra, con comprensión nativa de audio y vídeo y un modo persistente de 24 horas",
+      "url": "https://openai.com/index/introducing-gpt-6-3-astra/",
+      "summary": "OpenAI presentó el 11 de diciembre GPT-6.3 Astra, disponible ya en ChatGPT y Codex para los planes de pago y por API, con comprensión nativa de audio y vídeo y un nuevo 'modo persistente' capaz de mantener una misma tarea en marcha hasta 24 horas. La empresa clasificó el modelo como de riesgo 'crítico' en ciberseguridad según su propio marco de seguridad, por lo que aplica restricciones más estrictas por defecto a las peticiones de mayor riesgo. El precio se mantiene igual que el de su predecesor, GPT-6.2 Astra, y los usuarios de pago reciben el triple de uso del modelo que antes."
+    },
+    {
+      "tag": "Curso",
+      "title": "Codecademy: Learn Flask, el curso gratuito para construir tus primeras aplicaciones web con Python",
+      "url": "https://www.codecademy.com/learn/learn-flask",
+      "summary": "Este curso gratuito de Codecademy enseña los fundamentos del framework Flask de Python (rutas, plantillas, formularios) construyendo una primera aplicación web real, con ejercicios de código que se corrigen al instante en el navegador. Está pensado para quien ya conoce Python básico y quiere dar el salto a crear páginas web dinámicas sin instalar nada en su propio ordenador."
+    },
+    {
+      "tag": "Interactivo",
+      "title": "W3Schools: tutorial interactivo de React con editor en el navegador",
+      "url": "https://www.w3schools.com/react/",
+      "summary": "Este tutorial gratuito enseña los fundamentos de React (componentes, props, estado) con un editor 'Show React' en cada página que muestra a la vez el código y el resultado visual, sin instalar nada. Cada capítulo incluye un ejercicio corto y al final hay un cuestionario de autoevaluación para comprobar lo aprendido."
+    },
+    {
+      "tag": "Interactivo",
+      "title": "Exercism: practica Erlang con ejercicios interactivos y mentoría gratuita",
+      "url": "https://exercism.org/tracks/erlang",
+      "summary": "Este recorrido gratuito de Exercism ofrece decenas de ejercicios del lenguaje funcional Erlang, muy usado en sistemas distribuidos y tolerantes a fallos, con corrección automática de tu código nada más enviarlo. Como en el resto de la plataforma, también puedes pedir mentoría gratuita de programadores voluntarios que comentan tu solución."
+    },
+    {
+      "tag": "Curso",
+      "title": "web.dev: Learn Forms, el curso gratuito de Google sobre formularios HTML",
+      "url": "https://web.dev/learn/forms",
+      "summary": "Este curso gratuito de Google explica cómo construir formularios HTML accesibles y bien diseñados, desde los elementos básicos hasta la validación, el estilo y la seguridad, con demostraciones interactivas en cada módulo. Está pensado para quien ya conoce HTML y quiere aprender buenas prácticas reales a la hora de recoger datos de un usuario."
+    },
+    {
+      "tag": "Interactivo",
+      "title": "Exercism: practica Zig con ejercicios interactivos y mentoría gratuita",
+      "url": "https://exercism.org/tracks/zig",
+      "summary": "Este recorrido gratuito de Exercism ofrece 40 ejercicios del lenguaje Zig, pensado como una alternativa moderna a C con control manual de memoria, con corrección automática de tu código nada más enviarlo. Como en el resto de la plataforma, también puedes pedir mentoría gratuita de programadores voluntarios que comentan tu solución."
+    }
+  ]
+}
