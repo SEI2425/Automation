@@ -1,0 +1,112 @@
+{
+  "date": "2026-12-18",
+  "questions": [
+    {
+      "type": "identify",
+      "lang": "Python",
+      "question": "¿Qué imprime este código?",
+      "code": "nums = [10, 20, 30]\ntotal = 0\nfor i, n in enumerate(nums):\n    if i == len(nums) - 1:\n        break\n    total += n\nprint(total)",
+      "options": [
+        "30",
+        "60",
+        "0",
+        "Error"
+      ],
+      "correct": 0,
+      "hint": "El break se ejecuta antes de sumar cuando i es el último índice del array.",
+      "explanation": "enumerate da los pares (0,10),(1,20),(2,30); en la última iteración (i=2) se ejecuta break antes de sumar, así que solo se suman 10 y 20, dando 30."
+    },
+    {
+      "type": "complete",
+      "lang": "JavaScript",
+      "question": "¿Qué método falta para dividir el array en trozos de 2 elementos?",
+      "code": "const arr = [1, 2, 3, 4, 5];\nconst chunks = [];\nfor (let i = 0; i < arr.length; i += 2) {\n  chunks.push(arr.____(i, i + 2));\n}\nconsole.log(chunks); // [[1,2],[3,4],[5]]",
+      "options": [
+        "slice",
+        "splice",
+        "concat",
+        "fill"
+      ],
+      "correct": 0,
+      "hint": "Necesitas una copia de una porción del array sin modificar el original.",
+      "explanation": "slice(i, i+2) devuelve una copia de la porción del array entre esos índices sin modificar el original, dando [1,2], luego [3,4], y finalmente [5] cuando solo queda un elemento."
+    },
+    {
+      "type": "identify",
+      "lang": "Java",
+      "question": "¿Qué imprime este código?",
+      "code": "int[] arr = {5, 3, 8, 1};\nint count = 0;\nfor (int n : arr) {\n    if (n > 3) count++;\n}\nSystem.out.println(count);",
+      "options": [
+        "2",
+        "3",
+        "4",
+        "1"
+      ],
+      "correct": 0,
+      "hint": "Cuenta cuántos valores del array son mayores que 3.",
+      "explanation": "Los valores mayores que 3 son 5 y 8, así que count termina valiendo 2."
+    },
+    {
+      "type": "complete",
+      "lang": "Git",
+      "question": "¿Qué comando falta para mover la rama dos commits atrás, dejando los archivos del directorio de trabajo tal cual están?",
+      "code": "git commit -m \"a\"\ngit commit -m \"b\"\ngit commit -m \"c\"\ngit ____ HEAD~2",
+      "options": [
+        "reset --soft",
+        "reset --hard",
+        "checkout --",
+        "branch -d"
+      ],
+      "correct": 0,
+      "hint": "Necesitas mover solo el puntero de la rama, sin descartar cambios en los archivos.",
+      "explanation": "git reset --soft mueve el puntero de la rama hacia atrás sin tocar el área de staging ni los archivos del directorio de trabajo; --hard sí los sobrescribiría."
+    },
+    {
+      "type": "identify",
+      "lang": "SQL",
+      "question": "¿Qué devuelve esta consulta?",
+      "code": "SELECT department, COUNT(*) AS total\nFROM employees\nGROUP BY department\nORDER BY department;",
+      "options": [
+        "El número de empleados de cada departamento, ordenados alfabéticamente por departamento",
+        "El número total de empleados de la empresa",
+        "Los departamentos ordenados por número de empleados, de mayor a menor",
+        "Solo los departamentos con más de un empleado"
+      ],
+      "correct": 0,
+      "hint": "ORDER BY aquí ordena por el nombre del departamento, no por la cantidad.",
+      "explanation": "GROUP BY agrupa por departamento y COUNT(*) cuenta los empleados de cada uno; ORDER BY department ordena el resultado alfabéticamente por el nombre del departamento, no por el total."
+    }
+  ],
+  "tips": [
+    {
+      "text": "Fija la versión del lenguaje que usa tu proyecto con un gestor como nvm, pyenv o rbenv, en lugar de depender de lo que ya tengas instalado en tu ordenador.",
+      "explanation": "Cada proyecto puede necesitar una versión distinta del mismo lenguaje, y mezclar varias versiones instaladas globalmente en tu sistema provoca errores difíciles de rastrear cuando un script funciona en un proyecto y falla en otro. Un gestor de versiones te permite cambiar de versión por carpeta en segundos, sin reinstalar nada ni afectar a tus otros proyectos.",
+      "link": "https://github.com/nvm-sh/nvm",
+      "linkLabel": "GitHub: nvm, gestor de versiones de Node.js"
+    },
+    {
+      "text": "No ignores las advertencias (warnings) que ya te da tu compilador o tu linter: léelas antes de que se conviertan en un error real.",
+      "explanation": "Una advertencia suele señalar un problema de verdad, como una variable que nunca se usa o una comparación que siempre da el mismo resultado, mucho antes de que ese problema provoque un fallo visible para el usuario. Acostumbrarte a revisarlas, en vez de acumular decenas de advertencias sin mirar, te permite detectar bugs cuando todavía son baratos de arreglar.",
+      "link": "https://eslint.org/docs/latest/use/getting-started",
+      "linkLabel": "ESLint: guía de introducción"
+    },
+    {
+      "text": "No atrapes una excepción sin hacer nada con ella, como un 'except:' vacío en Python o un 'catch (Exception e) {}' en Java: ese error real desaparece en silencio.",
+      "explanation": "Capturar un error y no registrarlo ni volver a lanzarlo hace que tu programa siga funcionando como si nada hubiera pasado, cuando en realidad algo falló; el bug sigue ahí, solo que ahora es invisible hasta que provoca un problema mucho más confuso en otro punto del código. Como mínimo, registra el error con un mensaje claro antes de decidir ignorarlo a propósito.",
+      "link": "https://docs.python.org/3/tutorial/errors.html#handling-exceptions",
+      "linkLabel": "Documentación oficial de Python: manejo de excepciones"
+    },
+    {
+      "text": "Prueba los casos límite de tu función (una lista vacía, un número negativo, un texto vacío) antes de darla por terminada, no solo el caso típico que se te ocurrió primero.",
+      "explanation": "Es habitual escribir una función pensando solo en la entrada más normal, y descubrir mucho después que falla con una lista vacía o un valor cero porque nunca se probó ese caso. Repasar mentalmente (o con un test) los casos extremos antes de dar el código por bueno detecta ese tipo de error cuando todavía es rápido de corregir.",
+      "link": "https://en.wikipedia.org/wiki/Edge_case",
+      "linkLabel": "Wikipedia: qué es un caso límite (edge case)"
+    },
+    {
+      "text": "Si el nombre de una función necesita un 'y' para describirla (como 'validarYGuardar' o 'leerYProcesar'), es señal de que debería dividirse en dos funciones.",
+      "explanation": "Una función con dos responsabilidades distintas es más difícil de probar por separado y de reutilizar, porque siempre arrastra la otra mitad aunque solo necesites una de las dos partes. Separarlas en dos funciones con un nombre propio para cada una suele dejar el código más fácil de entender sin cambiar lo que hace.",
+      "link": "https://en.wikipedia.org/wiki/Single-responsibility_principle",
+      "linkLabel": "Wikipedia: el principio de responsabilidad única"
+    }
+  ]
+}

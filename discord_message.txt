@@ -1,1 +1,1 @@
-Hoy en PilaPila News: moratoria de IA en escuelas, un avance en diagnóstico de enfermedades raras y el nuevo GPT-6.3 Astra. La imagen de arriba trae lo esencial; el resto (10 noticias, tips y tests) está en la web: [Abre PilaPila News](<https://sei2425.github.io/Automation/>)
+Boletín de hoy listo: la imagen de arriba trae las 3 noticias clave de IA y el tip del día. En la web tienes las 10 noticias completas, los 5 tips explicados, preguntas de código nuevas y el temario de tests que crece cada día. [Abrir PilaPila News](<https://sei2425.github.io/Automation/>)

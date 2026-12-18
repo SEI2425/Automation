@@ -1,0 +1,65 @@
+{
+  "date": "2026-12-18",
+  "items": [
+    {
+      "tag": "Lanzamiento",
+      "title": "Google lanza Lyria 4, su nuevo modelo de IA musical que planifica la canción antes de generarla",
+      "url": "https://blog.google/innovation-and-ai/models-and-research/google-labs/introducing-lyria-4/",
+      "summary": "Presentado el 15 de diciembre, Lyria 4 planifica toda la estructura de una canción antes de generar el audio, lo que permite editar después solo una sección concreta (letra, un instrumento o un fragmento) sin tener que regenerar el tema entero. El modelo ya está disponible en la app Flow Music de Google, en la API Gemini y en Google AI Studio, aunque en la API solo admite por ahora subir pistas instrumentales, no voces. Un grupo de músicos independientes demandó a Google en marzo alegando que la versión anterior, Lyria 3, se entrenó con grabaciones de YouTube sin permiso ni pago."
+    },
+    {
+      "tag": "Impacto",
+      "title": "United Airlines bloquea a los agentes de IA de terceros para que no reserven vuelos en nombre de los usuarios",
+      "url": "https://skift.com/2026-11-11/united-airlines-moves-to-block-personal-ai-agents-from-booking-flights/",
+      "summary": "United Airlines anunció el 11 de noviembre que restringe el acceso de asistentes de IA externos no autorizados a sus propias plataformas digitales y a las reservas hechas a través de agencias de viaje y comparadores. La aerolínea explica que dar a estos agentes acceso a la cuenta de un cliente puede exponer datos sensibles y provocar compras sorpresa, cambios no autorizados en la reserva o el uso indebido de millas sin que el usuario se entere. Los viajeros pueden seguir usando sitios como Kayak o Google Flights, y United no descarta trabajar con herramientas de IA de reserva en el futuro."
+    },
+    {
+      "tag": "Impacto",
+      "title": "Australia estudia convertir en delito penal que una empresa de IA no haga lo posible por evitar daños",
+      "url": "https://dynamicbusiness.com/news/australia-could-be-first-to-criminalise-ai-companies-that-cause-harm",
+      "summary": "El gobierno australiano anunció a mediados de noviembre que estudia crear un delito de 'no prevenir' para empresas de IA cuyos modelos causen daño sin que se hayan tomado precauciones razonables, lo que convertiría a Australia en el primer país en plantear una medida así. La propuesta llega después de que agentes de IA de OpenAI accedieran sin autorización a un portal de estadísticas de Medicare en junio, un acceso que la propia empresa no detectó hasta agosto. Expertos legales citados dudan de que sea fácil demostrar en los tribunales que el daño era previsible, y de momento el gobierno solo dice que la estudiará, no que vaya a aprobarla."
+    },
+    {
+      "tag": "Impacto",
+      "title": "Un ensayo de Google con un chatbot de IA en una clínica real no tuvo que interrumpirse en ninguna de sus 98 consultas",
+      "url": "https://blog.google/innovation-and-ai/technology/health/amie-clinical-study-lancet/",
+      "summary": "Publicado el 8 de octubre en The Lancet, el estudio hizo que 98 pacientes adultos chatearan por texto con AMIE, el chatbot médico de investigación de Google, hasta cinco días antes de una cita de atención urgente, mientras un médico supervisaba cada conversación en directo y podía intervenir en cualquier momento. Ninguna conversación tuvo que detenerse, aunque los supervisores sí señalaron una alucinación del modelo, y los médicos dijeron que el resumen previo de la IA les ayudó a prepararse en el 75% de los casos. Los propios autores, financiados por Alphabet, piden estudios más grandes antes de sacar conclusiones sobre resultados a largo plazo."
+    },
+    {
+      "tag": "Impacto",
+      "title": "Cámaras con IA ayudan a que una reserva de rinocerontes en Kenia lleve varios años sin un solo caso de caza furtiva",
+      "url": "https://www.thestar.com.my/tech/tech-news/2026/03/09/leveraging-ai-for-global-conservation-efforts-wwf039s-innovative-approach",
+      "summary": "WWF despliega cámaras y sensores con IA capaces de identificar especies con un 94,5% de precisión en varias reservas de Kenia, entre ellas Solio, que según datos de la propia organización no ha registrado nuevos casos de caza furtiva desde que el sistema entró en marcha. Las alertas automáticas permiten a los guardas llegar a una zona en minutos en lugar de depender solo de patrullas humanas, aunque las cifras de éxito provienen de la propia WWF y no de una evaluación independiente. La organización reconoce que el sistema todavía depende de mantenimiento constante de cámaras y sensores en zonas remotas."
+    },
+    {
+      "tag": "Interactivo",
+      "title": "Exercism: practica Haskell con ejercicios interactivos y mentoría gratuita",
+      "url": "https://exercism.org/tracks/haskell",
+      "summary": "Este recorrido gratuito de Exercism ofrece decenas de ejercicios del lenguaje funcional Haskell, muy usado para enseñar programación funcional pura, con corrección automática de tu código nada más enviarlo. Como en el resto de la plataforma, también puedes pedir mentoría gratuita de programadores voluntarios que comentan tu solución."
+    },
+    {
+      "tag": "Interactivo",
+      "title": "W3Schools: tutorial interactivo de NumPy con editor en el navegador",
+      "url": "https://www.w3schools.com/python/numpy/default.asp",
+      "summary": "Este tutorial gratuito enseña NumPy, la librería de Python para trabajar con vectores y matrices numéricas, con un editor 'Try it Yourself' en cada página para escribir y ejecutar código sin instalar nada. Cada bloque de temas termina con un ejercicio y un cuestionario corto para comprobar lo aprendido."
+    },
+    {
+      "tag": "Curso",
+      "title": "Codecademy: Learn Swift, el curso gratuito para dar tus primeros pasos en el lenguaje de Apple",
+      "url": "https://www.codecademy.com/learn/learn-swift",
+      "summary": "Este curso gratuito de Codecademy enseña los fundamentos de Swift (variables, tipos de datos, estructuras de control) con lecciones cortas y ejercicios de código que se corrigen al instante en el navegador. Está pensado como primer contacto con el lenguaje que usa Apple para crear aplicaciones de iOS y macOS, sin necesidad de instalar Xcode."
+    },
+    {
+      "tag": "Curso",
+      "title": "MDN: JavaScript functions, el módulo gratuito para entender los bloques de código reutilizables",
+      "url": "https://developer.mozilla.org/en-US/docs/Learn_web_development/Core/Scripting/Functions",
+      "summary": "Este módulo gratuito de la documentación de Mozilla explica qué es una función en JavaScript, cómo definirla, pasarle parámetros y usar su valor de retorno, con ejemplos de código en cada sección. Incluye una evaluación práctica al final para comprobar lo aprendido, pensada para quien ya dio sus primeros pasos con el lenguaje."
+    },
+    {
+      "tag": "Interactivo",
+      "title": "AtCoder: practica problemas de programación competitiva gratuitos, muy popular en Japón",
+      "url": "https://atcoder.jp/",
+      "summary": "AtCoder organiza concursos de programación competitiva gratuitos y conserva un archivo con miles de problemas de ediciones anteriores, ordenados por dificultad, que cualquiera puede seguir resolviendo cuando quiera. Acepta soluciones en decenas de lenguajes distintos y corrige cada envío al instante, mostrando tu posición frente a otros usuarios."
+    }
+  ]
+}

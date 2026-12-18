@@ -934,6 +934,17 @@
       ],
       "correct": 0,
       "explanation": "rpartition(sep) busca la última aparición de 'sep' y devuelve una tupla de tres elementos: la parte antes de esa aparición, el propio separador, y la parte después; partition() hace lo mismo pero buscando la primera aparición."
+    },
+    {
+      "q": "¿Qué imprime `print(list(range(2, 10, 3)))`?",
+      "opts": [
+        "[2, 5, 8]",
+        "[2, 5, 8, 11]",
+        "[2, 3, 4, 5, 6, 7, 8, 9]",
+        "[3, 6, 9]"
+      ],
+      "correct": 0,
+      "explanation": "range(2, 10, 3) empieza en 2, suma 3 cada vez y se detiene antes de llegar a 10: da 2, 5 y 8."
     }
   ],
   "javascript": [
@@ -1871,6 +1882,17 @@
       ],
       "correct": 0,
       "explanation": "some() recorre el array y devuelve true en cuanto encuentra un elemento que cumple la condición, sin revisar el resto; every() exige en cambio que la cumplan todos los elementos."
+    },
+    {
+      "q": "¿Qué devuelve `typeof NaN` en JavaScript?",
+      "opts": [
+        "\"number\"",
+        "\"NaN\"",
+        "\"undefined\"",
+        "\"object\""
+      ],
+      "correct": 0,
+      "explanation": "Aunque NaN significa 'Not a Number', JavaScript lo trata internamente como un valor del tipo number, así que typeof NaN da 'number'."
     }
   ],
   "typescript": [
@@ -2808,6 +2830,17 @@
       ],
       "correct": 0,
       "explanation": "La función genérica desenvolver recibe un objeto Caja<string> y devuelve su propiedad valor, 'hola'; al acceder a .length de esa cadena se obtiene su longitud, 4."
+    },
+    {
+      "q": "¿Qué hace `type ID = string | number;` en TypeScript?",
+      "opts": [
+        "Define un tipo unión que acepta tanto cadenas de texto como números",
+        "Crea una clase que hereda de string y number a la vez",
+        "Obliga a que ID sea siempre una cadena de texto",
+        "Convierte automáticamente un número en texto"
+      ],
+      "correct": 0,
+      "explanation": "El símbolo | crea un tipo unión: una variable de tipo ID puede contener un string o un number, pero nada de ningún otro tipo."
     }
   ],
   "java": [
@@ -3745,6 +3778,17 @@
       ],
       "correct": 0,
       "explanation": "equals() compara el contenido carácter por carácter; como 'H' y 'h' son distintos, el resultado es false. Para ignorar mayúsculas existe equalsIgnoreCase()."
+    },
+    {
+      "q": "¿Qué palabra clave se usa en Java para evitar que una clase pueda heredarse?",
+      "opts": [
+        "final",
+        "static",
+        "private",
+        "abstract"
+      ],
+      "correct": 0,
+      "explanation": "Declarar una clase como 'final' impide que cualquier otra clase pueda extenderla; 'abstract' hace justo lo contrario, obligando a que se herede."
     }
   ],
   "kotlin": [
@@ -4682,6 +4726,17 @@
       ],
       "correct": 0,
       "explanation": "sorted() devuelve una nueva lista ordenada de menor a mayor sin modificar la lista original, que además ya es de solo lectura al crearse con listOf()."
+    },
+    {
+      "q": "¿Qué palabra clave usa Kotlin para declarar una variable cuyo valor no se puede reasignar?",
+      "opts": [
+        "val",
+        "var",
+        "let",
+        "const"
+      ],
+      "correct": 0,
+      "explanation": "'val' declara una referencia de solo lectura (no se puede reasignar), mientras que 'var' sí permite cambiar el valor más adelante; 'const' solo se usa para constantes en tiempo de compilación en el nivel superior."
     }
   ],
   "sql": [
@@ -5619,6 +5674,17 @@
       ],
       "correct": 0,
       "explanation": "WHERE customer_id IS NULL filtra solo los pedidos donde esa columna no tiene ningún valor asignado, y COUNT(*) cuenta cuántas filas cumplen esa condición."
+    },
+    {
+      "q": "¿Qué hace la cláusula `DISTINCT` en una consulta SQL?",
+      "opts": [
+        "Elimina las filas duplicadas del resultado",
+        "Ordena el resultado de mayor a menor",
+        "Cuenta cuántas filas devuelve la consulta",
+        "Combina dos tablas distintas"
+      ],
+      "correct": 0,
+      "explanation": "DISTINCT hace que la consulta devuelva cada combinación de valores una sola vez, eliminando las filas que son exactamente iguales entre sí en las columnas seleccionadas."
     }
   ],
   "git": [
@@ -6556,6 +6622,17 @@
       ],
       "correct": 0,
       "explanation": "Al indicar una ruta de archivo después de '--', git checkout solo actualiza ese archivo concreto con el contenido que tenía en el commit indicado (HEAD~2), dejando el resto del proyecto y la rama actual intactos."
+    },
+    {
+      "q": "¿Qué hace el comando `git blame archivo.txt`?",
+      "opts": [
+        "Muestra, línea por línea, qué commit y qué autor modificó por última vez cada línea del archivo",
+        "Elimina el archivo del último commit",
+        "Combina los cambios de dos ramas en ese archivo",
+        "Revierte el archivo a su estado del commit anterior"
+      ],
+      "correct": 0,
+      "explanation": "git blame anota cada línea del archivo con el commit y la persona que la modificó por última vez, útil para saber quién escribió una línea concreta y por qué."
     }
   ],
   "htmlcss": [
@@ -7493,6 +7570,17 @@
       ],
       "correct": 0,
       "explanation": "counter-increment aumenta un contador CSS llamado 'item' en cada <li>, y ::before con content: counter(item) inserta ese número delante del contenido de cada elemento, creando una numeración personalizada sin usar <ol>."
+    },
+    {
+      "q": "¿Qué hace la propiedad CSS `object-fit: cover` en una etiqueta `<img>`?",
+      "opts": [
+        "Recorta la imagen para que cubra todo el espacio disponible sin deformarse",
+        "Estira la imagen hasta llenar el espacio aunque se deforme",
+        "Reduce la imagen hasta que quepa entera sin recortar nada",
+        "Oculta la imagen por completo"
+      ],
+      "correct": 0,
+      "explanation": "object-fit: cover escala y recorta la imagen para que rellene todo el elemento contenedor sin perder su proporción original, a diferencia de 'fill', que la deformaría para llenar el espacio exacto."
     }
   ],
   "bash": [
@@ -8430,6 +8518,17 @@
       ],
       "correct": 0,
       "explanation": "[ -s \"$f\" ] comprueba si el archivo tiene un tamaño mayor que cero; el operador || solo ejecuta rm cuando esa comprobación falla, es decir, cuando el archivo está vacío."
+    },
+    {
+      "q": "¿Qué hace el comando `chmod +x script.sh`?",
+      "opts": [
+        "Da permiso de ejecución al archivo script.sh",
+        "Borra el archivo script.sh",
+        "Cambia el propietario del archivo a root",
+        "Comprime el archivo script.sh"
+      ],
+      "correct": 0,
+      "explanation": "chmod +x añade el permiso de ejecución (execute) al archivo, necesario para poder ejecutarlo directamente como un programa con ./script.sh."
     }
   ],
   "ia": [
@@ -9356,6 +9455,17 @@
       ],
       "correct": 0,
       "explanation": "El prompt es la instrucción o pregunta que se escribe para que el modelo genere una respuesta; su redacción influye mucho en la calidad y precisión del resultado obtenido."
+    },
+    {
+      "q": "¿Qué significa la sigla LLM, usada para referirse a modelos como GPT o Claude?",
+      "opts": [
+        "Large Language Model (modelo de lenguaje grande)",
+        "Logical Learning Machine",
+        "Linear Language Mapping",
+        "Limited Learning Memory"
+      ],
+      "correct": 0,
+      "explanation": "LLM son las siglas de 'Large Language Model', un tipo de modelo de IA entrenado con enormes cantidades de texto para predecir y generar lenguaje natural."
     }
   ]
 }
