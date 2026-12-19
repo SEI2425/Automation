@@ -1,0 +1,112 @@
+{
+  "date": "2026-12-19",
+  "questions": [
+    {
+      "type": "identify",
+      "lang": "Python",
+      "question": "¿Qué imprime este código?",
+      "code": "nums = [1, 2, 3]\nresult = list(map(lambda x: x * 10, nums))\nprint(result)",
+      "options": [
+        "[10, 20, 30]",
+        "[1, 2, 3]",
+        "[10]",
+        "Error de sintaxis"
+      ],
+      "correct": 0,
+      "hint": "map aplica la función a cada elemento y devuelve un nuevo iterable.",
+      "explanation": "map(lambda x: x*10, nums) multiplica cada elemento por 10, y list() lo convierte en una lista: [10, 20, 30]."
+    },
+    {
+      "type": "complete",
+      "lang": "JavaScript",
+      "question": "¿Qué método falta para quedarte solo con los números pares del array?",
+      "code": "const arr = [1, 2, 3, 4];\nconst evens = arr.____(n => n % 2 === 0);\nconsole.log(evens); // [2, 4]",
+      "options": [
+        "filter",
+        "map",
+        "reduce",
+        "find"
+      ],
+      "correct": 0,
+      "hint": "Necesitas conservar solo los elementos que cumplen la condición, no transformarlos todos.",
+      "explanation": "filter() devuelve un nuevo array con los elementos que cumplen la condición (los pares), mientras que map transformaría todos los elementos sin descartar ninguno."
+    },
+    {
+      "type": "identify",
+      "lang": "Java",
+      "question": "¿Qué imprime este código?",
+      "code": "int[] nums = {5, 10, 15};\nint total = 0;\nfor (int i = 0; i < nums.length; i++) {\n    total += nums[i];\n}\nSystem.out.println(total);",
+      "options": [
+        "30",
+        "3",
+        "15",
+        "Error de compilación"
+      ],
+      "correct": 0,
+      "hint": "El bucle recorre cada índice del array y acumula su valor en total.",
+      "explanation": "El bucle suma 5+10+15, dando como resultado 30."
+    },
+    {
+      "type": "complete",
+      "lang": "SQL",
+      "question": "¿Qué operador falta para seleccionar a los usuarios mayores o iguales de edad, hasta 65 años?",
+      "code": "SELECT name FROM users\nWHERE age ____ 18 AND age <= 65;",
+      "options": [
+        ">=",
+        "=",
+        "<>",
+        "LIKE"
+      ],
+      "correct": 0,
+      "hint": "Necesitas que la edad sea mayor o igual a 18, no exactamente 18.",
+      "explanation": ">= 18 incluye a los usuarios con exactamente 18 años o más; combinado con <= 65 delimita el rango completo entre ambos límites."
+    },
+    {
+      "type": "identify",
+      "lang": "Git",
+      "question": "¿Qué muestra el último comando de esta secuencia?",
+      "code": "git init\ngit add README.md\ngit commit -m \"primer commit\"\ngit log --oneline",
+      "options": [
+        "El historial de commits del repositorio, resumido en una línea cada uno",
+        "El contenido del archivo README.md",
+        "Los archivos modificados sin confirmar",
+        "La lista de ramas remotas"
+      ],
+      "correct": 0,
+      "hint": "--oneline resume cada commit del historial en una sola línea.",
+      "explanation": "git log --oneline muestra el historial de commits (aquí solo uno, 'primer commit') resumido en una línea con su hash corto."
+    }
+  ],
+  "tips": [
+    {
+      "text": "Si resuelves un problema sencillo con una solución muy complicada, da un paso atrás: la solución más simple que funcione suele ser la mejor.",
+      "explanation": "El principio KISS (Keep It Simple, Stupid) recuerda que el código complejo es más difícil de entender, probar y mantener que uno simple, aunque el simple parezca menos impresionante. Un sistema complicado falla de más maneras distintas y cuesta más corregir, así que la simplicidad reduce el riesgo de bugs futuros.",
+      "link": "https://en.wikipedia.org/wiki/KISS_principle",
+      "linkLabel": "Wikipedia: el principio KISS"
+    },
+    {
+      "text": "Si una función o una clase hace muchas cosas distintas a la vez, divídela: cada una debería tener una sola razón para cambiar.",
+      "explanation": "Cuando una pieza de código mezcla varias responsabilidades, un cambio en una de ellas puede romper sin querer otra parte que no tenía nada que ver, y además se vuelve más difícil de probar por separado. El principio de responsabilidad única, la primera de las reglas SOLID, ayuda a mantener el código más fácil de modificar con el tiempo.",
+      "link": "https://www.freecodecamp.org/news/solid-principles-explained-in-plain-english/",
+      "linkLabel": "freeCodeCamp: los principios SOLID explicados"
+    },
+    {
+      "text": "Evita encadenar muchas llamadas a través de varios objetos seguidos, como objeto.getA().getB().getC(): habla solo con tus 'vecinos' directos.",
+      "explanation": "Cada encadenamiento asume que conoces la estructura interna de varios objetos a la vez, así que si alguno de esos pasos intermedios cambia de forma, tu código se rompe aunque no tenga relación directa con lo que intentas hacer. La Ley de Demeter recomienda que un objeto solo llame a métodos de objetos que conoce directamente, no a los que cuelgan de ellos.",
+      "link": "https://en.wikipedia.org/wiki/Law_of_Demeter",
+      "linkLabel": "Wikipedia: la Ley de Demeter"
+    },
+    {
+      "text": "Cuando un error muestre una pila de llamadas (stack trace) con muchas funciones, busca primero la línea que pertenece a tu propio código, no a una librería.",
+      "explanation": "Una traza de error suele mezclar líneas de tu código con líneas internas de las librerías que usas, y el fallo casi siempre empieza en la última línea de tu propio código antes de que todo se rompa más abajo, en código ajeno. Centrarte en esa línea primero evita perder tiempo depurando código que no escribiste y que probablemente ya está bien probado.",
+      "link": "https://developer.mozilla.org/en-US/docs/Glossary/Call_stack",
+      "linkLabel": "MDN: qué es la pila de llamadas (call stack)"
+    },
+    {
+      "text": "No conviertas en función reutilizable un fragmento de código la primera vez que lo escribes: espera a repetirlo al menos tres veces antes de generalizarlo.",
+      "explanation": "Adivinar demasiado pronto cómo se va a reutilizar un código suele llevar a crear una abstracción equivocada que luego hay que deshacer, algo más caro que simplemente duplicar el código dos veces. La 'regla de tres' es una guía informal muy citada en programación: solo a la tercera repetición suele merecer la pena generalizar.",
+      "link": "https://en.wikipedia.org/wiki/Rule_of_three_(computer_programming)",
+      "linkLabel": "Wikipedia: la regla de tres en programación"
+    }
+  ]
+}

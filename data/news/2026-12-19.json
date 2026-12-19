@@ -1,0 +1,65 @@
+{
+  "date": "2026-12-19",
+  "items": [
+    {
+      "tag": "Impacto",
+      "title": "Maryland declara el estado de emergencia por ciberataques atribuidos a la IA y moviliza a la Guardia Nacional",
+      "url": "https://www.securitymagazine.com/articles/102794-maryland-declares-state-of-emergency-over-cybersecurity-concerns",
+      "summary": "El gobernador Wes Moore declaro el 11 de diciembre el estado de emergencia tras un ciberataque que tumbo BEACON, el sistema de prestaciones por desempleo del estado, y movilizo a la Guardia Nacional para apoyo en ciberseguridad. Funcionarios estatales atribuyen el ataque a herramientas de IA y senalan que al menos 17 estados de EEUU sufrieron intentos similares, en coordinacion con el FBI y el Departamento de Trabajo, aunque la atribucion a la IA es una afirmacion del propio estado y no hay fecha confirmada para restablecer el sistema."
+    },
+    {
+      "tag": "Impacto",
+      "title": "Microsoft pide a EEUU una ley de IA que permita al gobierno frenar el lanzamiento de modelos peligrosos",
+      "url": "https://www.geekwire.com/2026/microsoft-calls-for-ai-safety-law-that-would-let-the-government-halt-dangerous-model-releases/",
+      "summary": "El presidente de Microsoft, Brad Smith, pidio el 8 de diciembre al Congreso de EEUU aprobar una ley bipartidista de seguridad de IA en la primera mitad de 2027, con pruebas gubernamentales obligatorias a los modelos mas avanzados y la posibilidad legal de retrasar el lanzamiento de los mas peligrosos. La propuesta llega dias despues de que Bill Gates enviara su propia carta al Congreso con una peticion parecida, aunque de momento es solo una propuesta sin ningun efecto legal mientras el Congreso no la apruebe."
+    },
+    {
+      "tag": "Impacto",
+      "title": "Anthropic, OpenAI y Meta frenan juntas una red rusa que usaba IA para reclutar hombres extranjeros para la guerra en Ucrania",
+      "url": "https://www.aljazeera.com/news/2026/12/16/tech-firms-say-they-busted-recruitment-campaign-for-russias-war-in-ukraine",
+      "summary": "Las tres empresas anunciaron conjuntamente el 15 de diciembre que desactivaron cuentas vinculadas a una operacion con sede en Moscu, que Anthropic atribuye a la empresa Skala Technologies, y que usaba ofertas de empleo falsas en WhatsApp, Facebook y Telegram para atraer a hombres de paises como Zimbabue, RD Congo y Ecuador hacia el frente de la guerra en Ucrania. Es la primera denuncia conjunta de amenazas entre las tres companias, aunque ni el Ministerio de Defensa ni el de Exteriores de Rusia respondieron a las peticiones de comentario."
+    },
+    {
+      "tag": "Impacto",
+      "title": "Google da marcha atras y dejara que colegios y familias desactiven la IA generativa en su buscador",
+      "url": "https://blog.google/products-and-platforms/products/education/ai-products-controls/",
+      "summary": "Tras las criticas de educadores y un acuerdo de 1.000 millones de dolares con la FTC, Google anuncio el 16 de diciembre que los colegios y las familias podran apagar las funciones de IA generativa en su buscador sin perder el acceso a la busqueda normal, algo que antes no era posible. Gemini vendra desactivado por defecto para los centros educativos, y las familias podran hacer el mismo cambio en casa a traves de Family Link, aunque no esta confirmado cuando estaran disponibles esos controles para todo el mundo."
+    },
+    {
+      "tag": "Impacto",
+      "title": "Agricultores de EEUU recurren a la IA ante la presion de las deudas, pero solo el 14% la usa todavia",
+      "url": "https://www.thestar.com.my/tech/tech-news/2026/12/12/farmers-are-struggling-could-ai-be-part-of-the-solution",
+      "summary": "Un reportaje del New York Times republicado el 12 de diciembre describe como la deuda por aranceles, la escasez de mano de obra y el encarecimiento de fertilizantes y diesel empujan a algunos agricultores estadounidenses a probar agentes de IA y robots para aliviar costes. Segun datos de la empresa Bushel citados en el articulo, solo el 14% de los agricultores usa hoy IA en su trabajo, sobre todo en las explotaciones mas grandes, que pueden repartir el coste de la tecnologia entre mas hectareas."
+    },
+    {
+      "tag": "Curso",
+      "title": "Codecademy: Learn Ruby, el curso gratuito para dar tus primeros pasos en el lenguaje",
+      "url": "https://www.codecademy.com/learn/learn-ruby",
+      "summary": "Este curso gratuito de Codecademy ensena los fundamentos de Ruby (variables, bucles, estructuras de control y programacion orientada a objetos basica) con lecciones cortas y ejercicios de codigo que se corrigen al instante en el navegador. Esta pensado como primer contacto con el lenguaje que inspiro frameworks como Ruby on Rails, sin necesidad de instalar nada."
+    },
+    {
+      "tag": "Interactivo",
+      "title": "Exercism: practica Nim con ejercicios interactivos y mentoria gratuita",
+      "url": "https://exercism.org/tracks/nim",
+      "summary": "Este recorrido gratuito de Exercism ofrece decenas de ejercicios del lenguaje Nim, un lenguaje compilado y eficiente con una sintaxis inspirada en Python, con correccion automatica de tu codigo nada mas enviarlo. Como en el resto de la plataforma, tambien puedes pedir mentoria gratuita de programadores voluntarios que comentan tu solucion."
+    },
+    {
+      "tag": "Curso",
+      "title": "freeCodeCamp: certificacion gratuita de aseguramiento de la calidad (Quality Assurance)",
+      "url": "https://www.freecodecamp.org/learn/quality-assurance/",
+      "summary": "Esta certificacion gratuita ensena a escribir pruebas automaticas con Chai y a construir APIs con Node y Express a traves de varios proyectos practicos evaluados automaticamente. Al completar los proyectos obligatorios y el examen final se obtiene una certificacion gratuita y verificable, sin necesidad de pagar nada."
+    },
+    {
+      "tag": "Curso",
+      "title": "MDN: HTML images, el modulo gratuito para incrustar imagenes en una pagina web",
+      "url": "https://developer.mozilla.org/en-US/docs/Learn_web_development/Core/Structuring_content/HTML_images",
+      "summary": "Este modulo gratuito de la documentacion de Mozilla explica como usar la etiqueta img para incrustar imagenes en HTML, con rutas relativas y absolutas, el atributo alt para accesibilidad y por que evitar enlazar imagenes alojadas en otra web. Incluye ejemplos de codigo y una evaluacion practica al final para comprobar lo aprendido."
+    },
+    {
+      "tag": "Interactivo",
+      "title": "W3Schools: tutorial interactivo de Inteligencia Artificial con editor en el navegador",
+      "url": "https://www.w3schools.com/ai/",
+      "summary": "Este tutorial gratuito explica que es la inteligencia artificial, como se usa en la vida diaria y como puede ayudar a escribir, entender y depurar codigo, con ejemplos interactivos para probar distintas instrucciones sobre un chatbot directamente en la pagina. No requiere instalar nada ni tener conocimientos previos de programacion."
+    }
+  ]
+}

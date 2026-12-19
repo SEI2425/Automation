@@ -85,7 +85,8 @@
     "El módulo 'webbrowser' de la biblioteca estándar de Python permite abrir una URL en el navegador predeterminado del sistema directamente desde un script, sin ninguna dependencia externa.",
     "El módulo 'faulthandler' de la biblioteca estándar de Python puede volcar automáticamente la pila de llamadas si el intérprete recibe una señal como SIGSEGV, útil para depurar fallos que Python normal no captura con una excepción.",
     "El módulo 'tomllib', incorporado en la biblioteca estándar de Python en la versión 3.11 (2022), permite leer archivos de configuración en formato TOML sin instalar ninguna librería externa, aunque solo sirve para leerlos, no para escribirlos.",
-    "El nombre 'Python' no viene de la serpiente, sino de 'Monty Python's Flying Circus', el programa de comedia británico favorito de su creador, Guido van Rossum."
+    "El nombre 'Python' no viene de la serpiente, sino de 'Monty Python's Flying Circus', el programa de comedia británico favorito de su creador, Guido van Rossum.",
+    "Python debe su nombre al grupo de comedia británico Monty Python, no a la serpiente, según explicó su creador Guido van Rossum, que era fan del programa."
   ],
   "javascript": [
     "El metodo Array.prototype.copyWithin(), disponible desde ES2015 pero poco conocido, copia una parte de un array dentro del mismo array sin crear uno nuevo, sobrescribiendo los valores en el destino.",
@@ -173,7 +174,8 @@
     "El método Array.prototype.findLast(), incorporado en 2023 (ES2023) junto a findLastIndex(), busca el primer elemento que cumple una condición pero recorriendo el array de atrás hacia adelante.",
     "El operador de signo unario más (+), como en +'42', convierte una cadena de texto en número en JavaScript, un truco habitual antes de que existieran formas más explícitas como Number() o parseInt().",
     "La API IntersectionObserver, estandarizada en 2019, permite detectar cuándo un elemento entra o sale del área visible de la pantalla sin escuchar el evento 'scroll' a mano, lo que evita cálculos costosos en cada desplazamiento.",
-    "JavaScript se creó en solo 10 días en 1995, y originalmente se llamó Mocha y después LiveScript, antes de rebautizarse como JavaScript por una decisión de marketing de Netscape."
+    "JavaScript se creó en solo 10 días en 1995, y originalmente se llamó Mocha y después LiveScript, antes de rebautizarse como JavaScript por una decisión de marketing de Netscape.",
+    "JavaScript se creó en solo 10 días en 1995, cuando Brendan Eich trabajaba en Netscape, aunque el lenguaje ha cambiado enormemente desde entonces."
   ],
   "typescript": [
     "El modificador 'protected' en TypeScript permite que una propiedad sea accesible desde la propia clase y desde sus subclases, pero no desde fuera de esa jerarquia, a diferencia de 'private', que la restringe solo a la clase donde se declara.",
@@ -261,7 +263,8 @@
     "El modo 'exactOptionalPropertyTypes' de TypeScript, introducido en la versión 4.4 (2021), distingue entre una propiedad opcional ausente y una explícitamente asignada como undefined, algo que el modo normal no diferencia.",
     "El compilador de TypeScript permite emitir únicamente los archivos de declaración de tipos sin generar JavaScript, usando la opción 'emitDeclarationOnly', útil cuando otra herramienta como Babel o esbuild ya se encarga de la transpilación.",
     "TypeScript 5.6, publicado en 2024, añadió una comprobación que avisa en tiempo de compilación cuando se comparan con === dos valores de tipos que nunca podrían coincidir, como un string literal frente a un number.",
-    "TypeScript fue creado por Anders Hejlsberg, el mismo ingeniero que antes había diseñado Turbo Pascal y Delphi en Borland, y más tarde C# en Microsoft."
+    "TypeScript fue creado por Anders Hejlsberg, el mismo ingeniero que antes había diseñado Turbo Pascal y Delphi en Borland, y más tarde C# en Microsoft.",
+    "TypeScript fue creado por Microsoft y presentado públicamente en 2012, con Anders Hejlsberg, el mismo diseñador que antes creó Turbo Pascal, Delphi y C#, como una de sus figuras clave."
   ],
   "java": [
     "El metodo Collectors.groupingBy(), parte de la API de Streams desde Java 8, permite agrupar los elementos de una coleccion segun una funcion clave y devolver directamente un Map con los grupos resultantes, sin necesidad de escribir el bucle manual.",
@@ -349,7 +352,8 @@
     "El método List.sort(Comparator), incorporado en Java 8 (2014) como método por defecto de la interfaz List, permite ordenar una lista sin necesidad de llamar antes a Collections.sort().",
     "La clase StringBuilder de Java no es segura para hilos (thread-safe): su equivalente sincronizado es StringBuffer, una clase mucho más antigua que se mantiene sobre todo por compatibilidad.",
     "El método Files.readString(), incorporado en Java 11 (2018), permite leer de una sola vez el contenido completo de un archivo de texto en una variable String, sin abrir manualmente un BufferedReader.",
-    "Java se llamaba originalmente 'Oak', en honor a un árbol que había fuera de la oficina de James Gosling, y se renombró porque ya existía otro lenguaje registrado con ese nombre."
+    "Java se llamaba originalmente 'Oak', en honor a un árbol que había fuera de la oficina de James Gosling, y se renombró porque ya existía otro lenguaje registrado con ese nombre.",
+    "El nombre de Java, y el grano de café de su logo, hacen referencia a la isla indonesia de Java, famosa por su producción de café, y no a la bebida en sí."
   ],
   "kotlin": [
     "La funcion 'with(objeto) { ... }' de Kotlin permite ejecutar un bloque de codigo usando un objeto como receptor implicito, evitando repetir su nombre antes de cada llamada a sus propiedades o metodos.",
@@ -437,7 +441,8 @@
     "La función de la librería estándar 'runCatching', incorporada en Kotlin 1.3 (2018), ejecuta un bloque y devuelve un objeto Result que envuelve el valor o la excepción, sin necesidad de un bloque try/catch explícito.",
     "La función measureTimeMillis { } de la biblioteca estándar de Kotlin mide cuánto tarda en ejecutarse un bloque de código y devuelve ese tiempo en milisegundos, sin necesidad de capturar manualmente la hora antes y después.",
     "La función 'trimMargin()' de la biblioteca estándar de Kotlin permite escribir cadenas de texto en varias líneas con indentación en el propio código sin que esa indentación aparezca en el resultado final, usando un carácter marcador como '|' al principio de cada línea.",
-    "Kotlin debe su nombre a la isla de Kotlin, cerca de San Petersburgo, siguiendo la misma tradición de JetBrains de nombrar lenguajes y herramientas con topónimos rusos (como Java tiene relación con la isla de Java)."
+    "Kotlin debe su nombre a la isla de Kotlin, cerca de San Petersburgo, siguiendo la misma tradición de JetBrains de nombrar lenguajes y herramientas con topónimos rusos (como Java tiene relación con la isla de Java).",
+    "Kotlin recibe su nombre de la isla de Kotlin, cerca de San Petersburgo, en Rusia, en un guiño a Java, que también debe su nombre a una isla."
   ],
   "sql": [
     "La clausula QUALIFY, soportada por motores como Snowflake y BigQuery pero ausente del estandar SQL oficial, permite filtrar directamente el resultado de una funcion de ventana sin tener que envolver la consulta en una subconsulta solo para aplicar ese filtro.",
@@ -525,7 +530,8 @@
     "El operador 'SIMILAR TO' de PostgreSQL combina la sintaxis de comodines de LIKE con el poder de las expresiones regulares, algo que el propio estándar SQL define pero que motores como MySQL no implementan.",
     "El tipo de dato UUID nativo de PostgreSQL ocupa 16 bytes de almacenamiento, frente a los aproximadamente 36 bytes que ocuparía guardar ese mismo identificador como una cadena de texto.",
     "El tipo de dato MONEY de PostgreSQL existe desde sus primeras versiones, pero rara vez se recomienda hoy porque su precisión depende de la configuración regional del propio servidor, por lo que casi todo el mundo prefiere NUMERIC para guardar cantidades de dinero.",
-    "SQL se diseñó originalmente en IBM bajo el nombre SEQUEL (Structured English Query Language), y se acortó a SQL solo porque 'SEQUEL' ya era la marca registrada de otra empresa."
+    "SQL se diseñó originalmente en IBM bajo el nombre SEQUEL (Structured English Query Language), y se acortó a SQL solo porque 'SEQUEL' ya era la marca registrada de otra empresa.",
+    "SQL se desarrolló originalmente en IBM a principios de los años 70 bajo el nombre SEQUEL (Structured English Query Language), y se acortó a SQL porque SEQUEL ya era una marca registrada de otra empresa."
   ],
   "git": [
     "El comando 'git range-diff', incorporado en Git 2.19 (2018), compara dos versiones distintas de la misma serie de commits (por ejemplo antes y despues de un rebase) mostrando que cambio realmente en cada commit equivalente, en lugar de solo comparar el estado final de ambas ramas.",
@@ -613,7 +619,8 @@
     "El comando 'git diff --word-diff', a diferencia del diff estándar por líneas, resalta qué palabras concretas cambiaron dentro de una misma línea de texto.",
     "El comando 'git worktree' permite tener varias ramas de un mismo repositorio activas al mismo tiempo en carpetas distintas, sin necesidad de clonar el repositorio ni hacer stash para cambiar de rama.",
     "El archivo '.git/info/exclude' permite ignorar archivos solo en tu copia local de un repositorio, a diferencia de '.gitignore', que se sube al repositorio y afecta a todos los que lo clonen.",
-    "Linus Torvalds creó Git en 2005 en poco más de una semana, después de que el proyecto Linux perdiera el acceso gratuito al sistema propietario BitKeeper que usaba hasta entonces."
+    "Linus Torvalds creó Git en 2005 en poco más de una semana, después de que el proyecto Linux perdiera el acceso gratuito al sistema propietario BitKeeper que usaba hasta entonces.",
+    "Git fue creado por Linus Torvalds en 2005 en apenas unas semanas, después de que el kernel de Linux perdiera el acceso gratuito a la herramienta de control de versiones que usaba hasta entonces."
   ],
   "htmlcss": [
     "La pseudo-clase CSS ':has()', que permite seleccionar un elemento segun lo que contiene dentro, se conoce como el 'selector padre' que CSS no tuvo durante decadas, y llego a todos los navegadores principales recien en 2023.",
@@ -701,7 +708,8 @@
     "La propiedad CSS 'overscroll-behavior', soportada en los navegadores principales desde 2018, permite evitar el efecto de 'scroll chaining', donde desplazarse hasta el final de un elemento empieza a desplazar también la página que hay detrás.",
     "La propiedad CSS 'aspect-ratio', implementada en todos los navegadores modernos desde 2021, permite fijar la proporción de ancho y alto de un elemento sin depender de trucos antiguos como el 'padding-top hack'.",
     "El atributo HTML 'inert', soportado por los navegadores modernos desde 2021-2022, desactiva por completo la interacción (clics, foco del teclado, lectura por lectores de pantalla) de toda una parte del DOM, útil por ejemplo para el contenido que queda detrás de una ventana modal abierta.",
-    "La primera versión de HTML, publicada por Tim Berners-Lee en 1991, tenía solo unas 20 etiquetas, frente a los más de cien elementos que define el estándar HTML actual."
+    "La primera versión de HTML, publicada por Tim Berners-Lee en 1991, tenía solo unas 20 etiquetas, frente a los más de cien elementos que define el estándar HTML actual.",
+    "La primera versión de CSS se publicó en 1996, dos años después de que Håkon Wium Lie propusiera la idea mientras trabajaba junto a Tim Berners-Lee en el CERN."
   ],
   "bash": [
     "El operador de redireccion '>>' en Bash anade la salida de un comando al final de un archivo existente sin borrar su contenido previo, a diferencia de un unico '>', que sobrescribe el archivo entero cada vez.",
@@ -789,7 +797,8 @@
     "El operador 'exec 3< archivo' abre un archivo en un descriptor personalizado (el número 3), lo que permite leerlo por partes con 'read' sin tener que reabrirlo cada vez.",
     "El historial de comandos de Bash se guarda por defecto en un archivo oculto llamado .bash_history, pero esa escritura normalmente ocurre al cerrar la sesión de la terminal, no en tiempo real tras cada comando.",
     "La variable especial '$$' de Bash contiene el identificador de proceso (PID) del propio script en ejecución, útil por ejemplo para construir el nombre de un archivo temporal que no choque con el de otra ejecución simultánea.",
-    "Bash significa 'Bourne Again SHell', un juego de palabras que hace referencia a que es una versión mejorada de la shell Bourne (sh) original de Unix, creada por Stephen Bourne."
+    "Bash significa 'Bourne Again SHell', un juego de palabras que hace referencia a que es una versión mejorada de la shell Bourne (sh) original de Unix, creada por Stephen Bourne.",
+    "Bash significa 'Bourne-Again SHell', un juego de palabras que hace referencia a que mejora y sustituye al Bourne shell (sh), creado por Stephen Bourne en los años 70."
   ],
   "ia": [
     "El termino 'RAG' (Retrieval-Augmented Generation, o generacion aumentada por recuperacion), que combina un modelo de lenguaje con una busqueda en una base de datos externa antes de responder, se formalizo en un articulo de investigadores de Facebook AI Research publicado en 2020.",
@@ -877,6 +886,7 @@
     "El término 'red generativa antagónica condicional' (cGAN), una variante de las GAN que permite controlar qué clase de imagen generar en lugar de producir una al azar, se presentó en un artículo de 2014, el mismo año que las GAN originales de Ian Goodfellow.",
     "El término 'alucinación', usado para describir cuando un modelo de IA genera información falsa con aparente seguridad, se popularizó en la investigación de redes neuronales a mediados de la década de 2010, antes de la llegada de los grandes modelos de lenguaje actuales.",
     "El algoritmo de tokenización BPE (Byte Pair Encoding), usado por GPT y otros modelos de lenguaje para dividir el texto en tokens, se inventó en 1994 como un método de compresión de datos, décadas antes de aplicarse al procesamiento de lenguaje natural.",
-    "El término 'inteligencia artificial' se acuñó en 1956 durante un taller de verano en la Universidad de Dartmouth, organizado por John McCarthy, que también fue quien propuso ese nombre para el campo."
+    "El término 'inteligencia artificial' se acuñó en 1956 durante un taller de verano en la Universidad de Dartmouth, organizado por John McCarthy, que también fue quien propuso ese nombre para el campo.",
+    "El artículo de 1950 de Alan Turing que propuso el famoso 'test de Turing' nunca usa ese nombre: el propio Turing lo llamó 'el juego de la imitación'."
   ]
 }

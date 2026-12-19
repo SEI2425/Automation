@@ -945,6 +945,17 @@
       ],
       "correct": 0,
       "explanation": "range(2, 10, 3) empieza en 2, suma 3 cada vez y se detiene antes de llegar a 10: da 2, 5 y 8."
+    },
+    {
+      "q": "¿Qué hace el método .strip() sobre una cadena de texto en Python?",
+      "opts": [
+        "Elimina los espacios en blanco al principio y al final de la cadena",
+        "Convierte toda la cadena a mayúsculas",
+        "Divide la cadena en una lista de palabras",
+        "Invierte el orden de los caracteres"
+      ],
+      "correct": 0,
+      "explanation": "strip() elimina espacios en blanco (u otros caracteres indicados) solo al principio y al final de la cadena, sin tocar los espacios internos."
     }
   ],
   "javascript": [
@@ -1893,6 +1904,17 @@
       ],
       "correct": 0,
       "explanation": "Aunque NaN significa 'Not a Number', JavaScript lo trata internamente como un valor del tipo number, así que typeof NaN da 'number'."
+    },
+    {
+      "q": "¿Qué devuelve 'typeof' aplicado a un array en JavaScript, como typeof [1, 2, 3]?",
+      "opts": [
+        "'object'",
+        "'array'",
+        "'list'",
+        "'undefined'"
+      ],
+      "correct": 0,
+      "explanation": "En JavaScript los arrays son un tipo especial de objeto, así que typeof siempre devuelve 'object' para ellos; para comprobar si algo es realmente un array se usa Array.isArray()."
     }
   ],
   "typescript": [
@@ -2841,6 +2863,17 @@
       ],
       "correct": 0,
       "explanation": "El símbolo | crea un tipo unión: una variable de tipo ID puede contener un string o un number, pero nada de ningún otro tipo."
+    },
+    {
+      "q": "¿Para qué sirve una interfaz (interface) en TypeScript?",
+      "opts": [
+        "Para describir la forma que debe tener un objeto, sin generar código en tiempo de ejecución",
+        "Para crear una clase con métodos ya implementados",
+        "Para ejecutar código de forma asíncrona",
+        "Para declarar una variable que nunca cambia de valor"
+      ],
+      "correct": 0,
+      "explanation": "Una interface describe qué propiedades y tipos debe tener un objeto; el compilador la usa solo para comprobar los tipos, y desaparece por completo al compilar a JavaScript."
     }
   ],
   "java": [
@@ -3789,6 +3822,17 @@
       ],
       "correct": 0,
       "explanation": "Declarar una clase como 'final' impide que cualquier otra clase pueda extenderla; 'abstract' hace justo lo contrario, obligando a que se herede."
+    },
+    {
+      "q": "¿Qué palabra clave se usa en Java para que una clase herede de otra clase?",
+      "opts": [
+        "extends",
+        "implements",
+        "inherits",
+        "super"
+      ],
+      "correct": 0,
+      "explanation": "'extends' se usa para que una clase herede de otra clase; 'implements' se reserva para que una clase implemente una interfaz."
     }
   ],
   "kotlin": [
@@ -4737,6 +4781,17 @@
       ],
       "correct": 0,
       "explanation": "'val' declara una referencia de solo lectura (no se puede reasignar), mientras que 'var' sí permite cambiar el valor más adelante; 'const' solo se usa para constantes en tiempo de compilación en el nivel superior."
+    },
+    {
+      "q": "¿Qué palabra clave declara en Kotlin una referencia cuyo valor no se puede reasignar?",
+      "opts": [
+        "val",
+        "var",
+        "let",
+        "const"
+      ],
+      "correct": 0,
+      "explanation": "'val' crea una referencia de solo lectura que no se puede reasignar después de su primera asignación; 'var', en cambio, sí permite reasignar el valor."
     }
   ],
   "sql": [
@@ -5685,6 +5740,17 @@
       ],
       "correct": 0,
       "explanation": "DISTINCT hace que la consulta devuelva cada combinación de valores una sola vez, eliminando las filas que son exactamente iguales entre sí en las columnas seleccionadas."
+    },
+    {
+      "q": "¿Qué hace la palabra clave DISTINCT en una consulta SELECT?",
+      "opts": [
+        "Elimina las filas duplicadas del resultado",
+        "Ordena los resultados alfabéticamente",
+        "Cuenta cuántas filas cumplen una condición",
+        "Combina dos tablas distintas"
+      ],
+      "correct": 0,
+      "explanation": "DISTINCT elimina del resultado las filas que son exactamente iguales en las columnas seleccionadas, dejando solo valores únicos."
     }
   ],
   "git": [
@@ -6633,6 +6699,17 @@
       ],
       "correct": 0,
       "explanation": "git blame anota cada línea del archivo con el commit y la persona que la modificó por última vez, útil para saber quién escribió una línea concreta y por qué."
+    },
+    {
+      "q": "¿Qué comando de Git muestra las diferencias entre tus cambios sin confirmar y el último commit?",
+      "opts": [
+        "git diff",
+        "git log",
+        "git status",
+        "git show"
+      ],
+      "correct": 0,
+      "explanation": "git diff muestra línea por línea qué cambió en los archivos modificados respecto al último commit; git status solo dice qué archivos cambiaron, no el contenido exacto del cambio."
     }
   ],
   "htmlcss": [
@@ -7581,6 +7658,17 @@
       ],
       "correct": 0,
       "explanation": "object-fit: cover escala y recorta la imagen para que rellene todo el elemento contenedor sin perder su proporción original, a diferencia de 'fill', que la deformaría para llenar el espacio exacto."
+    },
+    {
+      "q": "¿Qué propiedad CSS controla el espacio entre el borde de un elemento y su contenido interno?",
+      "opts": [
+        "padding",
+        "margin",
+        "border-spacing",
+        "gap"
+      ],
+      "correct": 0,
+      "explanation": "padding define el espacio interior entre el borde del elemento y su contenido; margin controla en cambio el espacio exterior entre el elemento y los demás elementos de la página."
     }
   ],
   "bash": [
@@ -8529,6 +8617,17 @@
       ],
       "correct": 0,
       "explanation": "chmod +x añade el permiso de ejecución (execute) al archivo, necesario para poder ejecutarlo directamente como un programa con ./script.sh."
+    },
+    {
+      "q": "¿Qué hace el comando 'chmod +x archivo.sh' en Bash?",
+      "opts": [
+        "Le da permiso de ejecución al archivo",
+        "Borra el archivo de forma permanente",
+        "Cambia el propietario del archivo",
+        "Comprime el archivo en un .zip"
+      ],
+      "correct": 0,
+      "explanation": "chmod +x añade el permiso de ejecución a un archivo, necesario para poder ejecutarlo directamente como un script con ./archivo.sh."
     }
   ],
   "ia": [
@@ -9466,6 +9565,17 @@
       ],
       "correct": 0,
       "explanation": "LLM son las siglas de 'Large Language Model', un tipo de modelo de IA entrenado con enormes cantidades de texto para predecir y generar lenguaje natural."
+    },
+    {
+      "q": "¿Cómo se llama la técnica de entrenar primero un modelo de IA con un objetivo general y luego ajustarlo con datos específicos para una tarea concreta?",
+      "opts": [
+        "Fine-tuning (ajuste fino)",
+        "Tokenización",
+        "Backpropagation",
+        "Overfitting"
+      ],
+      "correct": 0,
+      "explanation": "El fine-tuning parte de un modelo ya preentrenado y continúa su entrenamiento con un conjunto de datos más pequeño y específico, adaptándolo a una tarea concreta sin empezar desde cero."
     }
   ]
 }
