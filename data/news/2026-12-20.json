@@ -1,0 +1,65 @@
+{
+  "date": "2026-12-20",
+  "items": [
+    {
+      "tag": "Impacto",
+      "title": "La IA ya está cerrando la puerta del primer empleo tecnológico a miles de jóvenes en India",
+      "url": "https://www.elimparcial.com/mundo/2026/12/19/la-inteligencia-artificial-comienza-a-cerrar-las-puertas-del-primer-empleo-para-miles-de-jovenes-y-transforma-las-oportunidades-que-durante-decadas-ofrecio-el-sector-tecnologico-en-india-donde-la-contratacion-de-recien-egresados-cayo-hasta-50/",
+      "summary": "Una investigación citada el 19 de diciembre describe cómo las empresas tecnológicas indias contratan cada vez menos recién egresados, con una caída de hasta el 50% en algunas compañías, mientras buscan perfiles ya especializados en inteligencia artificial. El propio reportaje señala que los puestos que exigen más experiencia no han sufrido el mismo recorte, lo que concentra el golpe en quienes buscan su primer empleo."
+    },
+    {
+      "tag": "Impacto",
+      "title": "Un grupo de ransomware habría usado un agente de IA para examinar datos robados de un hospital de Misuri",
+      "url": "https://magica.com/news/ai-assisted-hackers-cameron-regional-hospital-patient-records",
+      "summary": "Según un informe publicado a mediados de diciembre, el grupo de extorsión Anubis usó un agente de inteligencia artificial para clasificar entre miles de archivos robados del Cameron Regional Medical Center, un hospital rural de Misuri, después de que no se pagara un rescate de 800.000 dólares. El propio reportaje aclara que las pruebas disponibles no confirman que la IA llegara a acceder a los sistemas del hospital ni que el ataque fuera completamente autónomo."
+    },
+    {
+      "tag": "Impacto",
+      "title": "Un ciberataque a la empresa de datos de IA Mercor lleva a Google, Meta y Anthropic a pausar su trabajo con ella",
+      "url": "https://techcrunch.com/2026/12/12/google-may-have-paused-its-work-with-data-labeling-startup-mercor/",
+      "summary": "Mercor, la startup que etiqueta datos para entrenar modelos de OpenAI, Google y otras empresas, sufrió un ciberataque a finales de noviembre que dejó sin acceso a sus propios contratistas durante días, según informó Forbes el 15 de diciembre. Google y Anthropic habrían pausado su trabajo con la empresa mientras se investiga el alcance real del incidente, aunque ninguna de las partes lo ha confirmado públicamente."
+    },
+    {
+      "tag": "Lanzamiento",
+      "title": "Google lanza Gemini Titanium, su primer modelo de IA dedicado por completo a la ciberdefensa",
+      "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-titanium-frontier-cyber-defense/",
+      "summary": "Presentado el 16 de diciembre, Gemini Titanium está pensado para encontrar y corregir vulnerabilidades, hacer pruebas de penetración y responder a incidentes, y de momento solo pueden usarlo agencias gubernamentales, operadores de infraestructura crítica y empresas de seguridad ya verificadas. En una prueba con la firma Wiz, el modelo encontró una vía de acceso no autenticado a la nube en 15 minutos, tras más de 370 horas de intentos previos sin éxito, aunque esas cifras son mediciones propias de Google sin verificación independiente."
+    },
+    {
+      "tag": "Lanzamiento",
+      "title": "Black Forest Labs lanza FLUX 3.1 Video, que combina imágenes, vídeo y audio en una sola generación",
+      "url": "https://cryptobriefing.com/black-forest-labs-flux-3-1-video-launch/",
+      "summary": "Presentado el 9 de diciembre, FLUX 3.1 Video permite partir de varias imágenes, un clip de vídeo y audio a la vez para generar un nuevo vídeo con sonido sincronizado, y ya está disponible a través de la API de la empresa y en FLUX Studio. La compañía asegura que el modelo encabeza varias clasificaciones independientes de calidad frente a otros modelos de vídeo, aunque esas cifras provienen de sus propias pruebas."
+    },
+    {
+      "tag": "Curso",
+      "title": "LearnPython.org: tutorial interactivo y gratuito para aprender Python en el navegador",
+      "url": "https://www.learnpython.org/",
+      "summary": "Este tutorial gratuito enseña los fundamentos de Python (variables, listas, bucles, diccionarios) con un editor integrado en cada lección para escribir y ejecutar código real sin instalar nada. Está pensado tanto para quien nunca ha programado como para quien ya conoce otro lenguaje y quiere familiarizarse rápido con la sintaxis de Python."
+    },
+    {
+      "tag": "Curso",
+      "title": "freeCodeCamp: certificación gratuita de visualización de datos con D3.js",
+      "url": "https://www.freecodecamp.org/learn/data-visualization/",
+      "summary": "Esta certificación gratuita enseña a construir gráficos de barras, mapas y diagramas a partir de datos reales usando la librería D3.js, JSON y peticiones a APIs, a través de varios proyectos prácticos evaluados automáticamente. Al completar los proyectos obligatorios y el examen final se obtiene una certificación gratuita y verificable, sin necesidad de pagar nada."
+    },
+    {
+      "tag": "Interactivo",
+      "title": "Exercism: practica Clojure con ejercicios interactivos y mentoría gratuita",
+      "url": "https://exercism.org/tracks/clojure",
+      "summary": "Este recorrido gratuito de Exercism ofrece más de cien ejercicios del lenguaje funcional Clojure, que corre sobre la máquina virtual de Java, con corrección automática de tu código nada más enviarlo. Como en el resto de la plataforma, también puedes pedir mentoría gratuita de programadores voluntarios que comentan tu solución."
+    },
+    {
+      "tag": "Curso",
+      "title": "CS50's Introduction to Game Development: el curso gratuito de Harvard para crear tus propios videojuegos",
+      "url": "https://cs50.harvard.edu/games/",
+      "summary": "Impartido por Harvard a través de su OpenCourseWare, este curso gratuito enseña a diseñar y programar videojuegos como Pong, Flappy Bird o Breakout usando Lua y el framework LÖVE2D, en ocho semanas de clases en vídeo. Está pensado para quien ya completó CS50x o tiene experiencia previa con algún lenguaje de programación."
+    },
+    {
+      "tag": "Interactivo",
+      "title": "MDN: Test your skills, los ejercicios gratuitos para comprobar si dominas Flexbox y CSS Grid",
+      "url": "https://developer.mozilla.org/en-US/docs/Learn_web_development/Core/CSS_layout/Test_your_skills",
+      "summary": "Esta serie gratuita de ejercicios cortos de Mozilla plantea un reto concreto sobre maquetación CSS (Flexbox, Grid, posicionamiento) cada vez, con un editor integrado y la solución disponible al final si te quedas atascado. Es una forma rápida de comprobar si entendiste de verdad un tema después de estudiarlo, en lugar de seguir otro tutorial más."
+    }
+  ]
+}

@@ -1,0 +1,112 @@
+{
+  "date": "2026-12-20",
+  "questions": [
+    {
+      "type": "identify",
+      "lang": "Python",
+      "question": "¿Qué imprime este código?",
+      "code": "nums = [1, 2, 3, 4, 5]\nit = (n for n in nums if n % 2 == 0)\nprint(list(it) + list(it))",
+      "options": [
+        "[2, 4]",
+        "[2, 4, 2, 4]",
+        "[2, 4, 1, 3, 5]",
+        "Error"
+      ],
+      "correct": 0,
+      "hint": "Un generador se agota la primera vez que lo recorres por completo.",
+      "explanation": "list(it) consume todo el generador y da [2, 4]; como ya está agotado, la segunda llamada a list(it) devuelve una lista vacía, así que la suma final es [2, 4] + [] = [2, 4]."
+    },
+    {
+      "type": "complete",
+      "lang": "JavaScript",
+      "question": "¿Qué valor falta para que flat() aplane solo un nivel?",
+      "code": "const arr = [1, [2, 3], [4, [5, 6]]];\nconst flat = arr.flat(____);\nconsole.log(flat); // [1, 2, 3, 4, [5, 6]]",
+      "options": [
+        "1",
+        "2",
+        "Infinity",
+        "0"
+      ],
+      "correct": 0,
+      "hint": "flat(profundidad) solo aplana esa cantidad de niveles de anidación.",
+      "explanation": "flat(1) aplana un único nivel: [2, 3] se convierte en 2, 3 y [4, [5, 6]] se convierte en 4, [5, 6], dejando intacto el array interno [5, 6] porque está anidado dos niveles."
+    },
+    {
+      "type": "identify",
+      "lang": "Java",
+      "question": "¿Qué imprime este código?",
+      "code": "String s = null;\nSystem.out.println(\"valor: \" + s);",
+      "options": [
+        "valor: null",
+        "Lanza NullPointerException",
+        "valor: ",
+        "Error de compilación"
+      ],
+      "correct": 0,
+      "hint": "El operador + convierte cualquier operando a texto antes de concatenar, incluido null.",
+      "explanation": "Al concatenar con +, Java convierte null al texto literal \"null\" en lugar de lanzar una excepción, por lo que el resultado es \"valor: null\"."
+    },
+    {
+      "type": "identify",
+      "lang": "SQL",
+      "question": "¿Qué devuelve la columna 'diferencia' en esta consulta?",
+      "code": "SELECT name, price,\n       price - LAG(price) OVER (ORDER BY id) AS diferencia\nFROM price_history;",
+      "options": [
+        "Para cada fila, cuánto cambió el precio respecto a la fila anterior según el id (NULL en la primera)",
+        "El precio medio de toda la tabla",
+        "Solo las filas donde el precio subió",
+        "El precio más alto registrado"
+      ],
+      "correct": 0,
+      "hint": "LAG() devuelve el valor de la fila anterior según el ORDER BY indicado.",
+      "explanation": "LAG(price) OVER (ORDER BY id) trae el precio de la fila anterior en ese orden; restarlo del precio actual da cuánto cambió respecto al registro previo, y la primera fila no tiene anterior, así que su diferencia es NULL."
+    },
+    {
+      "type": "complete",
+      "lang": "Bash",
+      "question": "¿Qué símbolo falta para que esto imprima \"tar.gz\" (quitando solo la primera extensión)?",
+      "code": "nombre=\"archivo.tar.gz\"\necho \"${nombre____*.}\"\n# imprime \"tar.gz\"",
+      "options": [
+        "#",
+        "##",
+        "%",
+        "%%"
+      ],
+      "correct": 0,
+      "hint": "Necesitas eliminar la coincidencia más corta posible desde el principio, no la más larga.",
+      "explanation": "${variable#patron} quita solo la coincidencia más corta del patrón al principio de la cadena; '*.' sin codicia aquí consume hasta el primer punto, dejando 'tar.gz'. Usar ## en su lugar habría consumido hasta el último punto, dejando solo 'gz'."
+    }
+  ],
+  "tips": [
+    {
+      "text": "Si tu código hace una consulta a la base de datos dentro de un bucle, una por cada elemento de una lista, sospecha del problema N+1 y trae todos los datos relacionados en una sola consulta aparte.",
+      "explanation": "Hacer una consulta separada por cada fila de un resultado multiplica los viajes a la base de datos, y una pantalla que debería cargar en milisegundos puede acabar tardando varios segundos en cuanto la lista crece. La mayoría de ORMs ofrecen una forma de precargar (eager loading) esos datos relacionados en una sola consulta adicional.",
+      "link": "https://guides.rubyonrails.org/active_record_querying.html#eager-loading-associations",
+      "linkLabel": "Rails Guides: carga adelantada de asociaciones (eager loading)"
+    },
+    {
+      "text": "En Python, no uses una lista ni un diccionario vacíos como valor por defecto de un parámetro, como en 'def f(x, lista=[])': ese valor se crea una sola vez y se comparte entre todas las llamadas.",
+      "explanation": "El valor por defecto de un parámetro se evalúa solo una vez, cuando se define la función, no cada vez que se llama; si ese valor es una lista mutable, los cambios hechos en una llamada permanecen y aparecen inesperadamente en llamadas posteriores. La forma segura es usar None como valor por defecto y crear la lista nueva dentro del cuerpo de la función.",
+      "link": "https://docs.python-guide.org/writing/gotchas/#mutable-default-arguments",
+      "linkLabel": "The Hitchhiker's Guide to Python: argumentos por defecto mutables"
+    },
+    {
+      "text": "Añade un archivo .editorconfig a tu repositorio para fijar la indentación y el final de línea, en lugar de confiar en que cada persona configure su editor igual.",
+      "explanation": "Sin esa configuración compartida, un archivo puede mezclar tabulaciones y espacios según quién lo haya editado por última vez, generando diffs confusos que no cambian ninguna línea de código real. La mayoría de editores modernos leen un .editorconfig de forma automática, sin necesitar ninguna extensión adicional.",
+      "link": "https://editorconfig.org/",
+      "linkLabel": "EditorConfig: especificación oficial"
+    },
+    {
+      "text": "Si una función empieza a necesitar más de cuatro o cinco parámetros, agrúpalos en un objeto o una estructura en lugar de seguir añadiendo argumentos sueltos.",
+      "explanation": "Una lista larga de parámetros es fácil de llamar en el orden equivocado, sobre todo si varios son del mismo tipo (como dos números seguidos), y cada parámetro nuevo obliga a revisar todas las llamadas existentes. Agruparlos en un único objeto deja claro qué datos van juntos y permite añadir un campo nuevo sin tocar cada llamada.",
+      "link": "https://refactoring.guru/smells/long-parameter-list",
+      "linkLabel": "Refactoring Guru: el code smell 'lista larga de parámetros'"
+    },
+    {
+      "text": "No optimices una parte de tu código solo porque 'crees' que es lenta: mide primero, porque la optimización prematura suele complicar el código sin mejorar de verdad el rendimiento.",
+      "explanation": "Donald Knuth resumió esta idea diciendo que la optimización prematura es la raíz de todos los males en programación, porque dedicar tiempo a hacer más rápida una parte del código que apenas se ejecuta no cambia el tiempo total, y a cambio deja ese código más difícil de leer y mantener. Conviene medir primero con un profiler y optimizar solo donde los datos muestran que de verdad importa.",
+      "link": "https://wiki.c2.com/?PrematureOptimization",
+      "linkLabel": "C2 Wiki: la cita original de Donald Knuth sobre la optimización prematura"
+    }
+  ]
+}

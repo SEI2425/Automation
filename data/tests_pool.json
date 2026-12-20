@@ -956,6 +956,17 @@
       ],
       "correct": 0,
       "explanation": "strip() elimina espacios en blanco (u otros caracteres indicados) solo al principio y al final de la cadena, sin tocar los espacios internos."
+    },
+    {
+      "q": "¿Qué devuelve `sorted(['banana', 'Apple', 'cherry'])` en Python 3?",
+      "opts": [
+        "['Apple', 'banana', 'cherry']",
+        "['apple', 'Apple', 'banana', 'cherry']",
+        "['banana', 'cherry', 'Apple']",
+        "Lanza un error porque mezcla mayúsculas y minúsculas"
+      ],
+      "correct": 0,
+      "explanation": "sorted() compara cadenas por su valor Unicode; las letras mayúsculas tienen un código menor que las minúsculas, así que 'Apple' (empieza por 'A', código 65) se ordena antes que 'banana' y 'cherry' (que empiezan por minúsculas, códigos 98 y 99)."
     }
   ],
   "javascript": [
@@ -1915,6 +1926,17 @@
       ],
       "correct": 0,
       "explanation": "En JavaScript los arrays son un tipo especial de objeto, así que typeof siempre devuelve 'object' para ellos; para comprobar si algo es realmente un array se usa Array.isArray()."
+    },
+    {
+      "q": "¿Qué muestra `console.log(typeof NaN)` en JavaScript?",
+      "opts": [
+        "number",
+        "NaN",
+        "undefined",
+        "object"
+      ],
+      "correct": 0,
+      "explanation": "Aunque NaN significa 'Not a Number', su tipo en JavaScript es 'number': es un valor especial dentro del propio tipo numérico, no un tipo aparte."
     }
   ],
   "typescript": [
@@ -2874,6 +2896,17 @@
       ],
       "correct": 0,
       "explanation": "Una interface describe qué propiedades y tipos debe tener un objeto; el compilador la usa solo para comprobar los tipos, y desaparece por completo al compilar a JavaScript."
+    },
+    {
+      "q": "¿Qué hace `as const` al final de un array literal, como en `const colores = ['rojo', 'verde'] as const;`?",
+      "opts": [
+        "Marca el array y sus elementos como de solo lectura, infiriendo cada elemento con su tipo literal exacto en lugar de 'string[]'",
+        "Convierte el array en un objeto mutable normal",
+        "Elimina el array en tiempo de compilación",
+        "Obliga a que el array tenga siempre exactamente dos elementos"
+      ],
+      "correct": 0,
+      "explanation": "'as const' le pide a TypeScript que infiera el tipo más específico posible y marque el array (y sus elementos) como de solo lectura, en vez de ampliarlo al tipo genérico 'string[]'."
     }
   ],
   "java": [
@@ -3833,6 +3866,17 @@
       ],
       "correct": 0,
       "explanation": "'extends' se usa para que una clase herede de otra clase; 'implements' se reserva para que una clase implemente una interfaz."
+    },
+    {
+      "q": "¿Qué imprime este código?\n```\nInteger a = 127, b = 127, c = 200, d = 200;\nSystem.out.println(a == b);\nSystem.out.println(c == d);\n```",
+      "opts": [
+        "true false",
+        "true true",
+        "false false",
+        "false true"
+      ],
+      "correct": 0,
+      "explanation": "Java cachea internamente los objetos Integer entre -128 y 127, así que a y b apuntan al mismo objeto y == da true; 200 queda fuera de ese rango, así que c y d son objetos distintos y == (que compara referencias) da false."
     }
   ],
   "kotlin": [
@@ -4792,6 +4836,17 @@
       ],
       "correct": 0,
       "explanation": "'val' crea una referencia de solo lectura que no se puede reasignar después de su primera asignación; 'var', en cambio, sí permite reasignar el valor."
+    },
+    {
+      "q": "¿Qué imprime este código?\n```\nval numeros = listOf(1, 2, 3)\nval resultado = numeros.fold(10) { acc, n -> acc + n }\nprintln(resultado)\n```",
+      "opts": [
+        "16",
+        "6",
+        "10",
+        "Error de compilación"
+      ],
+      "correct": 0,
+      "explanation": "fold() acumula un resultado empezando por el valor inicial indicado (10) y sumándole cada elemento de la lista: 10+1+2+3=16, a diferencia de reduce(), que no acepta un valor inicial aparte."
     }
   ],
   "sql": [
@@ -5751,6 +5806,17 @@
       ],
       "correct": 0,
       "explanation": "DISTINCT elimina del resultado las filas que son exactamente iguales en las columnas seleccionadas, dejando solo valores únicos."
+    },
+    {
+      "q": "¿Qué diferencia hay entre UNION y UNION ALL al combinar los resultados de dos consultas SELECT?",
+      "opts": [
+        "UNION elimina las filas duplicadas del resultado combinado, mientras que UNION ALL las conserva todas",
+        "UNION ALL elimina los duplicados y UNION los conserva todos",
+        "No hay ninguna diferencia real entre ambos",
+        "UNION solo funciona con columnas numéricas"
+      ],
+      "correct": 0,
+      "explanation": "UNION hace una comprobación adicional para eliminar filas repetidas en el resultado final, lo que la hace más lenta; UNION ALL simplemente junta ambos resultados sin comprobar duplicados, por lo que suele ser más rápida cuando no importan las repeticiones."
     }
   ],
   "git": [
@@ -6710,6 +6776,17 @@
       ],
       "correct": 0,
       "explanation": "git diff muestra línea por línea qué cambió en los archivos modificados respecto al último commit; git status solo dice qué archivos cambiaron, no el contenido exacto del cambio."
+    },
+    {
+      "q": "¿Qué hace el comando `git rebase -i HEAD~3`?",
+      "opts": [
+        "Abre un editor interactivo para reordenar, combinar (squash) o editar los últimos 3 commits antes de reaplicarlos",
+        "Elimina permanentemente los últimos 3 commits sin posibilidad de recuperarlos",
+        "Crea 3 ramas nuevas a partir de los últimos 3 commits",
+        "Sube los últimos 3 commits al repositorio remoto"
+      ],
+      "correct": 0,
+      "explanation": "El flag -i (interactive) abre una lista editable con los commits indicados (los 3 anteriores a HEAD), donde se puede reordenarlos, combinarlos con squash, cambiar su mensaje o eliminarlos antes de que Git los reaplique."
     }
   ],
   "htmlcss": [
@@ -7669,6 +7746,17 @@
       ],
       "correct": 0,
       "explanation": "padding define el espacio interior entre el borde del elemento y su contenido; margin controla en cambio el espacio exterior entre el elemento y los demás elementos de la página."
+    },
+    {
+      "q": "¿Qué hace la propiedad CSS `object-fit: cover` aplicada a una etiqueta <img> con un tamaño fijo?",
+      "opts": [
+        "Recorta la imagen para llenar todo el espacio disponible sin deformarla, manteniendo su proporción original",
+        "Estira la imagen para llenar el espacio exacto, aunque se deforme",
+        "Reduce la imagen hasta que quepa entera dentro del espacio, dejando huecos si hace falta",
+        "Oculta la imagen por completo"
+      ],
+      "correct": 0,
+      "explanation": "object-fit: cover escala la imagen manteniendo su relación de aspecto y recorta el sobrante para cubrir todo el contenedor, a diferencia de 'contain', que encoge la imagen entera para que quepa sin recortarla ni deformarla."
     }
   ],
   "bash": [
@@ -8628,6 +8716,17 @@
       ],
       "correct": 0,
       "explanation": "chmod +x añade el permiso de ejecución a un archivo, necesario para poder ejecutarlo directamente como un script con ./archivo.sh."
+    },
+    {
+      "q": "¿Qué diferencia hay entre usar comillas dobles y comillas simples alrededor de una variable en Bash, como en `echo \"$var\"` frente a `echo '$var'`?",
+      "opts": [
+        "Las comillas dobles permiten que la variable se expanda a su valor; las comillas simples la tratan como texto literal, sin expandirla",
+        "Las comillas simples expanden la variable y las dobles no",
+        "Ambas hacen exactamente lo mismo",
+        "Las comillas dobles solo funcionan con números"
+      ],
+      "correct": 0,
+      "explanation": "Dentro de comillas dobles, Bash sigue expandiendo variables y sustituciones de comandos; dentro de comillas simples, todo el contenido se trata como texto literal, así que '$var' imprime literalmente los caracteres $var en vez de su valor."
     }
   ],
   "ia": [
@@ -9576,6 +9675,17 @@
       ],
       "correct": 0,
       "explanation": "El fine-tuning parte de un modelo ya preentrenado y continúa su entrenamiento con un conjunto de datos más pequeño y específico, adaptándolo a una tarea concreta sin empezar desde cero."
+    },
+    {
+      "q": "¿Qué significa que un modelo de IA tenga una 'ventana de contexto' de un millón de tokens?",
+      "opts": [
+        "Que puede tener en cuenta hasta un millón de tokens de texto (entrada y lo ya generado) en una misma petición antes de empezar a perder esa información",
+        "Que el modelo tiene un millón de parámetros en total",
+        "Que puede responder a un millón de usuarios distintos a la vez",
+        "Que tarda un millón de milisegundos en responder"
+      ],
+      "correct": 0,
+      "explanation": "La ventana de contexto es la cantidad máxima de texto, medida en tokens, que un modelo puede tener en cuenta de una sola vez al generar una respuesta; cuanto más grande es, más texto previo (documentos largos, conversaciones extensas) puede usar sin perder esa información."
     }
   ]
 }
