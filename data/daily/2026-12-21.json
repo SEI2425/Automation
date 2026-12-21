@@ -1,0 +1,92 @@
+{
+  "date": "2026-12-21",
+  "questions": [
+    {
+      "type": "identify",
+      "lang": "Python",
+      "question": "¿Que contiene la variable data despues de ejecutar este codigo?",
+      "code": "data = [n for n in range(5) if (sq := n*n) > 3]\nprint(data)",
+      "options": ["[2, 3, 4]", "[0, 1, 4, 9, 16]", "[4, 9, 16]", "Error de sintaxis"],
+      "correct": 0,
+      "hint": "range(5) genera 0..4; el operador morsa calcula y guarda n*n en sq dentro de la propia condicion del filtro.",
+      "explanation": "El operador morsa (:=) calcula n*n y lo guarda en sq dentro de la condicion; solo n=2,3,4 dan sq (4,9,16) mayor que 3, asi que data queda como [2, 3, 4]."
+    },
+    {
+      "type": "complete",
+      "lang": "JavaScript",
+      "question": "¿Que metodo falta para dividir cada frase en palabras y obtener un unico array con todas ellas?",
+      "code": "const frases = [\"hola mundo\", \"adios\"];\nconst palabras = frases.____(f => f.split(\" \"));\nconsole.log(palabras); // [\"hola\", \"mundo\", \"adios\"]",
+      "options": ["flatMap", "map", "filter", "reduce"],
+      "correct": 0,
+      "hint": "Necesitas un metodo que transforme cada elemento y despues aplane un nivel el resultado.",
+      "explanation": "flatMap aplica la funcion indicada (que devuelve un array con cada split) y despues aplana ese resultado un nivel, uniendo todas las palabras en un unico array."
+    },
+    {
+      "type": "identify",
+      "lang": "SQL",
+      "question": "¿Que devuelve esta consulta?",
+      "code": "SELECT name FROM team_a\nEXCEPT\nSELECT name FROM team_b;",
+      "options": [
+        "Los nombres que aparecen en team_a pero no en team_b",
+        "Los nombres que aparecen en ambas tablas",
+        "Los nombres de team_b que no estan en team_a",
+        "Todos los nombres de ambas tablas sin duplicar"
+      ],
+      "correct": 0,
+      "hint": "EXCEPT elimina de la primera consulta cualquier fila que tambien aparezca en la segunda.",
+      "explanation": "El operador EXCEPT devuelve las filas del primer SELECT que no aparecen en el resultado del segundo, por lo que aqui selecciona los nombres de team_a que no estan en team_b."
+    },
+    {
+      "type": "complete",
+      "lang": "Kotlin",
+      "question": "¿Que modificador falta para declarar una propiedad no nula sin darle un valor inicial todavia?",
+      "code": "class Config {\n    ____ var ruta: String\n}\nval c = Config()\nc.ruta = \"/datos\"\nprintln(c.ruta)",
+      "options": ["lateinit", "lazy", "const", "open"],
+      "correct": 0,
+      "hint": "Necesitas declarar una propiedad var de tipo no anulable sin inicializarla en el mismo momento.",
+      "explanation": "lateinit permite declarar una propiedad var no anulable sin asignarle un valor de inmediato, siempre que se inicialice antes de leerla; intentar leerla sin inicializar lanzaria una excepcion en tiempo de ejecucion."
+    },
+    {
+      "type": "identify",
+      "lang": "Bash",
+      "question": "¿Que imprime este comando?",
+      "code": "nombre=\"Sofia\"\necho \"${#nombre}\"",
+      "options": ["5", "Sofia", "S", "Error de sintaxis"],
+      "correct": 0,
+      "hint": "El simbolo # antes del nombre de la variable, dentro de las llaves, da la longitud del texto.",
+      "explanation": "${#variable} devuelve el numero de caracteres que contiene el valor de esa variable; 'Sofia' tiene 5 letras, asi que el comando imprime 5."
+    }
+  ],
+  "tips": [
+    {
+      "text": "Si cambias un archivo CSS o JavaScript y no ves ningun cambio en el navegador, descarta antes la cache con una recarga forzada (Ctrl+Shift+R).",
+      "explanation": "El navegador guarda copias locales de los archivos para cargar las paginas mas rapido, y a veces sigue usando una version antigua de tu CSS o tu JavaScript aunque ya lo hayas modificado y guardado. Una recarga forzada ignora esa cache y descarga de nuevo todos los archivos, descartando esa causa antes de ponerte a buscar un bug que no existe.",
+      "link": "https://developer.mozilla.org/en-US/docs/Glossary/Cache",
+      "linkLabel": "MDN: que es la cache del navegador"
+    },
+    {
+      "text": "Si una API te pide una clave, usa una version restringida (de solo lectura o limitada a un dominio) en vez de la clave con permisos completos.",
+      "explanation": "Muchos servicios permiten crear claves con permisos reducidos, por ejemplo que solo puedan leer datos o que solo funcionen desde tu propio dominio. Si esa clave restringida se filtra algun dia, el dano que puede hacer un atacante queda mucho mas limitado que si hubiera robado la clave principal con acceso total.",
+      "link": "https://docs.stripe.com/keys#limit-access",
+      "linkLabel": "Stripe: como limitar el acceso de una clave de API"
+    },
+    {
+      "text": "Ademas de revisar tu pagina a simple vista, pasale una herramienta automatica de accesibilidad como axe antes de darla por terminada.",
+      "explanation": "Herramientas como axe analizan el HTML de tu pagina y senalan automaticamente problemas conocidos de accesibilidad, como un contraste de color insuficiente o una imagen sin texto alternativo, en segundos y sin necesidad de revisarlo todo a mano. No sustituye una prueba real con un lector de pantalla, pero detecta de forma gratuita muchos errores comunes antes de publicar nada.",
+      "link": "https://www.deque.com/axe/",
+      "linkLabel": "Deque: la herramienta axe para auditar accesibilidad"
+    },
+    {
+      "text": "No pongas siempre el mismo texto alternativo generico en tus imagenes: describe brevemente que muestra cada una, o dejalo vacio si es puramente decorativa.",
+      "explanation": "Un texto alternativo como 'imagen' o el propio nombre del archivo no le dice nada util a quien usa un lector de pantalla sobre que contiene realmente esa imagen. Describir el contenido en pocas palabras, o marcar como vacio (alt=\"\") una imagen que es solo decorativa, hace que la pagina tenga sentido para cualquiera que no pueda verla.",
+      "link": "https://webaim.org/techniques/alttext/",
+      "linkLabel": "WebAIM: guia para escribir buen texto alternativo"
+    },
+    {
+      "text": "Al revisar el codigo de otra persona, usa prefijos como 'nit:' o 'bloqueante:' para dejar claro que comentarios son opcionales y cuales hay que resolver si o si.",
+      "explanation": "Sin ese prefijo, quien recibe la revision no sabe si un comentario es una sugerencia menor que puede ignorar o un problema que de verdad tiene que arreglar antes de fusionar su codigo, lo que genera dudas e idas y vueltas innecesarias. Un pequeno vocabulario compartido, como el de 'conventional comments', deja esa prioridad clara desde el primer vistazo.",
+      "link": "https://conventionalcomments.org/",
+      "linkLabel": "Conventional Comments: vocabulario para revisar codigo"
+    }
+  ]
+}

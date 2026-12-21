@@ -1,0 +1,65 @@
+{
+  "date": "2026-12-21",
+  "items": [
+    {
+      "tag": "Impacto",
+      "title": "Un estudio reduce cuatro veces los diagnosticos erroneos de Parkinson con ayuda de IA",
+      "url": "https://www.nature.com/articles/s41531-026-01698-w",
+      "summary": "Un ensayo aleatorizado publicado el 18 de diciembre en npj Parkinson's Disease evaluo un sistema de IA que ayuda a distinguir el Parkinson real de otras dos enfermedades que lo imitan, la atrofia multisistemica y la paralisis supranuclear progresiva. Los medicos que usaron la IA como apoyo redujeron en cuatro veces la probabilidad de diagnosticar Parkinson a alguien que en realidad tenia otra de esas dos enfermedades."
+    },
+    {
+      "tag": "Impacto",
+      "title": "Un modelo de IA de razonamiento acierta enfermedades raras antes que los propios medicos",
+      "url": "https://www.nature.com/articles/s41591-026-04765-0",
+      "summary": "Un ensayo publicado el 9 de diciembre en Nature Medicine probo RaDaR, un modelo de razonamiento de codigo abierto de 32.000 millones de parametros especializado en enfermedades raras. En un estudio de cohorte retrospectivo, el modelo coloco el diagnostico correcto entre sus cinco primeras sugerencias antes de que el equipo medico documentara esa misma sospecha clinica en el 61,1% de los casos."
+    },
+    {
+      "tag": "Impacto",
+      "title": "Clonan la cara y la voz de una mujer filipina con IA para estafarla",
+      "url": "https://tribune.net.ph/2026/12/20/valenzuela-resident-falls-victim-to-ai-deepfake-scam",
+      "summary": "Una residente de Valenzuela, en Filipinas, denuncio el 20 de diciembre haber sido victima de un fraude de identidad en el que los estafadores clonaron su cara y su voz con inteligencia artificial para hacerse pasar por ella. La policia nacional filipina aprovecho el caso para alertar publicamente sobre las llamadas que usan voces clonadas con IA para enganar a las victimas."
+    },
+    {
+      "tag": "Impacto",
+      "title": "Anthropic eleva a 'incierto' el riesgo de que su IA automatice su propia investigacion",
+      "url": "https://www.aljazeera.com/economy/2026/12/11/anthropic-says-catastrophic-ai-risks-have-grown-since-last-assessment",
+      "summary": "Anthropic actualizo el 10 de diciembre su informe de riesgos catastroficos y paso de calificar como 'bajo' a 'incierto' el riesgo de que sus modelos automaticen de forma descontrolada su propia investigacion y desarrollo, tras detectar mejoras rapidas en las capacidades de su proximo modelo interno, todavia sin publicar. La empresa aclara que no ha automatizado por completo el desarrollo de IA, pero ya no puede defender con confianza una calificacion baja."
+    },
+    {
+      "tag": "Lanzamiento",
+      "title": "Mistral lanza Nano y Flash, sus primeros modelos de la nueva familia Mistral 5",
+      "url": "https://techcrunch.com/2026/12/17/mistral-takes-aim-at-chinas-open-ai-dominance-with-two-new-models/",
+      "summary": "La empresa francesa Mistral AI presento el 17 de diciembre Mistral 5 Nano (95.000 millones de parametros) y Mistral 5 Flash (422.000 millones), entrenados conjuntamente con Nvidia. Ambos se publican con pesos abiertos y una ventana de contexto de un millon de tokens, y Nano puede ejecutarse en una sola GPU Nvidia."
+    },
+    {
+      "tag": "Interactivo",
+      "title": "Exercism: practica Swift con ejercicios interactivos y mentoria gratuita",
+      "url": "https://exercism.org/tracks/swift",
+      "summary": "Este recorrido gratuito de Exercism ofrece mas de un centenar de ejercicios de Swift organizados por conceptos, con correccion automatica de tu codigo nada mas enviarlo. Como en el resto de la plataforma, tambien puedes pedir mentoria gratuita de programadores voluntarios que comentan tu solucion."
+    },
+    {
+      "tag": "Interactivo",
+      "title": "CodeChef: practica gratis algoritmos y SQL con un compilador en el navegador",
+      "url": "https://www.codechef.com/practice",
+      "summary": "CodeChef ofrece una enorme biblioteca gratuita de problemas de programacion, estructuras de datos, algoritmos y SQL, organizados desde el nivel principiante hasta retos muy avanzados. Cada problema se resuelve directamente en un compilador integrado en el navegador, sin necesidad de instalar nada."
+    },
+    {
+      "tag": "Curso",
+      "title": "MDN: CSS layout, el modulo gratuito para aprender diseno de paginas con CSS",
+      "url": "https://developer.mozilla.org/en-US/docs/Learn_web_development/Core/CSS_layout",
+      "summary": "Este modulo gratuito de la documentacion de Mozilla explica las distintas formas de maquetar una pagina con CSS, desde el posicionamiento y los metodos clasicos hasta Flexbox y CSS Grid. Incluye ejemplos practicos y una guia de recetas para resolver los problemas de diseno mas habituales."
+    },
+    {
+      "tag": "Interactivo",
+      "title": "W3Schools: tutorial interactivo de React con editor en el navegador",
+      "url": "https://www.w3schools.com/react/",
+      "summary": "Este tutorial gratuito cubre React desde componentes y props hasta hooks como useState, con un editor 'Try it Yourself' en cada pagina para escribir y ejecutar tu propio codigo sin instalar nada. Cada capitulo incluye un breve cuestionario de autoevaluacion para comprobar lo aprendido."
+    },
+    {
+      "tag": "Curso",
+      "title": "Microsoft Learn: introduccion gratuita a la IA generativa y los agentes",
+      "url": "https://learn.microsoft.com/training/modules/fundamentals-generative-ai",
+      "summary": "Este modulo gratuito de Microsoft explica los conceptos basicos de la IA generativa, como funcionan los grandes modelos de lenguaje y como escribir instrucciones (prompts) efectivas, sin necesidad de experiencia previa. Cada seccion combina una breve explicacion con una comprobacion de conocimientos al final."
+    }
+  ]
+}

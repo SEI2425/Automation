@@ -967,6 +967,17 @@
       ],
       "correct": 0,
       "explanation": "sorted() compara cadenas por su valor Unicode; las letras mayúsculas tienen un código menor que las minúsculas, así que 'Apple' (empieza por 'A', código 65) se ordena antes que 'banana' y 'cherry' (que empiezan por minúsculas, códigos 98 y 99)."
+    },
+    {
+      "q": "¿Que imprime este codigo?\n\nprint(list(range(2, 10, 3)))",
+      "opts": [
+        "[2, 5, 8]",
+        "[2, 5, 8, 11]",
+        "[2, 3, 4, 5, 6, 7, 8, 9]",
+        "[3, 6, 9]"
+      ],
+      "correct": 0,
+      "explanation": "range(2,10,3) empieza en 2 y suma 3 en cada paso mientras el resultado sea menor que 10: 2, 5 y 8; el siguiente valor (11) ya supera el limite y no se incluye."
     }
   ],
   "javascript": [
@@ -1937,6 +1948,17 @@
       ],
       "correct": 0,
       "explanation": "Aunque NaN significa 'Not a Number', su tipo en JavaScript es 'number': es un valor especial dentro del propio tipo numérico, no un tipo aparte."
+    },
+    {
+      "q": "¿Que muestra console.log(typeof function(){})?",
+      "opts": [
+        "function",
+        "object",
+        "undefined",
+        "Error"
+      ],
+      "correct": 0,
+      "explanation": "En JavaScript, typeof aplicado a una funcion siempre devuelve la cadena 'function', aunque las funciones sean tambien objetos por debajo."
     }
   ],
   "typescript": [
@@ -2907,6 +2929,17 @@
       ],
       "correct": 0,
       "explanation": "'as const' le pide a TypeScript que infiera el tipo más específico posible y marque el array (y sus elementos) como de solo lectura, en vez de ampliarlo al tipo genérico 'string[]'."
+    },
+    {
+      "q": "¿Que tipo infiere TypeScript para 'resultado'?\n\nfunction identidad<T>(x: T): T { return x; }\nconst resultado = identidad(true);",
+      "opts": [
+        "boolean",
+        "any",
+        "unknown",
+        "Error de compilacion"
+      ],
+      "correct": 0,
+      "explanation": "Al llamar a la funcion generica con el valor true, TypeScript infiere automaticamente que T es boolean, asi que resultado queda tipado como boolean."
     }
   ],
   "java": [
@@ -3877,6 +3910,17 @@
       ],
       "correct": 0,
       "explanation": "Java cachea internamente los objetos Integer entre -128 y 127, así que a y b apuntan al mismo objeto y == da true; 200 queda fuera de ese rango, así que c y d son objetos distintos y == (que compara referencias) da false."
+    },
+    {
+      "q": "¿Que imprime este codigo?\n\nSystem.out.println(10 == 10.0);",
+      "opts": [
+        "true",
+        "false",
+        "Error de compilacion",
+        "1"
+      ],
+      "correct": 0,
+      "explanation": "Java promueve automaticamente el int a double antes de comparar con ==, asi que 10 y 10.0 se consideran iguales numericamente y el resultado es true."
     }
   ],
   "kotlin": [
@@ -4847,6 +4891,17 @@
       ],
       "correct": 0,
       "explanation": "fold() acumula un resultado empezando por el valor inicial indicado (10) y sumándole cada elemento de la lista: 10+1+2+3=16, a diferencia de reduce(), que no acepta un valor inicial aparte."
+    },
+    {
+      "q": "¿Que imprime este codigo?\n\nval x: Int? = null\nprintln(x ?: 0)",
+      "opts": [
+        "0",
+        "null",
+        "Error de compilacion",
+        "NullPointerException"
+      ],
+      "correct": 0,
+      "explanation": "El operador elvis (?:) devuelve el valor de la derecha cuando la expresion de la izquierda es null; como x es null, se imprime 0."
     }
   ],
   "sql": [
@@ -5817,6 +5872,17 @@
       ],
       "correct": 0,
       "explanation": "UNION hace una comprobación adicional para eliminar filas repetidas en el resultado final, lo que la hace más lenta; UNION ALL simplemente junta ambos resultados sin comprobar duplicados, por lo que suele ser más rápida cuando no importan las repeticiones."
+    },
+    {
+      "q": "¿Que devuelve esta consulta?\n\nSELECT COUNT(*) FROM products WHERE discount IS NOT NULL;",
+      "opts": [
+        "El numero de productos que tienen un descuento asignado",
+        "El numero total de productos",
+        "La suma de todos los descuentos",
+        "El producto con mayor descuento"
+      ],
+      "correct": 0,
+      "explanation": "IS NOT NULL filtra solo las filas donde la columna discount tiene algun valor, y COUNT(*) cuenta cuantas filas cumplen esa condicion."
     }
   ],
   "git": [
@@ -6787,6 +6853,17 @@
       ],
       "correct": 0,
       "explanation": "El flag -i (interactive) abre una lista editable con los commits indicados (los 3 anteriores a HEAD), donde se puede reordenarlos, combinarlos con squash, cambiar su mensaje o eliminarlos antes de que Git los reaplique."
+    },
+    {
+      "q": "¿Que hace el comando 'git log --author=\"maria\"'?",
+      "opts": [
+        "Muestra solo los commits cuyo autor coincide con 'maria'",
+        "Cambia el autor de todos los commits a 'maria'",
+        "Crea una nueva rama llamada 'maria'",
+        "Elimina los commits que no son de 'maria'"
+      ],
+      "correct": 0,
+      "explanation": "El flag --author filtra el historial de commits mostrando unicamente los que fueron hechos por el autor indicado, sin modificar nada."
     }
   ],
   "htmlcss": [
@@ -7757,6 +7834,17 @@
       ],
       "correct": 0,
       "explanation": "object-fit: cover escala la imagen manteniendo su relación de aspecto y recorta el sobrante para cubrir todo el contenedor, a diferencia de 'contain', que encoge la imagen entera para que quepa sin recortarla ni deformarla."
+    },
+    {
+      "q": "¿Que hace la propiedad CSS 'cursor: pointer;' aplicada a un elemento?",
+      "opts": [
+        "Cambia el icono del raton a una mano, indicando que el elemento es clicable",
+        "Oculta el cursor del raton sobre ese elemento",
+        "Bloquea los clics sobre ese elemento",
+        "Cambia el color del texto"
+      ],
+      "correct": 0,
+      "explanation": "La propiedad cursor controla que icono muestra el puntero del raton al pasar sobre un elemento; 'pointer' muestra la clasica mano que indica que se puede hacer clic."
     }
   ],
   "bash": [
@@ -8727,6 +8815,17 @@
       ],
       "correct": 0,
       "explanation": "Dentro de comillas dobles, Bash sigue expandiendo variables y sustituciones de comandos; dentro de comillas simples, todo el contenido se trata como texto literal, así que '$var' imprime literalmente los caracteres $var en vez de su valor."
+    },
+    {
+      "q": "¿Que hace el comando 'chmod +x script.sh'?",
+      "opts": [
+        "Anade permiso de ejecucion al archivo script.sh",
+        "Elimina el archivo script.sh",
+        "Cambia el propietario del archivo",
+        "Comprime el archivo en un .sh"
+      ],
+      "correct": 0,
+      "explanation": "chmod +x anade el permiso de ejecucion a un archivo, necesario para poder ejecutarlo directamente como './script.sh' en lugar de pasarlo como argumento a un interprete."
     }
   ],
   "ia": [
@@ -9686,6 +9785,17 @@
       ],
       "correct": 0,
       "explanation": "La ventana de contexto es la cantidad máxima de texto, medida en tokens, que un modelo puede tener en cuenta de una sola vez al generar una respuesta; cuanto más grande es, más texto previo (documentos largos, conversaciones extensas) puede usar sin perder esa información."
+    },
+    {
+      "q": "¿Que describe el termino 'fine-tuning' en el contexto de un modelo de lenguaje?",
+      "opts": [
+        "Continuar entrenando un modelo ya preentrenado con un conjunto de datos mas pequeno y especifico",
+        "Reducir el tamano de un modelo eliminando parametros al azar",
+        "Aumentar la temperatura de generacion para dar respuestas mas creativas",
+        "Traducir un modelo a otro idioma"
+      ],
+      "correct": 0,
+      "explanation": "El fine-tuning (ajuste fino) parte de un modelo ya entrenado de forma general y continua su entrenamiento con datos mas especificos para especializarlo en una tarea o dominio concreto."
     }
   ]
 }
