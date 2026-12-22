@@ -1,0 +1,65 @@
+{
+  "date": "2026-12-22",
+  "items": [
+    {
+      "tag": "Impacto",
+      "title": "Un ex alumno es acusado de un delito grave por difundir una foto de un pistolero creada con IA durante una alarma falsa en una universidad de EEUU",
+      "url": "https://petapixel.com/2026/12/16/man-arrested-for-sharing-ai-image-that-prompted-university-lockdown/",
+      "summary": "La policía de Hamden (Connecticut) acusó el 11 de diciembre a Christopher Betros, de 19 años, de generar con ChatGPT la foto de un hombre armado en el campus de la Universidad de Quinnipiac y difundirla durante el confinamiento provocado por un aviso falso de tiroteo. Betros no hizo la llamada original, pero la foto falsa agravó la respuesta de emergencia y le costó un cargo por denuncia falsa en primer grado, con hasta cinco años de cárcel. La identidad de quien hizo la llamada original sigue sin resolverse."
+    },
+    {
+      "tag": "Impacto",
+      "title": "Seneca despliega en California y Colorado escuadrones de drones autónomos con IA que atacan incendios forestales en minutos",
+      "url": "https://www.insurancejournal.com/news/west/2026/12/08/894776.htm",
+      "summary": "Presentados el 7 de diciembre, los Strike Teams de cinco drones AX-1 de la startup Seneca ya entran en servicio en departamentos de bomberos de Aspen, San Bernardino y Orange County, remolcados en un simple remolque y capaces de lanzarse en segundos. La empresa asegura que pueden soltar más de 500 galones equivalentes de espuma y operar de noche, reduciendo a menos de cinco minutos el tiempo de respuesta ante un incendio, aunque esas cifras son mediciones propias sin verificación independiente."
+    },
+    {
+      "tag": "Impacto",
+      "title": "Los Emiratos Árabes Unidos aprueban una ley federal que obliga a revelar cuándo una decisión del gobierno se apoya en IA",
+      "url": "https://cryptobriefing.com/uae-law-regulating-ai-federal-government/",
+      "summary": "El decreto-ley, publicado el 8 de diciembre, regula cómo deben usar la inteligencia artificial los organismos federales emiratíes y exige que, cuando la IA tenga un papel importante en una decisión que afecte a una persona, esa participación se comunique de forma explícita. La norma se suma a una ola de iniciativas de gobiernos de todo el mundo que buscan dar transparencia al uso de IA en la administración pública."
+    },
+    {
+      "tag": "Lanzamiento",
+      "title": "Google lanza Gemini Helium, un nuevo modelo de IA de gama media para uso general",
+      "url": "https://siliconangle.com/2026/12/18/google-openai-and-meta-release-new-ai-models/",
+      "summary": "Presentado el 18 de diciembre, Gemini Helium se suma a la familia Gemini 4 como una opción de precio intermedio, con un coste de 1,50 dólares por millón de tokens de entrada y 7,50 por millón de salida, y ya está disponible de forma general en Google Workspace. El mismo día, OpenAI actualizó el modo de voz de ChatGPT con GPT-Live-1.2 y Meta presentó Muse Glimmer 1.5, pensado para ejecutarse en ordenadores domésticos corrientes."
+    },
+    {
+      "tag": "Lanzamiento",
+      "title": "Alibaba publica en abierto Qwen4-35B-A3B, el primer modelo descargable de su nueva familia Qwen4",
+      "url": "https://technode.com/2026/12/04/alibaba-opens-qwen4-35b-a3b-with-multimodal-input-and-million-token-context/",
+      "summary": "Presentado el 4 de diciembre bajo licencia Apache 2.0, Qwen4-35B-A3B admite texto, imágenes y vídeo como entrada, con una ventana de contexto de un millón de tokens, y ya se puede descargar en Hugging Face. A diferencia de Qwen4-Max, el modelo insignia de la familia que Alibaba mantiene cerrado, este es el primero con pesos abiertos, aunque la empresa todavía no ha confirmado cuándo publicará el resto de versiones más pequeñas que prometió."
+    },
+    {
+      "tag": "Interactivo",
+      "title": "Scratch: la plataforma gratuita del MIT para aprender a programar con bloques visuales",
+      "url": "https://scratch.mit.edu/",
+      "summary": "Creada por el Media Lab del MIT, esta plataforma gratuita permite crear animaciones, juegos e historias interactivas arrastrando bloques de código visuales en lugar de escribir texto, pensada especialmente para quien nunca ha programado. Tu proyecto se ejecuta al instante en el propio navegador y se puede compartir con una comunidad enorme de otros usuarios, sin necesidad de instalar nada."
+    },
+    {
+      "tag": "Interactivo",
+      "title": "Exercism: practica F# con ejercicios interactivos y mentoría gratuita",
+      "url": "https://exercism.org/tracks/fsharp",
+      "summary": "Este recorrido gratuito de Exercism ofrece más de un centenar de ejercicios del lenguaje funcional F#, usado sobre todo en el ecosistema .NET, con corrección automática de tu código nada más enviarlo. Como en el resto de la plataforma, también puedes pedir mentoría gratuita de programadores voluntarios que comentan tu solución."
+    },
+    {
+      "tag": "Interactivo",
+      "title": "Exercism: practica PowerShell con ejercicios interactivos y mentoría gratuita",
+      "url": "https://exercism.org/tracks/powershell",
+      "summary": "Este recorrido gratuito de Exercism ofrece más de un centenar de ejercicios para practicar scripts de PowerShell, el lenguaje de automatización de Windows, con corrección automática apoyada en el framework de pruebas Pester. Como en el resto de la plataforma, también puedes pedir mentoría gratuita de programadores voluntarios que comentan tu solución."
+    },
+    {
+      "tag": "Curso",
+      "title": "MDN: HTML como base de la accesibilidad web, el módulo gratuito para escribir páginas que todos puedan usar",
+      "url": "https://developer.mozilla.org/en-US/docs/Learn_web_development/Core/Accessibility/HTML",
+      "summary": "Este módulo gratuito de la documentación de Mozilla explica cómo buena parte de la accesibilidad de una página depende simplemente de usar la etiqueta HTML correcta para cada propósito, en lugar de depender de trucos añadidos después. Incluye ejemplos de código y una evaluación práctica al final para comprobar lo aprendido."
+    },
+    {
+      "tag": "Curso",
+      "title": "Scrimba: Learn HTML and CSS, el curso gratuito con más de 75 retos interactivos",
+      "url": "https://scrimba.com/learn/htmlcss",
+      "summary": "Este curso gratuito de Scrimba enseña HTML y CSS desde cero a través de cinco proyectos reales y más de 75 retos interactivos, combinando vídeo con un editor en el que se puede pausar al instructor y modificar su código al instante. No exige ningún conocimiento previo y solo pide crear una cuenta gratuita para guardar el progreso."
+    }
+  ]
+}

@@ -978,6 +978,17 @@
       ],
       "correct": 0,
       "explanation": "range(2,10,3) empieza en 2 y suma 3 en cada paso mientras el resultado sea menor que 10: 2, 5 y 8; el siguiente valor (11) ya supera el limite y no se incluye."
+    },
+    {
+      "q": "¿Qué tipo de dato devuelve la expresión type(3 / 2) en Python 3?",
+      "opts": [
+        "int",
+        "float",
+        "double",
+        "str"
+      ],
+      "correct": 1,
+      "explanation": "En Python 3, el operador / siempre realiza una división real (float), incluso entre dos enteros; para obtener una división entera hay que usar // en su lugar."
     }
   ],
   "javascript": [
@@ -1959,6 +1970,17 @@
       ],
       "correct": 0,
       "explanation": "En JavaScript, typeof aplicado a una funcion siempre devuelve la cadena 'function', aunque las funciones sean tambien objetos por debajo."
+    },
+    {
+      "q": "¿Qué muestra console.log(typeof NaN)?",
+      "opts": [
+        "'NaN'",
+        "'number'",
+        "'undefined'",
+        "'object'"
+      ],
+      "correct": 1,
+      "explanation": "Aunque NaN significa 'Not a Number' (no es un número), su tipo en JavaScript es 'number', una de las peculiaridades más citadas del lenguaje."
     }
   ],
   "typescript": [
@@ -2940,6 +2962,17 @@
       ],
       "correct": 0,
       "explanation": "Al llamar a la funcion generica con el valor true, TypeScript infiere automaticamente que T es boolean, asi que resultado queda tipado como boolean."
+    },
+    {
+      "q": "¿Qué hace el modificador readonly en una propiedad de una interfaz de TypeScript?",
+      "opts": [
+        "Impide reasignar esa propiedad después de crear el objeto",
+        "Hace que la propiedad sea opcional",
+        "Convierte la propiedad en estática",
+        "Oculta la propiedad al compilar"
+      ],
+      "correct": 0,
+      "explanation": "readonly marca una propiedad para que solo pueda asignarse al crear el objeto (o en el constructor de una clase); cualquier reasignación posterior da un error de compilación."
     }
   ],
   "java": [
@@ -3921,6 +3954,17 @@
       ],
       "correct": 0,
       "explanation": "Java promueve automaticamente el int a double antes de comparar con ==, asi que 10 y 10.0 se consideran iguales numericamente y el resultado es true."
+    },
+    {
+      "q": "¿Qué palabra clave se usa en Java para impedir que una clase pueda heredarse?",
+      "opts": [
+        "static",
+        "final",
+        "private",
+        "abstract"
+      ],
+      "correct": 1,
+      "explanation": "Declarar una clase como 'final' impide que cualquier otra clase pueda extenderla, al contrario que 'abstract', que obliga a extenderla."
     }
   ],
   "kotlin": [
@@ -4902,6 +4946,17 @@
       ],
       "correct": 0,
       "explanation": "El operador elvis (?:) devuelve el valor de la derecha cuando la expresion de la izquierda es null; como x es null, se imprime 0."
+    },
+    {
+      "q": "¿Qué devuelve listOf(1, 2, 3).firstOrNull { it > 5 } en Kotlin?",
+      "opts": [
+        "null",
+        "Lanza una excepción",
+        "0",
+        "3"
+      ],
+      "correct": 0,
+      "explanation": "firstOrNull devuelve el primer elemento que cumple la condición, o null si ninguno la cumple, en vez de lanzar una excepción como haría first()."
     }
   ],
   "sql": [
@@ -5883,6 +5938,17 @@
       ],
       "correct": 0,
       "explanation": "IS NOT NULL filtra solo las filas donde la columna discount tiene algun valor, y COUNT(*) cuenta cuantas filas cumplen esa condicion."
+    },
+    {
+      "q": "¿Qué hace la restricción UNIQUE en una columna de una tabla SQL?",
+      "opts": [
+        "Impide que dos filas tengan el mismo valor en esa columna",
+        "Convierte la columna en clave primaria automáticamente",
+        "Obliga a que la columna nunca sea NULL",
+        "Ordena automáticamente la tabla por esa columna"
+      ],
+      "correct": 0,
+      "explanation": "UNIQUE garantiza que no haya valores duplicados en esa columna entre distintas filas, aunque, a diferencia de una clave primaria, sí puede admitir un valor NULL según el motor."
     }
   ],
   "git": [
@@ -6864,6 +6930,17 @@
       ],
       "correct": 0,
       "explanation": "El flag --author filtra el historial de commits mostrando unicamente los que fueron hechos por el autor indicado, sin modificar nada."
+    },
+    {
+      "q": "¿Qué comando muestra las diferencias entre lo que ya está en el área de staging y el último commit?",
+      "opts": [
+        "git diff",
+        "git diff --staged",
+        "git log -p",
+        "git status -v"
+      ],
+      "correct": 1,
+      "explanation": "'git diff' sin opciones compara el directorio de trabajo con el staging, mientras que 'git diff --staged' (o --cached) compara lo que ya está en staging con el último commit."
     }
   ],
   "htmlcss": [
@@ -7845,6 +7922,17 @@
       ],
       "correct": 0,
       "explanation": "La propiedad cursor controla que icono muestra el puntero del raton al pasar sobre un elemento; 'pointer' muestra la clasica mano que indica que se puede hacer clic."
+    },
+    {
+      "q": "¿Qué hace la propiedad CSS object-fit: cover en una etiqueta img?",
+      "opts": [
+        "Recorta la imagen para llenar todo el contenedor manteniendo su proporción",
+        "Estira la imagen para llenar el contenedor sin respetar su proporción",
+        "Repite la imagen como un patrón de fondo",
+        "Oculta la imagen si no cabe en el contenedor"
+      ],
+      "correct": 0,
+      "explanation": "object-fit: cover escala la imagen para cubrir todo el espacio del contenedor recortando los bordes sobrantes, sin deformarla, a diferencia de 'fill', que sí la deforma."
     }
   ],
   "bash": [
@@ -8826,6 +8914,17 @@
       ],
       "correct": 0,
       "explanation": "chmod +x anade el permiso de ejecucion a un archivo, necesario para poder ejecutarlo directamente como './script.sh' en lugar de pasarlo como argumento a un interprete."
+    },
+    {
+      "q": "¿Qué hace el comando chmod +x script.sh?",
+      "opts": [
+        "Cambia el propietario del archivo",
+        "Da permiso de ejecución al archivo",
+        "Lo comprime en un archivo ejecutable",
+        "Elimina los permisos de lectura del archivo"
+      ],
+      "correct": 1,
+      "explanation": "chmod +x añade el permiso de ejecución al archivo, necesario para poder ejecutarlo directamente como ./script.sh."
     }
   ],
   "ia": [
@@ -9796,6 +9895,17 @@
       ],
       "correct": 0,
       "explanation": "El fine-tuning (ajuste fino) parte de un modelo ya entrenado de forma general y continua su entrenamiento con datos mas especificos para especializarlo en una tarea o dominio concreto."
+    },
+    {
+      "q": "¿Qué significa que un modelo de lenguaje 'alucine' una respuesta?",
+      "opts": [
+        "Que genera información que suena plausible pero es falsa o inventada",
+        "Que tarda mucho más de lo normal en responder",
+        "Que se niega a responder por motivos de seguridad",
+        "Que responde en un idioma distinto al de la pregunta"
+      ],
+      "correct": 0,
+      "explanation": "Una alucinación ocurre cuando el modelo genera texto con apariencia de verdad (datos, citas, hechos) que en realidad no es correcto, un problema conocido de los modelos de lenguaje actuales."
     }
   ]
 }

@@ -1,0 +1,97 @@
+{
+  "date": "2026-12-22",
+  "questions": [
+    {
+      "type": "identify",
+      "lang": "Python",
+      "question": "¿Qué imprime este código?",
+      "code": "def outer():\n    x = 10\n    def inner():\n        nonlocal x\n        x += 5\n    inner()\n    return x\n\nprint(outer())",
+      "options": ["10", "15", "5", "Error de sintaxis"],
+      "correct": 1,
+      "hint": "nonlocal permite que inner() modifique la variable x del ámbito que la contiene.",
+      "explanation": "nonlocal le dice a Python que x no es una variable nueva local de inner(), sino la misma x de outer(); al sumarle 5, outer() devuelve 15."
+    },
+    {
+      "type": "complete",
+      "lang": "JavaScript",
+      "question": "¿Qué falta para aplanar por completo el array, sin importar cuántos niveles de anidación tenga?",
+      "code": "const arr = [1, [2, [3, [4]]]];\nconst flat = arr.____(Infinity);\nconsole.log(flat); // [1, 2, 3, 4]",
+      "options": ["flat", "flatMap", "concat", "join"],
+      "correct": 0,
+      "hint": "Es el mismo método que aplana arrays, pero con un argumento que indica hasta qué profundidad.",
+      "explanation": "Array.prototype.flat(profundidad) aplana el array hasta el nivel indicado; pasando Infinity se aplanan todos los niveles de anidación, sin importar cuántos haya."
+    },
+    {
+      "type": "identify",
+      "lang": "SQL",
+      "question": "¿Qué devuelve esta consulta?",
+      "code": "SELECT name FROM employees\nWHERE id NOT IN (SELECT employee_id FROM orders);",
+      "options": [
+        "Los empleados que nunca han hecho un pedido",
+        "Los empleados con al menos un pedido",
+        "Todos los pedidos sin empleado asignado",
+        "El número de empleados sin pedidos"
+      ],
+      "correct": 0,
+      "hint": "NOT IN excluye a quienes sí aparecen en el resultado de la subconsulta.",
+      "explanation": "La subconsulta devuelve los id de empleados que sí tienen pedidos en orders; NOT IN descarta esos id, dejando solo a los empleados que nunca aparecen en esa tabla."
+    },
+    {
+      "type": "complete",
+      "lang": "Git",
+      "question": "¿Qué comando falta para integrar todos los cambios de feature-x en un único commit nuevo, sin crear un commit de fusión?",
+      "code": "git checkout main\ngit ____ --squash feature-x\ngit commit -m \"Integra feature-x como un solo commit\"",
+      "options": ["merge", "rebase", "cherry-pick", "pull"],
+      "correct": 0,
+      "hint": "squash es una opción del comando que normalmente se usa para fusionar ramas.",
+      "explanation": "git merge --squash combina todos los cambios de feature-x en el área de staging, sin crear un commit de fusión automático, dejando que tú mismo confirmes un único commit nuevo con ellos."
+    },
+    {
+      "type": "identify",
+      "lang": "HTML/CSS",
+      "question": "¿Qué hace position: sticky en este fragmento?",
+      "code": "<style>\n  .box { position: sticky; top: 0; }\n</style>\n<div class=\"box\">Cabecera</div>",
+      "options": [
+        "El elemento se desplaza con la página hasta llegar a top:0, y entonces se queda fijo mientras su contenedor siga siendo visible",
+        "El elemento siempre permanece fijo en la parte superior de toda la ventana",
+        "El elemento se oculta en cuanto se hace scroll",
+        "No tiene ningún efecto si no existe un contenedor con overflow:hidden"
+      ],
+      "correct": 0,
+      "hint": "sticky se comporta como relative hasta que el scroll alcanza el umbral indicado, y entonces pasa a comportarse como fixed.",
+      "explanation": "position: sticky mantiene el elemento en su posición normal del documento hasta que, al hacer scroll, alcanza el umbral definido (top:0); a partir de ahí se queda fijo, pero solo mientras su elemento contenedor siga visible en pantalla."
+    }
+  ],
+  "tips": [
+    {
+      "text": "Antes de instalar un paquete, comprueba que escribiste bien su nombre.",
+      "explanation": "Los ataques de 'typosquatting' publican paquetes maliciosos con nombres casi iguales a los de paquetes populares, esperando que alguien se equivoque al teclear el nombre o copie mal un comando. Revisar el nombre exacto, sobre todo en una librería que no conoces, evita instalar código malicioso sin darte cuenta.",
+      "link": "https://socket.dev/glossary/typosquatting",
+      "linkLabel": "Socket: qué es el typosquatting"
+    },
+    {
+      "text": "Antes de escribir un bucle while, asegúrate de que su condición vaya a cambiar en algún momento.",
+      "explanation": "Si ninguna variable usada en la condición del bucle cambia dentro de él, el programa se queda atrapado para siempre repitiendo lo mismo, sin que aparezca ningún error que avise del problema. Comprobar que el bucle avanza de verdad hacia su condición de salida, antes de ejecutarlo, ahorra tener que matar el proceso a mano cuando se cuelga.",
+      "link": "https://docs.python.org/3/reference/compound_stmts.html#the-while-statement",
+      "linkLabel": "Documentación oficial de Python: la sentencia while"
+    },
+    {
+      "text": "Si una herramienta de la terminal ofrece la opción --dry-run, úsala antes de ejecutar la acción real.",
+      "explanation": "Un dry-run (o simulacro) ejecuta toda la lógica del comando y muestra qué haría, pero sin llevar a cabo la parte que no se puede deshacer, como borrar archivos o sobrescribir datos. Es una forma gratuita de comprobar que un comando hace exactamente lo que crees antes de arriesgarte con la versión real.",
+      "link": "https://en.wikipedia.org/wiki/Dry_run_(testing)",
+      "linkLabel": "Wikipedia: qué es un dry run"
+    },
+    {
+      "text": "Antes de programar tu propia estructura de datos, comprueba si el lenguaje ya trae una que resuelve el mismo problema.",
+      "explanation": "Las listas, diccionarios, sets y colas que ya incluye tu lenguaje están probadas por millones de programas y optimizadas durante años, mientras que una estructura propia recién escrita es mucho más probable que tenga errores sutiles. Reservar el código propio para lo que de verdad no existe ya ahorra tiempo y bugs.",
+      "link": "https://docs.python.org/3/tutorial/datastructures.html",
+      "linkLabel": "Documentación oficial de Python: estructuras de datos"
+    },
+    {
+      "text": "No des por hecho que un diccionario, objeto o Map mantiene un orden concreto sin comprobar la documentación de tu lenguaje.",
+      "explanation": "Algunos lenguajes garantizan que ese orden sea el de inserción, como los diccionarios de Python desde la versión 3.7, pero otros no lo garantizan en absoluto o tienen reglas especiales para ciertas claves, como los objetos de JavaScript. Escribir código que depende de un orden no garantizado puede funcionar hoy y fallar mañana con otra versión del lenguaje.",
+      "link": "https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Object#property_order",
+      "linkLabel": "MDN: el orden de las propiedades de un objeto"
+    }
+  ]
+}
