@@ -1,0 +1,92 @@
+{
+  "date": "2026-12-23",
+  "questions": [
+    {
+      "type": "identify",
+      "lang": "Python",
+      "question": "¿Qué imprime este código?",
+      "code": "nums = [1, 2, 3, 4, 5]\nit = iter(nums)\nprint(next(it), next(it), sum(it))",
+      "options": ["1 2 12", "1 2 15", "1 1 15", "Error"],
+      "correct": 0,
+      "hint": "next() avanza el iterador un paso cada vez; sum() consume y suma solo lo que queda por recorrer.",
+      "explanation": "La primera llamada a next(it) devuelve 1, la segunda 2; como el iterador ya avanzó dos posiciones, sum(it) solo suma los elementos restantes (3+4+5=12)."
+    },
+    {
+      "type": "complete",
+      "lang": "JavaScript",
+      "question": "¿Qué método falta para sumar los valores de un objeto?",
+      "code": "const obj = { a: 1, b: 2, c: 3 };\nconst total = Object.values(obj).____((a, b) => a + b);\nconsole.log(total); // 6",
+      "options": ["reduce", "map", "filter", "forEach"],
+      "correct": 0,
+      "hint": "Object.values da un array de los valores; necesitas acumularlos en un único número final.",
+      "explanation": "Object.values(obj) devuelve [1, 2, 3]; reduce aplica (a, b) => a + b sobre ese array y acumula el resultado, dando 6."
+    },
+    {
+      "type": "identify",
+      "lang": "TypeScript",
+      "question": "¿Qué imprime este código?",
+      "code": "function assertIsString(val: unknown): asserts val is string {\n  if (typeof val !== \"string\") throw new Error(\"no es string\");\n}\nfunction saluda(val: unknown) {\n  assertIsString(val);\n  return val.toUpperCase();\n}\nconsole.log(saluda(\"hola\"));",
+      "options": ["HOLA", "Error de compilación porque val sigue siendo unknown", "hola", "undefined"],
+      "correct": 0,
+      "hint": "Las funciones de aserción (asserts val is T) le dicen al compilador que, si no lanzan una excepción, el tipo de val ya quedó confirmado.",
+      "explanation": "assertIsString lanza una excepción si val no es string; si la llamada no la lanza, TypeScript reduce (narrows) el tipo de val a string en el resto de la función, por lo que val.toUpperCase() compila y devuelve 'HOLA'."
+    },
+    {
+      "type": "identify",
+      "lang": "SQL",
+      "question": "¿Qué devuelve esta consulta?",
+      "code": "SELECT product_id\nFROM order_items\nGROUP BY product_id\nHAVING COUNT(DISTINCT order_id) > 5;",
+      "options": [
+        "Los productos que aparecen en más de 5 pedidos distintos",
+        "Los pedidos que tienen más de 5 productos distintos",
+        "Los productos que aparecen exactamente 5 veces",
+        "Elimina los productos duplicados en los pedidos"
+      ],
+      "correct": 0,
+      "hint": "COUNT(DISTINCT order_id) cuenta pedidos distintos, no filas repetidas del mismo pedido.",
+      "explanation": "GROUP BY product_id agrupa por producto; COUNT(DISTINCT order_id) cuenta en cuántos pedidos distintos aparece ese producto, y HAVING > 5 deja solo los que aparecen en más de 5 pedidos diferentes."
+    },
+    {
+      "type": "complete",
+      "lang": "Git",
+      "question": "¿Qué flag falta para borrar la rama aunque Git avise de que tiene cambios sin fusionar?",
+      "code": "git branch -d feature-done\n# Git rehúsa borrarla con un aviso\ngit branch -____ feature-done",
+      "options": ["D", "f", "force", "x"],
+      "correct": 0,
+      "hint": "Es la versión en mayúscula del mismo flag de borrado, que ignora el aviso.",
+      "explanation": "git branch -d solo borra una rama si ya está fusionada; -D (forzado) la borra igualmente aunque Git detecte cambios sin fusionar, por lo que conviene usarlo con cuidado."
+    }
+  ],
+  "tips": [
+    {
+      "text": "Cuando le pidas código a una IA, dile también qué NO quieres que haga.",
+      "explanation": "Un asistente de IA rellena los huecos de una petición vaga con suposiciones propias, y sin límites explícitos puede añadir dependencias, manejo de errores o funciones que no pediste y que complican el resultado. Ser explícito sobre lo que no quieres reduce las vueltas de ida y vuelta hasta llegar al código que realmente necesitas.",
+      "link": "https://www.anthropic.com/engineering/claude-code-best-practices",
+      "linkLabel": "Anthropic: buenas prácticas para dar instrucciones a un asistente de código"
+    },
+    {
+      "text": "Si usas un transpilador o un bundler, recuerda que el número de línea de un error puede no ser el de tu código original.",
+      "explanation": "Herramientas como TypeScript, Babel o un empaquetador transforman tu código antes de ejecutarlo, así que el número de línea de un error en la consola a veces apunta al archivo generado, no al que tú escribiste. Los mapas de fuente (source maps) existen justo para traducir ese número de vuelta a tu código original.",
+      "link": "https://developer.mozilla.org/en-US/docs/Glossary/Source_map",
+      "linkLabel": "MDN: qué es un mapa de fuente (source map)"
+    },
+    {
+      "text": "Antes de depender de una librería marcada como 'beta' o 'experimental', piénsatelo dos veces.",
+      "explanation": "El código marcado como experimental puede cambiar su comportamiento, o desaparecer, en la siguiente versión sin el mismo compromiso de estabilidad que da una versión 1.0, lo que puede obligarte a reescribir partes de tu proyecto sin aviso previo. Revisar el estado real de una librería en su propia documentación antes de adoptarla evita sorpresas más adelante.",
+      "link": "https://docs.npmjs.com/about-semantic-versioning",
+      "linkLabel": "npm Docs: qué es el versionado semántico"
+    },
+    {
+      "text": "Prueba tu página web también en el navegador que menos usas, no solo en el tuyo de siempre.",
+      "explanation": "Cada motor de navegador implementa las especificaciones web con pequeñas diferencias, y un estilo o una función de JavaScript que funciona perfectamente en el tuyo puede fallar en otro sin que te enteres hasta que alguien te lo reporte. Comprobar antes el soporte real de una función nueva evita ese tipo de sorpresas.",
+      "link": "https://caniuse.com/",
+      "linkLabel": "Can I Use: comprueba el soporte real de una función en cada navegador"
+    },
+    {
+      "text": "Cuando dos soluciones son igual de válidas, elige la más aburrida y predecible.",
+      "explanation": "El código 'aburrido' (el patrón ya conocido, la librería ya probada por miles de proyectos) es mucho más fácil de depurar a las tres de la madrugada que una solución ingeniosa pero poco común, porque tanto tú como el resto del equipo ya sabéis cómo se comporta. Esta idea se conoce como 'elegir tecnología aburrida' y la popularizó la ingeniera Dan McKinley en un ensayo muy citado.",
+      "link": "https://mcfunley.com/choose-boring-technology",
+      "linkLabel": "Dan McKinley: Choose Boring Technology"
+    }
+  ]
+}

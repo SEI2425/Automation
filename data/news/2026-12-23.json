@@ -1,0 +1,65 @@
+{
+  "date": "2026-12-23",
+  "items": [
+    {
+      "tag": "Impacto",
+      "title": "Una oleada de ciberataques con IA golpea a unas 80 agencias del gobierno de EEUU, incluido el Departamento de Justicia",
+      "url": "https://www.bleepingcomputer.com/news/security/us-justice-department-confirms-cyberattack-amid-ai-hacking-wave/",
+      "summary": "El 16 de diciembre, BleepingComputer confirmo que el Departamento de Justicia de EEUU sufrio una brecha en un sistema de alertas de emergencia ya en desuso, dentro de una oleada de ciberataques asistidos por IA que, segun Reuters, alcanzo a unas 80 agencias federales, entre ellas la NASA, el Departamento de Energia y la Oficina de Patentes. Los atacantes explotaron un fallo de un servidor web de Microsoft revelado el 9 de diciembre, y varios investigadores vincularon la actividad con ARTEX, un marco de pruebas de penetracion impulsado por IA usado para localizar servidores vulnerables."
+    },
+    {
+      "tag": "Impacto",
+      "title": "Google acepta pagar 1.000 millones de dolares a la FTC y dejara que colegios y familias desactiven la IA en su buscador",
+      "url": "https://www.k12dive.com/news/schools-and-parents-can-turn-off-ai-in-google-search-under-1b-settlement/886084/",
+      "summary": "Google llego el 16 de diciembre a un acuerdo de 1.000 millones de dolares con la Comision Federal de Comercio de EEUU, que le acusaba de activar por defecto su chatbot Gemini y las funciones de IA en Busqueda para menores de 13 anos sin avisar ni pedir permiso a sus familias. El acuerdo, pendiente de aprobacion judicial, obliga a Google a ofrecer una version de Busqueda sin IA a colegios y familias que la pidan, sin cobrarles mas por elegirla."
+    },
+    {
+      "tag": "Impacto",
+      "title": "Google y Anthropic frenan su trabajo con la startup Mercor tras un ciberataque que pudo afectar tambien a OpenAI",
+      "url": "https://techcrunch.com/2026/12/17/mercor-acknowledges-customers-paused-projects-after-security-incident/",
+      "summary": "Segun informo Forbes y confirmo despues TechCrunch el 17 de diciembre, Google y Anthropic pausaron su colaboracion con Mercor, una startup de etiquetado de datos valorada en 20.000 millones de dolares, despues de un ciberataque de finales de noviembre que podria haber expuesto tambien datos usados por OpenAI. El consejero delegado de Mercor asegura que el incidente quedo contenido en 24 horas, pero la empresa no ha detallado que datos se vieron comprometidos."
+    },
+    {
+      "tag": "Impacto",
+      "title": "Los democratas de la Camara de Representantes de EEUU presentan una 'declaracion de derechos' con un interruptor de apagado obligatorio para la IA",
+      "url": "https://rollcall.com/2026/12/16/jeffries-unveils-democrats-ai-bill-of-rights-framework",
+      "summary": "El lider democrata Hakeem Jeffries presento el 16 de diciembre un marco de diez puntos para futuras leyes de IA, que incluye el derecho a que los sistemas de IA puedan apagarse por completo y el derecho a pedir que una persona revise cualquier decision automatizada sobre empleo, vivienda, credito o salud. El documento no crea ninguna obligacion legal por si mismo, pero Jeffries anuncio que la Camara votara esta declaracion como resolucion en cuanto los democratas recuperen la mayoria en enero de 2027."
+    },
+    {
+      "tag": "Lanzamiento",
+      "title": "Google lanza Gemini Live 1 y Gemini Live Duplex 1, sus primeros modelos de voz que escuchan mientras hablan",
+      "url": "https://9to5google.com/2026/12/16/gemini-live-duplex-1/",
+      "summary": "Presentados el 16 de diciembre, Gemini Live Duplex 1 es el primer modelo de Google capaz de ver, escuchar y hablar al mismo tiempo sin turnos fijos de conversacion, mientras que Gemini Live 1 es la version pensada para produccion, con soporte para mas de 70 idiomas y 2.000 voces distintas. Ambos ya estan disponibles en Google AI Studio, y Live 1 se esta desplegando progresivamente en la app de Gemini."
+    },
+    {
+      "tag": "Curso",
+      "title": "freeCodeCamp: certificacion gratuita actualizada de JavaScript, algoritmos y estructuras de datos",
+      "url": "https://www.freecodecamp.org/learn/javascript-algorithms-and-data-structures-v9/",
+      "summary": "Esta version actualizada de la certificacion gratuita de freeCodeCamp ensena JavaScript desde variables y bucles hasta programacion orientada a objetos y algoritmos clasicos, con cientos de ejercicios evaluados automaticamente. Al completar los proyectos finales se obtiene una certificacion gratuita y verificable para anadir al portafolio."
+    },
+    {
+      "tag": "Curso",
+      "title": "Rails Guides: la documentacion oficial y gratuita para aprender el framework Ruby on Rails",
+      "url": "https://guides.rubyonrails.org/",
+      "summary": "Mantenidas por el propio equipo de Ruby on Rails, estas guias gratuitas explican desde como crear tu primera aplicacion hasta el enrutado, Active Record y las pruebas automatizadas, con ejemplos de codigo completos en cada capitulo. Es la referencia que cita la mayoria de tutoriales del framework, pensada para leerse en orden o consultarse por temas sueltos."
+    },
+    {
+      "tag": "Curso",
+      "title": "nand2tetris: el curso gratuito para construir un ordenador completo desde cero",
+      "url": "https://www.nand2tetris.org/",
+      "summary": "Este curso gratuito, creado por Noam Nisan y Shimon Schocken, te lleva paso a paso desde puertas logicas basicas hasta construir tu propia CPU, tu propio lenguaje y un sistema operativo minimo, todo simulado en software. No hace falta experiencia previa en electronica, y todo el material (videos, herramientas y proyectos) se puede seguir gratis sin registrarse."
+    },
+    {
+      "tag": "Interactivo",
+      "title": "Exercism: practica Haxe con ejercicios interactivos y mentoria gratuita",
+      "url": "https://exercism.org/tracks/haxe",
+      "summary": "Este recorrido gratuito de Exercism ofrece decenas de ejercicios del lenguaje multiplataforma Haxe, pensado para compilar a JavaScript, C++ o Java desde un unico codigo fuente, con correccion automatica de tu solucion nada mas enviarla. Como en el resto de la plataforma, tambien puedes pedir mentoria gratuita de programadores voluntarios que comentan tu codigo."
+    },
+    {
+      "tag": "Interactivo",
+      "title": "DeepLearning.AI: cursos cortos y gratuitos con cuadernos interactivos para programar con IA",
+      "url": "https://www.deeplearning.ai/short-courses/",
+      "summary": "Esta coleccion gratuita de cursos cortos, creada por Andrew Ng junto a empresas como OpenAI y Google, ensena a programar con modelos de IA (desde escribir mejores instrucciones hasta construir tus propios agentes) a traves de cuadernos de codigo interactivos que se ejecutan en el navegador. Cada curso dura entre una y dos horas y no exige experiencia previa en inteligencia artificial."
+    }
+  ]
+}

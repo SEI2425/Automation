@@ -989,6 +989,17 @@
       ],
       "correct": 1,
       "explanation": "En Python 3, el operador / siempre realiza una división real (float), incluso entre dos enteros; para obtener una división entera hay que usar // en su lugar."
+    },
+    {
+      "q": "¿Qué devuelve la expresión list(range(2, 10, 3))?",
+      "opts": [
+        "[2, 5, 8]",
+        "[2, 5, 8, 11]",
+        "[2, 3, 4, 5, 6, 7, 8, 9]",
+        "[3, 6, 9]"
+      ],
+      "correct": 0,
+      "explanation": "range(2, 10, 3) genera valores empezando en 2, sumando 3 cada vez y sin llegar a incluir 10: el resultado es 2, 5 y 8."
     }
   ],
   "javascript": [
@@ -1981,6 +1992,17 @@
       ],
       "correct": 1,
       "explanation": "Aunque NaN significa 'Not a Number' (no es un número), su tipo en JavaScript es 'number', una de las peculiaridades más citadas del lenguaje."
+    },
+    {
+      "q": "¿Qué devuelve typeof typeof 5?",
+      "opts": [
+        "\"string\"",
+        "\"number\"",
+        "\"undefined\"",
+        "Error"
+      ],
+      "correct": 0,
+      "explanation": "typeof 5 da la cadena \"number\"; aplicar typeof otra vez sobre ese resultado da \"string\", porque cualquier cadena de texto es de tipo string."
     }
   ],
   "typescript": [
@@ -2973,6 +2995,17 @@
       ],
       "correct": 0,
       "explanation": "readonly marca una propiedad para que solo pueda asignarse al crear el objeto (o en el constructor de una clase); cualquier reasignación posterior da un error de compilación."
+    },
+    {
+      "q": "¿Qué utilidad de tipos convierte todas las propiedades de un tipo en propiedades de solo lectura?",
+      "opts": [
+        "Readonly<T>",
+        "Partial<T>",
+        "Pick<T, K>",
+        "Record<K, T>"
+      ],
+      "correct": 0,
+      "explanation": "Readonly<T> genera un nuevo tipo donde cada propiedad de T se marca como readonly, impidiendo reasignarla después de crear el objeto."
     }
   ],
   "java": [
@@ -3965,6 +3998,17 @@
       ],
       "correct": 1,
       "explanation": "Declarar una clase como 'final' impide que cualquier otra clase pueda extenderla, al contrario que 'abstract', que obliga a extenderla."
+    },
+    {
+      "q": "¿Qué interfaz debe implementar una clase para poder recorrerse con un bucle for-each en Java?",
+      "opts": [
+        "Iterable",
+        "Comparable",
+        "Serializable",
+        "Cloneable"
+      ],
+      "correct": 0,
+      "explanation": "El bucle for-each se traduce internamente en el uso de un Iterator, por lo que solo funciona sobre objetos cuya clase implemente la interfaz Iterable."
     }
   ],
   "kotlin": [
@@ -4957,6 +5001,17 @@
       ],
       "correct": 0,
       "explanation": "firstOrNull devuelve el primer elemento que cumple la condición, o null si ninguno la cumple, en vez de lanzar una excepción como haría first()."
+    },
+    {
+      "q": "¿Qué hace falta para que otra clase pueda heredar de una clase de Kotlin?",
+      "opts": [
+        "Marcarla explícitamente con la palabra clave open",
+        "Nada, todas las clases son heredables por defecto",
+        "Marcarla con sealed",
+        "Marcarla con closed"
+      ],
+      "correct": 0,
+      "explanation": "A diferencia de Java, en Kotlin las clases son final por defecto: hay que marcarlas explícitamente con open para permitir que otra clase herede de ellas."
     }
   ],
   "sql": [
@@ -5949,6 +6004,17 @@
       ],
       "correct": 0,
       "explanation": "UNIQUE garantiza que no haya valores duplicados en esa columna entre distintas filas, aunque, a diferencia de una clave primaria, sí puede admitir un valor NULL según el motor."
+    },
+    {
+      "q": "¿Qué hace la cláusula OFFSET 10 combinada con LIMIT 5 en una consulta SQL?",
+      "opts": [
+        "Salta las primeras 10 filas del resultado y devuelve las siguientes 5",
+        "Devuelve las primeras 10 filas y descarta las últimas 5",
+        "Limita la consulta a 10 segundos de ejecución",
+        "Elimina las columnas 10 a 15 del resultado"
+      ],
+      "correct": 0,
+      "explanation": "OFFSET indica cuántas filas saltarse desde el principio del resultado antes de empezar a devolver filas, y LIMIT indica cuántas devolver a partir de ahí; juntas sirven para paginar resultados."
     }
   ],
   "git": [
@@ -6941,6 +7007,17 @@
       ],
       "correct": 1,
       "explanation": "'git diff' sin opciones compara el directorio de trabajo con el staging, mientras que 'git diff --staged' (o --cached) compara lo que ya está en staging con el último commit."
+    },
+    {
+      "q": "¿Qué hace el comando git commit --amend si no has añadido nada nuevo al área de staging?",
+      "opts": [
+        "Permite cambiar el mensaje del último commit sin modificar sus archivos",
+        "No hace nada en absoluto",
+        "Crea un commit vacío adicional",
+        "Elimina el último commit"
+      ],
+      "correct": 0,
+      "explanation": "git commit --amend reescribe el último commit; si no hay cambios nuevos en el staging, el único efecto es poder editar el mensaje del commit en el editor que se abre."
     }
   ],
   "htmlcss": [
@@ -7933,6 +8010,17 @@
       ],
       "correct": 0,
       "explanation": "object-fit: cover escala la imagen para cubrir todo el espacio del contenedor recortando los bordes sobrantes, sin deformarla, a diferencia de 'fill', que sí la deforma."
+    },
+    {
+      "q": "¿Qué valor de la propiedad CSS display elimina un elemento del flujo del documento sin dejar ningún espacio en su lugar?",
+      "opts": [
+        "none",
+        "hidden",
+        "invisible",
+        "collapse"
+      ],
+      "correct": 0,
+      "explanation": "display: none saca al elemento por completo del renderizado y del flujo de la página, como si no existiera, a diferencia de visibility: hidden, que lo oculta pero conserva el espacio que ocupaba."
     }
   ],
   "bash": [
@@ -8925,6 +9013,17 @@
       ],
       "correct": 1,
       "explanation": "chmod +x añade el permiso de ejecución al archivo, necesario para poder ejecutarlo directamente como ./script.sh."
+    },
+    {
+      "q": "¿Qué hace el comando chmod +x script.sh?",
+      "opts": [
+        "Añade permiso de ejecución al archivo para poder lanzarlo directamente",
+        "Cambia el propietario del archivo",
+        "Comprime el archivo",
+        "Lo convierte en un enlace simbólico"
+      ],
+      "correct": 0,
+      "explanation": "El flag +x de chmod añade el permiso de ejecución al archivo, lo que permite ejecutarlo directamente como ./script.sh en lugar de tener que pasarlo como argumento al intérprete."
     }
   ],
   "ia": [
@@ -9906,6 +10005,17 @@
       ],
       "correct": 0,
       "explanation": "Una alucinación ocurre cuando el modelo genera texto con apariencia de verdad (datos, citas, hechos) que en realidad no es correcto, un problema conocido de los modelos de lenguaje actuales."
+    },
+    {
+      "q": "¿Qué describe el término fine-tuning aplicado a un modelo de lenguaje?",
+      "opts": [
+        "Continuar entrenando un modelo ya preentrenado con datos más específicos para especializarlo en una tarea",
+        "Reducir el tamaño del modelo eliminando parámetros al azar",
+        "Traducir las respuestas del modelo a otro idioma",
+        "Aumentar la ventana de contexto del modelo sin reentrenarlo"
+      ],
+      "correct": 0,
+      "explanation": "El fine-tuning parte de un modelo ya entrenado de forma general y continúa su entrenamiento con un conjunto de datos más reducido y específico, para adaptarlo a una tarea concreta sin empezar desde cero."
     }
   ]
 }
