@@ -1000,6 +1000,17 @@
       ],
       "correct": 0,
       "explanation": "range(2, 10, 3) genera valores empezando en 2, sumando 3 cada vez y sin llegar a incluir 10: el resultado es 2, 5 y 8."
+    },
+    {
+      "q": "¿Qué devuelve `list(zip([1,2,3], ['a','b']))`?",
+      "opts": [
+        "[(1, 'a'), (2, 'b')]",
+        "[(1, 'a'), (2, 'b'), (3, None)]",
+        "[1, 2, 'a', 'b']",
+        "Error porque las listas tienen distinta longitud"
+      ],
+      "correct": 0,
+      "explanation": "zip() se detiene en cuanto el iterable más corto se agota, por lo que el elemento 3 de la primera lista se descarta sin generar ningún error."
     }
   ],
   "javascript": [
@@ -2003,6 +2014,17 @@
       ],
       "correct": 0,
       "explanation": "typeof 5 da la cadena \"number\"; aplicar typeof otra vez sobre ese resultado da \"string\", porque cualquier cadena de texto es de tipo string."
+    },
+    {
+      "q": "¿Qué devuelve `typeof typeof 1`?",
+      "opts": [
+        "'string'",
+        "'number'",
+        "'object'",
+        "undefined"
+      ],
+      "correct": 0,
+      "explanation": "typeof 1 da 'number' (una cadena de texto), y typeof aplicado sobre esa cadena da a su vez 'string'."
     }
   ],
   "typescript": [
@@ -3006,6 +3028,17 @@
       ],
       "correct": 0,
       "explanation": "Readonly<T> genera un nuevo tipo donde cada propiedad de T se marca como readonly, impidiendo reasignarla después de crear el objeto."
+    },
+    {
+      "q": "¿Qué tipo tiene `x` después de `let x = 5 as const;`?",
+      "opts": [
+        "El tipo literal 5, no number",
+        "number",
+        "any",
+        "Error de compilación"
+      ],
+      "correct": 0,
+      "explanation": "'as const' fija el tipo al valor literal exacto (5) en lugar de ampliarlo al tipo general number."
     }
   ],
   "java": [
@@ -4009,6 +4042,17 @@
       ],
       "correct": 0,
       "explanation": "El bucle for-each se traduce internamente en el uso de un Iterator, por lo que solo funciona sobre objetos cuya clase implemente la interfaz Iterable."
+    },
+    {
+      "q": "¿Qué imprime `System.out.println(10 / 3);`?",
+      "opts": [
+        "3",
+        "3.33",
+        "3.3333333333333335",
+        "Error de compilación"
+      ],
+      "correct": 0,
+      "explanation": "Al dividir dos enteros (int) en Java, el resultado es una división entera que trunca la parte decimal, dando 3."
     }
   ],
   "kotlin": [
@@ -5012,6 +5056,17 @@
       ],
       "correct": 0,
       "explanation": "A diferencia de Java, en Kotlin las clases son final por defecto: hay que marcarlas explícitamente con open para permitir que otra clase herede de ellas."
+    },
+    {
+      "q": "¿Qué imprime `println(listOf(1,2,3).sum())`?",
+      "opts": [
+        "6",
+        "3",
+        "[1, 2, 3]",
+        "Error de compilación"
+      ],
+      "correct": 0,
+      "explanation": "sum() de la librería estándar de Kotlin suma todos los elementos numéricos de la lista: 1+2+3=6."
     }
   ],
   "sql": [
@@ -6015,6 +6070,17 @@
       ],
       "correct": 0,
       "explanation": "OFFSET indica cuántas filas saltarse desde el principio del resultado antes de empezar a devolver filas, y LIMIT indica cuántas devolver a partir de ahí; juntas sirven para paginar resultados."
+    },
+    {
+      "q": "¿Qué devuelve `SELECT COUNT(DISTINCT city) FROM customers;`?",
+      "opts": [
+        "El número de ciudades distintas entre los clientes",
+        "El número total de clientes",
+        "La ciudad más repetida",
+        "Todas las ciudades sin duplicados"
+      ],
+      "correct": 0,
+      "explanation": "COUNT(DISTINCT columna) cuenta cuántos valores únicos distintos hay en esa columna, ignorando los duplicados y sin listarlos."
     }
   ],
   "git": [
@@ -7018,6 +7084,17 @@
       ],
       "correct": 0,
       "explanation": "git commit --amend reescribe el último commit; si no hay cambios nuevos en el staging, el único efecto es poder editar el mensaje del commit en el editor que se abre."
+    },
+    {
+      "q": "¿Qué hace `git restore --staged archivo.txt`?",
+      "opts": [
+        "Saca el archivo del área de preparación sin descartar sus cambios en el directorio de trabajo",
+        "Borra el archivo por completo",
+        "Deshace todos los commits que incluyeron ese archivo",
+        "Crea una copia de seguridad del archivo"
+      ],
+      "correct": 0,
+      "explanation": "git restore --staged quita el archivo del índice (staging), pero conserva sus modificaciones en el directorio de trabajo, a diferencia de un checkout que sí las descartaría."
     }
   ],
   "htmlcss": [
@@ -8021,6 +8098,17 @@
       ],
       "correct": 0,
       "explanation": "display: none saca al elemento por completo del renderizado y del flujo de la página, como si no existiera, a diferencia de visibility: hidden, que lo oculta pero conserva el espacio que ocupaba."
+    },
+    {
+      "q": "¿Qué hace la propiedad CSS `visibility: hidden` que `display: none` no hace?",
+      "opts": [
+        "Sigue ocupando espacio en el diseño de la página",
+        "Oculta el elemento sin dejar hueco",
+        "Elimina el elemento del DOM",
+        "Hace el elemento clicable igualmente"
+      ],
+      "correct": 0,
+      "explanation": "visibility: hidden oculta visualmente el elemento pero sigue reservando su espacio en el layout, mientras que display: none lo saca por completo del flujo de la página."
     }
   ],
   "bash": [
@@ -9024,6 +9112,17 @@
       ],
       "correct": 0,
       "explanation": "El flag +x de chmod añade el permiso de ejecución al archivo, lo que permite ejecutarlo directamente como ./script.sh en lugar de tener que pasarlo como argumento al intérprete."
+    },
+    {
+      "q": "¿Qué hace el comando `touch archivo.txt` si ese archivo ya existe?",
+      "opts": [
+        "Actualiza su fecha de modificación sin tocar su contenido",
+        "Borra su contenido dejándolo vacío",
+        "Da un error porque ya existe",
+        "Crea una copia numerada"
+      ],
+      "correct": 0,
+      "explanation": "touch actualiza la marca de tiempo de acceso y modificación de un archivo existente sin alterar su contenido; solo si el archivo no existe lo crea vacío."
     }
   ],
   "ia": [
@@ -10016,6 +10115,17 @@
       ],
       "correct": 0,
       "explanation": "El fine-tuning parte de un modelo ya entrenado de forma general y continúa su entrenamiento con un conjunto de datos más reducido y específico, para adaptarlo a una tarea concreta sin empezar desde cero."
+    },
+    {
+      "q": "¿Qué describe mejor el término 'fine-tuning' en un modelo de IA?",
+      "opts": [
+        "Continuar entrenando un modelo ya preentrenado con datos específicos para especializarlo",
+        "Reducir el tamaño de un modelo eliminando parámetros",
+        "Ejecutar un modelo más rápido en la misma GPU",
+        "Traducir las respuestas del modelo a otro idioma"
+      ],
+      "correct": 0,
+      "explanation": "El fine-tuning parte de un modelo ya entrenado de forma general y continúa su entrenamiento con un conjunto de datos más pequeño y específico para adaptarlo a una tarea concreta."
     }
   ]
 }

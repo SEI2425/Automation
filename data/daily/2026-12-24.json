@@ -1,0 +1,87 @@
+{
+  "date": "2026-12-24",
+  "questions": [
+    {
+      "type": "identify",
+      "lang": "Python",
+      "question": "¿Qué imprime este código?",
+      "code": "matrix = [[1, 2], [3, 4], [5, 6]]\ntotal = sum(sum(row) for row in matrix)\nprint(total)",
+      "options": ["21", "6", "3", "Error de sintaxis"],
+      "correct": 0,
+      "hint": "sum() anidado suma primero cada fila (3, 7, 11) y luego el resultado total.",
+      "explanation": "sum(row) da 3, 7 y 11 para cada fila; sum() exterior suma esos tres totales: 3+7+11=21."
+    },
+    {
+      "type": "complete",
+      "lang": "JavaScript",
+      "question": "¿Qué método falta para ordenar numéricamente una copia del array, sin modificar el original?",
+      "code": "const arr = [5, 1, 4, 2, 3];\nconst sorted = [...arr].____((a, b) => a - b);\nconsole.log(arr);    // [5, 1, 4, 2, 3]\nconsole.log(sorted); // [1, 2, 3, 4, 5]",
+      "options": ["sort", "toSorted", "reverse", "filter"],
+      "correct": 0,
+      "hint": "Necesitas ordenar numéricamente (no alfabéticamente) una copia del array, dejando el original intacto.",
+      "explanation": "sort() ordena in place, pero como se aplica sobre una copia creada con el operador spread [...arr], el array original arr queda sin tocar."
+    },
+    {
+      "type": "identify",
+      "lang": "Java",
+      "question": "¿Qué imprime este código?",
+      "code": "String s = \"Hola\";\ns.concat(\" Mundo\");\nSystem.out.println(s);",
+      "options": ["Hola", "Hola Mundo", "Error de compilación", "null"],
+      "correct": 0,
+      "hint": "Los Strings de Java son inmutables; concat() no modifica el String original, solo devuelve uno nuevo.",
+      "explanation": "concat() devuelve una cadena nueva en lugar de modificar s, y como el resultado no se guarda en ninguna variable, se descarta y s sigue valiendo \"Hola\"."
+    },
+    {
+      "type": "complete",
+      "lang": "SQL",
+      "question": "¿Qué falta para seleccionar los productos con un precio entre 10 y 50?",
+      "code": "SELECT name FROM products\nWHERE price BETWEEN 10 ____ 50;",
+      "options": ["AND", "OR", "&&", "TO"],
+      "correct": 0,
+      "hint": "BETWEEN necesita dos límites unidos por una palabra clave concreta.",
+      "explanation": "BETWEEN en SQL siempre se combina con AND para indicar el límite inferior y superior del rango, nunca con OR."
+    },
+    {
+      "type": "identify",
+      "lang": "Bash",
+      "question": "¿Qué imprime este comando?",
+      "code": "files=(*.txt)\necho \"${#files[@]}\"",
+      "options": ["El número de archivos .txt en el directorio actual", "El contenido de todos los archivos .txt", "El nombre del primer archivo .txt", "Error de sintaxis"],
+      "correct": 0,
+      "hint": "${#array[@]} da el número de elementos de un array, no su contenido.",
+      "explanation": "files=(*.txt) crea un array con cada archivo que coincide con ese patrón, y ${#files[@]} devuelve cuántos elementos tiene ese array, es decir, cuántos archivos .txt hay."
+    }
+  ],
+  "tips": [
+    {
+      "text": "Usa plantillas ya hechas de .gitignore en vez de escribirlo a mano para cada proyecto nuevo.",
+      "explanation": "Cada lenguaje y framework genera sus propios archivos temporales y de compilación, y es fácil olvidar alguno; una plantilla ya probada por miles de proyectos cubre casos que tú no habrías pensado, y evita subir sin querer carpetas pesadas o archivos sensibles.",
+      "link": "https://github.com/github/gitignore",
+      "linkLabel": "GitHub: plantillas oficiales de .gitignore por lenguaje"
+    },
+    {
+      "text": "No compares dos números de coma flotante con el operador de igualdad exacta: comprueba si su diferencia es menor que un margen pequeño.",
+      "explanation": "Debido a cómo se almacenan los decimales en binario, dos cálculos que deberían dar el mismo resultado matemático a veces difieren en el último dígito, así que una comparación exacta puede fallar aunque el resultado sea correcto a efectos prácticos.",
+      "link": "https://floating-point-gui.de/",
+      "linkLabel": "floating-point-gui.de: guía sobre la aritmética de coma flotante"
+    },
+    {
+      "text": "Antes de pedir ayuda sobre un error, copia el mensaje de error completo tal cual, no lo resumas con tus propias palabras.",
+      "explanation": "Un resumen puede omitir justo el detalle (un número de línea, un nombre de variable, un código de error) que permite identificar la causa real; el texto exacto es mucho más fácil de buscar y de comparar con casos ya resueltos por otras personas.",
+      "link": "https://stackoverflow.com/help/how-to-ask",
+      "linkLabel": "Stack Overflow: cómo hacer una buena pregunta"
+    },
+    {
+      "text": "Guarda tu trabajo en progreso con commits pequeños y frecuentes, no en uno único gigante al final del día.",
+      "explanation": "Un commit pequeño es más fácil de revisar y de revertir si algo sale mal; además, si necesitas usar 'git bisect' para encontrar un bug, un historial de commits grandes hace mucho más difícil aislar qué cambio concreto lo introdujo.",
+      "link": "https://sethrobertson.github.io/GitBestPractices/",
+      "linkLabel": "Git Best Practices de Seth Robertson"
+    },
+    {
+      "text": "Al escribir el README de un proyecto, incluye siempre los comandos exactos para instalarlo y ejecutarlo, no solo una descripción de lo que hace.",
+      "explanation": "Alguien que llega nuevo a tu proyecto, incluido tu propio yo dentro de unos meses, pierde mucho tiempo si tiene que adivinar cómo arrancarlo; un bloque de comandos copiables al principio del README ahorra esa fricción desde el primer minuto.",
+      "link": "https://www.makeareadme.com/",
+      "linkLabel": "Make a README: guía para escribir un buen README"
+    }
+  ]
+}

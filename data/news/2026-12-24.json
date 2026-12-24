@@ -1,0 +1,65 @@
+{
+  "date": "2026-12-24",
+  "items": [
+    {
+      "tag": "Impacto",
+      "title": "Cuatro estados de EEUU demandan a nueve empresas de IA para exigir más medidas de seguridad antes de lanzar modelos de alto riesgo",
+      "url": "https://abc7news.com/story/ai-companies-sued-4-states-seeking-more-safety-measures-before-high-risk-technology-is-released/20168642/",
+      "summary": "Rhode Island, Kentucky, New Hampshire y Nuevo México presentaron el 16 de diciembre una demanda federal contra OpenAI, Meta, Anthropic, Google, SpaceX y varias empresas chinas de IA, pidiendo una orden judicial que las obligue a someter sus modelos a evaluadores independientes y a dedicar al menos el 10% de su cómputo a investigación de seguridad. Los fiscales generales insisten en que la demanda no busca ninguna indemnización económica ni frenar la IA en general, solo imponer salvaguardas a los modelos que consideran de mayor riesgo."
+    },
+    {
+      "tag": "Impacto",
+      "title": "El responsable de interpretabilidad de Google DeepMind dimite advirtiendo de un posible 'Chernóbil de la IA'",
+      "url": "https://thenextweb.com/news/neel-nanda-deepmind-resigns-ai-chernobyl-metr",
+      "summary": "Neel Nanda, que lideraba el equipo de interpretabilidad mecanicista de Google DeepMind, anunció a mediados de diciembre su salida de la empresa para incorporarse en enero al grupo independiente METR, dedicado a evaluar los riesgos de los modelos de frontera. Nanda declaró que 'la IA va demasiado rápido' y que una de las principales salvaguardas frente a un fallo grave podría durar solo entre tres y doce meses más, por lo que pidió a los gobiernos forzar un ritmo más pausado en el desarrollo de estos modelos."
+    },
+    {
+      "tag": "Impacto",
+      "title": "El regulador de competencia británico obliga a Meta a mantener agentes de IA rivales en WhatsApp",
+      "url": "https://thenextweb.com/news/cma-orders-meta-whatsapp-rival-ai-agents-interim-measures",
+      "summary": "La CMA británica impuso el 14 de diciembre una medida cautelar que obliga a Meta a seguir dejando operar en WhatsApp a asistentes de IA de terceros con las mismas condiciones que tenía antes de abrir su investigación, mientras decide si la empresa abusó de su posición dominante al dificultar el acceso de esos rivales mientras promocionaba su propio asistente, Muse. La orden es temporal y no implica todavía que Meta haya incumplido la ley de competencia."
+    },
+    {
+      "tag": "Impacto",
+      "title": "Un informe del SEPE halla que la contratación cae un 5,47% en las ocupaciones más expuestas a la IA en España",
+      "url": "https://ecosistemastartup.com/sepe-la-ia-ya-cambia-la-contratacion-en-espana/",
+      "summary": "El Observatorio de las Ocupaciones del SEPE publicó el 17 de diciembre un informe que compara la contratación de 2025 en las profesiones más expuestas a la inteligencia artificial, que cayó un 5,47%, frente a una subida del 1,24% en el total de contrataciones del país. El propio informe advierte de que esas cifras son descriptivas y no permiten atribuir el descenso directamente a la IA, aunque señala que el recorte fue mayor entre las mujeres (-7,33%) que entre los hombres (-3,28%)."
+    },
+    {
+      "tag": "Lanzamiento",
+      "title": "Anthropic lanza Claude Opus 5.6 y Claude Sonnet 5.6, centrados en programación y análisis",
+      "url": "https://www.constellationr.com/insights/news/anthropic-launches-claude-opus-56-claude-sonnet-56",
+      "summary": "Presentados el 21 de diciembre, Opus 5.6 y Sonnet 5.6 mantienen el mismo precio por token que sus predecesores y ya están disponibles en Amazon Web Services, Google Cloud y Microsoft Foundry, con Sonnet 5.6 como modelo por defecto del plan gratuito de Claude. Anthropic añadió además salvaguardas más estrictas para peticiones sobre investigación de preentrenamiento de IA, que Opus 5.6 redirige automáticamente a la versión anterior, Opus 5.5."
+    },
+    {
+      "tag": "Interactivo",
+      "title": "Exercism: practica C# con ejercicios interactivos y mentoría gratuita",
+      "url": "https://exercism.org/tracks/csharp",
+      "summary": "Este recorrido gratuito de Exercism ofrece más de 150 ejercicios del lenguaje C#, muy usado en aplicaciones de Microsoft y en el desarrollo de videojuegos con Unity, con corrección automática de tu código nada más enviarlo. Como en el resto de la plataforma, también puedes pedir mentoría gratuita de programadores voluntarios que comentan tu solución."
+    },
+    {
+      "tag": "Curso",
+      "title": "Codecademy: Learn C#, el curso gratuito para dar tus primeros pasos en el lenguaje",
+      "url": "https://www.codecademy.com/learn/learn-c-sharp",
+      "summary": "Este curso gratuito de Codecademy enseña los fundamentos de C# (tipos de datos, estructuras de control, arrays y métodos básicos) con lecciones cortas y ejercicios de código que se corrigen al instante en el navegador. Está pensado como primer contacto con el lenguaje que usa Microsoft en .NET y Unity, sin necesidad de instalar nada."
+    },
+    {
+      "tag": "Curso",
+      "title": "MDN: Debugging HTML, el módulo gratuito para encontrar y corregir errores en tu código",
+      "url": "https://developer.mozilla.org/en-US/docs/Learn/HTML/Introduction_to_HTML/Debugging_HTML",
+      "summary": "Este módulo gratuito de la documentación de Mozilla explica cómo usar el inspector del navegador para revisar tu HTML y cómo reconocer los tipos de error más comunes, además de presentar el validador oficial de HTML para detectarlos automáticamente. Incluye ejemplos prácticos pensados para quien ya conoce la sintaxis básica de HTML."
+    },
+    {
+      "tag": "Interactivo",
+      "title": "W3Schools: tutorial interactivo de Python con editor en el navegador",
+      "url": "https://www.w3schools.com/python/default.asp",
+      "summary": "Este tutorial gratuito cubre los fundamentos de Python (variables, listas, bucles, funciones) con un editor 'Try it Yourself' en cada página para escribir y ejecutar código real sin instalar nada. Cada capítulo incluye ejercicios cortos y un cuestionario de autoevaluación, con un examen de certificación opcional de pago al terminar."
+    },
+    {
+      "tag": "Curso",
+      "title": "Learn X in Y Minutes: aprende la sintaxis básica de decenas de lenguajes en una sola página",
+      "url": "https://learnxinyminutes.com/",
+      "summary": "Este sitio gratuito resume la sintaxis esencial de más de 50 lenguajes de programación en una única página comentada por lenguaje, pensada para repasar rápido o dar el primer vistazo a un lenguaje nuevo sin leer un curso entero. No incluye un editor para ejecutar el código, pero cada ejemplo es un programa real comentado línea por línea."
+    }
+  ]
+}
