@@ -1,0 +1,112 @@
+{
+  "date": "2026-12-25",
+  "questions": [
+    {
+      "type": "identify",
+      "lang": "Python",
+      "question": "¿Qué imprime este código?",
+      "code": "x = {1, 2, 3}\ny = {2, 3, 4}\nprint(x ^ y)",
+      "options": [
+        "{1, 4}",
+        "{2, 3}",
+        "{1, 2, 3, 4}",
+        "Error de sintaxis"
+      ],
+      "correct": 0,
+      "hint": "El operador ^ entre conjuntos no es lo mismo que en números; aquí calcula la diferencia simétrica.",
+      "explanation": "El operador ^ entre sets es la diferencia simétrica: devuelve los elementos que están en uno de los dos conjuntos pero no en ambos. Aquí da {1, 4}, ya que 2 y 3 están en los dos."
+    },
+    {
+      "type": "complete",
+      "lang": "TypeScript",
+      "question": "¿Qué operador falta para que Clave sea la unión de los nombres de las propiedades de Punto (\"x\" | \"y\")?",
+      "code": "type Punto = { x: number; y: number };\ntype Clave = ____<Punto>;\nconst c: Clave = \"x\";",
+      "options": [
+        "keyof",
+        "typeof",
+        "infer",
+        "in"
+      ],
+      "correct": 0,
+      "hint": "Hay un operador que convierte los nombres de las propiedades de un tipo en un tipo unión de literales de texto.",
+      "explanation": "keyof Punto produce el tipo unión \"x\" | \"y\", formado por los nombres de las propiedades de Punto, a diferencia de typeof, que obtiene el tipo de un valor ya existente."
+    },
+    {
+      "type": "identify",
+      "lang": "Java",
+      "question": "¿Qué imprime este código?",
+      "code": "List<String> list = new ArrayList<>(List.of(\"a\", \"b\", \"c\"));\nIterator<String> it = list.iterator();\nwhile (it.hasNext()) {\n    String s = it.next();\n    if (s.equals(\"b\")) {\n        it.remove();\n    }\n}\nSystem.out.println(list);",
+      "options": [
+        "[a, c]",
+        "[a, b, c]",
+        "ConcurrentModificationException",
+        "[a, b]"
+      ],
+      "correct": 0,
+      "hint": "Iterator.remove() elimina de forma segura el último elemento devuelto por next(), sin lanzar la excepción que causaría modificar la lista directamente durante el bucle.",
+      "explanation": "Iterator.remove() es la única forma segura de eliminar un elemento mientras se recorre una colección con un iterador; a diferencia de list.remove() directo durante un for-each, esto no lanza ConcurrentModificationException. El resultado es [a, c]."
+    },
+    {
+      "type": "complete",
+      "lang": "HTML/CSS",
+      "question": "¿Qué valor falta en flex para que ambos hijos ocupen el mismo ancho disponible?",
+      "code": "<style>\n  .card { display: flex; }\n  .card > * { flex: ____; }\n</style>\n<div class=\"card\">\n  <div>A</div>\n  <div>B</div>\n</div>",
+      "options": [
+        "1",
+        "0",
+        "auto",
+        "none"
+      ],
+      "correct": 0,
+      "hint": "El valor abreviado flex: 1 reparte el espacio sobrante entre todos los elementos por igual.",
+      "explanation": "flex: 1 es un atajo que equivale a flex-grow: 1; flex-shrink: 1; flex-basis: 0%, lo que hace que cada hijo crezca por igual repartiendo todo el espacio disponible del contenedor flex."
+    },
+    {
+      "type": "complete",
+      "lang": "SQL",
+      "question": "¿Qué falta para agrupar el total gastado por cada cliente en los últimos 30 días?",
+      "code": "WITH recent_orders AS (\n  SELECT customer_id, amount\n  FROM orders\n  WHERE order_date >= CURRENT_DATE - INTERVAL '30 days'\n)\nSELECT customer_id, SUM(amount) AS total\nFROM recent_orders\n____ customer_id;",
+      "options": [
+        "GROUP BY",
+        "ORDER BY",
+        "PARTITION BY",
+        "HAVING"
+      ],
+      "correct": 0,
+      "hint": "Necesitas agrupar las filas antes de que SUM() pueda calcular un total por cliente.",
+      "explanation": "GROUP BY agrupa las filas de la CTE recent_orders por customer_id, permitiendo que SUM(amount) calcule el total gastado por cada cliente de forma independiente."
+    }
+  ],
+  "tips": [
+    {
+      "text": "Comprueba response.ok (o el código de estado) después de un fetch, no solo si la petición se completó sin lanzar una excepción.",
+      "explanation": "fetch() en JavaScript solo lanza un error si la red falla por completo, pero no cuando el servidor responde con un código 404 o 500: esa respuesta se trata como 'exitosa' aunque el servidor haya fallado. Revisar response.ok o response.status antes de usar los datos evita procesar una respuesta de error como si fuera válida.",
+      "link": "https://developer.mozilla.org/en-US/docs/Web/API/Fetch_API/Using_Fetch",
+      "linkLabel": "MDN: usando la API fetch"
+    },
+    {
+      "text": "Usa console.table() para inspeccionar un array de objetos durante la depuración, en lugar de varios console.log seguidos.",
+      "explanation": "Cuando depuras una lista de objetos con la misma forma, console.log los muestra como texto anidado difícil de comparar de un vistazo. console.table() los organiza automáticamente en una tabla con una columna por propiedad, lo que hace mucho más fácil detectar el valor que falla.",
+      "link": "https://developer.mozilla.org/en-US/docs/Web/API/console/table",
+      "linkLabel": "MDN: console.table()"
+    },
+    {
+      "text": "Añade un archivo .env.example (sin valores reales) a tu repositorio para documentar qué variables de entorno necesita tu proyecto.",
+      "explanation": "Sin ese archivo, cualquiera que clone tu proyecto tiene que adivinar o buscar en el código qué variables de entorno hace falta definir antes de poder ejecutarlo. Un .env.example con los nombres de las variables, pero sin sus valores secretos, documenta esa configuración sin arriesgar ninguna clave real.",
+      "link": "https://12factor.net/config",
+      "linkLabel": "The Twelve-Factor App: configuración"
+    },
+    {
+      "text": "Usa 'git commit --fixup' junto a 'git rebase -i --autosquash' para corregir un commit anterior sin reescribir el historial a mano.",
+      "explanation": "Cuando encuentras un error en un commit que ya no es el último, mezclar la corrección en el commit equivocado a mano es lento y propenso a errores. --fixup marca automáticamente a qué commit pertenece la corrección, y --autosquash la coloca en el sitio correcto al hacer el rebase, sin que tengas que mover nada manualmente.",
+      "link": "https://git-scm.com/docs/git-commit",
+      "linkLabel": "Git SCM: documentación de git commit (--fixup)"
+    },
+    {
+      "text": "Usa etiquetas semánticas de HTML como header, nav, main y footer en lugar de construir toda la página solo con div.",
+      "explanation": "Un lector de pantalla usa esas etiquetas para ofrecer atajos de navegación por secciones, como 'ir al contenido principal' o 'ir al menú', algo que no puede hacer si toda la página es una sola sopa de div sin significado. Además, estas etiquetas no cambian cómo se ve la página, así que adoptarlas no cuesta nada visualmente.",
+      "link": "https://developer.mozilla.org/en-US/docs/Web/HTML/Reference/Elements/nav",
+      "linkLabel": "MDN: elementos semánticos de HTML"
+    }
+  ]
+}

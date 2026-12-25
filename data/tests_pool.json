@@ -1011,6 +1011,17 @@
       ],
       "correct": 0,
       "explanation": "zip() se detiene en cuanto el iterable más corto se agota, por lo que el elemento 3 de la primera lista se descarta sin generar ningún error."
+    },
+    {
+      "q": "¿Qué devuelve `sorted([3, 1, 2], key=lambda x: -x)` en Python?",
+      "opts": [
+        "[3, 2, 1]",
+        "[1, 2, 3]",
+        "[-3, -2, -1]",
+        "Error de sintaxis"
+      ],
+      "correct": 0,
+      "explanation": "sorted() con key=lambda x: -x ordena según el negativo de cada valor, lo que invierte el orden ascendente normal y da como resultado la lista de mayor a menor: [3, 2, 1]."
     }
   ],
   "javascript": [
@@ -2025,6 +2036,17 @@
       ],
       "correct": 0,
       "explanation": "typeof 1 da 'number' (una cadena de texto), y typeof aplicado sobre esa cadena da a su vez 'string'."
+    },
+    {
+      "q": "¿Qué devuelve `[NaN].includes(NaN)`, a diferencia de `[NaN].indexOf(NaN)`?",
+      "opts": [
+        "includes devuelve true e indexOf devuelve -1",
+        "ambos devuelven true",
+        "ambos devuelven false",
+        "includes lanza un error"
+      ],
+      "correct": 0,
+      "explanation": "indexOf compara con el operador === estricto, bajo el cual NaN nunca es igual a sí mismo, así que siempre devuelve -1 al buscar NaN; includes usa una comparación distinta (SameValueZero) que sí considera NaN igual a NaN, por lo que devuelve true."
     }
   ],
   "typescript": [
@@ -3039,6 +3061,17 @@
       ],
       "correct": 0,
       "explanation": "'as const' fija el tipo al valor literal exacto (5) en lugar de ampliarlo al tipo general number."
+    },
+    {
+      "q": "¿Qué ocurre al compilar y ejecutar esto?\n\nfunction suma(a: number, b: number = 10): number {\n  return a + b;\n}\nconsole.log(suma(5));",
+      "opts": [
+        "Compila sin error e imprime 15",
+        "Error de compilación porque falta el segundo argumento",
+        "Imprime NaN",
+        "Imprime undefined"
+      ],
+      "correct": 0,
+      "explanation": "b tiene un valor por defecto (10), por lo que es válido llamar a la función pasando solo el primer argumento; suma(5) calcula 5 + 10 = 15."
     }
   ],
   "java": [
@@ -4053,6 +4086,17 @@
       ],
       "correct": 0,
       "explanation": "Al dividir dos enteros (int) en Java, el resultado es una división entera que trunca la parte decimal, dando 3."
+    },
+    {
+      "q": "¿Qué imprime este código?\n\nString a = \"hello\";\nString b = \"hello\";\nSystem.out.println(a == b);",
+      "opts": [
+        "true",
+        "false",
+        "Error de compilación",
+        "NullPointerException"
+      ],
+      "correct": 0,
+      "explanation": "Java reutiliza las cadenas literales idénticas a través del 'string pool', así que a y b apuntan al mismo objeto en memoria y == (que compara referencias) da true; esto no ocurriría si se crearan con 'new String(\"hello\")'."
     }
   ],
   "kotlin": [
@@ -5067,6 +5111,17 @@
       ],
       "correct": 0,
       "explanation": "sum() de la librería estándar de Kotlin suma todos los elementos numéricos de la lista: 1+2+3=6."
+    },
+    {
+      "q": "¿Qué imprime este código?\n\nval lista = listOf(1, 2, 3, 4, 5)\nval (pares, impares) = lista.partition { it % 2 == 0 }\nprintln(pares)",
+      "opts": [
+        "[2, 4]",
+        "[1, 3, 5]",
+        "[1, 2, 3, 4, 5]",
+        "Error de compilación"
+      ],
+      "correct": 0,
+      "explanation": "partition() divide la lista en dos según la condición: el primer componente del Pair devuelto contiene los elementos que la cumplen (los pares: 2 y 4), y el segundo los que no."
     }
   ],
   "sql": [
@@ -6081,6 +6136,17 @@
       ],
       "correct": 0,
       "explanation": "COUNT(DISTINCT columna) cuenta cuántos valores únicos distintos hay en esa columna, ignorando los duplicados y sin listarlos."
+    },
+    {
+      "q": "¿Qué devuelve `SELECT COALESCE(NULL, NULL, 'default', 'otro');`?",
+      "opts": [
+        "'default'",
+        "NULL",
+        "'otro'",
+        "Error de sintaxis"
+      ],
+      "correct": 0,
+      "explanation": "COALESCE devuelve el primer argumento que no es NULL de la lista; como los dos primeros son NULL, devuelve el tercero, 'default'."
     }
   ],
   "git": [
@@ -7095,6 +7161,17 @@
       ],
       "correct": 0,
       "explanation": "git restore --staged quita el archivo del índice (staging), pero conserva sus modificaciones en el directorio de trabajo, a diferencia de un checkout que sí las descartaría."
+    },
+    {
+      "q": "¿Qué hace el comando `git restore .`?",
+      "opts": [
+        "Descarta los cambios no confirmados en todos los archivos del directorio actual, volviendo a la última versión confirmada",
+        "Elimina todos los archivos no rastreados",
+        "Deshace el último commit",
+        "Crea una copia de seguridad del directorio"
+      ],
+      "correct": 0,
+      "explanation": "git restore . descarta los cambios sin confirmar de todos los archivos modificados en el directorio actual, devolviéndolos al estado del último commit; a diferencia de git clean, no toca los archivos no rastreados."
     }
   ],
   "htmlcss": [
@@ -8109,6 +8186,17 @@
       ],
       "correct": 0,
       "explanation": "visibility: hidden oculta visualmente el elemento pero sigue reservando su espacio en el layout, mientras que display: none lo saca por completo del flujo de la página."
+    },
+    {
+      "q": "¿Qué hace la pseudo-clase `:focus-visible` en CSS, a diferencia de `:focus`?",
+      "opts": [
+        "Solo aplica el estilo cuando el navegador decide que el foco debe mostrarse visualmente, como al navegar con teclado, no al hacer clic con el ratón",
+        "Aplica el estilo únicamente en dispositivos táctiles",
+        "Es idéntica a :focus en todos los navegadores",
+        "Solo funciona en elementos de formulario"
+      ],
+      "correct": 0,
+      "explanation": ":focus-visible permite mostrar un indicador de foco solo cuando el navegador considera que es útil, como al tabular con el teclado, evitando el contorno de foco tras un simple clic de ratón donde no suele hacer falta."
     }
   ],
   "bash": [
@@ -9123,6 +9211,17 @@
       ],
       "correct": 0,
       "explanation": "touch actualiza la marca de tiempo de acceso y modificación de un archivo existente sin alterar su contenido; solo si el archivo no existe lo crea vacío."
+    },
+    {
+      "q": "¿Qué hace `comando1 2>&1 | comando2` en Bash?",
+      "opts": [
+        "Redirige tanto la salida estándar como la de error de comando1 hacia comando2 a través de la tubería",
+        "Ejecuta comando1 y comando2 en paralelo",
+        "Redirige solo los errores de comando1 a un archivo",
+        "Ignora cualquier error que produzca comando1"
+      ],
+      "correct": 0,
+      "explanation": "2>&1 redirige el descriptor de error estándar (2) al mismo destino que la salida estándar (1) antes de que actúe la tubería, de modo que tanto la salida normal como los errores de comando1 llegan a comando2."
     }
   ],
   "ia": [
@@ -10126,6 +10225,17 @@
       ],
       "correct": 0,
       "explanation": "El fine-tuning parte de un modelo ya entrenado de forma general y continúa su entrenamiento con un conjunto de datos más pequeño y específico para adaptarlo a una tarea concreta."
+    },
+    {
+      "q": "¿Qué significa que un modelo de IA generativa sea 'multimodal'?",
+      "opts": [
+        "Que puede procesar y generar más de un tipo de contenido, como texto, imágenes o audio, no solo texto",
+        "Que puede ejecutarse en varios ordenadores a la vez",
+        "Que tiene varias versiones distintas según el idioma",
+        "Que combina varios modelos de distintas empresas en uno solo"
+      ],
+      "correct": 0,
+      "explanation": "Un modelo multimodal puede recibir y/o producir distintos tipos de datos (texto, imagen, audio, vídeo) en lugar de limitarse solo a texto, lo que le permite por ejemplo describir una foto o generar una imagen a partir de una descripción."
     }
   ]
 }

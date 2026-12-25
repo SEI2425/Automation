@@ -1,1 +1,1 @@
-Hoy la imagen trae el resumen y el tip del día, y la web tiene todo completo: noticias, tips, preguntas y el temario, que sigue creciendo. Feliz Nochebuena. [Abrir PilaPila News](<https://sei2425.github.io/Automation/>)
+Hoy hay un ciberataque con IA que tumbó la nube de Ivanti, una demanda contra la IA de Google en las aulas y un modelo de OpenAI casi inaccesible. La imagen de arriba resume lo esencial; en la web tienes todo completo, con tips y tests. [Abrir PilaPila News](<https://sei2425.github.io/Automation/>)
