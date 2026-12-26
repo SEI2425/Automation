@@ -1022,6 +1022,17 @@
       ],
       "correct": 0,
       "explanation": "sorted() con key=lambda x: -x ordena según el negativo de cada valor, lo que invierte el orden ascendente normal y da como resultado la lista de mayor a menor: [3, 2, 1]."
+    },
+    {
+      "q": "¿Qué tipo de dato devuelve la expresión 3 / 2 en Python 3?",
+      "opts": [
+        "Un float (1.5)",
+        "Un int (1)",
+        "Un error de tipos",
+        "Un string"
+      ],
+      "correct": 0,
+      "explanation": "En Python 3, el operador / siempre realiza división real y devuelve un float, a diferencia de Python 2, donde dividir dos enteros con / truncaba el resultado a entero."
     }
   ],
   "javascript": [
@@ -2047,6 +2058,17 @@
       ],
       "correct": 0,
       "explanation": "indexOf compara con el operador === estricto, bajo el cual NaN nunca es igual a sí mismo, así que siempre devuelve -1 al buscar NaN; includes usa una comparación distinta (SameValueZero) que sí considera NaN igual a NaN, por lo que devuelve true."
+    },
+    {
+      "q": "¿Qué devuelve 'typeof []' en JavaScript?",
+      "opts": [
+        "\"object\"",
+        "\"array\"",
+        "\"undefined\"",
+        "\"list\""
+      ],
+      "correct": 0,
+      "explanation": "En JavaScript, los arrays son un tipo especial de objeto, así que typeof aplicado a un array devuelve siempre 'object'; para comprobar si algo es un array se usa Array.isArray()."
     }
   ],
   "typescript": [
@@ -3072,6 +3094,17 @@
       ],
       "correct": 0,
       "explanation": "b tiene un valor por defecto (10), por lo que es válido llamar a la función pasando solo el primer argumento; suma(5) calcula 5 + 10 = 15."
+    },
+    {
+      "q": "¿Qué hace la opción 'strict' en el archivo tsconfig.json?",
+      "opts": [
+        "Activa a la vez varias comprobaciones de tipos exigentes, como noImplicitAny y strictNullChecks",
+        "Minifica el código JavaScript generado",
+        "Convierte automáticamente todo el código a una versión antigua de JavaScript (ES5)",
+        "Desactiva la inferencia de tipos"
+      ],
+      "correct": 0,
+      "explanation": "'strict' es un atajo que agrupa varias banderas de comprobación estricta del compilador en una sola opción, en lugar de tener que activarlas una por una."
     }
   ],
   "java": [
@@ -4097,6 +4130,17 @@
       ],
       "correct": 0,
       "explanation": "Java reutiliza las cadenas literales idénticas a través del 'string pool', así que a y b apuntan al mismo objeto en memoria y == (que compara referencias) da true; esto no ocurriría si se crearan con 'new String(\"hello\")'."
+    },
+    {
+      "q": "¿Qué palabra clave se usa en Java para que una clase herede de otra clase?",
+      "opts": [
+        "extends",
+        "implements",
+        "inherits",
+        "super"
+      ],
+      "correct": 0,
+      "explanation": "'extends' se usa para que una clase herede de otra clase; 'implements' se usa en cambio para que una clase implemente una interfaz."
     }
   ],
   "kotlin": [
@@ -5122,6 +5166,17 @@
       ],
       "correct": 0,
       "explanation": "partition() divide la lista en dos según la condición: el primer componente del Pair devuelto contiene los elementos que la cumplen (los pares: 2 y 4), y el segundo los que no."
+    },
+    {
+      "q": "¿Qué palabra clave declara en Kotlin una referencia que no se puede reasignar?",
+      "opts": [
+        "val",
+        "var",
+        "const",
+        "let"
+      ],
+      "correct": 0,
+      "explanation": "'val' declara una referencia de solo lectura que no se puede reasignar después, mientras que 'var' sí permite cambiar el valor asignado; 'let' no es una palabra clave de Kotlin, viene de JavaScript."
     }
   ],
   "sql": [
@@ -6147,6 +6202,17 @@
       ],
       "correct": 0,
       "explanation": "COALESCE devuelve el primer argumento que no es NULL de la lista; como los dos primeros son NULL, devuelve el tercero, 'default'."
+    },
+    {
+      "q": "¿Qué cláusula de SQL se usa para filtrar los resultados DESPUÉS de aplicar una función de agregación junto a GROUP BY?",
+      "opts": [
+        "HAVING",
+        "WHERE",
+        "ORDER BY",
+        "LIMIT"
+      ],
+      "correct": 0,
+      "explanation": "WHERE filtra las filas antes de agruparlas, mientras que HAVING filtra los grupos ya formados, lo que permite usar en su condición funciones de agregación como COUNT o SUM."
     }
   ],
   "git": [
@@ -7172,6 +7238,17 @@
       ],
       "correct": 0,
       "explanation": "git restore . descarta los cambios sin confirmar de todos los archivos modificados en el directorio actual, devolviéndolos al estado del último commit; a diferencia de git clean, no toca los archivos no rastreados."
+    },
+    {
+      "q": "¿Qué comando de Git crea una nueva rama y cambia a ella en un solo paso?",
+      "opts": [
+        "git checkout -b nombre-rama",
+        "git branch nombre-rama",
+        "git merge nombre-rama",
+        "git fetch nombre-rama"
+      ],
+      "correct": 0,
+      "explanation": "'git checkout -b' crea la rama nueva y se cambia a ella de inmediato; 'git branch' por sí solo únicamente crea la rama, sin moverte a ella."
     }
   ],
   "htmlcss": [
@@ -8197,6 +8274,17 @@
       ],
       "correct": 0,
       "explanation": ":focus-visible permite mostrar un indicador de foco solo cuando el navegador considera que es útil, como al tabular con el teclado, evitando el contorno de foco tras un simple clic de ratón donde no suele hacer falta."
+    },
+    {
+      "q": "¿Qué propiedad CSS controla el espacio vertical entre las líneas de un párrafo de texto?",
+      "opts": [
+        "line-height",
+        "letter-spacing",
+        "text-indent",
+        "word-spacing"
+      ],
+      "correct": 0,
+      "explanation": "line-height controla la altura de cada línea de texto, lo que determina el espacio vertical entre líneas; letter-spacing y word-spacing afectan al espacio horizontal entre caracteres y palabras, no al espacio entre líneas."
     }
   ],
   "bash": [
@@ -9222,6 +9310,17 @@
       ],
       "correct": 0,
       "explanation": "2>&1 redirige el descriptor de error estándar (2) al mismo destino que la salida estándar (1) antes de que actúe la tubería, de modo que tanto la salida normal como los errores de comando1 llegan a comando2."
+    },
+    {
+      "q": "¿Qué comando muestra la ruta completa del directorio de trabajo actual en la terminal?",
+      "opts": [
+        "pwd",
+        "ls",
+        "cd",
+        "whoami"
+      ],
+      "correct": 0,
+      "explanation": "'pwd' (print working directory) muestra la ruta completa de la carpeta en la que te encuentras; 'ls' lista el contenido de esa carpeta, pero no muestra la ruta en sí."
     }
   ],
   "ia": [
@@ -10236,6 +10335,17 @@
       ],
       "correct": 0,
       "explanation": "Un modelo multimodal puede recibir y/o producir distintos tipos de datos (texto, imagen, audio, vídeo) en lugar de limitarse solo a texto, lo que le permite por ejemplo describir una foto o generar una imagen a partir de una descripción."
+    },
+    {
+      "q": "¿Qué significa la sigla 'LLM', muy usada para referirse a modelos como GPT o Claude?",
+      "opts": [
+        "Large Language Model (modelo grande de lenguaje)",
+        "Low Latency Machine (máquina de baja latencia)",
+        "Linear Learning Method (método de aprendizaje lineal)",
+        "Local Language Memory (memoria local de lenguaje)"
+      ],
+      "correct": 0,
+      "explanation": "LLM significa 'Large Language Model', el término general que describe a los modelos de lenguaje entrenados con enormes cantidades de texto, capaces de generar y comprender lenguaje natural."
     }
   ]
 }

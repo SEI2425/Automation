@@ -1,0 +1,65 @@
+{
+  "date": "2026-12-26",
+  "items": [
+    {
+      "tag": "Impacto",
+      "title": "Sam Altman advierte de que la IA ya supera a los humanos en tareas clave y pide una agencia federal que la supervise",
+      "url": "https://www.adn.com/nation-world/2026/12/24/sam-altman-warns-ai-has-reached-a-turning-point-and-urges-stronger-federal-oversight/",
+      "summary": "El consejero delegado de OpenAI publicó el 24 de diciembre un mensaje en el que afirma que los modelos de IA ya superan a las personas en algunas tareas clave, y pidió al Congreso de EEUU crear una agencia federal que someta a pruebas obligatorias a los modelos de frontera antes de su lanzamiento. Altman reconoció que OpenAI ha ralentizado el ritmo de algunas mejoras de capacidades para dar prioridad a la seguridad, aunque no detalló qué modelo concreto se vio afectado por esa decisión."
+    },
+    {
+      "tag": "Impacto",
+      "title": "CrowdStrike halla que los ciberataques asistidos por IA se multiplican casi 100 veces desde julio",
+      "url": "https://forklog.com/en/news/crowdstrike-reports-nearly-100-fold-increase-in-ai-driven-hacks-since-july",
+      "summary": "Según datos de CrowdStrike citados por Axios a mediados de diciembre, la empresa registró unas 600 intrusiones asistidas por IA solo en octubre y noviembre, casi 10 al día, frente a un puñado de casos en julio. La propia firma reconoce que la IA no aporta técnicas de ataque nuevas, sino que acelera y automatiza fases que antes requerían mucho más tiempo humano, como localizar vulnerabilidades o escribir el código del exploit."
+    },
+    {
+      "tag": "Impacto",
+      "title": "Ucrania desmantela redes de centros de llamadas que usaban IA para clonar voces de funcionarios y estafar a extranjeros",
+      "url": "https://therecord.media/ukraine-sbu-operation-against-scam-centers",
+      "summary": "El SBU ucraniano informó el 14 de diciembre de que desmanteló dos redes de centros de llamadas fraudulentos en Vinnytsia, con 2 organizadores y 32 colaboradores detenidos, incluidos menores de edad. En una operación aparte en Kiev, la policía nacional desarticuló otro centro que usaba tecnología de clonación de voz para hacerse pasar por funcionarios del gobierno y estafar a ciudadanos extranjeros, hasta sumar 43 sospechosos detenidos en total entre ambas ciudades."
+    },
+    {
+      "tag": "Impacto",
+      "title": "Un ensayo con más de 9.600 pacientes en Kenia halla que una IA generativa mejora las decisiones clínicas, pero no los resultados a corto plazo",
+      "url": "https://www.birmingham.ac.uk/news/2026/ai-clinical-support-tool-improved-clinician-decisions-in-real-world-primary-care-trial",
+      "summary": "Un ensayo aleatorizado de la Universidad de Birmingham probó una herramienta de apoyo clínico basada en IA generativa en 16 clínicas de atención primaria de Kenia, con más de 9.600 pacientes. El sistema resultó seguro y mejoró la calidad de las decisiones de los sanitarios que lo usaron, aunque los autores no hallaron una diferencia significativa en los fallos de tratamiento a los 14 días frente a quienes no lo usaron."
+    },
+    {
+      "tag": "Impacto",
+      "title": "Un análisis en Nature Machine Intelligence advierte de riesgos sustanciales si la IA agrícola crece sin tener en cuenta a los trabajadores del campo",
+      "url": "https://thefoodtech.com/seguridad-alimentaria/la-revolucion-de-la-inteligencia-artificial-en-la-agricultura-no-esta-exenta-de-riesgos",
+      "summary": "Un análisis de riesgos publicado en la revista Nature Machine Intelligence advierte de que el uso creciente de la IA en la agricultura conlleva riesgos sustanciales para las granjas y los agricultores, desde fallos accidentales hasta ciberataques contra sistemas automatizados. Los propios autores señalan que los sistemas que ignoran la situación real de los trabajadores del campo podrían perpetuar sin querer la explotación de las comunidades más desfavorecidas en lugar de ayudarlas."
+    },
+    {
+      "tag": "Interactivo",
+      "title": "Exercism: practica OCaml con ejercicios interactivos y mentoría gratuita",
+      "url": "https://exercism.org/tracks/ocaml",
+      "summary": "Este recorrido gratuito de Exercism ofrece decenas de ejercicios del lenguaje funcional OCaml, muy usado en análisis estático y en la implementación de otros lenguajes como el propio compilador de Rust, con corrección automática de tu código nada más enviarlo. Como en el resto de la plataforma, también puedes pedir mentoría gratuita de programadores voluntarios que comentan tu solución."
+    },
+    {
+      "tag": "Curso",
+      "title": "Codecademy: Learn PHP, el curso gratuito para dar tus primeros pasos en el lenguaje",
+      "url": "https://www.codecademy.com/learn/learn-php",
+      "summary": "Este curso gratuito de Codecademy enseña los fundamentos de PHP (variables, estructuras de control, funciones básicas) con lecciones cortas y ejercicios de código que se corrigen al instante en el navegador. Está pensado como primer contacto con uno de los lenguajes más usados históricamente para construir páginas web dinámicas, sin necesidad de instalar nada."
+    },
+    {
+      "tag": "Curso",
+      "title": "MDN: Looping code, el módulo gratuito para entender los bucles de JavaScript",
+      "url": "https://developer.mozilla.org/en-US/docs/Learn_web_development/Core/Scripting/Loops",
+      "summary": "Este módulo gratuito de la documentación de Mozilla explica por qué repetir código con un bucle ahorra trabajo, y recorre las distintas formas de escribirlos en JavaScript: for, while y do...while. Incluye ejemplos de código en cada sección y una evaluación práctica al final para comprobar lo aprendido."
+    },
+    {
+      "tag": "Interactivo",
+      "title": "Google Codelabs: tutoriales interactivos y gratuitos paso a paso para aprender a programar",
+      "url": "https://codelabs.developers.google.com/",
+      "summary": "Esta plataforma gratuita de Google ofrece cientos de tutoriales guiados paso a paso sobre desarrollo web, Android, inteligencia artificial y más, cada uno con instrucciones claras y fragmentos de código para ir completando directamente mientras avanzas. No hace falta pagar nada ni crear una cuenta especial para seguir la mayoría de los codelabs."
+    },
+    {
+      "tag": "Curso",
+      "title": "freeCodeCamp: certificación gratuita de álgebra universitaria con Python",
+      "url": "https://www.freecodecamp.org/learn/college-algebra-with-python/",
+      "summary": "Esta certificación gratuita enseña conceptos de álgebra (funciones, polinomios, logaritmos) aplicándolos directamente a programar en Python, en lugar de solo resolver ecuaciones a mano. Al completar los proyectos obligatorios y el examen final se obtiene una certificación gratuita y verificable, sin necesidad de pagar nada."
+    }
+  ]
+}

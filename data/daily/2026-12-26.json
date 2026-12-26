@@ -1,0 +1,112 @@
+{
+  "date": "2026-12-26",
+  "questions": [
+    {
+      "type": "identify",
+      "lang": "Python",
+      "question": "¿Qué imprime este código?",
+      "code": "def f(n):\n    return [i for i in range(n) if i % 4 == 0]\n\nprint(f(10)[-1])",
+      "options": [
+        "8",
+        "10",
+        "4",
+        "Error"
+      ],
+      "correct": 0,
+      "hint": "range(10) genera 0..9; el filtro conserva solo los múltiplos de 4.",
+      "explanation": "Los múltiplos de 4 entre 0 y 9 son 0, 4 y 8; el índice [-1] toma el último de esa lista, que es 8."
+    },
+    {
+      "type": "identify",
+      "lang": "JavaScript",
+      "question": "¿Qué imprime este código?",
+      "code": "let retries;\nretries ??= 5;\nretries ??= 10;\nconsole.log(retries);",
+      "options": [
+        "5",
+        "10",
+        "15",
+        "undefined"
+      ],
+      "correct": 0,
+      "hint": "??= solo asigna un valor nuevo si la variable actual es null o undefined.",
+      "explanation": "retries empieza undefined, así que el primer ??= lo fija en 5; en el segundo, retries ya vale 5 (no es null ni undefined), así que no se reasigna y el resultado final es 5."
+    },
+    {
+      "type": "complete",
+      "lang": "SQL",
+      "question": "¿Qué función falta para mostrar el apodo del usuario si lo tiene, o su nombre si no?",
+      "code": "SELECT name, ____(nickname, name) AS display_name\nFROM users;",
+      "options": [
+        "COALESCE",
+        "CONCAT",
+        "ISNULL",
+        "NULLIF"
+      ],
+      "correct": 0,
+      "hint": "Necesitas la función que devuelve el primer valor no nulo de una lista.",
+      "explanation": "COALESCE(nickname, name) devuelve nickname si no es NULL, y si lo es, devuelve name en su lugar; CONCAT uniría ambos textos, y NULLIF hace justo lo contrario: devuelve NULL si los dos valores coinciden."
+    },
+    {
+      "type": "identify",
+      "lang": "Git",
+      "question": "¿Qué muestra el último comando de esta secuencia?",
+      "code": "git commit -m \"A\"\ngit branch feature\ngit checkout feature\ngit commit -m \"B\"\ngit checkout main\ngit log feature --not main --oneline",
+      "options": [
+        "El commit B, que está en feature pero no en main",
+        "El commit A, común a ambas ramas",
+        "Todos los commits de ambas ramas",
+        "Un error porque --not no es una opción válida de git log"
+      ],
+      "correct": 0,
+      "hint": "\"rama --not otra-rama\" muestra los commits alcanzables desde la primera rama pero no desde la segunda.",
+      "explanation": "feature se creó justo después del commit A, así que main solo tiene A; feature tiene A y B. \"feature --not main\" descarta los commits que también están en main, dejando únicamente el commit B."
+    },
+    {
+      "type": "complete",
+      "lang": "HTML/CSS",
+      "question": "¿Qué valor falta para que los elementos que no caben en una fila pasen a una nueva línea?",
+      "code": ".container {\n  display: flex;\n  flex-wrap: ____;\n}",
+      "options": [
+        "wrap",
+        "nowrap",
+        "inherit",
+        "none"
+      ],
+      "correct": 0,
+      "hint": "Por defecto, flex-wrap vale nowrap, que fuerza a que todo quepa en una sola línea.",
+      "explanation": "flex-wrap: wrap permite que los elementos flex que no caben en el ancho disponible continúen en una nueva línea, en lugar de encogerse o desbordar el contenedor."
+    }
+  ],
+  "tips": [
+    {
+      "text": "Aprende a usar un depurador con puntos de interrupción (breakpoints) en lugar de depender solo de print o console.log para encontrar un bug.",
+      "explanation": "Un depurador te permite pausar el programa justo en el punto exacto donde falla e inspeccionar el valor de cada variable en ese momento, en lugar de adivinar dónde insertar un print y volver a ejecutar todo el programa cada vez que cambias algo.",
+      "link": "https://code.visualstudio.com/docs/editor/debugging",
+      "linkLabel": "VS Code: guía oficial de depuración"
+    },
+    {
+      "text": "Prueba un fragmento de código suelto en un REPL (intérprete interactivo) antes de pegarlo directamente en tu programa.",
+      "explanation": "Un REPL te deja comprobar en segundos si una expresión o una llamada a una función hace lo que crees, sin tener que ejecutar el programa entero ni esperar a que termine solo para ver el resultado de una línea.",
+      "link": "https://docs.python.org/3/tutorial/interpreter.html",
+      "linkLabel": "Documentación oficial de Python: el intérprete interactivo"
+    },
+    {
+      "text": "Antes de integrar una API de pagos como Stripe, usa su modo de pruebas (sandbox) con tarjetas de prueba en lugar de dinero real.",
+      "explanation": "El modo de pruebas simula cobros que se completan o fallan sin mover dinero de verdad, lo que te permite probar todo tu flujo de pago (incluidos los errores) con tranquilidad antes de pasar a producción.",
+      "link": "https://docs.stripe.com/testing",
+      "linkLabel": "Stripe: guía oficial de pruebas"
+    },
+    {
+      "text": "Borra el código que comentaste 'por si acaso' antes de hacer un commit: Git ya guarda el historial completo si alguna vez necesitas recuperarlo.",
+      "explanation": "El código comentado ensucia el archivo y confunde a quien lo lea después sobre si todavía importa o no; como el control de versiones conserva cada versión anterior, borrarlo no hace que ese código desaparezca para siempre.",
+      "link": "https://refactoring.guru/smells/comments",
+      "linkLabel": "Refactoring Guru: el code smell de los comentarios"
+    },
+    {
+      "text": "Si conviven dos funciones casi idénticas en tu código, no las llames 'procesar' y 'procesar2': ponle a cada una un nombre que describa la diferencia real entre ellas.",
+      "explanation": "Un sufijo como '2' o 'Nuevo' obliga a quien lea el código a abrir ambas funciones y compararlas línea a línea solo para entender por qué existen dos; un nombre que describa la diferencia real (por ejemplo, validarEmailEstricto frente a validarEmailBasico) lo deja claro de inmediato.",
+      "link": "https://github.com/kettanaito/naming-cheatsheet",
+      "linkLabel": "GitHub: naming-cheatsheet, guía de buenas prácticas para nombrar código"
+    }
+  ]
+}
