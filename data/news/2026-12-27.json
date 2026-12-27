@@ -1,0 +1,65 @@
+{
+  "date": "2026-12-27",
+  "items": [
+    {
+      "tag": "Impacto",
+      "title": "China amenaza con represalias mientras Trump se prepara para firmar la ley que restringe la exportación de chips de IA a Pekín",
+      "url": "https://www.aljazeera.com/news/2026/12/25/trump-set-to-sign-bill-seeking-ai-chip-curbs-on-china-what-we-know",
+      "summary": "El Senado y la Cámara de Representantes de EEUU aprobaron por unanimidad la Export Controls Modernization Act of 2026, que exige licencia del Departamento de Comercio para exportar chips avanzados de IA a países de riesgo, y Trump confirmó el 24 de diciembre que la firmará pese a reconocer que 'puede causar problemas'. El Ministerio de Comercio chino advirtió que tomará 'medidas de represalia resueltas' si la ley se promulga, incluyendo posibles restricciones a la exportación de tierras raras, justo en la semana en que ambos países habían extendido su tregua comercial."
+    },
+    {
+      "tag": "Impacto",
+      "title": "Illinois se convierte en el primer estado de EEUU en exigir auditorías independientes a los desarrolladores de IA de frontera",
+      "url": "https://www.jurist.org/news/2026/07/illinois-governor-enacts-legislation-holding-ai-companies-accountable-for-safety-risks/",
+      "summary": "La Ley de Medidas de Seguridad de la Inteligencia Artificial de Illinois (SB 315) obliga a los desarrolladores de los modelos de IA más grandes a evaluar riesgos catastróficos, notificar incidentes graves en 72 horas y, en el caso de las empresas con mayor facturación, someterse a auditorías externas independientes. La norma sigue el mismo modelo que ya aplican California y Nueva York, aunque las fuentes consultadas no coinciden en si sus obligaciones principales entran en vigor el 1 de enero de 2027 o un año después."
+    },
+    {
+      "tag": "Impacto",
+      "title": "Un estudio de la Universidad Estatal de Washington y Google halla que la IA reduce de meses a días el análisis de imágenes de fauna salvaje",
+      "url": "https://news.wsu.edu/?p=260863",
+      "summary": "Investigadores de WSU y Google, publicados en el Journal of Applied Ecology, muestran que un modelo de IA puede analizar miles de imágenes de cámaras trampa usadas para monitorizar fauna salvaje en una fracción del tiempo que tarda un equipo humano, llegando a conclusiones ecológicas muy similares. Los propios autores destacan que esto podría permitir a los equipos de conservación, con presupuestos limitados, vigilar áreas mucho más extensas sin sacrificar la fiabilidad de los datos."
+    },
+    {
+      "tag": "Impacto",
+      "title": "Axios documenta cómo las herramientas de pruebas de penetración con IA de código abierto están abaratando el cibercrimen",
+      "url": "https://axios.com/2026/11/18/ai-hacking-tools-artex-cairn",
+      "summary": "Según Axios, marcos de trabajo gratuitos y de código abierto que combinan IA con pruebas de penetración automatizadas están reduciendo drásticamente el coste y el tiempo que necesita un atacante para entrar en una red corporativa. El propio reportaje aclara que la IA no aporta técnicas de ataque nuevas, sino que democratiza el acceso a capacidades que antes exigían mucha más experiencia técnica."
+    },
+    {
+      "tag": "Lanzamiento",
+      "title": "Google lanza Gemini Transcribe 1 y Transcribe Live 1, sus nuevos modelos de voz a texto para agentes y subtítulos",
+      "url": "https://www.eweek.com/news/google-gemini-transcribe-1-live-1/",
+      "summary": "Presentados el 10 de diciembre, Transcribe Live 1 está pensado para transcripción en tiempo real en asistentes de voz y llamadas telefónicas, mientras que Transcribe 1 procesa grabaciones de hasta ocho horas con hasta 8 interlocutores y 1.000 palabras clave personalizadas. Ambos ya están disponibles en la API de Gemini y Google AI Studio, y empiezan a llegar a la app de Gemini y a los subtítulos automáticos de YouTube."
+    },
+    {
+      "tag": "Curso",
+      "title": "Codecademy: Learn Rust, el curso gratuito para dar tus primeros pasos en el lenguaje",
+      "url": "https://www.codecademy.com/learn/learn-rust",
+      "summary": "Este curso gratuito de Codecademy enseña los fundamentos de Rust (variables, tipos de datos, estructuras de control básicas) con lecciones cortas y ejercicios de código que se corrigen al instante en el navegador. Está pensado como primer contacto con el lenguaje, sin necesidad de instalar nada en tu propio ordenador."
+    },
+    {
+      "tag": "Interactivo",
+      "title": "Exercism: practica Lua con ejercicios interactivos y mentoría gratuita",
+      "url": "https://exercism.org/tracks/lua",
+      "summary": "Este recorrido gratuito de Exercism ofrece decenas de ejercicios del lenguaje Lua, muy usado para scripting dentro de videojuegos y aplicaciones, con corrección automática de tu código nada más enviarlo. Como en el resto de la plataforma, también puedes pedir mentoría gratuita de programadores voluntarios que comentan tu solución."
+    },
+    {
+      "tag": "Curso",
+      "title": "CS50's Introduction to Cybersecurity: el curso gratuito de Harvard sobre seguridad informática",
+      "url": "https://cs50.harvard.edu/cybersecurity/",
+      "summary": "Este curso gratuito de Harvard explica los conceptos básicos de la seguridad informática, desde la criptografía hasta las vulnerabilidades más comunes de los sistemas, con clases en vídeo y ejercicios prácticos. Se puede seguir de forma gratuita en modo auditoría, con un certificado de pago opcional al terminar."
+    },
+    {
+      "tag": "Interactivo",
+      "title": "Khan Academy: Intro to JS - Drawing & Animation, el curso interactivo gratuito para programar dibujando",
+      "url": "https://www.khanacademy.org/computing/computer-programming/programming",
+      "summary": "Este curso gratuito de Khan Academy enseña JavaScript construyendo dibujos y animaciones con la librería Processing.js, con un editor en el que se ve el resultado visual al instante junto al código. Cada lección incluye pequeños retos prácticos para comprobar lo aprendido antes de avanzar."
+    },
+    {
+      "tag": "Curso",
+      "title": "MDN: What went wrong?, el módulo gratuito para depurar errores de JavaScript",
+      "url": "https://developer.mozilla.org/en-US/docs/Learn_web_development/Core/Scripting/What_went_wrong",
+      "summary": "Este módulo gratuito de la documentación de Mozilla explica cómo leer los mensajes de error de la consola del navegador y usar las herramientas de desarrollo para encontrar por qué falla un script de JavaScript. Incluye ejemplos prácticos de errores comunes y una evaluación final para comprobar lo aprendido."
+    }
+  ]
+}

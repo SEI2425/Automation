@@ -1033,6 +1033,12 @@
       ],
       "correct": 0,
       "explanation": "En Python 3, el operador / siempre realiza división real y devuelve un float, a diferencia de Python 2, donde dividir dos enteros con / truncaba el resultado a entero."
+    },
+    {
+      "q": "¿Qué devuelve divmod(17, 5) en Python?",
+      "opts": ["(3, 2)", "(2, 3)", "3.4", "Error"],
+      "correct": 0,
+      "explanation": "divmod(a, b) devuelve en una sola llamada el cociente y el resto de la división: 17 // 5 es 3 y 17 % 5 es 2, por lo que el resultado es la tupla (3, 2)."
     }
   ],
   "javascript": [
@@ -2069,6 +2075,12 @@
       ],
       "correct": 0,
       "explanation": "En JavaScript, los arrays son un tipo especial de objeto, así que typeof aplicado a un array devuelve siempre 'object'; para comprobar si algo es un array se usa Array.isArray()."
+    },
+    {
+      "q": "¿Qué devuelve Number.isInteger(4.0) en JavaScript?",
+      "opts": ["true", "false", "\"4\"", "undefined"],
+      "correct": 0,
+      "explanation": "Number.isInteger comprueba si un valor es matemáticamente un número entero; en JavaScript 4.0 es indistinguible de 4, así que el resultado es true."
     }
   ],
   "typescript": [
@@ -3105,6 +3117,12 @@
       ],
       "correct": 0,
       "explanation": "'strict' es un atajo que agrupa varias banderas de comprobación estricta del compilador en una sola opción, en lugar de tener que activarlas una por una."
+    },
+    {
+      "q": "¿Qué palabra clave de TypeScript crea un conjunto fijo de constantes con nombre, como Color.Rojo?",
+      "opts": ["enum", "type", "interface", "namespace"],
+      "correct": 0,
+      "explanation": "'enum' declara un conjunto cerrado de valores con nombre que existen en tiempo de ejecución; 'type' e 'interface' solo describen la forma de un dato, sin crear ningún valor real."
     }
   ],
   "java": [
@@ -4141,6 +4159,12 @@
       ],
       "correct": 0,
       "explanation": "'extends' se usa para que una clase herede de otra clase; 'implements' se usa en cambio para que una clase implemente una interfaz."
+    },
+    {
+      "q": "¿Qué palabra clave de Java se usa para lanzar manualmente una excepción dentro del código?",
+      "opts": ["throw", "throws", "catch", "raise"],
+      "correct": 0,
+      "explanation": "'throw' lanza una excepción concreta en el punto exacto del código; 'throws' solo declara en la firma de un método qué excepciones puede propagar, sin lanzar nada por sí misma."
     }
   ],
   "kotlin": [
@@ -5177,6 +5201,12 @@
       ],
       "correct": 0,
       "explanation": "'val' declara una referencia de solo lectura que no se puede reasignar después, mientras que 'var' sí permite cambiar el valor asignado; 'let' no es una palabra clave de Kotlin, viene de JavaScript."
+    },
+    {
+      "q": "¿Qué operador de Kotlin convierte un valor a otro tipo devolviendo null en lugar de lanzar una excepción si la conversión falla?",
+      "opts": ["as?", "as", "is", "!!"],
+      "correct": 0,
+      "explanation": "'as?' intenta el cast y devuelve null si no es posible, a diferencia de 'as' normal, que lanza una ClassCastException cuando la conversión no tiene sentido."
     }
   ],
   "sql": [
@@ -6213,6 +6243,12 @@
       ],
       "correct": 0,
       "explanation": "WHERE filtra las filas antes de agruparlas, mientras que HAVING filtra los grupos ya formados, lo que permite usar en su condición funciones de agregación como COUNT o SUM."
+    },
+    {
+      "q": "¿Qué cláusula SQL permite dar un nombre temporal a una tabla o al resultado de una subconsulta dentro de la misma consulta?",
+      "opts": ["AS", "WITH", "ALIAS", "RENAME"],
+      "correct": 0,
+      "explanation": "AS asigna un alias temporal a una columna, tabla o subconsulta, válido solo mientras dura esa consulta; WITH, en cambio, define una tabla temporal con nombre (CTE) antes de la consulta principal."
     }
   ],
   "git": [
@@ -7249,6 +7285,12 @@
       ],
       "correct": 0,
       "explanation": "'git checkout -b' crea la rama nueva y se cambia a ella de inmediato; 'git branch' por sí solo únicamente crea la rama, sin moverte a ella."
+    },
+    {
+      "q": "¿Qué comando de Git permite ver el mensaje y el diff completo de un commit concreto?",
+      "opts": ["git show", "git log", "git status", "git branch"],
+      "correct": 0,
+      "explanation": "'git show <hash>' muestra el mensaje y el diff completo de ese commit concreto; 'git log' por sí solo no muestra el contenido de los cambios a menos que se le añada la opción -p."
     }
   ],
   "htmlcss": [
@@ -8285,6 +8327,12 @@
       ],
       "correct": 0,
       "explanation": "line-height controla la altura de cada línea de texto, lo que determina el espacio vertical entre líneas; letter-spacing y word-spacing afectan al espacio horizontal entre caracteres y palabras, no al espacio entre líneas."
+    },
+    {
+      "q": "¿Qué valor de la propiedad CSS 'display' hace que un elemento organice a sus hijos en filas y columnas?",
+      "opts": ["grid", "flex", "block", "inline-block"],
+      "correct": 0,
+      "explanation": "display: grid activa el modelo de maquetación CSS Grid, que organiza a los hijos directos del elemento en una cuadrícula de filas y columnas definidas."
     }
   ],
   "bash": [
@@ -9321,6 +9369,12 @@
       ],
       "correct": 0,
       "explanation": "'pwd' (print working directory) muestra la ruta completa de la carpeta en la que te encuentras; 'ls' lista el contenido de esa carpeta, pero no muestra la ruta en sí."
+    },
+    {
+      "q": "¿Qué comando de la terminal cambia los permisos de lectura, escritura y ejecución de un archivo?",
+      "opts": ["chmod", "chown", "chgrp", "ls -l"],
+      "correct": 0,
+      "explanation": "chmod cambia los permisos de un archivo o carpeta; chown cambia su propietario y chgrp su grupo, pero ninguno de los dos toca los permisos en sí."
     }
   ],
   "ia": [
@@ -10346,6 +10400,12 @@
       ],
       "correct": 0,
       "explanation": "LLM significa 'Large Language Model', el término general que describe a los modelos de lenguaje entrenados con enormes cantidades de texto, capaces de generar y comprender lenguaje natural."
+    },
+    {
+      "q": "¿Qué término describe cuando un modelo de IA genera información falsa pero con apariencia convincente?",
+      "opts": ["alucinación", "fine-tuning", "embedding", "tokenización"],
+      "correct": 0,
+      "explanation": "'Alucinación' es el término usado para describir las respuestas de un modelo de IA que se presentan con seguridad pero no están respaldadas por hechos reales."
     }
   ]
 }

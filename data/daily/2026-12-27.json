@@ -1,0 +1,87 @@
+{
+  "date": "2026-12-27",
+  "questions": [
+    {
+      "type": "identify",
+      "lang": "Python",
+      "question": "¿Qué imprime este código?",
+      "code": "inventario = {\"manzanas\": 10, \"peras\": 3, \"uvas\": 7}\nfrutas_pocas = {k: v for k, v in inventario.items() if v < 5}\nprint(frutas_pocas)",
+      "options": ["{'peras': 3}", "{'manzanas': 10, 'uvas': 7}", "['peras']", "Error de sintaxis"],
+      "correct": 0,
+      "hint": "El filtro conserva solo las frutas con menos de 5 unidades antes de construir el diccionario.",
+      "explanation": "La comprensión de diccionario recorre inventario.items(), conserva solo el par cuyo valor es menor que 5 (peras, con 3) y construye un nuevo diccionario solo con esa entrada."
+    },
+    {
+      "type": "complete",
+      "lang": "JavaScript",
+      "question": "¿Qué método falta para obtener la temperatura más alta del array?",
+      "code": "const temperaturas = [5, 2, 8, 1, 9];\nconst maxTemp = Math.____(...temperaturas);\nconsole.log(maxTemp); // 9",
+      "options": ["max", "min", "abs", "sign"],
+      "correct": 0,
+      "hint": "Necesitas la función que devuelve el mayor de varios valores.",
+      "explanation": "Math.max(...temperaturas) usa el operador spread para pasar cada elemento del array como argumento separado, y Math.max devuelve el valor más alto de todos ellos."
+    },
+    {
+      "type": "identify",
+      "lang": "TypeScript",
+      "question": "¿Qué imprime este código?",
+      "code": "interface Vector { x: number; y: number; }\nfunction mover(v: Vector, dx: number): Vector {\n  return { ...v, x: v.x + dx };\n}\nconsole.log(mover({ x: 1, y: 2 }, 5));",
+      "options": ["{ x: 6, y: 2 }", "{ x: 1, y: 2 }", "{ x: 5, y: 2 }", "Error de compilación"],
+      "correct": 0,
+      "hint": "El operador spread copia todas las propiedades de v, y luego x se sobrescribe con el nuevo valor.",
+      "explanation": "{...v, x: v.x+dx} crea un objeto nuevo con todas las propiedades de v, pero sobrescribe x con v.x+dx (1+5=6), dejando y igual a 2."
+    },
+    {
+      "type": "complete",
+      "lang": "SQL",
+      "question": "¿Qué palabra falta para seleccionar las piezas cuyo stock queda fuera del rango 10-50?",
+      "code": "SELECT nombre FROM piezas\nWHERE stock ____ BETWEEN 10 AND 50;",
+      "options": ["NOT", "ALL", "ANY", "SOME"],
+      "correct": 0,
+      "hint": "Necesitas invertir el rango, para quedarte con los valores que quedan fuera de él.",
+      "explanation": "'NOT BETWEEN 10 AND 50' selecciona las filas cuyo valor queda fuera de ese rango, justo lo contrario de lo que haría BETWEEN por sí solo."
+    },
+    {
+      "type": "identify",
+      "lang": "Git",
+      "question": "¿Qué hace el último comando de esta secuencia?",
+      "code": "git commit -m \"version 1\"\ngit commit -m \"version 2\"\ngit revert HEAD~1",
+      "options": ["Crea un nuevo commit que deshace los cambios de \"version 1\", sin alterar el historial existente", "Elimina el commit \"version 1\" del historial", "Vuelve el repositorio exactamente al estado de \"version 1\"", "Fusiona ambos commits en uno solo"],
+      "correct": 0,
+      "hint": "git revert crea un commit nuevo que invierte los cambios, no borra nada del historial.",
+      "explanation": "\"git revert HEAD~1\" apunta al commit \"version 1\" (el padre de \"version 2\") y crea un nuevo commit que deshace esos cambios, conservando intacto el historial anterior, a diferencia de git reset, que sí lo reescribe."
+    }
+  ],
+  "tips": [
+    {
+      "text": "Añade un archivo .env.example sin valores reales a tu repositorio, para que cualquiera sepa qué variables de entorno necesita el proyecto sin exponer ningún secreto.",
+      "explanation": "Sin ese archivo, cada persona nueva tiene que adivinar o preguntar qué variables hacen falta para arrancar el proyecto, perdiendo tiempo en algo que un simple archivo de ejemplo resuelve de inmediato. Como no lleva valores reales, se puede subir sin riesgo junto al resto del código.",
+      "link": "https://github.com/motdotla/dotenv#readme",
+      "linkLabel": "GitHub: dotenv, la librería que popularizó los archivos .env"
+    },
+    {
+      "text": "Si tu proyecto de Python usa anotaciones de tipos, pasa un verificador estático como mypy antes de dar el código por terminado.",
+      "explanation": "Python no comprueba los tipos mientras el programa se ejecuta, así que una anotación equivocada puede pasar desapercibida durante meses; una herramienta como mypy la detecta en segundos, antes de que llegue a producción.",
+      "link": "https://mypy.readthedocs.io/en/stable/",
+      "linkLabel": "mypy: documentación oficial del verificador de tipos de Python"
+    },
+    {
+      "text": "Antes de hacer muchas peticiones seguidas a una API externa, revisa en su documentación cuál es su límite de peticiones por minuto (rate limit).",
+      "explanation": "Si superas ese límite sin saberlo, el servicio empieza a devolver errores (normalmente con el código 429) y tu programa puede fallar de una forma que parece un bug tuyo, cuando en realidad es solo una limitación ya conocida de antemano.",
+      "link": "https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/429",
+      "linkLabel": "MDN: el código de estado HTTP 429 (demasiadas peticiones)"
+    },
+    {
+      "text": "Cuando diseñes una API propia, devuelve el código de estado HTTP que de verdad corresponde a lo que pasó (404 si no existe, 400 si el cuerpo está mal formado), en lugar de responder siempre con un 200 y meter el error dentro del cuerpo.",
+      "explanation": "Los navegadores, las herramientas de monitorización y las propias librerías HTTP confían en el código de estado para decidir automáticamente qué hacer; si escondes un error dentro de una respuesta 200, esas herramientas lo tratan como un éxito y el problema pasa desapercibido.",
+      "link": "https://developer.mozilla.org/en-US/docs/Web/HTTP/Status",
+      "linkLabel": "MDN: códigos de estado HTTP"
+    },
+    {
+      "text": "Cuando pruebes un algoritmo con datos generados al azar, fija una semilla (seed) para que el resultado sea siempre el mismo entre una ejecución y otra.",
+      "explanation": "Sin una semilla fija, un bug que solo aparece con ciertos valores aleatorios puede surgir una vez y desaparecer en la siguiente ejecución, haciendo casi imposible reproducirlo para depurarlo con calma.",
+      "link": "https://docs.python.org/3/library/random.html#random.seed",
+      "linkLabel": "Documentación oficial de Python: random.seed()"
+    }
+  ]
+}
