@@ -1,0 +1,112 @@
+{
+  "date": "2026-12-28",
+  "questions": [
+    {
+      "type": "identify",
+      "lang": "Python",
+      "question": "¿Qué imprime este código?",
+      "code": "def f(a, b=[]):\n    b.append(a)\n    return b\n\nprint(f(1))\nprint(f(2))",
+      "options": [
+        "[1]\n[1, 2]",
+        "[1]\n[2]",
+        "[1, 2]\n[1, 2]",
+        "Error"
+      ],
+      "correct": 0,
+      "hint": "El valor por defecto de un parámetro mutable se crea una sola vez, no en cada llamada.",
+      "explanation": "La lista por defecto b=[] se crea una única vez cuando se define la función, no en cada llamada; por eso ambas llamadas comparten la misma lista, y la segunda ve el elemento que dejó la primera."
+    },
+    {
+      "type": "complete",
+      "lang": "JavaScript",
+      "question": "¿Qué método estático falta para duplicar cada número del array original?",
+      "code": "const arr = [1, 2, 3];\nconst doubled = Array.____(arr, n => n * 2);\nconsole.log(doubled); // [2, 4, 6]",
+      "options": [
+        "map",
+        "of",
+        "from",
+        "isArray"
+      ],
+      "correct": 2,
+      "hint": "Es el método estático que crea un array nuevo a partir de un iterable, con una función de mapeo opcional como segundo argumento.",
+      "explanation": "Array.from(iterable, fn) crea un nuevo array a partir de cualquier iterable aplicando fn a cada elemento; aquí duplica cada número del array original."
+    },
+    {
+      "type": "identify",
+      "lang": "TypeScript",
+      "question": "¿Qué imprime este código?",
+      "code": "function clamp(n: number, min: number, max: number): number {\n  return Math.min(Math.max(n, min), max);\n}\nconsole.log(clamp(15, 0, 10));",
+      "options": [
+        "10",
+        "15",
+        "0",
+        "Error de compilación"
+      ],
+      "correct": 0,
+      "hint": "Math.max se aplica primero, y después Math.min limita el resultado por arriba.",
+      "explanation": "Math.max(15, 0) da 15, y Math.min(15, 10) limita ese valor al máximo permitido (10), que es lo que devuelve clamp."
+    },
+    {
+      "type": "complete",
+      "lang": "SQL",
+      "question": "¿Qué palabra falta para seleccionar los productos con precio entre 10 y 50?",
+      "code": "SELECT name FROM products\nWHERE price BETWEEN 10 ____ 50;",
+      "options": [
+        "OR",
+        "AND",
+        "TO",
+        ","
+      ],
+      "correct": 1,
+      "hint": "BETWEEN siempre se combina con esta palabra clave para indicar el límite superior.",
+      "explanation": "La sintaxis estándar es 'BETWEEN valor1 AND valor2', que selecciona los precios dentro de ese rango inclusive."
+    },
+    {
+      "type": "complete",
+      "lang": "Git",
+      "question": "¿Qué falta para crear un commit vacío, sin ningún archivo en staging?",
+      "code": "git branch --show-current\ngit ____ -m \"mensaje\"\n# crea un commit vacio, sin ningun archivo en staging",
+      "options": [
+        "commit --amend",
+        "commit --no-verify",
+        "commit --dry-run",
+        "commit --allow-empty"
+      ],
+      "correct": 3,
+      "hint": "Por defecto, git commit rechaza crear un commit si no hay cambios en staging.",
+      "explanation": "--allow-empty permite crear un commit aunque no haya ningún cambio preparado, útil por ejemplo para disparar un pipeline de CI sin modificar código."
+    }
+  ],
+  "tips": [
+    {
+      "text": "Comprueba siempre el código de salida de un comando dentro de un script de Bash, en lugar de asumir que salió bien.",
+      "explanation": "Un comando que falla a mitad de un script sigue dejando que las líneas siguientes se ejecuten igual, a menos que compruebes $? o actives 'set -e'; eso puede hacer que tu script borre, mueva o sobrescriba datos a partir de un resultado que en realidad falló. Revisar el código de salida, o cortar el script en cuanto algo sale mal, evita que un error silencioso se convierta en un desastre silencioso.",
+      "link": "https://www.gnu.org/software/bash/manual/html_node/Exit-Status.html",
+      "linkLabel": "GNU Bash Manual: el estado de salida"
+    },
+    {
+      "text": "Pon siempre un límite de tiempo (timeout) a cualquier petición de red que haga tu programa.",
+      "explanation": "Sin un timeout, una petición a un servidor caído o muy lento puede dejar tu programa esperando para siempre, bloqueando también todo lo que dependía de esa respuesta. La mayoría de librerías HTTP aceptan un parámetro de timeout explícito, y usarlo por defecto evita que un solo servicio externo colgado tire abajo toda tu aplicación.",
+      "link": "https://requests.readthedocs.io/en/latest/user/quickstart/#timeouts",
+      "linkLabel": "Documentación de Requests (Python): tiempos de espera"
+    },
+    {
+      "text": "Si tu código reintenta automáticamente una operación como un pago o un envío, usa una clave de idempotencia para que un reintento no la repita por error.",
+      "explanation": "Cuando una petición de pago se cae justo después de procesarse pero antes de que tu programa reciba la respuesta, un reintento ingenuo puede cobrar dos veces lo mismo. Una clave de idempotencia le dice al servidor 'esta operación ya la conozco', de forma que si llega repetida solo se ejecuta una vez.",
+      "link": "https://docs.stripe.com/api/idempotent_requests",
+      "linkLabel": "Stripe: peticiones idempotentes"
+    },
+    {
+      "text": "Nunca guardes una contraseña en texto plano en tu base de datos: usa un algoritmo de hash pensado para contraseñas, como bcrypt o Argon2.",
+      "explanation": "Si tu base de datos se filtra algún día, una contraseña guardada en texto plano queda expuesta de inmediato, mientras que un buen hash obliga a un atacante a probar miles de millones de combinaciones para recuperarla. Algoritmos como bcrypt o Argon2 además están diseñados a propósito para ser lentos, lo que dificulta todavía más ese tipo de ataque por fuerza bruta.",
+      "link": "https://cheatsheetseries.owasp.org/cheatsheets/Password_Storage_Cheat_Sheet.html",
+      "linkLabel": "OWASP: guía de almacenamiento seguro de contraseñas"
+    },
+    {
+      "text": "Si necesitas corregir un commit anterior de tu rama (no el último), usa 'git commit --fixup' junto con 'git rebase --autosquash' en lugar de mezclar el arreglo en un commit nuevo sin relación.",
+      "explanation": "Un commit marcado como fixup se combina automáticamente con el commit original durante el rebase interactivo, sin que tengas que mover nada a mano ni recordar en qué commit estaba el error. Esto mantiene el historial limpio, con cada cambio junto al commit al que de verdad pertenece, en lugar de parches sueltos al final de la rama.",
+      "link": "https://git-scm.com/docs/git-commit",
+      "linkLabel": "Git SCM: documentación de git commit --fixup"
+    }
+  ]
+}

@@ -1036,9 +1036,25 @@
     },
     {
       "q": "¿Qué devuelve divmod(17, 5) en Python?",
-      "opts": ["(3, 2)", "(2, 3)", "3.4", "Error"],
+      "opts": [
+        "(3, 2)",
+        "(2, 3)",
+        "3.4",
+        "Error"
+      ],
       "correct": 0,
       "explanation": "divmod(a, b) devuelve en una sola llamada el cociente y el resto de la división: 17 // 5 es 3 y 17 % 5 es 2, por lo que el resultado es la tupla (3, 2)."
+    },
+    {
+      "q": "¿Cuál de estas opciones convierte una cadena de texto en una lista de sus caracteres en Python?",
+      "opts": [
+        "\"hola\".chars()",
+        "list(\"hola\")",
+        "str.split(\"hola\")",
+        "tuple(\"hola\")[0]"
+      ],
+      "correct": 1,
+      "explanation": "list() sobre una cadena la recorre caracter a caracter, generando una lista como ['h','o','l','a']; Python no tiene un método .chars(), str.split() divide por espacios o un separador dado, y tuple(...)[0] solo daría el primer caracter, no una lista."
     }
   ],
   "javascript": [
@@ -2078,9 +2094,25 @@
     },
     {
       "q": "¿Qué devuelve Number.isInteger(4.0) en JavaScript?",
-      "opts": ["true", "false", "\"4\"", "undefined"],
+      "opts": [
+        "true",
+        "false",
+        "\"4\"",
+        "undefined"
+      ],
       "correct": 0,
       "explanation": "Number.isInteger comprueba si un valor es matemáticamente un número entero; en JavaScript 4.0 es indistinguible de 4, así que el resultado es true."
+    },
+    {
+      "q": "¿Qué valor devuelve 'typeof null' en JavaScript?",
+      "opts": [
+        "\"null\"",
+        "\"undefined\"",
+        "\"object\"",
+        "\"boolean\""
+      ],
+      "correct": 2,
+      "explanation": "Es un error histórico del lenguaje que nunca se corrigió por compatibilidad: 'typeof null' devuelve \"object\" en lugar de \"null\", aunque null no sea realmente un objeto."
     }
   ],
   "typescript": [
@@ -3120,9 +3152,25 @@
     },
     {
       "q": "¿Qué palabra clave de TypeScript crea un conjunto fijo de constantes con nombre, como Color.Rojo?",
-      "opts": ["enum", "type", "interface", "namespace"],
+      "opts": [
+        "enum",
+        "type",
+        "interface",
+        "namespace"
+      ],
       "correct": 0,
       "explanation": "'enum' declara un conjunto cerrado de valores con nombre que existen en tiempo de ejecución; 'type' e 'interface' solo describen la forma de un dato, sin crear ningún valor real."
+    },
+    {
+      "q": "¿Qué hace la palabra clave 'readonly' aplicada a una propiedad de una interfaz en TypeScript?",
+      "opts": [
+        "Hace que la propiedad sea opcional",
+        "Convierte la propiedad en estática para toda la clase",
+        "Oculta la propiedad al convertir el objeto a JSON",
+        "Impide reasignar esa propiedad después de crear el objeto, solo en tiempo de compilación"
+      ],
+      "correct": 3,
+      "explanation": "readonly marca la propiedad como de solo lectura para el compilador de TypeScript, que avisará con un error si el código intenta reasignarla; en tiempo de ejecución JavaScript no aplica ninguna restricción real por sí mismo."
     }
   ],
   "java": [
@@ -4162,9 +4210,25 @@
     },
     {
       "q": "¿Qué palabra clave de Java se usa para lanzar manualmente una excepción dentro del código?",
-      "opts": ["throw", "throws", "catch", "raise"],
+      "opts": [
+        "throw",
+        "throws",
+        "catch",
+        "raise"
+      ],
       "correct": 0,
       "explanation": "'throw' lanza una excepción concreta en el punto exacto del código; 'throws' solo declara en la firma de un método qué excepciones puede propagar, sin lanzar nada por sí misma."
+    },
+    {
+      "q": "¿Qué diferencia hay entre usar '==' y '.equals()' para comparar dos objetos String en Java?",
+      "opts": [
+        "Son exactamente equivalentes para comparar Strings",
+        "'==' compara si son el mismo objeto en memoria; '.equals()' compara si tienen el mismo contenido",
+        "'.equals()' solo funciona con números, no con texto",
+        "'==' siempre lanza una excepción al comparar Strings"
+      ],
+      "correct": 1,
+      "explanation": "En Java, '==' sobre objetos compara referencias (si apuntan a la misma posición en memoria), mientras que '.equals()' está sobrescrito en String para comparar el contenido real de los caracteres, por lo que dos Strings con el mismo texto pero creados por separado pueden dar 'false' con == y 'true' con .equals()."
     }
   ],
   "kotlin": [
@@ -5204,9 +5268,25 @@
     },
     {
       "q": "¿Qué operador de Kotlin convierte un valor a otro tipo devolviendo null en lugar de lanzar una excepción si la conversión falla?",
-      "opts": ["as?", "as", "is", "!!"],
+      "opts": [
+        "as?",
+        "as",
+        "is",
+        "!!"
+      ],
       "correct": 0,
       "explanation": "'as?' intenta el cast y devuelve null si no es posible, a diferencia de 'as' normal, que lanza una ClassCastException cuando la conversión no tiene sentido."
+    },
+    {
+      "q": "¿Qué hace el operador '!!' aplicado sobre un valor de tipo nullable en Kotlin?",
+      "opts": [
+        "Convierte el valor null en una cadena vacía automáticamente",
+        "Es equivalente a usar el operador elvis (?:)",
+        "Afirma al compilador que el valor no es null, y lanza una excepción en tiempo de ejecución si en realidad lo es",
+        "Solo funciona dentro de una función marcada como 'unsafe'"
+      ],
+      "correct": 2,
+      "explanation": "El operador de aserción no nula (!!) le dice al compilador 'confía en que esto no es null', pero si en tiempo de ejecución el valor sí es null, Kotlin lanza una NullPointerException; por eso se considera una herramienta a usar con cuidado."
     }
   ],
   "sql": [
@@ -6246,9 +6326,25 @@
     },
     {
       "q": "¿Qué cláusula SQL permite dar un nombre temporal a una tabla o al resultado de una subconsulta dentro de la misma consulta?",
-      "opts": ["AS", "WITH", "ALIAS", "RENAME"],
+      "opts": [
+        "AS",
+        "WITH",
+        "ALIAS",
+        "RENAME"
+      ],
       "correct": 0,
       "explanation": "AS asigna un alias temporal a una columna, tabla o subconsulta, válido solo mientras dura esa consulta; WITH, en cambio, define una tabla temporal con nombre (CTE) antes de la consulta principal."
+    },
+    {
+      "q": "¿Qué diferencia hay entre UNION y UNION ALL en SQL?",
+      "opts": [
+        "UNION ALL es más lento porque ordena el resultado; UNION no",
+        "UNION elimina las filas duplicadas del resultado combinado; UNION ALL las conserva todas",
+        "UNION solo funciona con números; UNION ALL con texto",
+        "No hay ninguna diferencia real entre ambos"
+      ],
+      "correct": 1,
+      "explanation": "UNION combina los resultados de dos consultas y elimina automáticamente las filas repetidas, lo que exige una comparación adicional; UNION ALL simplemente junta todas las filas de ambas consultas sin comprobar duplicados, por lo que suele ser más rápido."
     }
   ],
   "git": [
@@ -7288,9 +7384,25 @@
     },
     {
       "q": "¿Qué comando de Git permite ver el mensaje y el diff completo de un commit concreto?",
-      "opts": ["git show", "git log", "git status", "git branch"],
+      "opts": [
+        "git show",
+        "git log",
+        "git status",
+        "git branch"
+      ],
       "correct": 0,
       "explanation": "'git show <hash>' muestra el mensaje y el diff completo de ese commit concreto; 'git log' por sí solo no muestra el contenido de los cambios a menos que se le añada la opción -p."
+    },
+    {
+      "q": "¿Qué hace el comando 'git rebase -i HEAD~3'?",
+      "opts": [
+        "Elimina los últimos 3 commits sin posibilidad de recuperarlos",
+        "Crea 3 ramas nuevas a partir del commit actual",
+        "Sube los últimos 3 commits al repositorio remoto",
+        "Abre un editor para reescribir, combinar o reordenar interactivamente los últimos 3 commits"
+      ],
+      "correct": 3,
+      "explanation": "El modo interactivo (-i) de rebase abre un editor con la lista de los últimos commits indicados (aquí, los 3 más recientes), donde se puede elegir para cada uno si se mantiene, se combina con otro (squash), se reescribe su mensaje o se reordena."
     }
   ],
   "htmlcss": [
@@ -8330,9 +8442,25 @@
     },
     {
       "q": "¿Qué valor de la propiedad CSS 'display' hace que un elemento organice a sus hijos en filas y columnas?",
-      "opts": ["grid", "flex", "block", "inline-block"],
+      "opts": [
+        "grid",
+        "flex",
+        "block",
+        "inline-block"
+      ],
       "correct": 0,
       "explanation": "display: grid activa el modelo de maquetación CSS Grid, que organiza a los hijos directos del elemento en una cuadrícula de filas y columnas definidas."
+    },
+    {
+      "q": "¿Qué hace la propiedad CSS 'object-fit: cover' aplicada a una etiqueta <img>?",
+      "opts": [
+        "Estira la imagen para que encaje exactamente en el contenedor, aunque se deforme",
+        "Recorta la imagen para rellenar todo el espacio del contenedor sin deformarla, manteniendo su proporción",
+        "Oculta la imagen si no cabe exactamente en el contenedor",
+        "Repite la imagen como si fuera un patrón de fondo"
+      ],
+      "correct": 1,
+      "explanation": "object-fit: cover escala la imagen manteniendo su proporción original (sin deformarla) y recorta lo que sobre para que rellene todo el espacio disponible del contenedor; 'fill', el valor por defecto, sí la deformaría para encajarla exactamente."
     }
   ],
   "bash": [
@@ -9372,9 +9500,25 @@
     },
     {
       "q": "¿Qué comando de la terminal cambia los permisos de lectura, escritura y ejecución de un archivo?",
-      "opts": ["chmod", "chown", "chgrp", "ls -l"],
+      "opts": [
+        "chmod",
+        "chown",
+        "chgrp",
+        "ls -l"
+      ],
       "correct": 0,
       "explanation": "chmod cambia los permisos de un archivo o carpeta; chown cambia su propietario y chgrp su grupo, pero ninguno de los dos toca los permisos en sí."
+    },
+    {
+      "q": "¿Qué hace el comando 'command1 && command2' en Bash?",
+      "opts": [
+        "Ejecuta ambos comandos siempre, uno detrás del otro",
+        "Ejecuta command2 solo si command1 falló",
+        "Ejecuta command2 solo si command1 terminó con éxito (código de salida 0)",
+        "Ejecuta command1 y command2 al mismo tiempo, en paralelo"
+      ],
+      "correct": 2,
+      "explanation": "El operador '&&' encadena comandos de forma condicional: el segundo comando solo se ejecuta si el primero terminó con un código de salida 0 (éxito); si command1 falla, command2 se salta por completo."
     }
   ],
   "ia": [
@@ -10403,9 +10547,25 @@
     },
     {
       "q": "¿Qué término describe cuando un modelo de IA genera información falsa pero con apariencia convincente?",
-      "opts": ["alucinación", "fine-tuning", "embedding", "tokenización"],
+      "opts": [
+        "alucinación",
+        "fine-tuning",
+        "embedding",
+        "tokenización"
+      ],
       "correct": 0,
       "explanation": "'Alucinación' es el término usado para describir las respuestas de un modelo de IA que se presentan con seguridad pero no están respaldadas por hechos reales."
+    },
+    {
+      "q": "¿Qué significa que un modelo de lenguaje tenga una 'ventana de contexto' de cierto tamaño?",
+      "opts": [
+        "El número de parámetros que tiene el modelo entrenado",
+        "La cantidad máxima de texto (en tokens) que el modelo puede tener en cuenta a la vez en una conversación o documento",
+        "El tiempo máximo que tarda el modelo en responder a una pregunta",
+        "La cantidad de idiomas distintos que el modelo puede entender"
+      ],
+      "correct": 1,
+      "explanation": "La ventana de contexto es el límite de tokens (fragmentos de texto) que un modelo puede procesar a la vez, incluyendo tanto el historial de la conversación como la respuesta que genera; si se supera ese límite, el modelo deja de 'ver' las partes más antiguas del texto."
     }
   ]
 }

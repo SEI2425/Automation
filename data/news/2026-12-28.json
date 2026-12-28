@@ -1,0 +1,65 @@
+{
+  "date": "2026-12-28",
+  "items": [
+    {
+      "tag": "Impacto",
+      "title": "Un tribunal holandés prohíbe la venta de las gafas inteligentes de Meta y le impide entrenar IA con sus grabaciones",
+      "url": "https://www.cp24.com/news/world/2026/12/24/dutch-court-bans-sales-of-meta-glasses-in-the-netherlands-citing-privacy-concerns/",
+      "summary": "Un tribunal de Ámsterdam ordenó el 24 de diciembre a Meta dejar de vender sus gafas Ray-Ban y Oakley con cámara en los Países Bajos, al considerar que su diseño discreto y una luz de grabación poco eficaz facilitan filmar a otras personas sin que se den cuenta. La orden también prohíbe a Meta entrenar modelos de IA con las grabaciones de residentes neerlandeses, bajo multas de hasta 10 millones de euros si no cumple; la empresa dice que recurrirá la decisión."
+    },
+    {
+      "tag": "Impacto",
+      "title": "Kansas declara el estado de desastre tras un ciberataque impulsado por IA contra su sistema de prestaciones por desempleo",
+      "url": "https://www.kcur.org/2026-12-21/gov-kelly-declares-state-of-emergency-in-response-to-kansas-unemployment-system-cyberattack",
+      "summary": "La gobernadora Laura Kelly firmó el 21 de diciembre una orden ejecutiva tras confirmar que un agente de IA accedió sin autorización al sistema de prestaciones por desempleo del estado y obtuvo datos personales de solicitantes que presentaron reclamaciones entre 2018 y 2026. El estado suspendió temporalmente el plazo habitual para presentar solicitudes mientras restaura el acceso público, y se suma a otros estados de EEUU que declararon emergencias similares este mismo mes."
+    },
+    {
+      "tag": "Impacto",
+      "title": "La revista Science elige el impacto de la IA en las matemáticas como el avance científico del año 2026",
+      "url": "https://www.eurekalert.org/news-releases/1155717",
+      "summary": "La revista Science anunció el 18 de diciembre que su Avance del Año 2026 es la transformación que la IA está provocando en las matemáticas, después de que varios modelos generaran cientos de manuscritos y propusieran una posible demostración de la hipótesis de Riemann, sin resolver desde hacía 167 años. La propia revista advierte de que muchas de esas demostraciones son extremadamente largas y difíciles de verificar, y que la comunidad matemática todavía las está revisando con cautela."
+    },
+    {
+      "tag": "Impacto",
+      "title": "TRM Labs halla que las pérdidas por estafas con deepfakes de 2026 superan ya en un 263% a las de todo 2025",
+      "url": "https://www.trmlabs.com/resources/blog/how-deepfakes-are-used-to-commit-crimes-and-how-to-spot-them",
+      "summary": "La firma de análisis de criptomonedas TRM Labs calcula que las pérdidas registradas por fraudes con voces e imágenes clonadas por IA en 2026 ya superan en un 263% el total de todo el año anterior, dentro de su índice de adopción de IA en el cibercrimen. La propia empresa reconoce que la cifra depende de los casos que las víctimas llegan a denunciar, por lo que el impacto real podría ser todavía mayor."
+    },
+    {
+      "tag": "Lanzamiento",
+      "title": "Midjourney lanza V9 como su modelo de imagen por defecto, con un modo de razonamiento y vista previa en vivo",
+      "url": "https://letsdatascience.com/news/midjourney-moves-all-users-to-v9-image-model-with-thinking-m-db1acbf1",
+      "summary": "Presentado el 9 de diciembre, Midjourney V9 pasa a ser el modelo por defecto de la plataforma e incorpora un 'modo de pensamiento', una mejora de resolución a 4K y una vista previa que se genera mientras escribes el texto. La empresa todavía no ha publicado un precio definitivo para estas funciones ni una API pública, y quienes lo prefieran pueden seguir usando la versión anterior, V8.2."
+    },
+    {
+      "tag": "Interactivo",
+      "title": "SQLBolt: aprende SQL con lecciones interactivas gratuitas en el navegador",
+      "url": "https://sqlbolt.com/",
+      "summary": "Esta plataforma gratuita enseña SQL con lecciones cortas, cada una centrada en un concepto concreto y seguida de un ejercicio que se corrige al instante dentro del propio navegador. Cubre desde un SELECT básico hasta JOIN, subconsultas y otras cláusulas más avanzadas, sin necesidad de crear una cuenta ni instalar nada."
+    },
+    {
+      "tag": "Interactivo",
+      "title": "Exercism: practica Crystal con ejercicios interactivos y mentoría gratuita",
+      "url": "https://exercism.org/tracks/crystal",
+      "summary": "Este recorrido gratuito de Exercism ofrece ejercicios del lenguaje Crystal, de sintaxis parecida a Ruby pero compilado y pensado para ser mucho más rápido, con corrección automática de tu código nada más enviarlo. Como en el resto de la plataforma, también puedes pedir mentoría gratuita de programadores voluntarios que comentan tu solución."
+    },
+    {
+      "tag": "Interactivo",
+      "title": "Exercism: practica Elm con ejercicios interactivos y mentoría gratuita",
+      "url": "https://exercism.org/tracks/elm",
+      "summary": "Este recorrido gratuito de Exercism ofrece decenas de ejercicios del lenguaje funcional Elm, usado para construir interfaces web fiables que compilan a JavaScript, con corrección automática de tu código nada más enviarlo. Como en el resto de la plataforma, también puedes pedir mentoría gratuita de programadores voluntarios que comentan tu solución."
+    },
+    {
+      "tag": "Curso",
+      "title": "MDN: Debugging CSS, el módulo gratuito para entender por qué un estilo no se aplica",
+      "url": "https://developer.mozilla.org/en-US/docs/Learn/CSS/Building_blocks/Debugging_CSS",
+      "summary": "Este módulo gratuito de la documentación de Mozilla explica cómo usar las herramientas de desarrollador del navegador para descubrir por qué una regla de CSS no se aplica como esperabas, aunque el selector parezca correcto. Incluye ejemplos prácticos de los motivos más comunes, como la especificidad o un selector mal escrito."
+    },
+    {
+      "tag": "Curso",
+      "title": "freeCodeCamp: certificación gratuita de diseño web responsivo",
+      "url": "https://www.freecodecamp.org/learn/responsive-web-design/",
+      "summary": "Esta certificación gratuita de freeCodeCamp enseña a construir páginas que se adaptan a cualquier tamaño de pantalla, desde HTML semántico y formularios accesibles hasta Flexbox y CSS Grid, a través de 20 proyectos prácticos evaluados automáticamente. Al completar los proyectos obligatorios y el examen final se obtiene una certificación gratuita y verificable."
+    }
+  ]
+}
