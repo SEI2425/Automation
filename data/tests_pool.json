@@ -1055,6 +1055,17 @@
       ],
       "correct": 1,
       "explanation": "list() sobre una cadena la recorre caracter a caracter, generando una lista como ['h','o','l','a']; Python no tiene un método .chars(), str.split() divide por espacios o un separador dado, y tuple(...)[0] solo daría el primer caracter, no una lista."
+    },
+    {
+      "q": "¿Qué devuelve list(enumerate(['a','b','c'], start=1))?",
+      "opts": [
+        "[(1,'a'),(2,'b'),(3,'c')]",
+        "[(0,'a'),(1,'b'),(2,'c')]",
+        "['a','b','c']",
+        "[(1,2,3)]"
+      ],
+      "correct": 0,
+      "explanation": "enumerate con start=1 numera los elementos empezando en 1 en lugar del 0 por defecto, emparejando cada indice con su elemento."
     }
   ],
   "javascript": [
@@ -2113,6 +2124,17 @@
       ],
       "correct": 2,
       "explanation": "Es un error histórico del lenguaje que nunca se corrigió por compatibilidad: 'typeof null' devuelve \"object\" en lugar de \"null\", aunque null no sea realmente un objeto."
+    },
+    {
+      "q": "¿Qué imprime console.log(typeof NaN)?",
+      "opts": [
+        "'number'",
+        "'NaN'",
+        "'undefined'",
+        "'object'"
+      ],
+      "correct": 0,
+      "explanation": "A pesar de significar 'Not a Number', NaN es tecnicamente un valor del tipo number en JavaScript."
     }
   ],
   "typescript": [
@@ -3171,6 +3193,17 @@
       ],
       "correct": 3,
       "explanation": "readonly marca la propiedad como de solo lectura para el compilador de TypeScript, que avisará con un error si el código intenta reasignarla; en tiempo de ejecución JavaScript no aplica ninguna restricción real por sí mismo."
+    },
+    {
+      "q": "¿Qué tipo tiene la variable x tras let x = 5 as const;?",
+      "opts": [
+        "El tipo literal 5, no number",
+        "number",
+        "const",
+        "any"
+      ],
+      "correct": 0,
+      "explanation": "La asercion 'as const' le dice al compilador que trate el valor como su tipo literal mas especifico (5) en lugar del tipo general number."
     }
   ],
   "java": [
@@ -4229,6 +4262,17 @@
       ],
       "correct": 1,
       "explanation": "En Java, '==' sobre objetos compara referencias (si apuntan a la misma posición en memoria), mientras que '.equals()' está sobrescrito en String para comparar el contenido real de los caracteres, por lo que dos Strings con el mismo texto pero creados por separado pueden dar 'false' con == y 'true' con .equals()."
+    },
+    {
+      "q": "¿Qué imprime System.out.println(10 / 3)?",
+      "opts": [
+        "3",
+        "3.333...",
+        "3.0",
+        "Error de compilación"
+      ],
+      "correct": 0,
+      "explanation": "Al dividir dos valores int, Java realiza una division entera y descarta la parte decimal, dando 3."
     }
   ],
   "kotlin": [
@@ -5287,6 +5331,17 @@
       ],
       "correct": 2,
       "explanation": "El operador de aserción no nula (!!) le dice al compilador 'confía en que esto no es null', pero si en tiempo de ejecución el valor sí es null, Kotlin lanza una NullPointerException; por eso se considera una herramienta a usar con cuidado."
+    },
+    {
+      "q": "¿Qué imprime println(listOf(1,2,3).reduce { acc, n -> acc + n })?",
+      "opts": [
+        "6",
+        "0",
+        "[1,2,3]",
+        "Error de compilación"
+      ],
+      "correct": 0,
+      "explanation": "reduce acumula los elementos aplicando la funcion indicada, empezando por el primer elemento como valor inicial: 1+2+3=6."
     }
   ],
   "sql": [
@@ -6345,6 +6400,17 @@
       ],
       "correct": 1,
       "explanation": "UNION combina los resultados de dos consultas y elimina automáticamente las filas repetidas, lo que exige una comparación adicional; UNION ALL simplemente junta todas las filas de ambas consultas sin comprobar duplicados, por lo que suele ser más rápido."
+    },
+    {
+      "q": "¿Qué hace la restricción CHECK (price > 0) al crear una tabla?",
+      "opts": [
+        "Impide insertar o actualizar filas donde price no sea mayor que 0",
+        "Calcula automáticamente el precio",
+        "Ordena la tabla por precio",
+        "Solo afecta a las consultas SELECT, no a los INSERT"
+      ],
+      "correct": 0,
+      "explanation": "Una restriccion CHECK valida esa condicion en cada INSERT o UPDATE, rechazando la operacion si el valor no la cumple."
     }
   ],
   "git": [
@@ -7403,6 +7469,17 @@
       ],
       "correct": 3,
       "explanation": "El modo interactivo (-i) de rebase abre un editor con la lista de los últimos commits indicados (aquí, los 3 más recientes), donde se puede elegir para cada uno si se mantiene, se combina con otro (squash), se reescribe su mensaje o se reordena."
+    },
+    {
+      "q": "¿Qué hace git restore --staged archivo.txt?",
+      "opts": [
+        "Saca el archivo del área de preparación sin tocar sus cambios en el directorio de trabajo",
+        "Elimina el archivo del repositorio",
+        "Deshace todos los cambios del archivo",
+        "Crea un nuevo commit con ese archivo"
+      ],
+      "correct": 0,
+      "explanation": "restore --staged revierte solo el indice (staging area) al estado del ultimo commit, dejando intactos los cambios todavia no confirmados en el archivo."
     }
   ],
   "htmlcss": [
@@ -8461,6 +8538,17 @@
       ],
       "correct": 1,
       "explanation": "object-fit: cover escala la imagen manteniendo su proporción original (sin deformarla) y recorta lo que sobre para que rellene todo el espacio disponible del contenedor; 'fill', el valor por defecto, sí la deformaría para encajarla exactamente."
+    },
+    {
+      "q": "¿Qué hace la propiedad CSS object-fit: cover sobre una imagen dentro de un contenedor de tamaño fijo?",
+      "opts": [
+        "Escala la imagen para cubrir todo el contenedor, recortando lo que sobre, sin deformarla",
+        "Estira la imagen para que encaje exactamente, aunque se deforme",
+        "Repite la imagen como un patrón",
+        "Oculta la imagen si no cabe"
+      ],
+      "correct": 0,
+      "explanation": "object-fit: cover mantiene la proporcion original de la imagen y la agranda lo necesario para llenar el contenedor, recortando el exceso por los bordes."
     }
   ],
   "bash": [
@@ -9519,6 +9607,17 @@
       ],
       "correct": 2,
       "explanation": "El operador '&&' encadena comandos de forma condicional: el segundo comando solo se ejecuta si el primero terminó con un código de salida 0 (éxito); si command1 falla, command2 se salta por completo."
+    },
+    {
+      "q": "¿Qué hace el comando chmod +x script.sh?",
+      "opts": [
+        "Da permiso de ejecución al archivo, sin cambiar los demás permisos",
+        "Borra el archivo",
+        "Lo hace de solo lectura",
+        "Cambia su propietario"
+      ],
+      "correct": 0,
+      "explanation": "El simbolo + anade un permiso sin tocar los demas; x representa el permiso de ejecucion."
     }
   ],
   "ia": [
@@ -10566,6 +10665,17 @@
       ],
       "correct": 1,
       "explanation": "La ventana de contexto es el límite de tokens (fragmentos de texto) que un modelo puede procesar a la vez, incluyendo tanto el historial de la conversación como la respuesta que genera; si se supera ese límite, el modelo deja de 'ver' las partes más antiguas del texto."
+    },
+    {
+      "q": "¿Qué significa que un modelo de lenguaje 'alucine'?",
+      "opts": [
+        "Que genera una respuesta que suena segura y coherente pero es falsa o inventada",
+        "Que se bloquea y deja de responder",
+        "Que tarda más de lo normal en contestar",
+        "Que solo funciona con imágenes, no con texto"
+      ],
+      "correct": 0,
+      "explanation": "Una alucinacion ocurre cuando el modelo produce informacion incorrecta, como una cita o un dato inventado, presentada con la misma confianza que una respuesta correcta."
     }
   ]
 }

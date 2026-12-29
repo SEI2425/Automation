@@ -1,0 +1,112 @@
+{
+  "date": "2026-12-29",
+  "questions": [
+    {
+      "type": "identify",
+      "lang": "Python",
+      "question": "¿Qué imprime este código?",
+      "code": "names = [\"Ana\", \"Leo\"]\nages = [30, 25]\nprint(dict(zip(names, ages)))",
+      "options": [
+        "{'Ana': 30, 'Leo': 25}",
+        "[('Ana', 30), ('Leo', 25)]",
+        "{'Ana': 'Leo'}",
+        "Error"
+      ],
+      "correct": 0,
+      "hint": "zip combina elementos de ambas listas indice a indice.",
+      "explanation": "zip() empareja elementos de las dos listas por posicion, y dict() convierte esos pares en un diccionario clave:valor."
+    },
+    {
+      "type": "complete",
+      "lang": "JavaScript",
+      "question": "¿Qué método falta para obtener un array de pares [clave, valor]?",
+      "code": "const obj = { a: 1, b: 2 };\nconst pairs = Object.____(obj);\nconsole.log(pairs); // [[\"a\",1],[\"b\",2]]",
+      "options": [
+        "entries",
+        "keys",
+        "values",
+        "fromEntries"
+      ],
+      "correct": 0,
+      "hint": "Necesitas un array de pares [clave, valor], no solo las claves o los valores.",
+      "explanation": "Object.entries(obj) devuelve un array de pares [clave, valor]; keys() solo devolveria las claves y values() solo los valores."
+    },
+    {
+      "type": "identify",
+      "lang": "TypeScript",
+      "question": "¿Qué imprime este código?",
+      "code": "interface Point { x: number; y: number; }\nfunction mover(p: Point, dx: number): Point {\n  return { ...p, x: p.x + dx };\n}\nconst p1: Point = { x: 1, y: 2 };\nconst p2 = mover(p1, 5);\nconsole.log(p1.x, p2.x);",
+      "options": [
+        "1 6",
+        "6 6",
+        "1 1",
+        "Error de compilación"
+      ],
+      "correct": 0,
+      "hint": "El spread operator crea una copia nueva del objeto, sin modificar el original.",
+      "explanation": "El operador spread {...p} crea un objeto nuevo copiando las propiedades de p1, y x: p.x+dx sobrescribe x en esa copia; p1 nunca se modifica, asi que p1.x sigue siendo 1 y p2.x es 1+5=6."
+    },
+    {
+      "type": "identify",
+      "lang": "SQL",
+      "question": "¿Qué devuelve la columna max_salary en esta consulta?",
+      "code": "SELECT name, salary,\n       LAST_VALUE(salary) OVER (\n         ORDER BY salary\n         ROWS BETWEEN UNBOUNDED PRECEDING AND UNBOUNDED FOLLOWING\n       ) AS max_salary\nFROM employees;",
+      "options": [
+        "Para cada fila, el salario más alto de toda la tabla",
+        "El salario más bajo de toda la tabla",
+        "El salario de la fila siguiente",
+        "La media de todos los salarios"
+      ],
+      "correct": 0,
+      "hint": "El marco 'UNBOUNDED PRECEDING AND UNBOUNDED FOLLOWING' hace que la funcion vea todas las filas, no solo las anteriores.",
+      "explanation": "LAST_VALUE con ORDER BY salary y ese marco completo considera todas las filas del conjunto en cada calculo, asi que siempre devuelve el valor de la ultima fila de ese orden, es decir el salario mas alto."
+    },
+    {
+      "type": "complete",
+      "lang": "Git",
+      "question": "¿Qué falta para fusionar feature en main solo si puede hacerse avanzando el puntero, sin crear un commit de fusión?",
+      "code": "git switch main\ngit ____ feature",
+      "options": [
+        "merge --ff-only",
+        "merge --no-ff",
+        "cherry-pick",
+        "rebase"
+      ],
+      "correct": 0,
+      "hint": "Necesitas forzar que la fusion sea 'fast-forward' o que falle, nunca que cree un commit de merge.",
+      "explanation": "'git merge --ff-only' solo permite la fusion si puede hacerse avanzando el puntero (fast-forward), fallando con un error en lugar de crear un commit de fusion si main hubiera avanzado por su cuenta."
+    }
+  ],
+  "tips": [
+    {
+      "text": "Si tu proyecto usa variables de entorno, añade un archivo .env.example con los nombres de esas variables pero sin sus valores reales.",
+      "explanation": "Cuando otra persona (o tú mismo en otro ordenador) clona el proyecto, no tiene forma de saber qué variables necesita si el único archivo que las lista está en .gitignore; un .env.example documenta esos nombres sin exponer ninguna clave real.",
+      "link": "https://github.com/motdotla/dotenv#should-i-commit-my-env-file",
+      "linkLabel": "dotenv: preguntas frecuentes sobre si subir tu archivo .env"
+    },
+    {
+      "text": "Si ya subiste sin querer una carpeta como node_modules o tu entorno virtual antes de añadir el .gitignore, quita también esos archivos del seguimiento con 'git rm -r --cached'.",
+      "explanation": "Añadir la regla a .gitignore a partir de ahora no borra del historial los archivos que Git ya venía siguiendo; sin ese paso adicional, Git seguirá registrando cada cambio dentro de esa carpeta enorme en cada commit futuro.",
+      "link": "https://docs.github.com/en/get-started/getting-started-with-git/ignoring-files#removing-a-file-from-a-repository",
+      "linkLabel": "GitHub Docs: eliminar un archivo ya rastreado del repositorio"
+    },
+    {
+      "text": "Guarda siempre las fechas y horas en tu base de datos en UTC, y conviértelas a la zona horaria de cada usuario solo al mostrarlas en pantalla.",
+      "explanation": "Si guardas la hora local de cada usuario, comparar fechas entre personas de distintos países se complica, y el cambio de horario de verano puede hacer que una misma hora local corresponda a dos instantes distintos. Convertir solo al mostrar el dato, nunca al guardarlo, evita ese tipo de ambigüedad.",
+      "link": "https://docs.djangoproject.com/en/5.0/topics/i18n/timezones/",
+      "linkLabel": "Documentación de Django: zonas horarias"
+    },
+    {
+      "text": "Si vas a lanzar en producción un cambio arriesgado, escóndelo detrás de una bandera de función (feature flag) que puedas desactivar al instante, en lugar de depender solo de deshacer el despliegue.",
+      "explanation": "Revertir un despliegue completo puede tardar minutos y a veces arrastra otros cambios que sí funcionaban bien; una bandera de función te deja apagar justo la parte problemática con un solo interruptor, sin tocar el resto del código ya desplegado.",
+      "link": "https://martinfowler.com/articles/feature-toggles.html",
+      "linkLabel": "Martin Fowler: feature toggles (banderas de función)"
+    },
+    {
+      "text": "Cuando muestres en una página texto que escribió un usuario, escápalo antes de insertarlo en el HTML, en lugar de insertarlo tal cual.",
+      "explanation": "Si ese texto se inserta sin escapar, alguien podría escribir código HTML o JavaScript en un comentario o un nombre de usuario y conseguir que se ejecute en el navegador de otras personas que vean esa página, un fallo conocido como XSS. La mayoría de frameworks modernos (React, Vue, Django) ya escapan el texto por defecto, pero conviene saber por qué lo hacen antes de desactivar esa protección a propósito.",
+      "link": "https://owasp.org/www-community/attacks/xss/",
+      "linkLabel": "OWASP: qué es un ataque XSS"
+    }
+  ]
+}
