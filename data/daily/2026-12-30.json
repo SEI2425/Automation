@@ -1,0 +1,112 @@
+{
+  "date": "2026-12-30",
+  "questions": [
+    {
+      "type": "identify",
+      "lang": "Python",
+      "question": "¿Qué imprime este código?",
+      "code": "def f(n):\n    return n * f(n-1) if n > 1 else 1\n\nprint(f(5))",
+      "options": [
+        "120",
+        "24",
+        "5",
+        "Error de recursión"
+      ],
+      "correct": 0,
+      "hint": "Es una implementación recursiva del factorial.",
+      "explanation": "f(5) = 5*f(4) = 5*4*f(3) = ... = 5*4*3*2*1 = 120, ya que f(1) devuelve 1 y detiene la recursión."
+    },
+    {
+      "type": "complete",
+      "lang": "JavaScript",
+      "question": "¿Qué método falta para que max sea el mayor valor del array?",
+      "code": "const arr = [5, 3, 8, 1];\nconst max = arr.____((a, b) => Math.max(a, b));\nconsole.log(max); // 8",
+      "options": [
+        "reduce",
+        "map",
+        "filter",
+        "find"
+      ],
+      "correct": 0,
+      "hint": "Necesitas acumular un único valor comparando pares consecutivos, no transformar ni filtrar el array.",
+      "explanation": "reduce() aplica (a, b) => Math.max(a, b) acumulando el mayor valor visto hasta el momento; map, filter y find no reducen el array a un solo valor de esta forma."
+    },
+    {
+      "type": "identify",
+      "lang": "SQL",
+      "question": "¿Qué devuelve esta consulta?",
+      "code": "SELECT city, COUNT(*) AS total\nFROM customers\nGROUP BY city\nHAVING COUNT(*) = 1;",
+      "options": [
+        "Las ciudades que tienen exactamente un cliente",
+        "Las ciudades con más de un cliente",
+        "El número total de ciudades distintas",
+        "Las ciudades sin ningún cliente"
+      ],
+      "correct": 0,
+      "hint": "HAVING COUNT(*) = 1 filtra los grupos que tienen un solo elemento.",
+      "explanation": "GROUP BY agrupa por ciudad y COUNT(*) cuenta los clientes de cada una; HAVING COUNT(*) = 1 conserva solo las ciudades donde ese conteo es exactamente 1."
+    },
+    {
+      "type": "complete",
+      "lang": "Git",
+      "question": "¿Qué comando falta para combinar los cambios de hotfix en main?",
+      "code": "git checkout -b hotfix\n# arreglas un bug y confirmas el cambio\ngit checkout main\ngit ____ hotfix",
+      "options": [
+        "merge",
+        "branch",
+        "clone",
+        "fetch"
+      ],
+      "correct": 0,
+      "hint": "Necesitas combinar el contenido de una rama con la rama actual, no solo listarla ni descargarla.",
+      "explanation": "git merge hotfix integra los commits de la rama hotfix en la rama actual (main); branch solo lista o crea ramas, clone copia un repositorio entero y fetch solo descarga referencias remotas sin fusionar nada."
+    },
+    {
+      "type": "identify",
+      "lang": "HTML/CSS",
+      "question": "¿Qué hace la propiedad 'transition' en este fragmento?",
+      "code": "<style>\n  .card { opacity: 0; transition: opacity 0.3s; }\n  .card.visible { opacity: 1; }\n</style>\n<div class=\"card visible\"></div>",
+      "options": [
+        "Hace que el cambio de opacidad se anime suavemente durante 0.3 segundos en lugar de ser instantáneo",
+        "Oculta la caja durante 0.3 segundos antes de mostrarla",
+        "Repite la animación cada 0.3 segundos de forma indefinida",
+        "No tiene ningún efecto porque falta la propiedad animation"
+      ],
+      "correct": 0,
+      "hint": "transition anima el cambio entre el valor antiguo y el nuevo de la propiedad indicada.",
+      "explanation": "transition: opacity 0.3s hace que, cuando el valor de opacity cambia (aquí de 0 a 1 al añadirse la clase 'visible'), el navegador anime ese cambio de forma gradual durante 0.3 segundos en lugar de aplicarlo de golpe."
+    }
+  ],
+  "tips": [
+    {
+      "text": "Divide tus commits de Git en cambios pequeños y centrados en una sola cosa, en lugar de mezclar varias tareas distintas en un solo commit.",
+      "explanation": "Un commit pequeño es mucho más fácil de revisar, de revertir si algo sale mal y de rastrear con git bisect cuando buscas qué cambio introdujo un bug; uno que mezcla diez cosas distintas te obliga a deshacerlo todo si solo una parte falla.",
+      "link": "https://github.blog/developer-skills/github/write-better-commits-build-better-projects/",
+      "linkLabel": "GitHub Blog: escribe mejores commits, construye mejores proyectos"
+    },
+    {
+      "text": "Usa un entorno virtual (como venv en Python, o un lockfile de npm) para cada proyecto, en lugar de instalar las dependencias de forma global en tu ordenador.",
+      "explanation": "Dos proyectos distintos pueden necesitar versiones diferentes de la misma librería, y si instalas todo de forma global acabas con conflictos difíciles de diagnosticar; un entorno aislado por proyecto garantiza que cada uno usa exactamente las versiones que necesita, sin pisar las del otro.",
+      "link": "https://docs.python.org/3/library/venv.html",
+      "linkLabel": "Documentación oficial de Python: el módulo venv"
+    },
+    {
+      "text": "Haz una copia de seguridad (o al menos un commit) antes de ejecutar un comando que pueda borrar datos, como DROP TABLE o rm -rf, aunque estés seguro de lo que escribiste.",
+      "explanation": "Un simple error de tipeo, una variable vacía dentro del comando o una ruta mal construida puede borrar mucho más de lo que pretendías en un segundo, y sin una copia reciente esa pérdida puede ser total; es un hábito que no cuesta nada y evita el peor de los desastres.",
+      "link": "https://www.postgresql.org/docs/current/backup.html",
+      "linkLabel": "Documentación de PostgreSQL: copias de seguridad"
+    },
+    {
+      "text": "Escribe un README breve para cada proyecto explicando cómo instalarlo y ejecutarlo, aunque de momento solo lo vayas a usar tú.",
+      "explanation": "Sin esas instrucciones, cualquiera que quiera probar tu proyecto, incluido tu propio yo dentro de unos meses, tiene que adivinar cómo arrancarlo leyendo el código entero; un README de pocas líneas con los pasos exactos ahorra ese trabajo cada vez que alguien lo abre.",
+      "link": "https://www.makeareadme.com/",
+      "linkLabel": "makeareadme.com: cómo escribir un buen README"
+    },
+    {
+      "text": "Antes de preguntar en un foro o a una IA por qué una función no funciona como esperabas, revisa primero su documentación oficial.",
+      "explanation": "La documentación oficial suele explicar con precisión qué parámetros acepta una función, qué devuelve y qué casos especiales tiene, y muchas veces la respuesta ya está escrita ahí por quien mejor conoce esa herramienta, sin necesidad de esperar la respuesta de otra persona.",
+      "link": "https://devdocs.io/",
+      "linkLabel": "DevDocs: documentación de cientos de lenguajes y librerías en un solo sitio"
+    }
+  ]
+}

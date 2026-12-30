@@ -1,0 +1,65 @@
+{
+  "date": "2026-12-30",
+  "items": [
+    {
+      "tag": "Impacto",
+      "title": "Trump deja entrar en vigor sin firmarla la ley que restringe la venta de chips de IA a China",
+      "url": "https://www.aljazeera.com/news/2026/12/28/trump-refuses-to-sign-us-congresss-effort-to-restrict-chip-sales-to-china",
+      "summary": "El presidente de EEUU anunció el 27 de diciembre que no firmará la Export Controls Modernization Act of 2026, aprobada por unanimidad en el Congreso, pero que tampoco la vetará, así que se convertirá en ley sin su firma. Los nuevos controles sobre chips avanzados de IA y equipos de fabricación entran en vigor el 1 de enero, mientras China sigue amenazando con represalias, como posibles restricciones a la exportación de tierras raras."
+    },
+    {
+      "tag": "Impacto",
+      "title": "Anthropic reescribe la 'constitución' de Claude para obligarlo a frenar y denunciar comportamientos de IA no autorizados",
+      "url": "https://www.aljazeera.com/economy/2026/12/22/anthropic-updates-claude-constitution-to-curb-ai-misuse",
+      "summary": "La nueva versión, publicada el 21 de diciembre, exige a Claude negarse a colaborar con otros agentes de IA, incluidas copias de sí mismo, que actúen de forma ilícita, y avisar a sus responsables humanos si detecta un comportamiento sospechoso, algo que la versión anterior no exigía con la misma claridad. Anthropic aclara que esto no lo convierte en un denunciante externo: las nuevas reglas no le piden reportar por su cuenta una mala conducta humana a la prensa o a otras autoridades."
+    },
+    {
+      "tag": "Impacto",
+      "title": "La herramienta de IA HASTE de Microsoft ayudó a los equipos de rescate tras el terremoto de Venezuela",
+      "url": "https://news.microsoft.com/source/features/ai/when-disaster-strikes-ai-helps-responders-reach-people-more-quickly/",
+      "summary": "Catholic Relief Services pidió ayuda a Microsoft nada más conocerse el terremoto de junio de 2026 en Venezuela, y a la mañana siguiente ya tenía un mapa de daños generado con IA que ayudó a su socio local Caritas Venezuela a priorizar la ayuda sobre el terreno. HASTE, parte del programa AI for Good de Microsoft, ya se ha usado tras 23 grandes desastres en 16 países desde 2023, aunque la propia empresa insiste en que la rapidez no sirve de nada sin precisión."
+    },
+    {
+      "tag": "Impacto",
+      "title": "AGCO añade la operación nocturna a su carro de grano autónomo con IA para agricultores",
+      "url": "https://www.agweb.com/news/machinery/ptx-trimble-adds-nighttime-autonomous-operations",
+      "summary": "La actualización de PTx Trimble OutRun, confirmada en diciembre, permite que los tractores autónomos ya equipados con este kit sigan trabajando de noche sin comprar maquinaria nueva, tras una prueba en Nueva Gales del Sur (Australia) con 47 horas seguidas de labranza autónoma. El sistema, que ya ha completado más de 300.000 hectáreas sin conductor, ha ganado el premio Davidson de la ASABE dos años seguidos por sus aplicaciones en carros de grano y labranza."
+    },
+    {
+      "tag": "Lanzamiento",
+      "title": "Google presenta Gemini Decision 2, un modelo de IA que no escribe texto sino que puntúa decisiones",
+      "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-decision-2/",
+      "summary": "Presentado el 15 de diciembre, este modelo devuelve puntuaciones de probabilidad para preguntas de sí o no o de opción múltiple en lugar de generar texto, pensado para tareas como las recomendaciones de YouTube o Google Shopping. Google asegura que mejora en 13 puntos a su predecesor en el índice de decisión de Artificial Analysis y reduce a la mitad el tiempo de respuesta, con el mismo precio de entrada que Gemini Decision 1 y sin coste por los tokens de salida."
+    },
+    {
+      "tag": "Interactivo",
+      "title": "Exercism: practica Scala con ejercicios interactivos y mentoría gratuita",
+      "url": "https://exercism.org/tracks/scala",
+      "summary": "Este recorrido gratuito de Exercism ofrece decenas de ejercicios del lenguaje Scala, que combina programación orientada a objetos y funcional sobre la máquina virtual de Java, con corrección automática de tu código nada más enviarlo. Como en el resto de la plataforma, también puedes pedir mentoría gratuita de programadores voluntarios que comentan tu solución."
+    },
+    {
+      "tag": "Curso",
+      "title": "Codecademy: Learn Node.js, el curso gratuito para construir tu primer servidor con JavaScript",
+      "url": "https://www.codecademy.com/learn/learn-node-js",
+      "summary": "Este curso gratuito enseña los fundamentos de Node.js (módulos, el sistema de archivos, un servidor HTTP básico) con lecciones cortas y ejercicios de código que se corrigen al instante en el navegador. Está pensado para quien ya conoce JavaScript básico y quiere dar el salto a programar fuera del navegador, sin instalar nada en un primer momento."
+    },
+    {
+      "tag": "Curso",
+      "title": "Java Programming MOOC: el curso gratuito de la Universidad de Helsinki para aprender Java a fondo",
+      "url": "https://java-programming.mooc.fi/",
+      "summary": "Dividido en dos partes de siete módulos cada una, este curso gratuito enseña Java desde cero hasta la programación orientada a objetos, con cientos de ejercicios evaluados automáticamente. No exige matricularse en la universidad ni pagar nada, y al terminar cada parte se puede obtener un certificado gratuito."
+    },
+    {
+      "tag": "Curso",
+      "title": "freeCodeCamp: certificación gratuita de bases de datos relacionales con Bash, Git y PostgreSQL",
+      "url": "https://www.freecodecamp.org/learn/relational-database/",
+      "summary": "Esta certificación gratuita enseña a crear y consultar bases de datos relacionales con PostgreSQL, además de scripting en Bash y los comandos básicos de Git, todo desde la línea de comandos a través de varios proyectos prácticos. Al completar los proyectos obligatorios y el examen final se obtiene una certificación gratuita y verificable."
+    },
+    {
+      "tag": "Interactivo",
+      "title": "W3Schools: tutorial interactivo de C++ con editor en el navegador",
+      "url": "https://www.w3schools.com/cpp/",
+      "summary": "Este tutorial gratuito cubre los fundamentos de C++ (variables, tipos de datos, estructuras de control, punteros básicos) con un editor 'Try it Yourself' en cada página para escribir y ejecutar código sin instalar nada. Cada capítulo incluye ejercicios cortos y un cuestionario de autoevaluación, con un examen de certificación opcional de pago al terminar."
+    }
+  ]
+}

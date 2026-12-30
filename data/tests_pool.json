@@ -1066,6 +1066,17 @@
       ],
       "correct": 0,
       "explanation": "enumerate con start=1 numera los elementos empezando en 1 en lugar del 0 por defecto, emparejando cada indice con su elemento."
+    },
+    {
+      "q": "¿Qué imprime este código?\n\nprint(bool('False'))",
+      "opts": [
+        "True",
+        "False",
+        "Error",
+        "None"
+      ],
+      "correct": 0,
+      "explanation": "Cualquier cadena no vacía es verdadera en Python, incluida la cadena 'False' (que contiene texto), por lo que bool('False') da True; solo la cadena vacía '' sería False."
     }
   ],
   "javascript": [
@@ -2135,6 +2146,17 @@
       ],
       "correct": 0,
       "explanation": "A pesar de significar 'Not a Number', NaN es tecnicamente un valor del tipo number en JavaScript."
+    },
+    {
+      "q": "¿Qué imprime este código?\n\nconsole.log(typeof NaN);",
+      "opts": [
+        "number",
+        "NaN",
+        "undefined",
+        "object"
+      ],
+      "correct": 0,
+      "explanation": "Aunque NaN significa 'Not a Number', su tipo en JavaScript es 'number', porque NaN es un valor especial dentro del propio tipo numérico, no un tipo aparte."
     }
   ],
   "typescript": [
@@ -3204,6 +3226,17 @@
       ],
       "correct": 0,
       "explanation": "La asercion 'as const' le dice al compilador que trate el valor como su tipo literal mas especifico (5) en lugar del tipo general number."
+    },
+    {
+      "q": "¿Qué ocurre al intentar compilar este código?\n\ninterface Punto { x: number; y: number; }\nconst p: Punto = { x: 1, y: 2, z: 3 };",
+      "opts": [
+        "Error de compilación por comprobación de propiedades excedentes, ya que 'z' no está en Punto",
+        "Compila sin problemas y crea el objeto con tres propiedades",
+        "Solo falla en tiempo de ejecución, no al compilar",
+        "Compila pero ignora silenciosamente la propiedad 'z'"
+      ],
+      "correct": 0,
+      "explanation": "TypeScript aplica una comprobación extra llamada 'excess property check' cuando se asigna directamente un objeto literal a una variable tipada: como 'z' no forma parte de la interfaz Punto, el compilador lo marca como error, algo que no ocurriría si el objeto viniera antes de una variable ya existente."
     }
   ],
   "java": [
@@ -4273,6 +4306,17 @@
       ],
       "correct": 0,
       "explanation": "Al dividir dos valores int, Java realiza una division entera y descarta la parte decimal, dando 3."
+    },
+    {
+      "q": "¿Qué imprime este código?\n\nInteger a = 127;\nInteger b = 127;\nSystem.out.println(a == b);",
+      "opts": [
+        "true",
+        "false",
+        "Error de compilación",
+        "NullPointerException"
+      ],
+      "correct": 0,
+      "explanation": "Java cachea los objetos Integer entre -128 y 127 mediante el 'Integer cache', así que a y b apuntan al mismo objeto en memoria y == da true; con valores fuera de ese rango (como 200), == daría false porque se crearían objetos distintos."
     }
   ],
   "kotlin": [
@@ -5342,6 +5386,17 @@
       ],
       "correct": 0,
       "explanation": "reduce acumula los elementos aplicando la funcion indicada, empezando por el primer elemento como valor inicial: 1+2+3=6."
+    },
+    {
+      "q": "¿Qué imprime este código?\n\nfun main() {\n    val numeros = listOf(1, 2, 3)\n    val duplicados = numeros.map { it * 2 }\n    println(numeros === duplicados)\n}",
+      "opts": [
+        "false",
+        "true",
+        "Error de compilación",
+        "null"
+      ],
+      "correct": 0,
+      "explanation": "map() siempre crea una lista nueva con los resultados transformados, sin modificar ni reutilizar la lista original; por eso numeros y duplicados son objetos distintos en memoria, y el operador === (que compara referencias) da false."
     }
   ],
   "sql": [
@@ -6411,6 +6466,17 @@
       ],
       "correct": 0,
       "explanation": "Una restriccion CHECK valida esa condicion en cada INSERT o UPDATE, rechazando la operacion si el valor no la cumple."
+    },
+    {
+      "q": "¿Qué calcula esta consulta?\n\nSELECT COUNT(DISTINCT city) AS ciudades_distintas\nFROM customers\nWHERE country = 'España';",
+      "opts": [
+        "El número de ciudades distintas entre los clientes españoles, sin contar una misma ciudad más de una vez",
+        "El número total de clientes españoles",
+        "El número de países distintos",
+        "La ciudad con más clientes en España"
+      ],
+      "correct": 0,
+      "explanation": "WHERE country = 'España' filtra solo los clientes de ese país, y COUNT(DISTINCT city) cuenta cuántas ciudades diferentes aparecen entre ellos, ignorando los duplicados de una misma ciudad."
     }
   ],
   "git": [
@@ -7480,6 +7546,17 @@
       ],
       "correct": 0,
       "explanation": "restore --staged revierte solo el indice (staging area) al estado del ultimo commit, dejando intactos los cambios todavia no confirmados en el archivo."
+    },
+    {
+      "q": "¿Qué hace este comando?\n\ngit restore --staged archivo.txt",
+      "opts": [
+        "Saca 'archivo.txt' del área de preparación sin tocar sus cambios en el directorio de trabajo",
+        "Descarta por completo los cambios hechos en 'archivo.txt'",
+        "Elimina 'archivo.txt' del repositorio",
+        "Crea una nueva rama a partir de los cambios de 'archivo.txt'"
+      ],
+      "correct": 0,
+      "explanation": "git restore --staged deshace un 'git add' anterior, devolviendo el archivo al estado 'sin preparar' pero conservando intactos los cambios que habías hecho en él; para descartar también esos cambios haría falta 'git restore archivo.txt' sin --staged."
     }
   ],
   "htmlcss": [
@@ -8549,6 +8626,17 @@
       ],
       "correct": 0,
       "explanation": "object-fit: cover mantiene la proporcion original de la imagen y la agranda lo necesario para llenar el contenedor, recortando el exceso por los bordes."
+    },
+    {
+      "q": "¿Qué hace la propiedad 'object-fit: cover' en una etiqueta <img>?",
+      "opts": [
+        "Recorta la imagen para llenar todo el contenedor manteniendo su proporción, sin deformarla",
+        "Estira la imagen para llenar el contenedor, aunque se deforme",
+        "Reduce la imagen a su tamaño original sin importar el contenedor",
+        "Oculta la imagen si no cabe exactamente en el contenedor"
+      ],
+      "correct": 0,
+      "explanation": "object-fit: cover escala la imagen para cubrir todo el espacio de su contenedor sin distorsionar su proporción original, recortando las partes que sobresalgan; object-fit: fill, en cambio, sí deformaría la imagen para ajustarla exactamente."
     }
   ],
   "bash": [
@@ -9618,6 +9706,17 @@
       ],
       "correct": 0,
       "explanation": "El simbolo + anade un permiso sin tocar los demas; x representa el permiso de ejecucion."
+    },
+    {
+      "q": "¿Qué imprime este comando?\n\necho $(( 7 / 2 ))",
+      "opts": [
+        "3",
+        "3.5",
+        "7",
+        "Error de sintaxis"
+      ],
+      "correct": 0,
+      "explanation": "La aritmética dentro de $(( )) en Bash es siempre entera, así que 7/2 trunca el resultado hacia cero y da 3, en lugar de un decimal como 3.5."
     }
   ],
   "ia": [
@@ -10676,6 +10775,17 @@
       ],
       "correct": 0,
       "explanation": "Una alucinacion ocurre cuando el modelo produce informacion incorrecta, como una cita o un dato inventado, presentada con la misma confianza que una respuesta correcta."
+    },
+    {
+      "q": "¿Qué es el 'few-shot learning' en el contexto de los modelos de lenguaje?",
+      "opts": [
+        "Dar al modelo unos pocos ejemplos de la tarea dentro del propio prompt, sin reentrenar el modelo",
+        "Entrenar el modelo desde cero con muy pocos datos",
+        "Reducir el número de parámetros del modelo para que sea más rápido",
+        "Ejecutar el modelo solo unas pocas veces para ahorrar costes"
+      ],
+      "correct": 0,
+      "explanation": "El 'few-shot learning' consiste en incluir unos pocos ejemplos de entrada-salida directamente en el prompt para guiar al modelo sobre cómo resolver una tarea nueva, sin modificar ni reentrenar sus parámetros internos, a diferencia del fine-tuning, que sí ajusta los pesos del modelo."
     }
   ]
 }
