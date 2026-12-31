@@ -1,0 +1,65 @@
+{
+  "date": "2026-12-31",
+  "items": [
+    {
+      "tag": "Impacto",
+      "title": "NICE recomienda en el NHS un test de IA para detectar riesgo cardíaco oculto",
+      "url": "https://www.medicaldevice-network.com/news/nice-greenlights-caristos-ai-coronary-inflammation-software/",
+      "summary": "El organismo británico NICE ha recomendado el uso en el NHS de CaRi-Heart, un software de IA que detecta inflamación oculta en las arterias coronarias a partir de TACs de rutina que antes parecían normales. La recomendación cubre a los adultos con sospecha de enfermedad coronaria sin obstrucción visible, el caso más frecuente tras este tipo de escáner. NICE aclara que todavía no hay pruebas directas de que mejore la supervivencia, y lo financia mientras se recopila más evidencia."
+    },
+    {
+      "tag": "Impacto",
+      "title": "El modo de voz de Claude permite a personas ciegas gestionar su correo sin ayuda, según Lighthouse Guild",
+      "url": "https://www.morningstar.com/news/pr-newswire/20261221ny24427/ai-solution-for-blind-people-hiding-in-plain-sight",
+      "summary": "La organización Lighthouse Guild, dedicada a personas ciegas y con baja visión, anunció que el modo de voz de Claude combinado con su conector de Outlook permite a usuarios ciegos buscar contactos, escuchar correos y redactar y enviar respuestas solo con la voz. Su presidente, Thomas Panek, que es ciego, lo calificó como uno de los avances de accesibilidad más importantes que ha visto en 30 años. Es un comunicado de la propia organización, así que conviene tomarlo como un testimonio y no como un estudio independiente."
+    },
+    {
+      "tag": "Impacto",
+      "title": "La revista Science elige el papel de la IA en las matemáticas como el avance científico del año",
+      "url": "https://www.deeplearning.ai/the-batch/mathematics-ai-transformation-navier-stokes-riemann-hypothesis-cryptography-and-more/",
+      "summary": "Science ha nombrado la transformación de las matemáticas por la IA su avance del año 2026, citando cientos de manuscritos generados por sistemas de IA y afirmaciones como una supuesta demostración de la hipótesis de Riemann, publicada por un matemático de Anthropic en noviembre. La propia revista advierte que ninguna de estas afirmaciones está confirmada todavía por la comunidad matemática, y recuerda que OpenAI tuvo que retirar manuscritos sobre otro problema similar un día después de publicarlos."
+    },
+    {
+      "tag": "Impacto",
+      "title": "Un agricultor de Nebraska gana un concurso real de rendimiento de maíz apoyándose en IA",
+      "url": "https://ianrnews.unl.edu/article/winning-contest-entry-shows-ais-agricultural-potential",
+      "summary": "Un profesor de la Universidad de Nebraska-Lincoln usó herramientas de IA para decidir cuándo fijar el precio de su cosecha y cómo gestionar su parcela, y pasó de un séptimo puesto en 2024 a ganar la categoría de mayor rendimiento de maíz en la competición agrícola TAPS de 2025. El caso muestra que la IA puede ayudar en decisiones agrícolas concretas, aunque los propios investigadores de Nebraska advierten que su utilidad depende mucho de la calidad de los datos de cada finca."
+    },
+    {
+      "tag": "Lanzamiento",
+      "title": "Meta publica en abierto Muse Glimmer 1.5, un modelo que corre en un solo ordenador",
+      "url": "https://research.meta.ai/blog/muse-glimmer-1-5",
+      "summary": "Meta ha publicado los pesos de Muse Glimmer 1.5, un modelo multimodal de 30.000 millones de parámetros bajo licencia Apache 2.0, pensado para funcionar en un Mac o PC con una sola tarjeta gráfica de consumo. Meta también publicó una herramienta llamada muse-inference para ejecutarlo en local, con versiones comprimidas que ocupan menos memoria. Según la plataforma Artificial Analysis, es el modelo abierto de menos de 40.000 millones de parámetros mejor valorado hasta ahora."
+    },
+    {
+      "tag": "Interactivo",
+      "title": "GitHub Skills: cursos prácticos y gratuitos para aprender Git y GitHub",
+      "url": "https://github.com/skills",
+      "summary": "GitHub Skills es la plataforma oficial de GitHub con cursos interactivos y gratuitos sobre control de versiones, Markdown, GitHub Actions y revisión de pull requests. Cada curso se ejecuta dentro de un repositorio real y da feedback automático a medida que completas los pasos. Es gratis en repositorios públicos, así que no hace falta pagar nada para empezar."
+    },
+    {
+      "tag": "Curso",
+      "title": "freeCodeCamp en español: el currículo completo de programación, gratis",
+      "url": "https://www.freecodecamp.org/espanol/",
+      "summary": "freeCodeCamp ofrece buena parte de su currículo completo traducido al español, con cursos, proyectos y certificaciones totalmente gratuitos, incluida una certificación de Python en español. Es la misma ruta basada en proyectos que han usado millones de personas, pero sin la barrera del idioma para quien prefiere aprender en español."
+    },
+    {
+      "tag": "Interactivo",
+      "title": "Practice Python: más de 40 ejercicios gratuitos para practicar desde cero",
+      "url": "https://practicepython.org/",
+      "summary": "Practice Python reúne más de 40 ejercicios para principiantes, cada uno con una pequeña explicación del concepto que trabaja y una solución comentada disponible aparte. No necesita cuenta ni registro: solo hace falta un editor de Python y ganas de practicar un poco cada día."
+    },
+    {
+      "tag": "Curso",
+      "title": "Kaggle Learn: Introducción al Machine Learning, un microcurso gratuito con certificado",
+      "url": "https://www.kaggle.com/learn/intro-to-machine-learning",
+      "summary": "Este microcurso gratuito de Kaggle explica en pocas horas cómo funcionan los modelos de machine learning, la validación de modelos, el sobreajuste y los bosques aleatorios, con cuadernos de código que se ejecutan en el navegador. Al terminarlo se obtiene un certificado de Kaggle, y sirve como primer paso antes de su curso intermedio con datos reales."
+    },
+    {
+      "tag": "Interactivo",
+      "title": "SQL Practice: ejercicios interactivos gratuitos sobre dos bases de datos reales",
+      "url": "https://www.sql-practice.com/",
+      "summary": "SQL Practice ofrece unos 70 ejercicios gratuitos de SQL repartidos en fácil, medio y difícil, sobre dos bases de datos de ejemplo: un hospital y la clásica Northwind. Se puede filtrar por la palabra clave que se quiera practicar, y todo se ejecuta directamente en el navegador sin instalar nada."
+    }
+  ]
+}

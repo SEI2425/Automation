@@ -97,7 +97,8 @@
     "El módulo 'multiprocessing' de Python permite sortear el Global Interpreter Lock (GIL) creando procesos independientes en lugar de hilos, cada uno con su propio intérprete y su propia memoria, a costa de un mayor consumo de recursos que un hilo normal.",
     "El operador de división entera '//' en Python redondea siempre hacia menos infinito (floor), no hacia cero, por lo que -7 // 2 da -4 en lugar de -3.",
     "El operador de division entera // en Python redondea siempre hacia menos infinito, no hacia cero, asi que -7 // 2 da -4 y no -3.",
-    "El operador 'is' de Python compara si dos variables apuntan al mismo objeto en memoria, no si sus valores son iguales; por eso 'a is b' puede dar False aunque 'a == b' dé True, por ejemplo con dos listas distintas que contienen los mismos elementos."
+    "El operador 'is' de Python compara si dos variables apuntan al mismo objeto en memoria, no si sus valores son iguales; por eso 'a is b' puede dar False aunque 'a == b' dé True, por ejemplo con dos listas distintas que contienen los mismos elementos.",
+    "El módulo 'heapq' de la biblioteca estándar de Python permite usar una lista normal como una cola de prioridad (min-heap), sin necesitar ninguna estructura de datos aparte ni instalar nada externo."
   ],
   "javascript": [
     "El metodo Array.prototype.copyWithin(), disponible desde ES2015 pero poco conocido, copia una parte de un array dentro del mismo array sin crear uno nuevo, sobrescribiendo los valores en el destino.",
@@ -197,7 +198,8 @@
     "El encadenamiento opcional (?.) de JavaScript no se puede usar en el lado izquierdo de una asignación: escribir algo como 'obj?.propiedad = valor' produce un error de sintaxis, porque el operador solo está pensado para leer valores de forma segura, no para escribirlos.",
     "El método Array.prototype.sort() de JavaScript, sin un comparador, ordena los elementos convirtiéndolos primero a texto, por lo que [10, 2, 1].sort() da [1, 10, 2] en lugar del orden numérico esperado.",
     "En JavaScript, 0.1 + 0.2 no da exactamente 0.3 sino 0.30000000000000004, por como los numeros decimales se representan en coma flotante binaria.",
-    "En JavaScript, NaN es el único valor que no es igual a sí mismo: la expresión NaN === NaN da false, por lo que para comprobar si un valor es NaN hay que usar Number.isNaN() en lugar del operador de igualdad."
+    "En JavaScript, NaN es el único valor que no es igual a sí mismo: la expresión NaN === NaN da false, por lo que para comprobar si un valor es NaN hay que usar Number.isNaN() en lugar del operador de igualdad.",
+    "El operador 'delete' de JavaScript permite eliminar una propiedad de un objeto en tiempo de ejecución, pero no sirve para borrar una variable declarada con let, const o var: para eso solo existe salir de su ámbito."
   ],
   "typescript": [
     "El modificador 'protected' en TypeScript permite que una propiedad sea accesible desde la propia clase y desde sus subclases, pero no desde fuera de esa jerarquia, a diferencia de 'private', que la restringe solo a la clase donde se declara.",
@@ -297,7 +299,8 @@
     "El tipo 'object' en minúscula de TypeScript representa cualquier valor que no sea un primitivo (number, string, boolean, null o undefined), lo que lo distingue del tipo 'Object' con mayúscula inicial, mucho más permisivo porque también acepta primitivos.",
     "TypeScript introdujo los 'template literal types' en la versión 4.1 (2020), que permiten construir tipos de cadena combinando literales y uniones, como `id_${number}`.",
     "TypeScript se compila eliminando por completo sus anotaciones de tipos: el JavaScript final que se ejecuta no contiene ninguna comprobacion de tipos en tiempo de ejecucion.",
-    "La comprobación de propiedades excedentes (excess property check) de TypeScript solo se aplica a objetos literales asignados directamente; si el mismo objeto se guarda antes en una variable y luego se asigna, TypeScript no detecta la propiedad de más, porque entonces solo compara la forma estructural del tipo."
+    "La comprobación de propiedades excedentes (excess property check) de TypeScript solo se aplica a objetos literales asignados directamente; si el mismo objeto se guarda antes en una variable y luego se asigna, TypeScript no detecta la propiedad de más, porque entonces solo compara la forma estructural del tipo.",
+    "La sintaxis 'import type', incorporada en TypeScript 3.8 (2020), permite importar solo el tipo de un valor sin que ese código llegue a aparecer en el JavaScript final generado por el compilador."
   ],
   "java": [
     "El metodo Collectors.groupingBy(), parte de la API de Streams desde Java 8, permite agrupar los elementos de una coleccion segun una funcion clave y devolver directamente un Map con los grupos resultantes, sin necesidad de escribir el bucle manual.",
@@ -397,7 +400,8 @@
     "El método List.reversed(), incorporado en Java 21 (2023) junto a la nueva interfaz SequencedCollection, permite obtener una vista invertida de una lista sin tener que llamar antes a Collections.reverse() sobre una copia.",
     "Desde Java 10 (2018, JEP 286) se puede declarar una variable local con el tipo inferido 'var' en lugar de escribir explícitamente su tipo, aunque Java sigue siendo un lenguaje de tipado estático.",
     "Java no tiene sobrecarga de operadores definible por el programador (a diferencia de C++ o Kotlin): el operador + solo funciona de forma especial con numeros y con String, de forma fija en el propio lenguaje.",
-    "Java cachea automáticamente los objetos Integer entre -128 y 127 mediante el 'Integer cache', por lo que comparar dos Integer en ese rango con == puede dar true aunque sean objetos autoboxed distintos, un comportamiento que no se garantiza fuera de ese rango."
+    "Java cachea automáticamente los objetos Integer entre -128 y 127 mediante el 'Integer cache', por lo que comparar dos Integer en ese rango con == puede dar true aunque sean objetos autoboxed distintos, un comportamiento que no se garantiza fuera de ese rango.",
+    "La clase Math de Java es 'final' y todos sus métodos son 'static', por lo que nunca se puede heredar de ella ni crear una instancia con 'new Math()'."
   ],
   "kotlin": [
     "La funcion 'with(objeto) { ... }' de Kotlin permite ejecutar un bloque de codigo usando un objeto como receptor implicito, evitando repetir su nombre antes de cada llamada a sus propiedades o metodos.",
@@ -497,7 +501,8 @@
     "El operador de rango descendente 'downTo' en Kotlin, como en '10 downTo 1', recorre un rango de mayor a menor, mientras que el operador '..' normal solo puede recorrer un rango de menor a mayor.",
     "Kotlin no solo compila a bytecode de la JVM: también puede compilarse a JavaScript (Kotlin/JS) y a código nativo (Kotlin/Native), lo que permite compartir la misma lógica entre Android, la web y iOS.",
     "En Kotlin, todas las clases son 'final' (no se pueden heredar) por defecto, salvo que se marquen explicitamente con la palabra clave 'open'.",
-    "En Kotlin, el operador '==' compara el contenido de dos objetos llamando a equals(), mientras que '===' comprueba si son exactamente el mismo objeto en memoria, al revés que en Java, donde '==' siempre compara referencias para tipos no primitivos."
+    "En Kotlin, el operador '==' compara el contenido de dos objetos llamando a equals(), mientras que '===' comprueba si son exactamente el mismo objeto en memoria, al revés que en Java, donde '==' siempre compara referencias para tipos no primitivos.",
+    "Kotlin permite declarar una función como 'operator fun' para sobrecargar operadores como +, - o el acceso con corchetes sobre una clase propia, algo que Java no permite hacer con tipos definidos por el usuario."
   ],
   "sql": [
     "La clausula QUALIFY, soportada por motores como Snowflake y BigQuery pero ausente del estandar SQL oficial, permite filtrar directamente el resultado de una funcion de ventana sin tener que envolver la consulta en una subconsulta solo para aplicar ese filtro.",
@@ -597,7 +602,8 @@
     "La función SQL 'GENERATE_SERIES()', soportada por PostgreSQL desde sus primeras versiones modernas, genera una secuencia de números o fechas como si fuera una tabla, útil para crear filas que no existen en ninguna tabla real, por ejemplo para rellenar huecos en un informe por fechas.",
     "El estándar SQL:1999 fue el primero en incorporar las expresiones de tabla común (CTE), introducidas con la cláusula WITH, aunque los motores de bases de datos tardaron años en implementarlas por completo.",
     "El estandar SQL distingue NULL de cualquier otro valor, incluido NULL mismo: por eso NULL = NULL no da verdadero sino NULL (ni verdadero ni falso), y hay que usar IS NULL para comprobarlo.",
-    "La cláusula COUNT(DISTINCT columna) de SQL cuenta solo los valores distintos de esa columna, ignorando los repetidos y los NULL, a diferencia de COUNT(columna), que cuenta cada fila no nula aunque el valor se repita."
+    "La cláusula COUNT(DISTINCT columna) de SQL cuenta solo los valores distintos de esa columna, ignorando los repetidos y los NULL, a diferencia de COUNT(columna), que cuenta cada fila no nula aunque el valor se repita.",
+    "La función de ventana NTILE(n), parte del estándar SQL, reparte las filas de un resultado en n grupos de tamaño lo más igualado posible, útil por ejemplo para dividir una lista de clientes en cuartiles según sus ventas."
   ],
   "git": [
     "El comando 'git range-diff', incorporado en Git 2.19 (2018), compara dos versiones distintas de la misma serie de commits (por ejemplo antes y despues de un rebase) mostrando que cambio realmente en cada commit equivalente, en lugar de solo comparar el estado final de ambas ramas.",
@@ -697,7 +703,8 @@
     "El comando 'git diff --no-index' permite comparar dos archivos cualquiera del disco, ni siquiera dentro de un repositorio Git, reutilizando el mismo motor de comparación que usa Git para mostrar las diferencias de sus propios commits.",
     "Git ofrece desde 2020 soporte experimental para identificar los commits con hashes SHA-256 en lugar de SHA-1, pensado para reforzar la seguridad frente a colisiones, aunque migrar un repositorio existente sigue sin ser trivial.",
     "Git identifica cada commit por el hash SHA-1 (o SHA-256 en repositorios mas nuevos) de su contenido, asi que dos commits con exactamente los mismos cambios, mensaje, autor y fecha tendrian el mismo hash.",
-    "El comando 'git restore', introducido en Git 2.23 (2019), se creó para separar dos usos que antes compartía 'git checkout' (restaurar archivos y cambiar de rama) en dos comandos distintos y menos confusos: 'git restore' y 'git switch'."
+    "El comando 'git restore', introducido en Git 2.23 (2019), se creó para separar dos usos que antes compartía 'git checkout' (restaurar archivos y cambiar de rama) en dos comandos distintos y menos confusos: 'git restore' y 'git switch'.",
+    "El comando 'git log --stat' muestra junto a cada commit un resumen de cuántos archivos cambiaron y cuántas líneas se añadieron o eliminaron, sin mostrar el diff completo línea a línea como hace 'git log -p'."
   ],
   "htmlcss": [
     "La pseudo-clase CSS ':has()', que permite seleccionar un elemento segun lo que contiene dentro, se conoce como el 'selector padre' que CSS no tuvo durante decadas, y llego a todos los navegadores principales recien en 2023.",
@@ -797,7 +804,8 @@
     "La propiedad CSS 'text-overflow: ellipsis' solo funciona si se combina en el mismo elemento con 'overflow: hidden' y 'white-space: nowrap'; sin esas dos propiedades adicionales, el texto desbordado no se recorta ni se le añaden los puntos suspensivos.",
     "La propiedad CSS 'currentColor', disponible desde las primeras versiones de CSS3, permite reutilizar el valor de la propiedad 'color' de un elemento en otra propiedad, como su borde, sin repetir el mismo código de color dos veces.",
     "La etiqueta <picture> de HTML permite ofrecer varias versiones de una misma imagen (distintos tamanos o formatos) para que el navegador elija la mas adecuada segun el tamano de pantalla o el formato que soporte.",
-    "El atributo 'loading=\"lazy\"' de la etiqueta <img>, estandarizado en 2019 y ya soportado por todos los navegadores modernos, le pide al navegador que retrase la carga de una imagen hasta que esté a punto de entrar en la pantalla visible, ahorrando datos y acelerando la carga inicial de la página."
+    "El atributo 'loading=\"lazy\"' de la etiqueta <img>, estandarizado en 2019 y ya soportado por todos los navegadores modernos, le pide al navegador que retrase la carga de una imagen hasta que esté a punto de entrar en la pantalla visible, ahorrando datos y acelerando la carga inicial de la página.",
+    "La propiedad CSS 'isolation: isolate' crea un nuevo contexto de apilamiento sin necesidad de usar position ni z-index, pensada originalmente para controlar cómo se mezclan los modos de fusión (blend modes) de un elemento con el resto de la página."
   ],
   "bash": [
     "El operador de redireccion '>>' en Bash anade la salida de un comando al final de un archivo existente sin borrar su contenido previo, a diferencia de un unico '>', que sobrescribe el archivo entero cada vez.",
@@ -897,7 +905,8 @@
     "El built-in 'compgen' de Bash permite listar programáticamente los posibles autocompletados de un comando, el mismo mecanismo interno que usa la tecla Tab para sugerir nombres de archivos o de otros comandos.",
     "El código de salida de un script de Bash, accesible con la variable especial $?, solo puede valer entre 0 y 255: un valor como 256 se trunca con el resto de la división entre 256, por lo que en la práctica aparece como 0.",
     "El simbolo $? en Bash guarda el codigo de salida del ultimo comando ejecutado: 0 significa que termino sin errores, y cualquier otro numero indica algun tipo de fallo.",
-    "El código de salida 127 de un comando en Bash significa específicamente 'comando no encontrado', mientras que el 126 significa que el archivo existe pero no se puede ejecutar (por ejemplo, por falta de permisos), dos códigos de error muy comunes al escribir mal el nombre de un programa."
+    "El código de salida 127 de un comando en Bash significa específicamente 'comando no encontrado', mientras que el 126 significa que el archivo existe pero no se puede ejecutar (por ejemplo, por falta de permisos), dos códigos de error muy comunes al escribir mal el nombre de un programa.",
+    "El built-in 'wait' de Bash pausa un script hasta que terminen uno o varios procesos lanzados en segundo plano con '&', y puede devolver el código de salida de ese proceso en lugar de seguir sin saber si falló."
   ],
   "ia": [
     "El termino 'RAG' (Retrieval-Augmented Generation, o generacion aumentada por recuperacion), que combina un modelo de lenguaje con una busqueda en una base de datos externa antes de responder, se formalizo en un articulo de investigadores de Facebook AI Research publicado en 2020.",
@@ -997,6 +1006,7 @@
     "El término 'modelo de espacio de estados' (como Mamba, presentado en 2023) describe una familia de arquitecturas alternativas al Transformer que escalan de forma lineal con la longitud del texto en lugar de cuadrática, pensadas para procesar secuencias muy largas de forma más eficiente.",
     "La técnica de 'fine-tuning por instrucciones' (instruction tuning), que enseña a un modelo ya entrenado a seguir órdenes en lenguaje natural en lugar de solo completar texto, fue una de las claves detrás del salto de calidad que llevó a ChatGPT en 2022.",
     "El termino 'ventana de contexto' de un modelo de IA se mide en tokens, no en palabras ni en caracteres directamente, y un token puede ser una palabra entera, parte de una palabra o incluso un solo signo de puntuacion.",
-    "El término 'alucinación' aplicado a un modelo de lenguaje describe el caso en que genera información que suena coherente y segura pero que es falsa o inventada, un nombre tomado por analogía con las alucinaciones humanas aunque el mecanismo interno del modelo no tiene nada que ver con la percepción."
+    "El término 'alucinación' aplicado a un modelo de lenguaje describe el caso en que genera información que suena coherente y segura pero que es falsa o inventada, un nombre tomado por analogía con las alucinaciones humanas aunque el mecanismo interno del modelo no tiene nada que ver con la percepción.",
+    "La técnica de 'red teaming' en inteligencia artificial consiste en que un equipo intente deliberadamente hacer que un modelo se comporte mal o genere contenido dañino, para encontrar y corregir esos fallos antes de que el modelo se publique."
   ]
 }

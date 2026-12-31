@@ -1,0 +1,87 @@
+{
+  "date": "2026-12-31",
+  "questions": [
+    {
+      "type": "identify",
+      "lang": "Python",
+      "question": "¿Qué imprime este código?",
+      "code": "s = \"programacion\"\nprint(s[::-2])",
+      "options": ["niaagr", "noicamargorp", "programacin", "Error"],
+      "correct": 0,
+      "hint": "Un paso negativo recorre la cadena de atrás hacia adelante, y -2 además salta uno de cada dos caracteres.",
+      "explanation": "s[::-2] recorre \"programacion\" desde el final saltando de dos en dos índices (11,9,7,5,3,1): n, i, a, a, g, r → \"niaagr\"."
+    },
+    {
+      "type": "complete",
+      "lang": "JavaScript",
+      "question": "¿Qué método falta para ordenar el array de menor a mayor?",
+      "code": "const arr = [3, 1, 4, 1, 5];\nconst unique = [...new Set(arr)];\nconsole.log(unique.____((a, b) => a - b));",
+      "options": ["sort", "filter", "map", "reduce"],
+      "correct": 0,
+      "hint": "Necesitas un método que reordene el array según la función comparadora que recibe.",
+      "explanation": "sort((a, b) => a - b) ordena numéricamente de menor a mayor; sin ese comparador, sort ordenaría los números como si fueran texto."
+    },
+    {
+      "type": "complete",
+      "lang": "TypeScript",
+      "question": "¿Qué operador falta para comparar correctamente el valor?",
+      "code": "type Status = \"active\" | \"inactive\" | \"pending\";\n\nfunction isActive(status: Status): boolean {\n  return status ____ \"active\";\n}",
+      "options": ["===", "=", "=>", "is"],
+      "correct": 0,
+      "hint": "Necesitas comparar la igualdad de dos valores, no asignar ni declarar un tipo.",
+      "explanation": "\"===\" compara igualdad estricta de valores; \"=\" asignaría en lugar de comparar, \"=>\" se usa en funciones flecha, e \"is\" aparece en funciones de aserción de tipo, no en una comparación simple."
+    },
+    {
+      "type": "identify",
+      "lang": "SQL",
+      "question": "¿Qué devuelve esta consulta?",
+      "code": "SELECT department, COUNT(*) AS total\nFROM employees\nGROUP BY department\nHAVING COUNT(*) > 5;",
+      "options": ["Los departamentos con más de 5 empleados, junto a cuántos tienen", "Todos los departamentos junto a su número de empleados", "Los empleados de los departamentos con más de 5 personas", "Solo el departamento con más empleados"],
+      "correct": 0,
+      "hint": "HAVING filtra los grupos ya formados por GROUP BY, no las filas individuales.",
+      "explanation": "GROUP BY agrupa las filas por departamento y COUNT(*) cuenta los empleados de cada uno; HAVING COUNT(*) > 5 descarta los grupos con 5 empleados o menos, dejando solo los departamentos con más de 5 y su total."
+    },
+    {
+      "type": "complete",
+      "lang": "Git",
+      "question": "¿Qué comando falta para añadir el archivo al último commit sin cambiar su mensaje?",
+      "code": "git add archivo.txt\ngit ____ --amend --no-edit",
+      "options": ["commit", "push", "merge", "stash"],
+      "correct": 0,
+      "hint": "--amend modifica el commit más reciente en lugar de crear uno nuevo.",
+      "explanation": "git commit --amend añade los cambios ya preparados (staged) al último commit; --no-edit mantiene el mensaje original sin abrir el editor."
+    }
+  ],
+  "tips": [
+    {
+      "text": "Antes de pedir ayuda con un bug, explícaselo en voz alta a un objeto cualquiera, como si fuera un pato de goma.",
+      "explanation": "La técnica se llama 'rubber duck debugging': consiste en explicar tu código línea por línea a algo que no sabe nada de programación, obligándote a poner en palabras cada paso de tu lógica. Muchas veces, el simple hecho de verbalizarlo te hace notar el error antes incluso de terminar la explicación.",
+      "link": "https://en.wikipedia.org/wiki/Rubber_duck_debugging",
+      "linkLabel": "Rubber duck debugging - Wikipedia"
+    },
+    {
+      "text": "Crea el archivo .gitignore de tu proyecto antes de tu primer commit, no después.",
+      "explanation": "Si no lo haces desde el principio, es fácil subir por error carpetas de dependencias, configuración local o claves, y luego cuesta mucho quitarlas del todo del historial de Git. GitHub mantiene una colección de plantillas de .gitignore ya preparadas para casi cualquier lenguaje o framework, listas para copiar.",
+      "link": "https://github.com/github/gitignore",
+      "linkLabel": "github/gitignore"
+    },
+    {
+      "text": "Antes de programar desde cero algo común (validar un email, parsear fechas...), busca si ya existe una librería madura que lo resuelva.",
+      "explanation": "Reinventar la rueda suele significar repetir errores que otras personas ya corrigieron hace tiempo en una librería usada y probada por miles de proyectos. Existen catálogos curados, como las listas 'awesome', que reúnen por lenguaje o tema las herramientas más fiables.",
+      "link": "https://github.com/sindresorhus/awesome",
+      "linkLabel": "sindresorhus/awesome"
+    },
+    {
+      "text": "Distingue un error de sintaxis de un error de lógica: no se depuran de la misma forma.",
+      "explanation": "Un error de sintaxis impide que el programa llegue a ejecutarse, y el propio lenguaje te señala la línea exacta del problema. Un error de lógica, en cambio, deja que el programa corra sin quejarse pero produce un resultado incorrecto, así que hace falta revisar el razonamiento, no la gramática del código.",
+      "link": "https://en.wikipedia.org/wiki/Syntax_error",
+      "linkLabel": "Syntax error - Wikipedia"
+    },
+    {
+      "text": "Aprende qué significan los códigos de estado HTTP más comunes, no te quedes solo con 'funciona' o 'no funciona'.",
+      "explanation": "Cada código HTTP (200, 301, 404, 500...) apunta a una causa distinta: un error al pedir algo que no existe, un problema de permisos o un fallo del propio servidor. Reconocerlos de un vistazo ahorra mucho tiempo al depurar por qué falla una petición a una API.",
+      "link": "https://httpstatuses.com/",
+      "linkLabel": "httpstatuses.com"
+    }
+  ]
+}

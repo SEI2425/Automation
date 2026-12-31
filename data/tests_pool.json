@@ -1077,6 +1077,17 @@
       ],
       "correct": 0,
       "explanation": "Cualquier cadena no vacía es verdadera en Python, incluida la cadena 'False' (que contiene texto), por lo que bool('False') da True; solo la cadena vacía '' sería False."
+    },
+    {
+      "q": "¿Qué imprime `print(*[1, 2, 3], sep='-')`?",
+      "opts": [
+        "1-2-3",
+        "[1, 2, 3]",
+        "1 2 3",
+        "Error"
+      ],
+      "correct": 0,
+      "explanation": "El operador * desempaqueta la lista en argumentos sueltos para print, y sep='-' usa un guion en lugar del espacio por defecto entre ellos, dando '1-2-3'."
     }
   ],
   "javascript": [
@@ -2157,6 +2168,17 @@
       ],
       "correct": 0,
       "explanation": "Aunque NaN significa 'Not a Number', su tipo en JavaScript es 'number', porque NaN es un valor especial dentro del propio tipo numérico, no un tipo aparte."
+    },
+    {
+      "q": "¿Qué hace `Array.from({length: 3}, (_, i) => i * 2)`?",
+      "opts": [
+        "Crea el array [0, 2, 4]",
+        "Crea un array vacío de longitud 3",
+        "Lanza un error porque {length:3} no es un array",
+        "Crea el array [1, 2, 3]"
+      ],
+      "correct": 0,
+      "explanation": "Array.from puede construir un array a partir de un objeto con una propiedad length, aplicando la función de mapeo a cada índice: 0*2, 1*2, 2*2 da [0, 2, 4]."
     }
   ],
   "typescript": [
@@ -3237,6 +3259,17 @@
       ],
       "correct": 0,
       "explanation": "TypeScript aplica una comprobación extra llamada 'excess property check' cuando se asigna directamente un objeto literal a una variable tipada: como 'z' no forma parte de la interfaz Punto, el compilador lo marca como error, algo que no ocurriría si el objeto viniera antes de una variable ya existente."
+    },
+    {
+      "q": "¿Qué error de compilación produce esta función? `function f(x: number) { return x.toUpperCase(); }`",
+      "opts": [
+        "Error: number no tiene el método toUpperCase",
+        "Ningún error, compila y funciona normalmente",
+        "Error porque falta el tipo de retorno",
+        "Error porque x no está inicializado"
+      ],
+      "correct": 0,
+      "explanation": "toUpperCase() es un método de los strings, no de los números; TypeScript detecta en tiempo de compilación que number no tiene ese método, antes incluso de ejecutar el código."
     }
   ],
   "java": [
@@ -4317,6 +4350,17 @@
       ],
       "correct": 0,
       "explanation": "Java cachea los objetos Integer entre -128 y 127 mediante el 'Integer cache', así que a y b apuntan al mismo objeto en memoria y == da true; con valores fuera de ese rango (como 200), == daría false porque se crearían objetos distintos."
+    },
+    {
+      "q": "¿Qué ocurre al ejecutar `List<String> lista = List.of(\"a\", \"b\"); lista.add(\"c\");`?",
+      "opts": [
+        "Lanza UnsupportedOperationException porque List.of() crea una lista inmutable",
+        "Añade 'c' a la lista sin problema",
+        "Se compila pero lanza NullPointerException",
+        "No compila"
+      ],
+      "correct": 0,
+      "explanation": "List.of(), incorporado en Java 9, crea una lista inmutable: cualquier intento de modificarla con add(), remove() o set() lanza una UnsupportedOperationException en tiempo de ejecución."
     }
   ],
   "kotlin": [
@@ -5397,6 +5441,17 @@
       ],
       "correct": 0,
       "explanation": "map() siempre crea una lista nueva con los resultados transformados, sin modificar ni reutilizar la lista original; por eso numeros y duplicados son objetos distintos en memoria, y el operador === (que compara referencias) da false."
+    },
+    {
+      "q": "¿Qué genera automáticamente Kotlin para una `data class` además del constructor?",
+      "opts": [
+        "Los métodos equals(), hashCode(), toString() y las funciones componentN()",
+        "Solo un getter para cada propiedad",
+        "Nada más, data class es igual a una class normal",
+        "Un método main() de prueba"
+      ],
+      "correct": 0,
+      "explanation": "Una data class genera automáticamente equals() y hashCode() para comparar por contenido, toString() para mostrar sus propiedades, y funciones componentN() que permiten desestructurarla, como 'val (x, y) = punto'."
     }
   ],
   "sql": [
@@ -6477,6 +6532,17 @@
       ],
       "correct": 0,
       "explanation": "WHERE country = 'España' filtra solo los clientes de ese país, y COUNT(DISTINCT city) cuenta cuántas ciudades diferentes aparecen entre ellos, ignorando los duplicados de una misma ciudad."
+    },
+    {
+      "q": "¿Qué devuelve `SELECT * FROM pedidos WHERE fecha BETWEEN '2026-01-01' AND '2026-01-31';`?",
+      "opts": [
+        "Los pedidos de enero de 2026, incluyendo el día 1 y el 31",
+        "Los pedidos de enero excluyendo el día 1 y el 31",
+        "Todos los pedidos sin importar la fecha",
+        "Un error porque BETWEEN no admite fechas"
+      ],
+      "correct": 0,
+      "explanation": "BETWEEN en SQL es inclusivo en ambos extremos, así que selecciona las filas cuya fecha está dentro de ese rango, incluyendo tanto el 1 como el 31 de enero."
     }
   ],
   "git": [
@@ -7557,6 +7623,17 @@
       ],
       "correct": 0,
       "explanation": "git restore --staged deshace un 'git add' anterior, devolviendo el archivo al estado 'sin preparar' pero conservando intactos los cambios que habías hecho en él; para descartar también esos cambios haría falta 'git restore archivo.txt' sin --staged."
+    },
+    {
+      "q": "¿Qué hace `git log -p -- archivo.txt`?",
+      "opts": [
+        "Muestra el historial de commits de ese archivo junto con el diff completo de cada uno",
+        "Elimina archivo.txt del historial de commits",
+        "Muestra solo el último commit que modificó el archivo",
+        "Compara archivo.txt con la versión del repositorio remoto"
+      ],
+      "correct": 0,
+      "explanation": "La opción -p (o --patch) añade el diff de cada commit a la salida de git log, y el '-- archivo.txt' limita ese historial solo a los commits que tocaron ese archivo concreto."
     }
   ],
   "htmlcss": [
@@ -8637,6 +8714,17 @@
       ],
       "correct": 0,
       "explanation": "object-fit: cover escala la imagen para cubrir todo el espacio de su contenedor sin distorsionar su proporción original, recortando las partes que sobresalgan; object-fit: fill, en cambio, sí deformaría la imagen para ajustarla exactamente."
+    },
+    {
+      "q": "¿Qué hace la propiedad CSS `flex-shrink: 0` en un elemento dentro de un contenedor flex?",
+      "opts": [
+        "Impide que ese elemento se encoja aunque falte espacio en el contenedor",
+        "Hace que el elemento ocupe todo el espacio disponible",
+        "Oculta el elemento del diseño flex",
+        "Invierte el orden visual del elemento"
+      ],
+      "correct": 0,
+      "explanation": "Por defecto los elementos flex pueden encogerse (flex-shrink vale 1), pero poner flex-shrink en 0 evita que ese elemento en concreto reduzca su tamaño, aunque el resto del contenedor sí se ajuste."
     }
   ],
   "bash": [
@@ -9717,6 +9805,17 @@
       ],
       "correct": 0,
       "explanation": "La aritmética dentro de $(( )) en Bash es siempre entera, así que 7/2 trunca el resultado hacia cero y da 3, en lugar de un decimal como 3.5."
+    },
+    {
+      "q": "¿Qué hace `find . -name '*.log' -delete`?",
+      "opts": [
+        "Busca todos los archivos .log a partir del directorio actual y los borra",
+        "Busca archivos .log pero solo muestra su ruta sin borrarlos",
+        "Crea un archivo nuevo llamado *.log",
+        "Busca archivos .log solo en el directorio actual, sin subcarpetas"
+      ],
+      "correct": 0,
+      "explanation": "find recorre recursivamente el directorio actual (.) buscando archivos cuyo nombre coincida con el patrón '*.log', y la acción -delete borra cada uno de los que encuentra."
     }
   ],
   "ia": [
@@ -10786,6 +10885,17 @@
       ],
       "correct": 0,
       "explanation": "El 'few-shot learning' consiste en incluir unos pocos ejemplos de entrada-salida directamente en el prompt para guiar al modelo sobre cómo resolver una tarea nueva, sin modificar ni reentrenar sus parámetros internos, a diferencia del fine-tuning, que sí ajusta los pesos del modelo."
+    },
+    {
+      "q": "En los modelos de lenguaje, ¿qué hace la técnica de 'top-k sampling' al generar texto?",
+      "opts": [
+        "Limita la elección del siguiente token a los k más probables, en lugar de todo el vocabulario",
+        "Resume los k documentos más relevantes de una búsqueda",
+        "Mide cuántos parámetros tiene el modelo",
+        "Comprime el modelo reduciendo su tamaño"
+      ],
+      "correct": 0,
+      "explanation": "Top-k sampling reduce el conjunto de tokens candidatos a los k con mayor probabilidad antes de elegir uno al azar entre ellos, evitando que el modelo elija palabras muy poco probables."
     }
   ]
 }
