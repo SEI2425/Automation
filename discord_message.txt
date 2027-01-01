@@ -1,1 +1,1 @@
-Boletín de hoy listo. La imagen de arriba trae las noticias y el tip del día; el resto —preguntas, temario y tests que crecen cada día— está en la web: [Abrir PilaPila News](<https://sei2425.github.io/Automation/>)
+Boletín de hoy listo: la imagen de arriba trae las 3 noticias top y el tip del día. El resto (noticias completas, recursos, tips, preguntas y tests) está en la web. [Abrir PilaPila News](<https://sei2425.github.io/Automation/>)

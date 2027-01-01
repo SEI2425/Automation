@@ -1088,6 +1088,17 @@
       ],
       "correct": 0,
       "explanation": "El operador * desempaqueta la lista en argumentos sueltos para print, y sep='-' usa un guion en lugar del espacio por defecto entre ellos, dando '1-2-3'."
+    },
+    {
+      "q": "¿Qué imprime este código?\n\ntry:\n    print(1/0)\nexcept ZeroDivisionError:\n    print('A')\nelse:\n    print('B')\nfinally:\n    print('C')",
+      "opts": [
+        "A, C",
+        "A, B, C",
+        "B, C",
+        "Error sin capturar"
+      ],
+      "correct": 0,
+      "explanation": "La division por cero lanza ZeroDivisionError, que el except captura e imprime 'A'; el bloque else NO se ejecuta porque hubo excepcion; finally siempre se ejecuta e imprime 'C'. Resultado: A, C."
     }
   ],
   "javascript": [
@@ -2179,6 +2190,17 @@
       ],
       "correct": 0,
       "explanation": "Array.from puede construir un array a partir de un objeto con una propiedad length, aplicando la función de mapeo a cada índice: 0*2, 1*2, 2*2 da [0, 2, 4]."
+    },
+    {
+      "q": "¿Qué imprime este código?\n\nconsole.log(1 + '2' + 3);\nconsole.log(1 + 2 + '3');",
+      "opts": [
+        "'123' y '33'",
+        "6 y '33'",
+        "'123' y 6",
+        "Error"
+      ],
+      "correct": 0,
+      "explanation": "En la primera linea, 1 se concatena con '2' (texto) dando '12', y despues con 3 dando '123'. En la segunda, 1+2 se suma primero (son numeros) dando 3, y luego se concatena con '3' dando '33'."
     }
   ],
   "typescript": [
@@ -3270,6 +3292,17 @@
       ],
       "correct": 0,
       "explanation": "toUpperCase() es un método de los strings, no de los números; TypeScript detecta en tiempo de compilación que number no tiene ese método, antes incluso de ejecutar el código."
+    },
+    {
+      "q": "¿Qué imprime este código?\n\nfunction identidad<T>(valor: T): T {\n  return valor;\n}\nconsole.log(identidad<number>(42));",
+      "opts": [
+        "42",
+        "'42'",
+        "undefined",
+        "Error de compilacion"
+      ],
+      "correct": 0,
+      "explanation": "identidad es una funcion generica: T se fija a 'number' en la llamada, y la funcion simplemente devuelve el mismo valor recibido, 42, sin transformarlo."
     }
   ],
   "java": [
@@ -4361,6 +4394,17 @@
       ],
       "correct": 0,
       "explanation": "List.of(), incorporado en Java 9, crea una lista inmutable: cualquier intento de modificarla con add(), remove() o set() lanza una UnsupportedOperationException en tiempo de ejecución."
+    },
+    {
+      "q": "¿Qué palabra clave evita que una clase se pueda heredar en Java?",
+      "opts": [
+        "static",
+        "final",
+        "private",
+        "sealed"
+      ],
+      "correct": 1,
+      "explanation": "Una clase declarada como 'final' no puede ser extendida por ninguna otra clase; intentarlo produce un error de compilacion."
     }
   ],
   "kotlin": [
@@ -5452,6 +5496,17 @@
       ],
       "correct": 0,
       "explanation": "Una data class genera automáticamente equals() y hashCode() para comparar por contenido, toString() para mostrar sus propiedades, y funciones componentN() que permiten desestructurarla, como 'val (x, y) = punto'."
+    },
+    {
+      "q": "¿Qué imprime este código?\n\nfun Int.esPar(): Boolean = this % 2 == 0\nprintln(4.esPar())",
+      "opts": [
+        "true",
+        "false",
+        "4",
+        "Error de compilacion"
+      ],
+      "correct": 0,
+      "explanation": "esPar() es una funcion de extension sobre Int: calcula this % 2 == 0, y como 4 % 2 es 0, la condicion es verdadera, asi que imprime true."
     }
   ],
   "sql": [
@@ -6543,6 +6598,17 @@
       ],
       "correct": 0,
       "explanation": "BETWEEN en SQL es inclusivo en ambos extremos, así que selecciona las filas cuya fecha está dentro de ese rango, incluyendo tanto el 1 como el 31 de enero."
+    },
+    {
+      "q": "¿Cuántas filas como máximo puede devolver esta consulta?\n\nSELECT * FROM productos LIMIT 5 OFFSET 10;",
+      "opts": [
+        "Las primeras 5 filas de la tabla",
+        "Como mucho 5 filas, despues de saltarse las 10 primeras",
+        "Las ultimas 10 filas",
+        "Todas las filas menos 10"
+      ],
+      "correct": 1,
+      "explanation": "OFFSET 10 salta las primeras 10 filas del resultado ordenado, y LIMIT 5 se queda con un maximo de 5 filas a partir de ahi."
     }
   ],
   "git": [
@@ -7634,6 +7700,17 @@
       ],
       "correct": 0,
       "explanation": "La opción -p (o --patch) añade el diff de cada commit a la salida de git log, y el '-- archivo.txt' limita ese historial solo a los commits que tocaron ese archivo concreto."
+    },
+    {
+      "q": "¿Qué hace el comando 'git clean -fd'?",
+      "opts": [
+        "Elimina archivos y carpetas sin seguimiento (untracked) del directorio de trabajo",
+        "Limpia el historial de commits antiguos",
+        "Borra los archivos listados en .gitignore",
+        "Elimina las ramas remotas obsoletas"
+      ],
+      "correct": 0,
+      "explanation": "'git clean' borra archivos no rastreados por Git; la opcion -f (force) lo confirma y -d incluye tambien directorios sin seguimiento, no solo archivos sueltos."
     }
   ],
   "htmlcss": [
@@ -8725,6 +8802,17 @@
       ],
       "correct": 0,
       "explanation": "Por defecto los elementos flex pueden encogerse (flex-shrink vale 1), pero poner flex-shrink en 0 evita que ese elemento en concreto reduzca su tamaño, aunque el resto del contenedor sí se ajuste."
+    },
+    {
+      "q": "¿Qué efecto tiene 'overflow: hidden' en un contenedor cuyo contenido es más grande que él?",
+      "opts": [
+        "Añade barras de scroll automaticamente",
+        "Recorta el contenido que sobra, sin mostrar barras de desplazamiento",
+        "Agranda el contenedor para que quepa todo",
+        "Oculta el contenedor completo"
+      ],
+      "correct": 1,
+      "explanation": "'overflow: hidden' recorta cualquier contenido que se salga de los limites del contenedor y lo oculta, sin anadir barras de scroll como haria 'overflow: scroll' o 'auto'."
     }
   ],
   "bash": [
@@ -9816,6 +9904,17 @@
       ],
       "correct": 0,
       "explanation": "find recorre recursivamente el directorio actual (.) buscando archivos cuyo nombre coincida con el patrón '*.log', y la acción -delete borra cada uno de los que encuentra."
+    },
+    {
+      "q": "¿Qué hace el comando 'grep -v \"error\" log.txt'?",
+      "opts": [
+        "Muestra solo las lineas que contienen 'error'",
+        "Muestra solo las lineas que NO contienen 'error'",
+        "Borra las lineas con 'error' del archivo",
+        "Cuenta cuantas veces aparece 'error'"
+      ],
+      "correct": 1,
+      "explanation": "La opcion -v de grep invierte la busqueda: en lugar de mostrar las lineas que coinciden con el patron, muestra las que NO coinciden."
     }
   ],
   "ia": [
@@ -10896,6 +10995,17 @@
       ],
       "correct": 0,
       "explanation": "Top-k sampling reduce el conjunto de tokens candidatos a los k con mayor probabilidad antes de elegir uno al azar entre ellos, evitando que el modelo elija palabras muy poco probables."
+    },
+    {
+      "q": "¿Qué es un 'embedding' en el contexto de un modelo de lenguaje?",
+      "opts": [
+        "Una representacion numerica (vector) de una palabra o texto que captura su significado, de forma que palabras con significado similar quedan cerca entre si",
+        "Un tipo de GPU especializada para entrenar redes neuronales",
+        "Un error del modelo al generar texto con seguridad",
+        "El numero total de parametros de un modelo"
+      ],
+      "correct": 0,
+      "explanation": "Un embedding convierte texto en un vector de numeros en un espacio donde la distancia entre vectores refleja similitud de significado, lo que permite a los modelos comparar y procesar texto matematicamente."
     }
   ]
 }

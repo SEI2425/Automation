@@ -1,0 +1,65 @@
+{
+  "date": "2027-01-01",
+  "items": [
+    {
+      "tag": "Impacto",
+      "title": "Google confirma que un hacker robo codigo de Gemini 4 en una intrusion durante Navidad",
+      "url": "https://www.pbs.org/newshour/nation/google-says-hacker-stole-gemini-4-ai-code-in-christmas-intrusion",
+      "summary": "Google informo que un atacante exploto una credencial de un empleado para acceder a un entorno de pruebas en la nube y copiar codigo de los modelos Gemini 4 Hydrogen y Gemini 4 Carbon durante la Nochebuena y Navidad. La empresa dice que no hay indicios de que se haya manipulado ningun modelo ni de que se hayan visto afectados los datos de usuarios, aunque no ha revelado cuanto codigo se llevaron ni quien esta detras del ataque."
+    },
+    {
+      "tag": "Impacto",
+      "title": "El Tribunal Superior de Delhi exige que los jueces verifiquen siempre lo que genera la IA",
+      "url": "https://www.theweek.in/wire-updates/national/2026/12/30/judges-have-bounden-duty-to-ensure-accuracy-accountability-while-using-ai-tools-delhi-hc.html",
+      "summary": "El tribunal establecio que el uso de IA por parte de jueces para investigacion legal, redaccion o resumenes es 'inevitable', pero que deben verificar siempre su contenido y mantener la responsabilidad completa sobre cualquier decision judicial, un principio al que llamaron 'Judge-in-the-Loop'. La sentencia llega despues de anular una condena de mas de un millon de euros contra una aerolinea, dictada por un juzgado que parecia haberse apoyado en IA sin revisarla."
+    },
+    {
+      "tag": "Impacto",
+      "title": "Google DeepMind lleva su traduccion de lengua de signos a Gboard y Live Transcribe en el Pixel",
+      "url": "https://deepmind.google/blog/putting-sign-language-ai-into-users-hands/",
+      "summary": "El modelo SL2T de DeepMind permite dictar en lengua de signos americana (ASL) directamente en el teclado Gboard y transcribirla con Live Transcribe en los moviles Pixel, la primera vez que esta tecnologia sale de los laboratorios de investigacion a una aplicacion de uso diario. Google formo un comite asesor con organizaciones de personas sordas para guiar el desarrollo, aunque reconoce que la precision todavia no es perfecta."
+    },
+    {
+      "tag": "Lanzamiento",
+      "title": "Xiaomi presenta Xiaomi-Robotics-2, su modelo generalista para robots",
+      "url": "https://pandaily.com/xiaomi-robotics-2-embodied-model-20-hour-factory-run",
+      "summary": "El nuevo modelo fundacional de robotica de Xiaomi completo mas de 200 tareas distintas en entornos no vistos antes sin ajuste especifico, y dos robots que lo usaban doblaron 3.294 cajas durante una prueba de 20 horas en una fabrica de coches electricos de la marca. Xiaomi planea publicar el modelo y ofrecer acceso por API proximamente, aunque de momento los resultados solo los ha verificado la propia empresa."
+    },
+    {
+      "tag": "Lanzamiento",
+      "title": "Alibaba lanza Qwen-Image-3.5, su modelo de edicion de imagenes con IA",
+      "url": "https://www.alibabacloud.com/blog/alibaba-unveiled-multimodal-models-on-image-and-audio_603395",
+      "summary": "El nuevo modelo del equipo Qwen mantiene los detalles de una imagen intactos incluso despues de mas de 100 rondas de edicion encadenadas, algo con lo que suelen fallar otros editores basados en IA. A diferencia de otros lanzamientos recientes de Alibaba, este modelo no publica sus pesos: solo esta disponible a traves de la API de pago de la compania."
+    },
+    {
+      "tag": "Curso",
+      "title": "web.dev: Learn JavaScript, el curso gratuito de Google para entender el lenguaje a fondo",
+      "url": "https://web.dev/learn/javascript",
+      "summary": "Un curso gratuito organizado en modulos cortos que cubre desde la sintaxis basica de JavaScript hasta conceptos como closures, el bucle de eventos o la programacion asincrona. Cada modulo incluye ejercicios practicos para comprobar lo aprendido antes de pasar al siguiente."
+    },
+    {
+      "tag": "Curso",
+      "title": "The Odin Project: el curso Foundations, la puerta de entrada gratuita al desarrollo full stack",
+      "url": "https://www.theodinproject.com/paths/foundations/courses/foundations",
+      "summary": "Foundations es el primer curso del curriculo gratuito y de codigo abierto de The Odin Project, pensado para quien nunca ha programado: ensena HTML, CSS, JavaScript y Git construyendo proyectos reales desde cero. Al terminarlo, el propio curriculo dirige hacia rutas mas especializadas en frontend o backend."
+    },
+    {
+      "tag": "Curso",
+      "title": "MDN: Advanced JavaScript objects, el modulo gratuito para dominar los objetos del lenguaje",
+      "url": "https://developer.mozilla.org/en-US/docs/Learn_web_development/Extensions/Advanced_JavaScript_objects",
+      "summary": "Este modulo gratuito de MDN profundiza en conceptos de JavaScript que suelen quedarse a medias en un primer curso, como la herencia basada en prototipos, las clases o el uso de 'this'. Incluye ejercicios practicos al final para comprobar si se han entendido."
+    },
+    {
+      "tag": "Interactivo",
+      "title": "Scrimba: Learn Python, el curso interactivo gratuito con capturas de pantalla editables",
+      "url": "https://scrimba.com/learn/python",
+      "summary": "Scrimba combina videos cortos con un editor de codigo real integrado en la propia pantalla del video, de forma que se puede pausar en cualquier momento y modificar el codigo del profesor para experimentar. Su curso de Python cubre desde variables y bucles hasta estructuras de datos basicas."
+    },
+    {
+      "tag": "Interactivo",
+      "title": "W3Schools: tutorial interactivo de PostgreSQL con editor en el navegador",
+      "url": "https://www.w3schools.com/postgresql/",
+      "summary": "Un tutorial gratuito que ensena PostgreSQL desde cero, con un editor de SQL integrado en el navegador para probar cada consulta sobre una base de datos de ejemplo sin instalar nada. Cubre desde sentencias basicas como SELECT hasta funciones mas avanzadas propias de PostgreSQL."
+    }
+  ]
+}

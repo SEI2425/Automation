@@ -1,0 +1,112 @@
+{
+  "date": "2027-01-01",
+  "questions": [
+    {
+      "type": "identify",
+      "lang": "python",
+      "question": "¿Qué imprime este código?",
+      "code": "def saludo(nombre=\"mundo\"):\n    return f\"Hola, {nombre}!\"\n\nprint(saludo())\nprint(saludo(\"Sofia\"))",
+      "options": [
+        "Hola, mundo!\nHola, Sofia!",
+        "Hola, !\nHola, Sofia!",
+        "Error: falta el argumento",
+        "Hola, mundo!\nHola, mundo!"
+      ],
+      "correct": 0,
+      "hint": "El parámetro 'nombre' tiene un valor por defecto.",
+      "explanation": "nombre=\"mundo\" es el valor que se usa si no se pasa ningún argumento; saludo() sin nada imprime 'Hola, mundo!', y saludo(\"Sofia\") lo sustituye por 'Hola, Sofia!'."
+    },
+    {
+      "type": "identify",
+      "lang": "javascript",
+      "question": "¿Qué imprime este código?",
+      "code": "function sumar(a, b) {\n  return a + b;\n}\nconsole.log(typeof sumar(2, 3));",
+      "options": [
+        "\"number\"",
+        "5",
+        "\"function\"",
+        "undefined"
+      ],
+      "correct": 0,
+      "hint": "typeof no devuelve el valor, devuelve su tipo como texto.",
+      "explanation": "sumar(2,3) devuelve 5, y typeof convierte ese valor en el texto que describe su tipo: \"number\", no el valor en sí."
+    },
+    {
+      "type": "identify",
+      "lang": "sql",
+      "question": "¿Qué devuelve esta consulta?",
+      "code": "SELECT nombre, precio\nFROM productos\nORDER BY precio DESC\nLIMIT 3;",
+      "options": [
+        "Los 3 productos mas baratos",
+        "Los 3 productos mas caros",
+        "Todos los productos ordenados por nombre",
+        "El precio promedio de los productos"
+      ],
+      "correct": 1,
+      "hint": "DESC ordena de mayor a menor.",
+      "explanation": "ORDER BY precio DESC ordena los productos del más caro al más barato, y LIMIT 3 se queda solo con las tres primeras filas, es decir, los 3 productos más caros."
+    },
+    {
+      "type": "complete",
+      "lang": "git",
+      "question": "¿Qué opción reemplaza el último commit en lugar de crear uno nuevo?",
+      "code": "git commit --____ -m \"Corrige typo en el mensaje anterior\"",
+      "options": [
+        "amend",
+        "rebase",
+        "squash",
+        "revert"
+      ],
+      "correct": 0,
+      "hint": "Modifica el commit más reciente.",
+      "explanation": "'git commit --amend' sustituye el commit anterior por uno nuevo con los cambios y/o el mensaje corregido, en vez de añadir un commit adicional al historial."
+    },
+    {
+      "type": "identify",
+      "lang": "htmlcss",
+      "question": "¿Qué efecto tiene esta regla CSS sobre los elementos hijos de .card?",
+      "code": ".card {\n  display: flex;\n  justify-content: space-between;\n  align-items: center;\n}",
+      "options": [
+        "Los apila verticalmente uno encima de otro",
+        "Los reparte horizontalmente con espacio entre ellos y los centra verticalmente",
+        "Los oculta todos excepto el primero",
+        "Los convierte en una tabla con bordes"
+      ],
+      "correct": 1,
+      "hint": "flex es horizontal por defecto.",
+      "explanation": "display: flex activa Flexbox en fila (por defecto); justify-content: space-between separa los elementos dejando espacio entre ellos, y align-items: center los centra en el eje vertical."
+    }
+  ],
+  "tips": [
+    {
+      "text": "Empieza tus scripts de Bash con 'set -euo pipefail'.",
+      "explanation": "Por defecto, un script de Bash sigue ejecutandose aunque un comando falle, lo que puede encadenar errores silenciosos. Esas tres opciones hacen que el script se detenga ante el primer error, ante una variable no definida, o si falla cualquier comando dentro de una tuberia.",
+      "link": "https://redsymbol.net/articles/unofficial-bash-strict-mode/",
+      "linkLabel": "Unofficial Bash Strict Mode (redsymbol.net)"
+    },
+    {
+      "text": "En Python, usa f'{variable=}' para depurar sin escribir el nombre de la variable dos veces.",
+      "explanation": "Desde Python 3.8, anadir '=' dentro de una f-string imprime automaticamente el nombre de la variable y su valor, por ejemplo f'{total=}' da 'total=42'. Ahorra escribir print('total:', total) y evita que el texto se desincronice si renombras la variable.",
+      "link": "https://docs.python.org/3/whatsnew/3.8.html#f-strings-support-for-self-documenting-expressions-and-debugging",
+      "linkLabel": "Novedades de Python 3.8 (docs.python.org)"
+    },
+    {
+      "text": "Añade siempre un LIMIT mientras exploras una tabla grande con SELECT *.",
+      "explanation": "Sin un LIMIT, una consulta exploratoria sobre una tabla de millones de filas puede tardar mucho solo para que veas las primeras filas. Acostumbrate a escribir LIMIT 10 o 20 mientras investigas la estructura de los datos, y quitalo solo cuando de verdad necesites el resultado completo.",
+      "link": "https://www.postgresql.org/docs/current/queries-limit.html",
+      "linkLabel": "PostgreSQL: LIMIT and OFFSET (postgresql.org)"
+    },
+    {
+      "text": "En JavaScript, usa structuredClone() para copiar un objeto anidado en profundidad.",
+      "explanation": "El truco clasico JSON.parse(JSON.stringify(objeto)) falla con fechas, Map, Set o referencias circulares, y es mas lento de lo necesario. structuredClone(), disponible de forma nativa en navegadores y Node.js desde 2022, hace una copia profunda real sin esas limitaciones.",
+      "link": "https://developer.mozilla.org/en-US/docs/Web/API/structuredClone",
+      "linkLabel": "MDN: structuredClone() (developer.mozilla.org)"
+    },
+    {
+      "text": "Revisa de vez en cuando que dependencias de tu proyecto tienen versiones mas nuevas.",
+      "explanation": "Comandos como 'npm outdated' o 'pip list --outdated' muestran en segundos que librerias se han quedado atras, algo facil de olvidar una vez que un proyecto funciona. Quedarte muy atras en las versiones hace que actualizar mas adelante sea mas dificil, porque se acumulan mas cambios incompatibles de golpe.",
+      "link": "https://docs.npmjs.com/cli/v10/commands/npm-outdated",
+      "linkLabel": "npm docs: npm outdated (docs.npmjs.com)"
+    }
+  ]
+}
