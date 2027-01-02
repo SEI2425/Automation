@@ -1,0 +1,112 @@
+{
+  "date": "2027-01-02",
+  "questions": [
+    {
+      "type": "identify",
+      "lang": "Python",
+      "question": "¿Que imprime este codigo?",
+      "code": "def f(a, b=[]):\n    b.append(a)\n    return b\n\nprint(f(1))\nprint(f(2))",
+      "options": [
+        "[1]\n[1, 2]",
+        "[1]\n[2]",
+        "[1, 2]\n[1, 2]",
+        "Error"
+      ],
+      "correct": 0,
+      "hint": "El valor por defecto de una lista se crea una sola vez, no en cada llamada.",
+      "explanation": "El valor por defecto b=[] se crea una unica vez cuando se define la funcion, no en cada llamada; por eso la misma lista se reutiliza y acumula entre llamadas, dando [1] y luego [1, 2]."
+    },
+    {
+      "type": "complete",
+      "lang": "JavaScript",
+      "question": "¿Que metodo falta para obtener el valor mas grande del array?",
+      "code": "const nums = [5, 12, 8, 3];\nconst max = nums.____((a, b) => a > b ? a : b);\nconsole.log(max); // 12",
+      "options": [
+        "reduce",
+        "map",
+        "filter",
+        "sort"
+      ],
+      "correct": 0,
+      "hint": "Necesitas acumular un unico valor comparando los elementos de dos en dos.",
+      "explanation": "reduce() recorre el array comparando el acumulador con cada elemento y se queda con el mayor en cada paso, hasta terminar con el maximo, 12."
+    },
+    {
+      "type": "identify",
+      "lang": "SQL",
+      "question": "¿Que devuelve esta consulta?",
+      "code": "SELECT customer_id\nFROM orders\nGROUP BY customer_id\nHAVING COUNT(*) = 1;",
+      "options": [
+        "Los clientes que han hecho exactamente un pedido",
+        "Los clientes que han hecho mas de un pedido",
+        "El numero total de pedidos",
+        "Los pedidos sin cliente asignado"
+      ],
+      "correct": 0,
+      "hint": "HAVING COUNT(*) = 1 filtra los grupos con exactamente una fila.",
+      "explanation": "GROUP BY agrupa los pedidos por cliente, y HAVING COUNT(*) = 1 se queda solo con los clientes que tienen un unico pedido registrado en la tabla."
+    },
+    {
+      "type": "complete",
+      "lang": "Kotlin",
+      "question": "¿Que metodo falta para quitar los espacios sobrantes al principio y al final?",
+      "code": "val texto = \"  Hola Mundo  \"\nprintln(texto.____())\n// imprime \"Hola Mundo\"",
+      "options": [
+        "trim",
+        "uppercase",
+        "reversed",
+        "length"
+      ],
+      "correct": 0,
+      "hint": "Necesitas quitar los espacios sobrantes sin tocar el texto del medio.",
+      "explanation": "trim() elimina los espacios en blanco al principio y al final de una cadena, sin afectar a los que hay en medio del texto."
+    },
+    {
+      "type": "identify",
+      "lang": "HTML/CSS",
+      "question": "¿Que se muestra en la pagina?",
+      "code": "<style>\n  .alerta { color: red; }\n  .alerta.oculta { display: none; }\n</style>\n<p class=\"alerta oculta\">Mensaje</p>",
+      "options": [
+        "Nada, el parrafo no se muestra",
+        "El texto 'Mensaje' en rojo",
+        "El texto 'Mensaje' en color normal",
+        "Un error porque una etiqueta no puede tener dos clases"
+      ],
+      "correct": 0,
+      "hint": "Un elemento puede tener varias clases a la vez, separadas por un espacio.",
+      "explanation": "El parrafo tiene las dos clases 'alerta' y 'oculta' a la vez; display: none definido en .alerta.oculta hace que no se muestre en absoluto, sin importar el color que tuviera."
+    }
+  ],
+  "tips": [
+    {
+      "text": "Escribe siempre un README.md, aunque el proyecto sea solo tuyo.",
+      "explanation": "Un README explica que hace el proyecto y como ejecutarlo, algo que se te olvida facilmente unos meses despues; tambien ayuda a que otra persona (o una IA) entienda el proyecto rapido sin tener que leerse todo el codigo.",
+      "link": "https://www.makeareadme.com/",
+      "linkLabel": "Make a README (makeareadme.com)"
+    },
+    {
+      "text": "Entiende que es CORS antes de asumir que tu API esta rota.",
+      "explanation": "CORS es una proteccion del propio navegador que bloquea las peticiones entre dominios distintos salvo que el servidor lo permita explicitamente con una cabecera; el error aparece en la consola del navegador y no significa que tu codigo del backend tenga un fallo.",
+      "link": "https://developer.mozilla.org/en-US/docs/Web/HTTP/Guides/CORS",
+      "linkLabel": "MDN: CORS (developer.mozilla.org)"
+    },
+    {
+      "text": "No confies solo en la validacion del lado del cliente.",
+      "explanation": "Cualquier comprobacion hecha en JavaScript en el navegador se puede saltar editando la peticion a mano o desactivando JavaScript; el servidor debe repetir esas mismas validaciones porque es el unico lugar que de verdad controla que datos entran.",
+      "link": "https://cheatsheetseries.owasp.org/cheatsheets/Input_Validation_Cheat_Sheet.html",
+      "linkLabel": "OWASP: guia de validacion de entradas"
+    },
+    {
+      "text": "Aprende la diferencia entre autenticacion y autorizacion antes de disenar los permisos de tu aplicacion.",
+      "explanation": "Autenticacion responde a 'quien eres' (iniciar sesion), mientras que autorizacion responde a 'que puedes hacer' (que recursos o acciones tienes permitido usar); confundirlas suele acabar en sistemas donde cualquier usuario logueado puede acceder a datos de otro.",
+      "link": "https://auth0.com/intro-to-iam/authentication-vs-authorization",
+      "linkLabel": "Auth0: autenticacion frente a autorizacion"
+    },
+    {
+      "text": "Usa transacciones de base de datos para agrupar cambios relacionados.",
+      "explanation": "Una transaccion garantiza que varias escrituras relacionadas (como descontar stock y crear un pedido) se apliquen todas juntas o ninguna, incluso si el programa falla a mitad de camino; sin ella, un fallo puede dejar la base de datos con datos a medio actualizar e inconsistentes entre si.",
+      "link": "https://www.postgresql.org/docs/current/tutorial-transactions.html",
+      "linkLabel": "PostgreSQL: tutorial de transacciones"
+    }
+  ]
+}

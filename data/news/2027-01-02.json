@@ -1,0 +1,65 @@
+{
+  "date": "2027-01-02",
+  "items": [
+    {
+      "tag": "Impacto",
+      "title": "La ley RAISE de Nueva York sobre IA de frontera entra en vigor el 1 de enero",
+      "url": "https://www.jdsupra.com/legalnews/new-york-finalizes-raise-act-for-8270433/",
+      "summary": "Desde el 1 de enero de 2027, los grandes desarrolladores de modelos de IA de frontera en Nueva York deben presentar una declaracion de transparencia, publicar sus marcos de seguridad y reportar incidentes criticos, bajo la ley RAISE firmada por la gobernadora Hochul. El mismo dia entra en vigor tambien la ley de Colorado SB 26-189 sobre decisiones automatizadas, aunque los despachos legales todavia no se ponen de acuerdo sobre que oficina exacta del estado recibira esas declaraciones en Nueva York."
+    },
+    {
+      "tag": "Impacto",
+      "title": "Camaras con IA ayudan a detener a un furtivo armado en una reserva de la India",
+      "url": "https://www.natureworldnews.com/articles/74472/20261214/ai-camera-alert-leads-armed-poachers-arrest-similipal.htm",
+      "summary": "El 12 de diciembre, camaras con inteligencia artificial instaladas en la reserva de tigres de Similipal (India) detectaron a tres sospechosos de caza furtiva, lo que permitio a los guardas forestales detener a uno de ellos, que portaba dos armas de fabricacion casera y polvora. El caso se suma a otros sistemas parecidos ya probados en Kenia y Nepal para anticipar la presencia de furtivos antes de que ataquen a la fauna protegida."
+    },
+    {
+      "tag": "Impacto",
+      "title": "Una IA encuentra nodulos pulmonares hasta 26 meses antes del diagnostico, revisando radiografias antiguas",
+      "url": "https://www.itnonline.com/node/91387",
+      "summary": "En un estudio retrospectivo presentado en el congreso RSNA 2026, el software qXR de Qure.ai reviso radiografias de torax antiguas de 100 pacientes de University Hospitals Cleveland y localizo 38 de 100 nodulos pulmonares que habian pasado desapercibidos, con una mediana de 26 meses de antelacion sobre el diagnostico real. La mitad de esas radiografias se habian pedido por otro motivo (un golpe, dolor en el pecho, una revision previa a una cirugia), y los autores insisten en que el estudio no demuestra todavia que esto mejore la supervivencia de los pacientes."
+    },
+    {
+      "tag": "Lanzamiento",
+      "title": "Moonshot AI lanza Kimi K3.2 Flash, su primer modelo pequeno y rapido",
+      "url": "https://siliconangle.com/2026/12/22/moonshot-launches-kimi-k3-2-flash-the-companys-first-small-model-for-everyday-work/",
+      "summary": "Presentado el 22 de diciembre, Kimi K3.2 Flash es el primer modelo 'Flash' de la empresa china Moonshot AI, pensado para tareas cotidianas, con una ventana de contexto de un millon de tokens y entrada nativa de imagen y video. La empresa asegura que supera a DeepSeek-V4.1-Flash en la mayoria de sus propias pruebas, aunque de momento el acceso es limitado y los pesos abiertos llegaran mas adelante."
+    },
+    {
+      "tag": "Lanzamiento",
+      "title": "Mistral presenta Voxtral 3.1, una familia de cuatro modelos de voz",
+      "url": "https://docs.mistral.ai/resources/release-notes/2026-12-21-voxtral-3-1-audio-family",
+      "summary": "Publicada el 21 de diciembre en vista previa publica, Voxtral 3.1 incluye tres modelos de transcripcion (uno de ellos en tiempo real, con soporte para 46 idiomas) y un modelo de texto a voz con clonacion, todo accesible por la API de Mistral. La empresa asegura que su modelo mas grande de transcripcion comete un 37% menos de errores que ElevenLabs Scribe v3, aunque esa cifra procede de sus propias pruebas y esta version no publica pesos descargables."
+    },
+    {
+      "tag": "Interactivo",
+      "title": "Flexbox Froggy: aprende CSS Flexbox jugando a mover ranas a su nenufar",
+      "url": "https://flexboxfroggy.com/",
+      "summary": "Este juego gratuito plantea 24 niveles en los que hay que escribir propiedades reales de Flexbox (justify-content, align-items, flex-direction) para que cada rana llegue a su propio nenufar. No requiere cuenta ni instalar nada, y cada nivel introduce una propiedad nueva sin dar por supuesto ningun conocimiento previo de Flexbox."
+    },
+    {
+      "tag": "Interactivo",
+      "title": "Exercism: practica el lenguaje C con ejercicios interactivos y mentoria gratuita",
+      "url": "https://exercism.org/tracks/c",
+      "summary": "Este recorrido gratuito ofrece mas de 80 ejercicios del lenguaje C, desde el clasico 'Hello, World!' hasta estructuras de datos como arboles binarios, con correccion automatica de tu codigo nada mas enviarlo. Como en el resto de la plataforma, tambien puedes pedir mentoria gratuita de programadores voluntarios que comentan tu solucion."
+    },
+    {
+      "tag": "Interactivo",
+      "title": "Frontend Mentor: practica HTML, CSS y JavaScript construyendo disenos reales",
+      "url": "https://www.frontendmentor.io/challenges?type=free",
+      "summary": "Esta plataforma ofrece decenas de retos gratuitos que dan un diseno real (en imagen y a veces en Figma) para que lo construyas tu mismo con HTML, CSS y JavaScript, organizados de nivel principiante a experto. Al terminar puedes comparar tu solucion con las de otros usuarios de la comunidad, una forma de ver distintas maneras de resolver el mismo diseno."
+    },
+    {
+      "tag": "Curso",
+      "title": "Django Girls Tutorial: el curso gratuito para crear tu primer blog con Python y Django",
+      "url": "https://tutorial.djangogirls.org/en/",
+      "summary": "Este tutorial gratuito y de codigo abierto ensena paso a paso a instalar Python, crear un proyecto con el framework Django y publicar un pequeno blog propio en internet, sin necesidad de experiencia previa. No hace falta tarjeta de credito para desplegarlo: usa el nivel gratuito de PythonAnywhere para poner el proyecto final en linea."
+    },
+    {
+      "tag": "Interactivo",
+      "title": "El tutorial interactivo oficial de Svelte, directo en el navegador",
+      "url": "https://svelte.dev/tutorial",
+      "summary": "Esta guia oficial y gratuita ensena el framework Svelte con ejercicios cortos que se escriben y ejecutan directamente en el navegador, sin instalar nada, divididos en Svelte basico, Svelte avanzado y SvelteKit. Solo hace falta conocer HTML, CSS y JavaScript basico para empezar a seguirla."
+    }
+  ]
+}

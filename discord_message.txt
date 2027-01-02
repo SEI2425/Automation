@@ -1,1 +1,1 @@
-Boletín de hoy listo: la imagen de arriba trae las 3 noticias top y el tip del día. El resto (noticias completas, recursos, tips, preguntas y tests) está en la web. [Abrir PilaPila News](<https://sei2425.github.io/Automation/>)
+Primer boletín de 2027: leyes de IA que arrancan hoy, una cámara con IA que atrapó a un furtivo, y código nuevo para practicar. La imagen trae lo esencial, y en la web está todo completo: noticias, tips, tests y temario. [Abrir PilaPila News](<https://sei2425.github.io/Automation/>)

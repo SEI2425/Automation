@@ -1099,6 +1099,17 @@
       ],
       "correct": 0,
       "explanation": "La division por cero lanza ZeroDivisionError, que el except captura e imprime 'A'; el bloque else NO se ejecuta porque hubo excepcion; finally siempre se ejecuta e imprime 'C'. Resultado: A, C."
+    },
+    {
+      "q": "¿Que devuelve list(zip([1, 2, 3], ['a', 'b']))?",
+      "opts": [
+        "[(1, 'a'), (2, 'b')]",
+        "[(1, 'a'), (2, 'b'), (3, None)]",
+        "[1, 2, 'a', 'b']",
+        "Error porque las listas tienen distinta longitud"
+      ],
+      "correct": 0,
+      "explanation": "zip() se detiene en cuanto el iterable mas corto se agota; como la segunda lista solo tiene 2 elementos, el resultado tiene 2 tuplas y el 3 sobrante se descarta sin error."
     }
   ],
   "javascript": [
@@ -2201,6 +2212,17 @@
       ],
       "correct": 0,
       "explanation": "En la primera linea, 1 se concatena con '2' (texto) dando '12', y despues con 3 dando '123'. En la segunda, 1+2 se suma primero (son numeros) dando 3, y luego se concatena con '3' dando '33'."
+    },
+    {
+      "q": "¿Que imprime console.log(typeof NaN)?",
+      "opts": [
+        "number",
+        "NaN",
+        "undefined",
+        "object"
+      ],
+      "correct": 0,
+      "explanation": "Aunque NaN significa 'Not a Number', en JavaScript su tipo es 'number', porque forma parte del mismo conjunto de valores numericos de coma flotante que el resto de numeros."
     }
   ],
   "typescript": [
@@ -3303,6 +3325,17 @@
       ],
       "correct": 0,
       "explanation": "identidad es una funcion generica: T se fija a 'number' en la llamada, y la funcion simplemente devuelve el mismo valor recibido, 42, sin transformarlo."
+    },
+    {
+      "q": "¿Que imprime este codigo?\n\nfunction suma(a: number, b: number = 10): number {\n  return a + b;\n}\nconsole.log(suma(5));",
+      "opts": [
+        "15",
+        "5",
+        "NaN",
+        "Error de compilacion"
+      ],
+      "correct": 0,
+      "explanation": "b tiene un valor por defecto de 10 que se usa cuando no se pasa ese argumento; suma(5) calcula 5 + 10 = 15."
     }
   ],
   "java": [
@@ -4405,6 +4438,17 @@
       ],
       "correct": 1,
       "explanation": "Una clase declarada como 'final' no puede ser extendida por ninguna otra clase; intentarlo produce un error de compilacion."
+    },
+    {
+      "q": "¿Que imprime este codigo?\n\nint[] arr = new int[3];\nSystem.out.println(arr[0]);",
+      "opts": [
+        "0",
+        "null",
+        "Error de compilacion",
+        "undefined"
+      ],
+      "correct": 0,
+      "explanation": "Java inicializa automaticamente los arrays de tipos numericos con el valor por defecto de ese tipo (0 para int), asi que acceder a una posicion todavia no asignada no lanza ningun error."
     }
   ],
   "kotlin": [
@@ -5507,6 +5551,17 @@
       ],
       "correct": 0,
       "explanation": "esPar() es una funcion de extension sobre Int: calcula this % 2 == 0, y como 4 % 2 es 0, la condicion es verdadera, asi que imprime true."
+    },
+    {
+      "q": "¿Que imprime este codigo?\n\nval numeros = listOf(1, 2, 3, 4, 5)\nprintln(numeros.count { it % 2 == 0 })",
+      "opts": [
+        "2",
+        "3",
+        "[2, 4]",
+        "5"
+      ],
+      "correct": 0,
+      "explanation": "count { } recorre la lista y devuelve cuantos elementos cumplen la condicion indicada; los pares son 2 y 4, asi que el resultado es 2."
     }
   ],
   "sql": [
@@ -6609,6 +6664,17 @@
       ],
       "correct": 1,
       "explanation": "OFFSET 10 salta las primeras 10 filas del resultado ordenado, y LIMIT 5 se queda con un maximo de 5 filas a partir de ahi."
+    },
+    {
+      "q": "¿Que devuelve esta consulta?\n\nSELECT DISTINCT country FROM customers;",
+      "opts": [
+        "La lista de paises sin repetir ninguno",
+        "Todos los paises, incluidos los repetidos",
+        "El numero de paises distintos",
+        "Los clientes sin pais asignado"
+      ],
+      "correct": 0,
+      "explanation": "DISTINCT elimina las filas duplicadas del resultado, por lo que cada pais aparece una sola vez aunque muchos clientes compartan el mismo."
     }
   ],
   "git": [
@@ -7711,6 +7777,17 @@
       ],
       "correct": 0,
       "explanation": "'git clean' borra archivos no rastreados por Git; la opcion -f (force) lo confirma y -d incluye tambien directorios sin seguimiento, no solo archivos sueltos."
+    },
+    {
+      "q": "¿Que hace el comando git commit --amend -m \"nuevo mensaje\" justo despues de un commit normal?",
+      "opts": [
+        "Sustituye el ultimo commit por uno nuevo con el mensaje indicado",
+        "Crea un commit adicional con ese mensaje",
+        "Cambia el mensaje de todos los commits del historial",
+        "Deshace el ultimo commit sin crear uno nuevo"
+      ],
+      "correct": 0,
+      "explanation": "--amend reemplaza el commit mas reciente por uno nuevo que incluye los mismos cambios (mas los que esten preparados) con el mensaje indicado, en lugar de anadir un commit extra al historial."
     }
   ],
   "htmlcss": [
@@ -8813,6 +8890,17 @@
       ],
       "correct": 1,
       "explanation": "'overflow: hidden' recorta cualquier contenido que se salga de los limites del contenedor y lo oculta, sin anadir barras de scroll como haria 'overflow: scroll' o 'auto'."
+    },
+    {
+      "q": "¿Que efecto tiene el selector '.card + .card' en este fragmento?\n\n<style>\n  .card { border: 1px solid #ccc; }\n  .card + .card { margin-top: 10px; }\n</style>\n<div class=\"card\">A</div>\n<div class=\"card\">B</div>",
+      "opts": [
+        "Anade margen superior a cada tarjeta que viene justo despues de otra tarjeta",
+        "Anade margen a todas las tarjetas, incluida la primera",
+        "Solo afecta a la ultima tarjeta",
+        "No tiene ningun efecto porque + no es un selector valido"
+      ],
+      "correct": 0,
+      "explanation": "El combinador '+' selecciona un elemento que es el hermano inmediatamente siguiente a otro con el mismo selector; por eso la tarjeta B recibe el margen pero la primera (A), al no tener una tarjeta anterior, no lo recibe."
     }
   ],
   "bash": [
@@ -9915,6 +10003,17 @@
       ],
       "correct": 1,
       "explanation": "La opcion -v de grep invierte la busqueda: en lugar de mostrar las lineas que coinciden con el patron, muestra las que NO coinciden."
+    },
+    {
+      "q": "¿Que imprime este comando?\n\nnombre=\"mundo\"\necho \"Hola ${nombre:-desconocido}\"",
+      "opts": [
+        "Hola mundo",
+        "Hola desconocido",
+        "Hola ",
+        "Error de sintaxis"
+      ],
+      "correct": 0,
+      "explanation": "${variable:-valor} solo usa el valor alternativo cuando la variable esta vacia o no definida; como nombre ya vale 'mundo', se imprime tal cual."
     }
   ],
   "ia": [
@@ -11006,6 +11105,17 @@
       ],
       "correct": 0,
       "explanation": "Un embedding convierte texto en un vector de numeros en un espacio donde la distancia entre vectores refleja similitud de significado, lo que permite a los modelos comparar y procesar texto matematicamente."
+    },
+    {
+      "q": "¿Que describe el termino 'prompt injection' en el contexto de un modelo de IA?",
+      "opts": [
+        "Un intento de manipular las instrucciones de un modelo insertando texto enganoso dentro del contenido que procesa",
+        "Un metodo para entrenar modelos mas rapido con menos datos",
+        "Una tecnica para comprimir el tamano de un modelo sin perder precision",
+        "Un tipo de alucinacion donde el modelo repite la misma palabra sin parar"
+      ],
+      "correct": 0,
+      "explanation": "El prompt injection ocurre cuando un texto externo (una pagina web, un documento, un comentario) incluye instrucciones escondidas que intentan hacer que el modelo se desvie de la tarea original que le pidio su usuario."
     }
   ]
 }
